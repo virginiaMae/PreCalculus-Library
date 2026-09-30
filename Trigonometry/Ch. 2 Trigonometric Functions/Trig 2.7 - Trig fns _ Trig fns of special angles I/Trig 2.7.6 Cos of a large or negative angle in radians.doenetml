@@ -1,0 +1,102 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 1WmqamV7qiiX91ifHATLjM
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 6801131f54599e8c
+-->
+<problem><title />
+<setup>
+  <select name="a">26 27 28 30 32 33 34 36 38 39 40 42 44 45 46 48 50 51 52 54 56 57 58 60 62 63 66 68 69 70 72 8 9 10 12 14 15 16 18 20 21 22 24</select>
+  <select name="b">-1 1</select>
+  <math name="num" simplify="true">$b $a</math>
+  <math name="gcd"><gcd>$num 12</gcd></math>
+  <math name="angle" simplify="true">($num/$gcd) pi / (12/$gcd)</math>
+  <math name="expr">cos($angle)</math>
+  <number name="solN">cos($angle)</number>
+  <boolean name="isPiOver6" allowedErrorInNumbers="0.000001" allowedErrorIsAbsolute="true">cos($angle) = cos(pi/6)</boolean>
+    <boolean name="isPiOver4" allowedErrorInNumbers="0.000001" allowedErrorIsAbsolute="true">cos($angle) = cos(pi/4)</boolean>
+    <boolean name="isPiOver3" allowedErrorInNumbers="0.000001" allowedErrorIsAbsolute="true">cos($angle) = cos(pi/3)</boolean>
+    <boolean name="isPiOver2" allowedErrorInNumbers="0.000001" allowedErrorIsAbsolute="true">cos($angle) = cos(pi/2)</boolean>
+    <boolean name="is2PiOver3" allowedErrorInNumbers="0.000001" allowedErrorIsAbsolute="true">cos($angle) = cos(2pi/3)</boolean>
+    <boolean name="is3PiOver4" allowedErrorInNumbers="0.000001" allowedErrorIsAbsolute="true">cos($angle) = cos(3pi/4)</boolean>
+    <boolean name="is5PiOver6" allowedErrorInNumbers="0.000001" allowedErrorIsAbsolute="true">cos($angle) = cos(5pi/6)</boolean>
+    <boolean name="isZero" allowedErrorInNumbers="0.000001" allowedErrorIsAbsolute="true">cos($angle) = cos(0)</boolean>
+    <boolean name="isPi" allowedErrorInNumbers="0.000001" allowedErrorIsAbsolute="true">cos($angle) = cos(pi)</boolean>
+  <math name="sol">
+  <conditionalContent>
+    <case condition="$isPiOver6">sqrt(3)/2</case>
+    <case condition="$isPiOver4">sqrt(2)/2</case>
+    <case condition="$isPiOver3">1/2</case>
+    <case condition="$isPiOver2">0</case>
+    <case condition="$is2PiOver3">-1/2</case>
+    <case condition="$is3PiOver4">-sqrt(2)/2</case>
+    <case condition="$is5PiOver6">-sqrt(3)/2</case>
+    <case condition="$isZero">1</case>
+    <case condition="$isPi">-1</case>
+  </conditionalContent>
+  </math>
+  <matchesPattern name="same" pattern="cos( )">$userAns</matchesPattern>
+</setup>
+
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>gcd = $gcd</p>
+<p>angle = $angle</p> 
+<p>expr = $expr</p>
+<p>sol = $sol</p>
+<p>solN = $solN</p> -->
+<!--testing-->
+
+<p>Find $expr.  Enter your answer as an exact value using <alert>square roots</alert> where necessary.  Do not use a calculator to give a decimal approximation.</p>
+  
+<p><alert>Answer:</alert> <m>$expr = </m>
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <description>If you need to enter a square root symbol, type "sqrt"</description>
+      <mathInput name="userAns" />
+      <award name="correct" allowedErrorInNumbers="0.00000000001" allowedErrorIsAbsolute="true">
+        <when>
+          $userAns = $sol and !$same
+        </when>
+      </award>
+      <award name="numerical" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" credit="0">   
+        <when>
+          $userAns = $sol and !$same
+        </when>
+      </award>
+    </answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$numerical and $ans1.justSubmitted">Your answer should be an integer or an exact rational number, not a decimal approximation. (For example, <m>\frac{1}{3}</m> rather than <m>0.333</m>).</feedback>
+  
+  <feedback condition="$same and $ans1.justSubmitted">Make sure you are responding with the function's value, rather than the expression of function evaluation. (Your answer will not contain the word "cos").</feedback>
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>$expr = $sol</m></p>
+</solution>
+
+</problem>

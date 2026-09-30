@@ -1,0 +1,148 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: eMHscGVcm1Kr1Gesx6JVSz
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 04713fbc1a7d0920
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Vector multiplication by a scalar. Graphing tool provided for visualization of the geometry of the problem.
+
+*************************************************************-->
+<problem><title />
+<setup>
+<selectFromSequence name="s1" numToSelect="2" from="-5" to="5" />
+  <number name="xa" extend="$s1[1]"/>
+  <number name="ya" extend="$s1[2]"/>
+<selectFromSequence name="a" from="-6" to="6" exclude="-1 0 1" />
+<vector name="u" displayWithAngleBrackets>($xa, $ya)</vector>
+
+<vector name="sol" displayWithAngleBrackets>$a $u</vector>
+<math name="solx" simplify="true">$sol.displacement[1]</math>
+<math name="soly" simplify="true">$sol.displacement[2]</math>
+</setup>
+  
+<!-- testing -->
+<!-- <p>xa = $xa</p>
+<p>ya = $ya</p>
+<p>u = $u</p>
+<p>sol = $sol</p>
+<p>solx = $solx</p>
+<p>soly = $soly</p> -->
+<!--testing-->
+
+<p>If <m>\overrightarrow{u} = $u</m>,
+Find <m name="expr">$a \overrightarrow{u}</m></p>
+
+
+<!--*********************************************
+           User Input
+**********************************************-->
+<p><alert>Answer (2 parts)</alert></p>
+<p><mathInput name="userX" disabled="$ans1.creditAchieved = 1"><label><m>x</m>-component of <m>$a \overrightarrow{u} = </m></label></mathInput></p>  
+<p><mathInput name="userY" disabled="$ans1.creditAchieved = 1"><label><m>y</m>-component of <m>$a \overrightarrow{u} = </m></label></mathInput>
+
+
+  <answer name="ans1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" disableAfterCorrect>
+     <award name="correct1">
+      <when>$userX = $solx and $userY = $soly</when>
+    </award>
+  </answer></p>
+  
+<p>In Cartesian form, your scaled vector is <m>$a \overrightarrow{u} = \langle $userX, $userY \rangle</m></p>
+  
+  
+<!-- <p><m>$expr = \bigg(</m><mathInput name="userX" minWidth="20" /> , <mathInput name="userY" minWidth="20" /><m>\bigg)</m></p>
+
+  <answer name="ans1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
+     <award name="correct1">
+      <when>$userX = $solx and $userY = $soly</when>
+    </award>
+  </answer>
+   -->
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct1 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+
+<!--*********************************************
+          Graphing Tool
+**********************************************-->
+<!-- <aside><title>Graphing Tool</title>
+<p>Drag the head of vector <m>\overrightarrow{u}</m> to match the problem. Then, use the slider to multiply <m>\overrightarrow{u}</m> by the given scalar, <m>a</m>.</p>
+
+<sideBySide widths="30% 70%">
+
+<div>
+<p>Check vector <m>a \overrightarrow{u}</m> displacements:</p>
+<p>
+  <m>\Delta x = </m>
+    <answer name="xGraph" weight="0">
+      <mathInput name="userXS" bindValueTo="$userX" />
+      <award><when>$userXS = $multG.displacement[1]</when></award>
+    </answer>
+</p>
+<p>
+  <m>\Delta y = </m>
+    <answer name="yGraph" weight="0">
+      <mathInput name="userYS" bindValueTo="$userY" />
+      <award><when>$userYS = $multG.displacement[2]</when></award>
+    </answer>
+</p>
+
+</div>
+
+<div>
+<slider name="aG" from="-6" to="6" initialValue="0">
+  <label><m>a</m></label>
+</slider>
+<graph grid="1 1" xmin="-6" xmax="6" ymin="-6" ymax="6">
+<point name="pT" fixLocation="true" styleNumber="5">(0,0)</point>
+<point name="pH_u" layer="2" hide="true">(4,4)
+  <constrainToGrid />
+</point>
+<vector name="uG" head="$pH_u" tail="$pT" styleNumber="2" applyStyleToLabel="true">
+  <label><m>u</m></label>
+</vector>
+
+<point name="pH_mult" layer="2" hide="true">($aG $uG.displacement[1], $aG $uG.displacement[2])</point>
+<vector name="multG" head="$pH_mult" tail="$pT" applyStyleToLabel="true">
+  <label><m>a \overrightarrow{u}</m></label>
+</vector>
+
+</graph>
+
+</div>
+</sideBySide>
+<p><em>Note:</em> the above checkboxes check to see if the displacements match the graph that you've drawn. For a full check on the problem, click the  "Check Work" button below.</p>
+
+
+</aside>
+   -->
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>  
+<p><m>$expr = $sol</m></p>
+</solution>
+</problem>
+
+
+

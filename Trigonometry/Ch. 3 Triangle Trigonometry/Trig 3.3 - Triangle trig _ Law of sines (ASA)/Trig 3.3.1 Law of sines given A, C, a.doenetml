@@ -1,0 +1,226 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: ssS12m37nm6pSA8gcx9qX4
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: ffb04a024ca67135
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem requires the student to use the Law of Sines to calculate the missing geometry in a triangle. Angle&#x2D;angle&#x2D;side given. Answers are fill&#x2D;in the blank with an approximate decimal value. 
+*************************************************************--> 
+
+
+<problem><title />
+<setup>
+  <selectFromSequence name="A" from="20" to="59" />
+  <selectFromSequence name="C" from="40" to="95" />
+  <selectFromSequence name="a" from="4" to="15" />
+  <math name="B" simplify="true">180 - $A - $C</math>
+  <math name="b" simplify="true">$a sin(($A + $C)pi/180)/(sin($A pi/180))</math>
+  <math name="c" simplify="true">$a sin($C pi/180)/(sin($A pi/180))</math>
+  <number name="Bn">$B</number>
+  <number name="bn" displayDecimals="2" padZeros="true">$b</number>
+  <number name="cn" displayDecimals="2" padZeros="true">$c</number>
+</setup>
+  
+<!--testing-->
+<!-- <p>A = $A</p>
+<p>C = $C</p>
+<p>a = $a</p>
+<p>B = $B</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>Bn = $Bn</p>
+<p>bn = $bn</p>
+<p>cn = $cn</p> -->
+<!--testing-->
+
+<p>Find the missing parts of the triangle.  Round lengths to the nearest <m>0.01</m>. </p>
+
+<p>In the triangle below:</p>
+  <md>
+    <mrow>A &amp;= $A^{\circ}</mrow>
+    <mrow>C &amp;= $C^{\circ}</mrow>
+    <mrow>a &amp;= $a</mrow>
+  </md>
+
+<figure>  
+<graph name="g1" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="$b + 5" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+  <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>A sketch of the given triangle.
+    The lower-left corner of the triangle is point A which contains the angle <m>A =$angleA.degrees</m> degrees. Angle C is in the lower-right corner and is labeled as $angleC.degrees degrees. The apex of the triangle contains angle B which is unknown. Side length "a" occurs opposite angle A and is labelled <m>a = $a</m>, side length "b" occurs opposite angle B and side length "c" occurs opposite angle C.</description>
+  <point name="pA" fixed="true" labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+  <point name="pB" fixed="true" styleNumber="5">($c cos($A pi/180), $c sin($A pi/180))
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed="true" styleNumber="5">($b,0)
+    <label><m>C</m></label>
+  </point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC" />
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" />
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" />
+  
+  <triangle name="triABC" vertices="$pA $pC $pB" fixed="true" hide="true" />
+  
+  <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2">
+    <label><m>$angleA.degrees</m></label>
+  </angle>
+  <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" emphasizeRightAngle="false" />
+  <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" emphasizeRightAngle="false">
+    <label><m>$angleC.degrees</m></label>
+  </angle>
+
+
+  <label name="aLabel" anchor="(($pB.x + $pC.x)/2 + 0.15$b, $pB.y/2)"><m>a = $a</m></label>
+</graph>
+<caption>Sketch of the given triangle</caption>
+</figure>
+  
+
+<p><alert>Answer (3 parts):</alert></p>  
+<p><m>\angle \; B = </m><mathInput name="userB" disabled="$ans1.creditAchieved = 1"/><m>^{\circ}</m></p>
+<p><m>\text{side}\; b = </m><mathInput name="userb" disabled="$ans1.creditAchieved = 1"/></p>
+<p><m>\text{side}\; c = </m><mathInput name="userc" disabled="$ans1.creditAchieved = 1"/>
+  
+    <answer name="ans1" disableAfterCorrect>
+      <award name="correct" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" matchByExactPositions="true">   
+        <when>
+          ($userB, $userb, $userc) = ($B, $b, $c)
+        </when>
+      </award>
+    </answer></p>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+  <boolean name="bIncorrect" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userb != $b</boolean>
+  <boolean name="cIncorrect" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userc != $c</boolean>
+</setup>
+  
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$userB != $B and $ans1.justSubmitted">Your value for angle <m>B</m> is incorrect.</feedback>
+  
+  <feedback condition="$bIncorrect and $ans1.justSubmitted">Your value for length <m>b</m> is incorrect (or contains a rounding error).</feedback>
+  
+  <feedback condition="$cIncorrect and $ans1.justSubmitted">Your value for length <m>c</m> is incorrect (or contains a rounding error).</feedback>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>\angle \; B = $B^{\circ}</m></p>
+<p><m>\text{side}\;b = $bn</m></p>
+<p><m>\text{side}\;c = $cn</m></p>
+</solution>
+</problem>
+
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+<example>
+<setup>
+  <math name="A">63</math>
+  <math name="C">32</math>
+  <math name="a">12</math>
+  <math name="B" simplify="true">180 - $A - $C</math>
+  <math name="b" simplify="true">$a sin(($A + $C)pi/180)/(sin($A pi/180))</math>
+  <math name="c" simplify="true">$a sin($C pi/180)/(sin($A pi/180))</math>
+  <number name="Bn">$B</number>
+  <number name="bn">$b</number>
+  <number name="cn">$c</number>
+</setup>
+
+<p><em>Find the missing parts of the triangle.  Round lengths to the nearest 0.01. </em></p>
+
+<p>In the triangle below:</p>
+  <md>
+    <mrow>A &amp;= $A^{\circ}</mrow>
+    <mrow>C &amp;= $C^{\circ}</mrow>
+    <mrow>a &amp;= $a</mrow>
+  </md>
+
+
+<figure> 
+<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="$b + 3" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+  <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>A sketch of the given triangle.
+    The lower-left corner of the triangle is point A which contains the angle <m>A =$angleA.degrees</m> degrees. Angle C is in the lower-right corner and is labeled as $angleC.degrees degrees. The apex of the triangle contains angle B which is unknown. Side length "a" occurs opposite angle A and is labelled <m>a = $a</m>, side length "b" occurs opposite angle B and side length "c" occurs opposite angle C.</description>
+  <point name="pA" fixed="true" labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+  <point name="pB" fixed="true" styleNumber="5">($c cos($A pi/180), $c sin($A pi/180))
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed="true" styleNumber="5">($b,0)
+    <label><m>C</m></label>
+  </point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC" />
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" />
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" />
+  
+  <triangle name="triABC" vertices="$pA $pC $pB" fixed="true" hide="true" />
+  
+  <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2">
+    <label><m>$angleA.degrees</m></label>
+  </angle>
+  <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" emphasizeRightAngle="false">
+  </angle>
+  <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" emphasizeRightAngle="false">
+    <label><m>$angleC.degrees</m></label>
+  </angle>
+
+  <label name="aLabel" anchor="(($pB.x + $pC.x)/2 + 0.15$b, $pB.y/2)"><m>a = $a</m></label>
+
+</graph>
+<caption>Sketch of the given triangle</caption>
+</figure>
+
+
+  
+<p><alert><em>Solution.</em></alert></p>
+<p>First apply the fact that the sum of all angles in a triangle is <m>180^{\circ}</m> to calculate the angle at <m>B</m>
+  <me>B = 180 - $A - $C = $B.</me></p>
+<p>Next, apply the <term>Law of Sines</term> to compute the length of <m>b</m>
+  <md>
+    <mrow>\frac{b}{\sin(B)} &amp;= \frac{a}{\sin(A)}</mrow>
+    <mrow>b &amp;= <math>sin($B) ($a/sin($A))</math></mrow>
+    <mrow>b &amp;\approx $bn .</mrow>
+  </md></p>
+
+<p>Finally, the same procedure is used to compute the length of <m>c</m>
+  <md>
+    <mrow>\frac{c}{\sin(C)} &amp;= \frac{a}{\sin(A)}</mrow>
+    <mrow>c &amp;= <math>sin($C) ($a/sin($A))</math></mrow>
+    <mrow>c &amp;\approx $cn .</mrow>
+  </md></p>
+
+</example>
+
+</hint>
+

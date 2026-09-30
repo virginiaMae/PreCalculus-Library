@@ -1,0 +1,156 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: gaXLLhgCvM7WJL3B19TNNe
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: feba7a95b4ea4dff
+-->
+<setup><number copy="$xmin" name="ref1" /><number copy="$xmax" name="ref2" /><number copy="$ymin" name="ref3" /><number copy="$ymax" name="ref4" /></setup><problem><title />
+  
+<setup>
+  <selectFromSequence name="r" from="28" to="35" />
+  <select name="d">60 72 80 90 120 144 180</select>
+  <number name="sol">$r ($d pi/180)(1/12)(1/5280)(3600)</number>
+  <number name="arcLength">$r $d pi/180</number>
+
+  <number name="xmin">-1.5 $r</number>
+  <number name="xmax">6 $r</number>
+  <number name="ymin">-0.5 $r</number>
+  <number name="ymax">3 $r</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>r = $r</p>
+<p>d = $d</p>
+<p>arcLength = $arcLength</p>
+<p>sol = $sol</p> -->
+
+<!--testing-->
+
+<p>A tractor tire has a radius of <m>$r</m> inches. If the tire is rotating at <m>$d^{\circ}</m> per second (i.e. it takes <m>360/$d</m> seconds to make one revolution), how fast is the tractor traveling in miles per hour? Round your answer to the nearest <m>0.01 \text{mph}</m>. Do not include units in your answer.</p> 
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+<p><alert>Answer: </alert>
+<answer name="ans1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" forceFullCheckWorkButton disableAfterCorrect>
+  <mathInput name="user_s">
+    <label><m>\text{speed} = </m></label>
+  </mathInput>
+    <award name="allCorrect">
+      <when>$user_s = $sol</when>
+    </award>       
+</answer><m>\text{mph}</m></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+ 
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Graphing tool</title>
+
+<setup>
+  <math name="t">$sliderPt.x</math>
+
+  <function name="fx" variable="t">$graph_r(t &#x2D; sin(t))</function>
+  <function name="fy" variable="t">$graph_r(1 &#x2D; cos(t))</function>
+  <number name="zero" fixed="true">0</number>
+  <boolean name="cycleComplete" allowedErrorInNumbers="pi/30" allowedErrorIsAbsolute="true">$t = $user_arc</boolean>
+
+
+  <boolean name="info">$user_arc.rawRendererValue != <text></text> and $graph_r.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A circle representing the tire's initial position is shown with center at $tireOutline.center. The base of the tire rests on the x-axis, and the x-axis represents distance travelled in inches. If the animation button is clicked, the tire will roll to the right, tracing out an $trace.styleDescriptionWithNoun along the x-axis as it rolls. This represents the horizontal distance traversed by the tire as it rolls through an angle of $user_arc radians. When the tire comes to rest, the length of this line is between <number><floor>$trace.length - 2</floor></number> and <number><floor>$trace.length + 2</floor></number> inches.</case>
+    </conditionalContent>
+  </span>
+
+  <text name="reflexAngle">
+  <conditionalContent>
+    <case condition="$t<pi">never</case>
+    <case condition="$t>pi">always</case>
+  </conditionalContent>
+</text> 
+</setup>
+
+<p>
+  <mathInput name="graph_r">
+    <label>Tire radius: </label>
+  </mathInput>
+  <m>\text{inches}</m></p>
+
+<p>
+  <mathInput name="user_arc">
+    <label>Angle traveled in 1 second <alert>in radians</alert>: </label>
+  </mathInput>
+  <m>\text{radians}</m></p>
+
+<p>
+<booleanInput name="animationOn"><label>Animate</label></booleanInput></p>
+
+  
+<animateFromSequence target="$t" from="0" to="$user_arc" animationOn="$animationOn" animationInterval="10" step="$user_arc/50" animationMode="increase once" />
+
+ 
+  
+<figure>
+<graph name="g1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true" size="large" showNavigation="false">
+  <xLabel>Distance travelled (inches)</xLabel>
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <point name="center" styleNumber="5">($graph_r $t, $graph_r)</point>
+
+  <point name="animationPt" styleNumber="2" layer="2">($graph_r($t &#x2D; sin($t)), $graph_r(1 &#x2D; cos($t)))
+    <label><m>P</m></label>
+  </point>
+  <point name="fixedB" styleNumber="2" layer="3">($graph_r $t, 0)</point>
+  <circle name="tire" radius="$graph_r" center="$center" styleNumber="5" layer="2"/>
+  <curve variable="t" parMin="0" parMax="$t" styleNumber="6">($graph_r(t - sin(t)), $graph_r(1 - cos(t)))</curve>
+  <angle through="$fixedB $center $animationPt" styleNumber="2" radius="$graph_r" emphasizeRightAngle="false" chooseReflexAngle="$reflexAngle"/>
+  <circle name="tireOutline" radius="$graph_r" center="(0,$graph_r)" styleNumber="6"  fixLocation="true" />
+  <point name="centerStart" styleNumber="6" fixLocation="true">(0, $graph_r)</point>
+  <lineSegment name="trace" endpoints="(0,0) $fixedB" styleNumber="3" />
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+
+
+</aside>  
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>\text{speed} = $sol \; \text{mph}</m></p>
+</solution>
+
+</problem>
+

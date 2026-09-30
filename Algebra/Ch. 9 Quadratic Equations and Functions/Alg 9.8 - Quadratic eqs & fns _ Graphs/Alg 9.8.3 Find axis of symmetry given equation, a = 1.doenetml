@@ -1,0 +1,229 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: tWNhSQeQBpuEZDwy5qhPx8
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 34e1e039b0fd501d
+-->
+<setup><number copy="$ymax" name="ref1" /><number copy="$ymin" name="ref2" /></setup>
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Find the axis of symmetry given equation in general form. Graphing tool provided for visualization of the geometry of the problem.
+The Worked Example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-9" to="2" exclude="0 $b" />
+  <selectFromSequence name="b" from="4" to="9" exclude="0" />
+  <math name="factoredExpr">(x + $a)(x + $b)</math>
+  <function name="solFunc">$factoredExpr</function>
+  <math name="axisX">(-$b + -$a)/2</math>
+  <!--maths for incorrect answers-->
+  <math name="subtractedCoords1Ans">(-$b + $a)/2</math>
+  <math name="subtractedCoords2Ans">(-$a + $b)/2</math>
+  <math name="usedKAns">($axisX + $a)($axisX + $b)</math>
+  <math name="reverseSignOfRootsAns">($a + $b)/2</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>factoredExpr = $factoredExpr</p>
+<p>factoredExpr{expand} = $factoredExpr{expand}</p>
+<p>axisX = $axisX{simplify}</p>
+<p>subtractedCoords1Ans = $subtractedCoords1Ans{simplify}</p>
+<p>subtractedCoords2Ans = $subtractedCoords2Ans{simplify}</p>
+<p>usedKAns = $usedKAns{simplify}</p>
+<p>reverseSignOfRootsAns = $reverseSignOfRootsAns{simplify}</p> -->
+<!--testing-->
+
+
+<p>Find the axis of symmetry of the parabola</p>
+  <me>y = <math expand="true" extend="$factoredExpr" /></me>
+
+ 
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+<p><alert>Answer: </alert> <m>x = </m> 
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAxis" />
+    <award name="correct">
+      <when>$userAxis = $axisX</when>
+    </award>
+
+    <award name="subtractedCoords1" credit="0">
+      <when>$userAxis = $subtractedCoords1Ans</when>
+    </award>
+
+    <award name="subtractedCoords2" credit="0">
+      <when>$userAxis = $subtractedCoords2Ans</when>
+    </award>
+
+    <award name="usedK" credit="0">
+      <when>$userAxis = $usedKAns</when>
+    </award>
+
+    <award name="reverseSignOfRoots" credit="0">
+      <when>$userAxis = $reverseSignOfRootsAns
+      </when>
+    </award>
+</answer></p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  <feedback condition="$subtractedCoords1 or $subtractedCoords2"><p>It looks like you may have subtracted the roots rather than adding when calculating the midpoint.</p></feedback>
+
+  <feedback condition="$usedK"><p>It looks like you may have used the <m>y</m>-coordinate of the vertex rather than the <m>x</m>-coordinate when calculating the axis of symmetry.</p></feedback>
+
+  <feedback condition="$reverseSignOfRoots"><p>It looks like you may have reversed the signs of your roots when calculating the midpoint. Remember, if a fully factored equation has factor <m>(x - a)</m> this implies that the equation has a root at <m>x = a</m>.</p></feedback>
+  
+  <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">    
+<p>Recall that the graph of a parabola is symmetric, and that the vertex of a parabola is located halfway between its roots in the <m>x</m>-direction.</p>
+
+  <!-- <image source="doenet:cid=bafkreict6eau65xq3rxxhadnmznzqt22lb2ccce3adlxoxjimuojuvqbw4" description="graphic showing a parabola with the axis of symmetry" asfilename="verticalAxisOfSymmetry.png" size="small" mimeType="image/png" />
+   -->
+<p>The key to this problem is to find the roots of the quadratic by factoring, and then to compute the midpoint of the two roots. The line 
+  <me>x = \frac{r + s}{2}</me>
+  is the axis of symmetry, where <m>r, s </m> are the two roots of the parabola. Alternatively, one can calculate the vertex. The <m>x</m>-coordinate of the vertex defines the axis of symmetry.</p>
+  </feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+<setup>
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $axisOfSym.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A $givenParabola.styleDescription parabola and a $graphUserAxis.styleDescription vertical line  are shown. The parabola has equation <m>y = $eq1</m> and the line has equation <m>x = $axisOfSym</m>. The vertical line $result pass through the vertex of the parabola.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$userAxis = $axisX and $eq1 = $factoredExpr">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+  
+<setup>
+  <math name="k">$$solFunc($axisX)</math>
+  <number name="ymax">max($k + 10, 5)</number>
+  <number name="ymin">min($k - 10, -5)</number>
+</setup>
+  
+<p>Graph parabola with given equation: <m>y = </m> <mathInput name="eq1" /></p>
+
+<p>Graph proposed axis of symmetry: <m>x = </m> <mathInput name="axisOfSym" bindValueTo="$userAxis" /></p>
+
+
+<p>If your solution is correct the axis of symmetry will be a vertical line passing through the vertex of the parabola.</p>
+
+<figure>
+<graph name="g1" ymax="$ref1" ymin="$ref2">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola" >$eq1</function>
+  <line name="graphUserAxis"styleNumber="2" >x = $axisOfSym</line>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+
+
+
+</aside> 
+  
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>The factored form of the parabola is </p>
+  <me>y = $factoredExpr</me>
+<p>The roots are <m>x = <math simplify="true" name="r">-$a</math></m> and <m>x = <math simplify="true" name="s">-$b</math></m></p>
+<p>Computing the midpoint between the roots,</p>
+  <md>
+  <mrow>x \amp= \frac{r + s}{2}</mrow>
+    <mrow>\amp= \frac{$r + $s}{2}</mrow>
+    <mrow>\amp= <math simplify="true" extend="$axisX" />.</mrow>
+  </md>
+<p>The axis of symmetry is given by
+  <me>x = <math simplify="true" extend="$axisX" />.</me></p>
+
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p>    
+<example>
+  <setup>
+  <math name="a">-4</math>
+  <math name="b">-1</math>
+  <math name="factoredExpr">(x + $a)(x + $b)</math>
+  <math name="axisX">(-$b + -$a)/2</math>
+</setup>
+
+<p><em>Find the axis of symmetry of the parabola</em></p>
+  <me><math expand="true" extend="$factoredExpr" /></me>
+
+<p><em><alert>Solution.</alert></em></p>
+  <ul>
+    <li>First, we factor the quadratic to obtain <m>y = $factoredExpr</m></li>
+    <li>Next, we sketch the roots and a rough graph of the parabola; noting that, if expanded, the coefficient <m>a</m> of the quadratic equation would be equal to <m>1</m>, so the parabola will open upwards and pass through the two roots as shown below:
+  <graph xmin="-4" xmax="10" ymin="-4" ymax="10">
+    <function name="f1">$factoredExpr</function>
+    <point name="A" fixed="true" styleNumber="5">(1,0)</point>
+    <point name="B" fixed="true" styleNumber="5">(4,0)</point>
+    <line fixed="true" styleNumber="2">x = 5/2</line>
+  </graph></li>
+<li>The roots are <m>x = <math simplify="true" name="r">-$a</math></m> and <m>x = <math simplify="true" name="s">-$b</math></m></li>
+<li>Computing the midpoint between the roots,
+  <md>
+  <mrow>x \amp= \frac{r + s}{2}</mrow>
+    <mrow>\amp= \frac{$r + $s}{2}</mrow>
+    <mrow>\amp= <math simplify="true" extend="$axisX" />.</mrow>
+  </md></li>
+<li>The axis of symmetry is given by
+  <me>x = <math simplify="true" extend="$axisX" />.</me></li>
+  </ul>
+</example>
+
+<p><em><alert>How to check your answer</alert></em>: If you found the midpoint between the roots to calculate the axis of symmetry, try calculating the vertex to see if it matches. (Reverse this process if you used the vertex method.) Of course, you can always verify the axis of symmetry by graphing the given parabola  with the graphing tool above.</p>
+     
+  </hint>
+

@@ -1,0 +1,75 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: cEZrcrTMZtr8jK3qzsrZwR
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 9a92570da6d157ed
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="num" from="2" to="8" />
+  <select name="r">1/2 1/3 2/3 1/4</select>  
+  <math name="sol" simplify="true">$num/(1 - $r)</math>
+  <math name="eq">$num ($r)^k</math>
+  <me name="expr">\displaystyle \sum_{k = 0}^{\infty} $eq</me>
+</setup>
+
+
+<!--testing-->
+<!-- <p>r = $r</p>
+<p>num = $num</p>
+<p>eq = $eq</p>
+<p>expr = $expr</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+  
+<p>Find the sum <me>$expr</me></p>
+
+
+
+<!--*********************************************
+            User&#x2D;input
+**********************************************-->
+  
+  <p><alert>Answer: </alert></p>
+    <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+      <label><m>S = </m></label>
+      <award name="correct">$sol</award>
+      <award name="rounded" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" credit="0">$sol</award>
+    </answer>
+
+
+ 
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  <feedback condition="$rounded">For credit, do not round your answer. Provide an exact, fractional response.</feedback>
+ 
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>S = $sol</m></p>  
+</solution>
+</problem>
+
+
+

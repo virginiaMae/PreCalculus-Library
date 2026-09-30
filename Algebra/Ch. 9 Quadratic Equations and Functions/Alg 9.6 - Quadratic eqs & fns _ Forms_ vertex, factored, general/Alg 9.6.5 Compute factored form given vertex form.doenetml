@@ -1,0 +1,254 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: dzC14KkUTLYMuiguz4e6ZT
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 964b1fea9a3828a8
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute factored form given vertex form. Graphing tool provided for visualization of the geometry of the problem.
+The Worked Example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-4" to="4" exclude="1 0" />
+  <selectFromSequence name="r" from="-5" to="5" step="2" exclude="0" />
+  <selectFromSequence name="s" from="-5" to="5" step="2" exclude="0 $r" />
+  <math name="b" simplify="true">$a(-$s + -$r)</math>
+  <math name="c" simplify="true">$r$s$a</math>
+  <math name="h" simplify="true">-$b/(2$a)</math>
+  <math name="k" simplify="true">$c - ($b^2/(4$a))</math>
+  <math name="expr" simplify="numbersPreserveOrder">$a(x - $h)^2 + $k</math>
+  <math name="generalForm" simplify="numbersPreserveOrder">$a x^2 + $b x + $c</math>
+  <math name="factoredGeneralForm" simplify="numbersPreserveOrder">$a(x^2 + ($b/$a)x + ($c/$a))</math>
+  <math name="finalRootForm" simplify="numbersPreserveOrder">$a(x - $s)(x - $r)</math>
+  <math name="userEq" simplify="numbersPreserveOrder">$userA(x - $userR)(x - $userS)</math>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>r = $r</p>
+<p>s = $s</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>h = $h</p>
+<p>k = $k</p>
+<p>expr = $expr</p>
+<p>generalForm = $generalForm</p>
+<p>factoredGeneralForm = $factoredGeneralForm</p> -->
+<!--testing-->
+  
+<p>Express the parabola <m>y = $expr.</m> in <term>factored form</term>, <me>y = a(x - r)(x - s).</me></p>
+
+  
+<p><alert>Answer: </alert><m>y = </m> 
+  <mathInput name="userA" disabled="$ans13.creditAchieved = 1">
+    <shortDescription>1 of 3, enter value for a</shortDescription>
+  </mathInput>
+    <m>\bigg(x - </m> 
+  <mathInput name="userR" disabled="$ans13.creditAchieved = 1">
+    <shortDescription>2 of 3, enter value for r</shortDescription>
+  </mathInput>
+    <m>\bigg) \bigg(x - </m> 
+  <mathInput name="userS" disabled="$ans13.creditAchieved = 1">
+    <shortDescription>3 of 3, enter value for s</shortDescription>
+  </mathInput>
+    <m>\bigg).</m>
+
+
+  <answer name="ans13" disableAfterCorrect forceFullCheckworkButton>
+
+    <award name="allCorrect" unorderedCompare="true">
+      <when>$userA = $a and <math>$userR, $userS</math> = <math>$r, $s</math>
+      </when>
+    </award>
+
+    <award name="aIncorrect" unorderedCompare="true" credit="0">
+      <when>$userA != $a and <math>$userR, $userS</math> = <math>$r, $s</math>
+      </when>
+    </award>
+
+    <award name="rOrSIncorrect" unorderedCompare="true" credit="0">
+      <when>$userA = $a and <math>$userR, $userS</math> != <math>$r, $s</math>
+      </when>
+    </award>
+
+    <award name="noChange" credit="0">
+      <when><mathInput isReponse="true" extend="$userA" /> = $a and <mathInput isResponse="true" extend="$userS" /> = $s and <mathInput isResponse="true" extend="$userR" /> = $r</when>
+    </award>
+  </answer></p>
+
+<p>Your equation is <m>y = $userEq</m></p> 
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+  <feedback condition="$aIncorrect">Your <m>a</m> value is incorrect</feedback>
+  
+  <feedback condition="$rOrSIncorrect">One or both of your root values is incorrect</feedback>
+  
+  <feedback condition="$ans13.numSubmissions > 2 and $ans13.creditAchieved != 1">
+    <div name="helpText">
+      <p>In order to determine the roots of the parabola, its equation must be in a form that can be factored. We are given the equation of the parabola in <term>standard form</term>, 
+        <me>y = a(x - h)^2 + k\;\;\;\text{standard form}.</me>
+    We can fully expand this equation to get it into <term>general form</term>,
+        <me>y = ax^2 + bx + c\;\;\;\text{general form}.</me>
+    From there, we look for common factors to remove and then factor the remaining expression to get it into  <term>factored form</term>,
+        <me>y = a(x - r)(x - s) \;\;\;\text{factored form}.</me></p>
+    </div>
+  </feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+<setup>
+  <number name="ymin">min($k - 10, -10)</number>
+  <number name="xmin">min($r - 10, $s - 10, -10)</number>
+  <number name="ymax">max($k + 10, 10)</number>
+  <number name="xmax">max($r + 10, $s + 10, 10)</number>
+  <number name="zeroFixed" fixed="true">0</number>
+  <number copy="$ymin" name="ref1" /><number copy="$ymax" name="ref2" /><number copy="$xmin" name="ref3" /><number copy="$xmax" name="ref4" />
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $eq2.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two parabolas are shown. The given parabola is shown as a $givenParabola.styleDescription function and has equation <m>y = $eq1</m>. The $overlayParabola.styleDescription parabola has equation <m>y = $eq2</m>. The two parabolas $result overlay each other.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$givenParabola = $overlayParabola">do</case>
+      <else>do not</else>
+    </conditionalContent>
+  </span>
+</setup>
+  
+
+<p>The given equation is <m>y = </m> <mathInput name="eq1" /></p>
+ 
+  <p>The equation of the
+  parabola in <term>factored form</term> is:
+  <m>y = </m> <mathInput name="eq2" /></p>
+
+<figure>
+<graph name="g1" ymin="$ref1" ymax="$ref2" xmin="$ref3" xmax="$ref4">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola">$eq1</function>
+  <function name="overlayParabola" styleNumber="2">$eq2</function>
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+<me>\text{factored form:} y = a(x-r)(x-s)</me>
+
+
+<p>If your solution is correct the two parabolas will overlay each other.</p>
+
+</aside>  
+  
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <conditionalContent>
+    <case condition="$h != 0">
+  <li>Expand to general form:
+    <md>
+      <mrow>y = $expr</mrow>
+      <mrow>y = $generalForm.</mrow>
+    </md></li>
+      
+    </case>
+    <case condition="$h = 0">
+    <li>The equation is in general form. We could also view it as an equation in standard form, with <m>h = 0</m>.</li>
+    </case>
+  </conditionalContent>
+  <li><p>The greatest common factor is <m>GCF = $a</m>. Factoring this out gives,
+    <me>y = $factoredGeneralForm.</me></p>
+  </li>
+  <li><p>Factor the expression inside the parentheses:
+    <me>y = $finalRootForm.</me></p>
+  </li>
+</ul>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+
+
+
+<p>Here is a similar worked example:</p>  
+<example>
+<p><em>Find the roots of the parabola <m>y = $expr.</m></em></p>
+
+<p><em>Express your answer in <term>factored form</term>, 
+  <me>y = a(x - r)(x - s).</me></em></p>
+
+
+<setup>
+  <math name="a">-2</math>
+  <math name="r">-7</math>
+  <math name="s">3</math>
+  <math name="b" simplify="true">$a(-$s + -$r)</math>
+  <math name="c" simplify="true">$r$s$a</math>
+  <math name="h" simplify="true">-$b/(2$a)</math>
+  <math name="k" simplify="true">$c - ($b^2/(4$a))</math>
+  <math name="expr" simplify="numbersPreserveOrder">$a(x - $h)^2 + $k</math>
+  <math name="generalForm" simplify="numbersPreserveOrder">$a x^2 + $b x + $c</math>
+  <math name="factoredGeneralForm" simplify="numbersPreserveOrder">$a(x^2 + ($b/$a)x + ($c/$a))</math>
+  <math name="finalRootForm" simplify="numbersPreserveOrder">$a(x - $s)(x - $r)</math>
+</setup>
+
+  
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li>Expand to general form:
+    <md>
+      <mrow>y = $expr</mrow>
+      <mrow>y = $generalForm.</mrow>
+    </md></li>
+  <li><p>The greatest common factor is <m>GCF = $a</m>. Factoring this out gives,
+    <me>y = $factoredGeneralForm.</me></p>
+  </li>
+  <li><p>Factor the expression inside the parentheses:
+    <me>y = $finalRootForm.</me></p>
+  </li>
+</ul>
+</example>
+
+
+  
+<p><em><alert>How to check your answer</alert></em>: Graph two parabolas. Express the first parabola using the given standard form equation. Graph the second parabola using your final, factored form equation. The two parabolas should overlay. Verify the roots.</p>
+
+ </hint>

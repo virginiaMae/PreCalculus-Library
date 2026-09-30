@@ -1,0 +1,113 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 4zuqxcFhNkh5o4xAg6TYE6
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: d40fc7ab99b8304f
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Factor and simplify a rational expression. Numerator has constant GCF. All terms positive.
+
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="2" to="8" />
+  <selectFromSequence name="b" from="2" to="6" />
+  <selectFromSequence name="c" from="2" to="6" />
+ 
+  <math name="commonFactor">(x + $a)</math>
+  <math name="numerator">$c(x + $a)</math>
+  <math name="numeratorSimp">$c</math>
+  <math name="denominator">(x + $a)(x + $b)</math>
+  <math name="denominatorSimp">(x + $b)</math>
+  <math name="fullExprExp"><math expand="true" extend="$numerator" />/<math expand="true" extend="$denominator" /></math>
+  <math name="factoredExpr">$numerator/$denominator</math>
+  <math name="factoredExprSimp">$numeratorSimp/$denominatorSimp</math>
+  <math name="numeratorNegAns">- (-$c)/$denominatorSimp</math>
+  <math name="denominatorNegAns">$numeratorSimp/(-(-x - $b))</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>fullExprExp = $fullExprExp</p>
+<p>factoredExpr = $factoredExpr</p>
+<p>factoredExprSimp = $factoredExprSimp</p>
+<p>numeratorNegAns = $numeratorNegAns{simplify}</p>
+<p>denominatorNegAns = $denominatorNegAns{simplify}</p> -->
+<!--testing-->
+  
+  
+<p>Factor the numerator and denominator and cancel any common factors to reduce the fraction to simplest terms. 
+  <me>$fullExprExp</me>
+</p>
+  <p><alert>Answer:</alert>       
+    <answer name="ans82" disableAfterCorrect="true" forceFullCheckworkButton="true">
+      <mathInput name="userFraction" /> 
+      <award name="correct" symbolicEquality="true" simplifyOnCompare="true">     
+        <when>
+      $userFraction=$factoredExprSimp
+        </when>
+      </award>
+
+
+      <award name="noCancelling" symbolicEquality="true" simplifyOnCompare="true" credit="0">           
+        <when>
+      $userFraction=$factoredExpr
+        </when>
+      </award>
+
+      <award name="numeratorNegative" symbolicEquality="true" simplifyOnCompare="true" credit="1">           
+        <when>
+      $userFraction=$numeratorNegAns
+        </when>
+      </award>
+
+      <award name="denominatorNegative" symbolicEquality="true" simplifyOnCompare="true" credit="1">           
+        <when>
+      $userFraction=$denominatorNegAns
+        </when>
+      </award>
+   
+
+      <award name="noChanges" credit="0">
+    <when>$userFraction=$fullExprExp</when>
+      </award>
+  </answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+  <feedback condition="$correct or $numeratorNegative or $denominatorNegative">Excellent!</feedback>
+  
+  <feedback condition="$noCancelling">
+  <p>Do you see any common factors that can be cancelled?</p>
+<p><em>How to check</em>: Look for common binomial terms (terms that look like <m>(x + a)</m>). If you have binomial terms that are exactly the same in the numerator and the denominator, they will cancel out, because <me>\frac{(x+a)}{(x+a)} = 1.</me></p>
+  </feedback>
+
+  <feedback condition="$noChanges">
+    <p>No changes were made to factor the expression.</p>
+  </feedback>
+
+
+  
+  
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>The numerator, <m><math expand="true" extend="$numerator" /></m> can be factored into <m><math simplify="true" extend="$numerator" /></m>.</p>
+<p>The denominator, <m><math expand="true" extend="$denominator" /></m> can be factored into <m><math simplify="true" extend="$denominator" /></m>.</p>
+<p>Therefore, the fraction becomes
+  <me><math simplify="true" extend="$factoredExpr" /></me>
+which can be simplified by cancelling the common factor <m>(<math simplify="true" extend="$commonFactor" />)</m>. We then have
+  <me>$factoredExprSimp.</me></p>
+</solution>
+</problem>

@@ -1,0 +1,165 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 2fkeiWnYwddpGZUCaZeK4X
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 87ebd435f11c910b
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute the domain of a parabola. Intervals may be entered using a graphical tool, or using inequalities or intervals in the input box.
+*************************************************************-->
+
+<problem><title />
+  <setup>
+    <selectFromSequence name="a" from="-4" to="4" />
+    <select name="b">-1 -1/2 -1/3 -1/4 1 1/2 1/3 1/4</select>
+    <function name="f" simplify="numbersPreserveOrder" styleNumber="5">$b x^2 + $a
+      <label><m>f(x)</m></label>
+    </function>
+    <math name="interval">(-infinity,infinity)</math>
+    <interval name="interval2">-infinity &lt; x &lt; infinity</interval>
+     <text name="upDown">
+      <conditionalContent>
+        <case condition="$b < 0">
+          downward
+        </case>
+        <case condition="$b > 0">
+          upward
+        </case>
+      </conditionalContent>
+    </text>
+    <text name="minMax">
+      <conditionalContent>
+        <case condition="$b < 0">
+          maximum
+        </case>
+        <case condition="$b > 0">
+          minimum
+        </case>
+      </conditionalContent>
+    </text>
+    <math name="vertex">
+      <conditionalContent>
+        <case condition="$b < 0">
+          $f.maxima
+        </case>
+        <case condition="$b > 0">
+          $f.minima
+        </case>
+      </conditionalContent>
+    </math>
+  </setup>
+  
+  
+  <!--testing-->
+  <!-- <p>a = $a</p>
+  <p>b = $b</p>
+  <p>f = $f</p>
+  <p>interval = $interval</p>
+  <p>upDown = $upDown</p>
+<p>vertex = $vertex</p> -->
+  <!--testing-->
+  
+  
+  
+
+  <p>What is the <alert>domain</alert> of the function:</p>
+  <m>f(x) = <math name="fFormula" simplify="numbersPreserveOrder" extend="$f.formula" /></m>
+    
+<figure>
+    <graph fixAxes showBorder="false">
+      <shortDescription>A parabola opening $upDown. See disclosure triangle below the graph for more details.</shortDescription>
+  <description>A quadratic function which opens $upDown with equation <m>f(x) =  $fFormula</m>. The function has a $minMax at $vertex</description>
+      $f
+    </graph>
+    <caption>Graph of function <m>f</m></caption>
+  </figure>
+
+  <p><alert>Answer:</alert> 
+    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <description>You can enter the domain as an interval, such as <m>[0,a)</m> or an inequality involving <m>x</m>, such as <m>0 \leq x < a</m></description>
+      <mathInput name="userDomain" />
+      <award name="allCorrect">
+        <when>$userDomain = $interval or $userDomain = R or $userDomain = $interval2
+        </when>
+      </award>
+    </answer>
+  </p>
+
+  
+
+  
+  <!--*********************************************
+              Feedbacks
+  **********************************************-->
+  <setup>
+    <select name="correctFeedback" type="text">
+      <option>Awesome!</option>
+      <option>Great job!</option>
+      <option>Fantastic!</option>
+      <option>Nice work!</option>
+      <option>Amazing!</option>
+      <option>Excellent!</option>
+      <option>Right on!</option>
+      <option>Perfect!</option>
+    </select>
+  </setup>
+    <feedback condition="$allCorrect">$correctFeedback</feedback>
+  
+ 
+  
+  <!--*********************************************
+              Solution
+  **********************************************-->
+  <solution>
+  <p>$interval or <m>R</m></p>
+  </solution>
+  </problem>
+
+
+  
+  <!--*********************************************
+              Hint
+  **********************************************-->
+  <hint name="helpSection"><title>Worked Example</title>
+  
+  <p>Here is a similar worked example:</p> 
+  
+  <example>
+  <setup>
+    <math name="a">2</math>
+    <select name="b">1</select>
+    <function name="f" simplify="numbersPreserveOrder">$b x^3 + $a
+      <label><m>f(x)</m></label>
+    </function>
+    <math name="interval">(-infinity,infinity)</math>
+  </setup>
+  
+  <p><em>The domain of the function, <m>f(x) = <math name="fFormula" simplify="numbersPreserveOrder" extend="$f.formula" /></m> <nbsp /><nbsp /> is:</em></p>
+  
+<figure>
+    <graph fixAxes showBorder="false">
+      <shortDescription>A cubic polynomial function. See disclosure triangle below the graph for more details.</shortDescription>
+  <description>A cubic polynomial function with equation <m>f(x) =  $fFormula</m>. The function has a change in its curvature and crosses the y-axis at <m>(0,2)</m>. To the left of the point <m>(0,2)</m>, the leftward leg of the function appears to extend at a steep positive slope towards the left indefinitely. To the right of the point <m>(0,2)</m>, the rightward leg of the function appears to extend at a steep positive slope towards the right indefinitely.</description>
+      $f
+    </graph>
+    <caption>Graph of function <m>f</m></caption>
+  </figure>
+    
+  <p><em><alert>Solution.</alert></em></p>
+  <ul>
+    <li><p>The <term>domain</term> of a function consists of the interval of input values over which the function is defined. Notice that the given function is a cubic polynomial. Are there any values of <m>x</m> that you can think of for which this function is <em>undefined</em>? Test it out by evaluating <m>f</m> at several values of <m>x</m> below!</p>
+      <p><m>f( </m><mathInput name="x" /><m> ) = $x^3 + $a = $$f($x)</m></p>
+    <p>Based on your tests, it should be clear that you can enter any numerical value for <m>x</m>, and still get a valid solution for <m>f(x)</m>. Therefore, the domain of this function is all real numbers, or the interval <math>(-infinity, infinity)</math></p>
+    </li>
+  
+    <li><p>Note, another way to say "the domain is all real numbers", is to simply write <m>R</m>.</p>
+    </li>
+  </ul>
+  </example>
+  
+
+  </hint>
+    

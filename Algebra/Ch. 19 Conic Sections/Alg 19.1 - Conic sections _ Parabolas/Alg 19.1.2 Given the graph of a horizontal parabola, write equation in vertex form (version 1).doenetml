@@ -1,0 +1,81 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 3z4Rz222GX2XaFxcY14R3r
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f9e1a896dfd63973
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="h" from="-4" to="4" />
+  <selectFromSequence name="k" from="-4" to="4" />
+  <selectFromSequence name="c" from="-1" to="1" exclude="0" />
+  <selectFromSequence name="a" from="-4" to="4" exclude="-1 0 1" />
+  <math name="sol" simplify="numberspreserveorder">$a(y - $k)^2 +$h</math>
+
+  <span name="direction">
+    <conditionalContent>
+      <case condition="$a > 0">right</case>
+      <else>left</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+<p>Enter the equation of the parabola graphed below, using the vertex form <me>x = a(y - k)^2 + h</me></p>
+
+<figure>
+<graph grid="1 1" xmin="-9" xmax="9" ymin="-9" ymax="9">
+  <shortDescription>Graph of a Horizontal parabola. Please see the disclosure triangle below the graph for additional details.</shortDescription>
+  
+  <description>
+    A horizontal parabola opening to the $direction. 
+    The vertex is plotted at <m>($h, $k)</m>. 
+    Two additional points are plotted at ($p1.x, $p1.y) and ($p2.x, $p2.y).
+  </description>
+
+  <curve variable="t" styleNumber="5">($a t^2 + $h, t + $k)</curve>
+  <point name="p1" styleNumber="5">($h +$a, $k + $c)</point>
+  <label styleNumber="1" anchor="($p1.x + 0.5, $p1.y + 0.5)" positionFromAnchor="upperright">$p1.coords</label>
+  <point name="p2" styleNumber="5">($h + $a, $k - $c)</point>
+  <label styleNumber="1" anchor="($p2.x + 0.5, $p2.y + 0.5)" positionFromAnchor="upperright">$p2.coords</label>
+  <point styleNumber="5" name="vertex">($h,$k)</point>
+
+  <curve flipFunction="true" styleNumber="1">
+    <function variable="y">$userEq</function>
+  </curve>
+</graph>
+<caption>Graph of the Given Parabola</caption>
+</figure>
+  
+<p><alert>Answer:</alert></p>
+ 
+<p><mathInput name="userEq" disabled="$ans1.creditAchieved = 1">
+    <label>  <m>x = </m></label>
+  </mathInput>
+  
+  <answer name="ans1">
+    <shortDescription>Your parabola equation</shortDescription>
+    <award name="correct">
+      <when>$userEq = $sol</when>
+    </award>
+  </answer>
+</p>
+
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+
+<feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+<solution>
+  <p>The equation of the parabola in vertex form is <m>x = $sol</m>.</p>
+</solution>
+</problem>

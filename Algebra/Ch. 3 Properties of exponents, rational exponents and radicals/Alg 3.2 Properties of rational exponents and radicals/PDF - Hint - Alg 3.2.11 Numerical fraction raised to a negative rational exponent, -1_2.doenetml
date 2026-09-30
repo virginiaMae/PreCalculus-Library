@@ -1,0 +1,116 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: qXqrcR5WJdhbCYkPGuwAJM
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 93f9bc4e98f2c8ae
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem involves application of laws of exponents and properties of rational exponents to simplify a numerical fraction raised to the &#x2D;1/2 power.
+
+
+Full simplification and symbolic equality is enforced for answer checking.
+Delete or comment out the <hint> to remove the Worked Example.
+
+*************************************************************--> 
+<problem><title />
+<setup>
+  <select name="a">
+    <option><math>4</math></option>
+    <!-- <option><math>16</math></option>
+    <option><math>64</math></option> -->
+  </select>
+  <select name="b">
+    <option><math>9</math></option>
+    <!-- <option><math>25</math></option> -->
+  </select>
+  <math name="c">-1/2</math>
+  <math name="expr">($a/$b)^$c</math>
+  <number name="solN">$expr</number>
+  <!--maths for incorrect answers-->
+  <math name="multipliedAns">($a/$b)$c</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>expr = $expr</p>
+<p>expr{simplify} = $expr{simplify}</p>
+<p>multipliedAns = $multipliedAns</p>
+<p>solN = $solN</p> -->
+<!--testing-->
+
+
+<!-- <p>Simplify. <me>$expr</me></p>
+
+<p><alert>Answer:</alert> <m>$expr = </m> 
+
+<graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
+</graph> -->
+  <!-- <answer name="ans18" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns"/>
+    <award name="correct" symbolicEquality="true">
+      <when>$userAns = <math simplify="true" extend="$expr" /></when>
+    </award>
+
+    <award name="correctN" symbolicEquality="true">
+      <when>$userAns = $solN</when>
+    </award>
+
+    <award name="multiplied" symbolicEquality="true" simplifyOnCompare="true" credit="0">
+      <when>$userAns = <math simplify="true" extend="$multipliedAns" /></when>
+    </award>
+
+  </answer> -->
+<!-- </p> -->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<!-- <solution>
+  <setup>
+    <math name="cPos">1/2</math>
+  </setup>
+    <md>
+      <mrow>$expr \amp= <math>1/($a/$b)^($cPos)</math> \amp\text{apply definition of negative exponents}</mrow>
+      <mrow>\amp= <math>1/(sqrt($a)/sqrt($b))</math> \amp\text{apply definition of rational exponents}</mrow>
+      <mrow>\amp= <math>(sqrt($b)/sqrt($a))</math> \amp\text{apply definition of the reciprocal of a fraction}</mrow>
+      <mrow>\amp= <math simplify="true" extend="$expr" />\amp</mrow>
+    </md>  
+    
+</solution> -->
+</problem>
+<!--*********************************************
+            Hint
+**********************************************-->
+<section name="help"><title>Worked Example</title>
+
+<setup>
+  <math name="a">25</math>
+  <math name="b">36</math>
+  <math name="c">-1/2</math>
+  <math name="expr">($a/$b)^$c</math>
+</setup>
+
+
+<p><em>Simplify.</em></p>
+  <me>$help.expr</me>
+
+<p><em><alert>Solution.</alert></em></p>
+<setup>
+    <math name="cPos">1/2</math>
+  </setup>
+    <md>
+      <mrow>$help.expr \amp= <math>1/($help.a/$help.b)^($help.cPos)</math> \amp\text{apply definition of negative exponents}</mrow>
+      <mrow>\amp= <math>1/(sqrt($help.a)/sqrt($help.b))</math> \amp\text{apply definition of rational exponents}</mrow>
+      <mrow>\amp= <math>(sqrt($help.b)/sqrt($help.a))</math> \amp\text{apply definition of the reciprocal of a fraction}</mrow>
+      <mrow>\amp= <math simplify="true" extend="$help.expr" />\amp</mrow>
+    </md> 
+</section>
+  
+

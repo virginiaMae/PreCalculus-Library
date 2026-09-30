@@ -1,0 +1,92 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 6SvNqsDha6PLMH4A3GbMSR
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 9c8d7ccab8fa9e39
+-->
+<problem><title />
+<setup>
+  
+  <select name="a">-60 -45 -30 0 30 45 60 120 135 150 180 210 225 240 300 315 330 360 90 -90 270</select>
+  <m name="expr">\tan($a^{\circ})</m>
+  <math name="exprRad" simplify="true">tan($a pi/180)</math>
+  <number name="solN">$exprRad</number>
+  <math name="sol">
+  <conditionalContent>
+    <case condition="$exprRad = tan(0)">0</case>
+    <case condition="$exprRad = tan(pi/6)">sqrt(3)/3</case>
+    <case condition="$exprRad = tan(pi/4)">1</case>
+    <case condition="$exprRad = tan(pi/3)">sqrt(3)</case>
+    <case condition="$exprRad = tan(2pi/3)">-sqrt(3)</case>
+    <case condition="$exprRad = tan(3pi/4)">-1</case>
+    <case condition="$exprRad = tan(5pi/6)">-sqrt(3)/3</case>
+    <case condition="$a = 90 or $a = -90 or $a = 270">undefined</case>
+  </conditionalContent>
+  </math>
+  <matchesPattern name="same" pattern="tan( )">$userAns</matchesPattern>
+</setup>
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>expr = $expr</p>
+<p>exprRad = $exprRad</p>
+<p>sol = $sol</p>
+<p>solN = $solN</p> -->
+<!--testing-->
+
+<p>Find $expr.  Enter your answer as an exact value using <alert>square roots </alert> when necessary.  Do not use a calculator to give a decimal approximation.</p>
+
+
+<p><alert>Answer: </alert> 
+  <m>$expr = </m><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+  <description>To enter a square root symbol, type "sqrt"</description> 
+  <mathInput name="userAns" />
+  <award name="correct" allowedErrorInNumbers="0.00000000001" allowedErrorIsAbsolute="true">
+    <when>
+      $userAns = $sol and !$same
+    </when>
+  </award>
+  <award name="numerical" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" credit="0">   
+    <when>
+      $userAns = $sol and !$same
+    </when>
+  </award>
+</answer></p>
+
+
+  
+
+<p><em>Note, if the tangent of the angle is undefined, type "undefined".</em></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$numerical and $ans1.justSubmitted">Your answer should be an integer or an exact rational number, not a decimal approximation. (For example, <m>\frac{1}{3}</m> rather than <m>0.333</m>).</feedback>
+  
+  <feedback condition="$same and $ans1.justSubmitted">Make sure you are responding with the function's value, rather than the expression of function evaluation. (Your answer will not contain the word "tan").</feedback>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>$expr = $sol</m></p>
+</solution>
+</problem>
+
+

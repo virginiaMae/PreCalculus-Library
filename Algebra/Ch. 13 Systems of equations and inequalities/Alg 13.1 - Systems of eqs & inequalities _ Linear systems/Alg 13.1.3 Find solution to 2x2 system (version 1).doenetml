@@ -1,0 +1,255 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: q28v7quLYxewWrPbxFafZg
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: 8207ada07691e5f6
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given two linear equations, find the solution (x,y). This problem formulation always has a single solution.
+*************************************************************-->
+<problem><title />
+<variantControl numVariants="26"/>
+<setup>
+  <selectFromSequence name="ad" from="-12" to="12" exclude="0"></selectFromSequence>
+  <math name="a" simplify>
+    <conditionalContent>
+      <case condition="mod($ad, 2) = 0">$ad / 2</case>
+      <case condition="mod($ad, 3) = 0">$ad / 3</case>
+      <case condition="mod($ad, 4) = 0">$ad / 4</case>
+      <case condition="mod($ad, 5) = 0">$ad / 5</case>
+      <else>$ad</else>
+    </conditionalContent>
+  </math>
+  <math name="d" simplify>$ad / $a</math>
+  <selectFromSequence name="bc" from="-12" to="12" exclude="0 $ad"></selectFromSequence>
+  <math name="b" simplify>
+    <conditionalContent>
+      <case condition="mod($bc, 2) = 0">$bc / 2</case>
+      <case condition="mod($bc, 3) = 0">$bc / 3</case>
+      <case condition="mod($bc, 4) = 0">$bc / 4</case>
+      <case condition="mod($bc, 5) = 0">$bc / 5</case>
+      <else>$bc</else>
+    </conditionalContent>
+  </math>
+  <math name="c" simplify>$bc / $b</math>
+  <selectFromSequence name="x" from="-3" to="3"/>
+  <selectFromSequence name="y" from="-3" to="3" exclude="0"/>
+  <math name="RHS1">$a $x + $b $y</math>
+  <math name="RHS2">$c $x + $d $y</math>
+  <math name="eq1Check">$a x + $b y = $RHS1</math>
+  <math name="eq2Check">$c x + $d y = $RHS2</math>
+  <math name="det" simplify>$a$d - $b$c</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>ad = $ad</p>
+<p>a = $a</p>
+<p>d = $d</p>
+<p>bc = $bc</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>x = $x</p>
+<p>y = $y</p>
+<p>det = $det</p>
+<p>RHS1 = $RHS1{simplify}</p>
+<p>RHS2 = $RHS2{simplify}</p> -->
+<!--testing-->
+
+
+<p>Find the solution to the system of equations:</p>
+  <md>
+    <mrow><math simplify="true">$a x + $b y</math> \amp= <math simplify="true" extend="$RHS1" /></mrow>
+    <mrow><math simplify="true">$c x + $d y</math> \amp= <math simplify="true" extend="$RHS2" /></mrow>
+  </md>
+
+
+
+<!--*********************************************
+            User&#x2D;input of answers
+**********************************************-->
+
+<p><alert>Answer:</alert></p>
+<p>Intersection point: <m>(x,y) = \bigg( </m>
+  <mathInput name="userX" disabled="$ans1.creditAchieved = 1" >
+    <description>Enter x coordinate</description>
+  </mathInput>
+  , <mathInput name="userY" disabled="$ans1.creditAchieved = 1">
+    <description>Enter y coordinate</description>
+  </mathInput>
+    <m> \bigg)</m>
+  
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <award name="allCorrect">
+      <when><mathInput isResponse="true" extend="$userX" /> = $x and <mathInput isResponse="true" extend="$userY" /> = $y</when>
+    </award>
+  
+  <award name="xIncorrect" credit="0">
+      <when><mathInput isResponse="true" extend="$userX" /> != $x and <mathInput isResponse="true" extend="$userY" /> = $y</when>
+  </award>
+
+  <award name="yIncorrect" credit="0">
+      <when><mathInput isResponse="true" extend="$userX" /> = $x and <mathInput isResponse="true" extend="$userY" /> != $y</when>
+  </award>
+
+  <award name="reverseXY" credit="0">
+    <when><mathInput isResponse="true" extend="$userX" /> = $y and <mathInput isResponse="true" extend="$userY" /> = $x</when>
+  </award>
+    
+</answer></p>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+  <feedback condition="$xIncorrect"><p>Your <m>x</m>-coordinate is incorrect.</p></feedback>
+  <feedback condition="$yIncorrect"><p>Your <m>y</m>-coordinate is incorrect.</p></feedback>
+  <feedback condition="$reverseXY"><p>Your <m>x</m> and <m>y</m>-coordinates are in the wrong spot. The ordered pair should be written as <m>(x,y)</m>.</p></feedback>
+  <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+    <p>In this problem, we are given a system of two linear equations and are asked to find the solution. Graphically, this can be represented by two lines. The solution, if it exists, is their point of intersection.</p>
+<p>To solve this problem algebraically, one can use several different techniques. Two of these methods are:</p>
+  <ul>
+    <li>Substitution</li>
+    <li>Elimination</li>
+  </ul>
+  </feedback>
+
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <boolean name="info">$graphEq1.rawRendererValue != <text></text> and $graphEq2.rawRendererValue != <text></text> and $graphX.rawRendererValue != <text></text> and $graphY.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two lines are shown. The $line1.styleDescription line has equation $graphEq1 and has $slope1Desc and the $line2.styleDescription line has equation $graphEq2 and has $slope2Desc . There is a $ip.styleDescriptionWithNoun shown at $ip. This point $result occur at the intersection of the two lines.</case>
+    </conditionalContent>
+  </span>
+  <span name="slope1Desc">
+    <conditionalContent>
+      <case condition="$line1.slope > 0">positive slope</case>
+      <case condition="$line1.slope < 0">negative slope</case>
+      <else>has a zero slope</else>
+    </conditionalContent>
+  </span>
+  <span name="slope2Desc">
+    <conditionalContent>
+      <case condition="$line2.slope > 0">positive slope</case>
+      <case condition="$line2.slope < 0">negative slope</case>
+      <else>has a zero slope</else>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$ip = ($x, $y) and $graphEq1 = $eq1Check and $graphEq2 = $eq2Check">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+
+ 
+<p>Enter the given equation of the first line: <mathInput name="graphEq1" /></p>
+
+<p>Enter the given equation of the second line: <mathInput name="graphEq2" /></p>
+
+<p>Proposed intersection point:<m>(x,y) =  \bigg(</m> <mathInput name="graphX" bindValueTo="$userX" /> , <mathInput name="graphY" bindValueTo="$userY" /><m> \bigg)</m></p>
+
+
+<figure>  
+<graph name="g1">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <point name="ip" coords="($graphX, $graphY)" fixed="true" styleNumber="5">
+    <label>$ip.coords</label>
+  </point>
+  <line name="line1" equation="$graphEq1" fixed="true" />
+  <line name="line2" equation="$graphEq2" fixed="true" styleNumber="2" />
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>  
+
+  
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Use the method of substitution, or the method of elimination to obtain <m>(x,y) = ($x, $y)</m>
+  </li>
+</ul>
+</solution>
+</problem>
+
+
+  
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+  
+<p>Here is a similar worked example, using the method of substitution:</p>
+  
+<p><em>Find the solution to the system of equations:</em></p>
+  <mdn>
+    <mrow>7 x + 2 y \amp= 3</mrow>
+    <mrow>-4 x + y \amp= -6</mrow>
+  </mdn>
+<p><em><alert>Solution.</alert></em></p>
+  <ul>
+    <li>Solve for a single variable; here we choose <m>y</m> in the second equation to isolate:
+       <md>
+        <mrow>7x + 2y \amp= 3</mrow>
+        <mrow>y \amp= -6 + 4x \amp\text{solve for }\;x</mrow>
+      </md></li>
+    <li>Substitute <m>y = -6 +4x</m> into equation <m>(1)</m>, and solve for <m>x</m>:
+      <md>
+        <mrow>7x + 2(-6 + 4x) \amp= 3 \amp\text{substitute expression for y}</mrow>
+        <mrow>7x - 12 + 8x \amp= 3 \amp\text{distribute}</mrow>
+        <mrow>15x \amp= 3 + 12 \amp\text{combine like terms}</mrow>
+        <mrow>x \amp= 1 \amp\text{divide and simplify}</mrow>
+      </md>
+    </li>
+    <li>Substitute <m>x = 1</m> into either equation <m>(1)</m> or equation <m>(2)</m>, and solve for <m>y</m>:
+      <md>
+        <mrow>7(1) + 2y \amp= 3 \amp\text{substitute}</mrow>
+        <mrow>2y \amp= 3 - 7 \amp\text{combine like terms}</mrow>
+        <mrow>y \amp= -2 \amp\text{divide and simplify}</mrow>
+      </md>
+    </li>
+    <li>Our final solution is <m>(x,y) = (1,-2)</m></li>
+  </ul>
+  
+
+<p><em><alert>How to check your answer</alert></em>: Your final answer should be a point, consisting of an <m>x</m> and a <m>y</m> coordinate. If you solved this correctly, and you graph this system of equations using the graphing tool above, you should be able to verify that your solution matches the point of intersection of the two lines.</p> 
+
+  
+
+  </hint>
+
+

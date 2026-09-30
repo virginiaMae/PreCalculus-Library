@@ -1,0 +1,71 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: rLRi5e3hvsyhrpDJvD2QKk
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: aa082789a30ad8c3
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Solve an algebraic expression involving multiple variables for a randomly selected variable. In this version of the problem, the desired variable is in the denominator.
+*************************************************************-->
+<problem><title />
+<setup>
+  <!-- <select name="var" numToSelect="3">x y z</select> -->
+  <math name="x">x</math>
+  <math name="y">z</math>
+  <math name="z">y</math>
+  
+  <!-- <selectFromSequence name="p" from="-10" to="10" exclude="0" numToSelect="4" /> -->
+  <math name="a">5</math>
+  <math name="b">2</math>
+  <math name="c">-10</math>
+  
+  <math name="term1">$a $z^2/$x</math>
+  <math name="term2">$b $y</math>
+  <math name="LHS" simplify="true">$term1 + $term2</math>
+<!--   <math name="RHS" simplify="numbersPreserveOrder">$term3 + $term4</math> -->
+  <me name="expr">$LHS = $c</me>
+  <math name="sol" simplify="true">$a $z^2 / ($c - $b $y)</math>
+</setup>
+  
+<!--testing-->
+<!-- <p>x = $x</p>
+<p>y = $y</p>
+<p>z = $z</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>term1 = $term1</p>
+<p>term2 = $term2</p>
+<p>LHS = $LHS</p>
+<p>expr = $expr</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+<p>Solve for $x: $expr</p>
+  
+<!-- <p><alert>Answer:</alert> <m>$x = </m></p>
+<graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false"></graph> -->
+  
+    <!-- <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userAns" />
+      <award name="correct">   
+        <when>$userAns = $sol</when>
+      </award>
+    </answer></p> -->
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>$x = $sol</m></p>
+</solution>
+</problem>
+
+
+

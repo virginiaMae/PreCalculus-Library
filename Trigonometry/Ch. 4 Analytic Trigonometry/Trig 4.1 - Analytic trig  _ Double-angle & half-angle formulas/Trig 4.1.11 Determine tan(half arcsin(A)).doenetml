@@ -1,0 +1,167 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 2Eph3cEgPaU48ujubhQpjr
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 5c029cbac42787db
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine tan(2arcsin(A)). Graphing tool provided for visualization of the geometry of the problem. Answers are required to be exact, but full simplification is not enforced.
+
+*************************************************************-->
+<problem><title />
+<setup>
+<select name="p">6 7 8 9 10</select>
+<selectFromSequence name="a" from="-5" to="5" exclude="0" />
+<math name="bSq" simplify="true">$p^2 - $a^2</math>
+<math name="b" simplify="true">sqrt($bSq)</math>
+<math name="sol" simplify="true">$a/($p + $b)</math>
+<math name="solRaw">$sinOfA / (1 + $cosOfA)</math>
+<math name="sinOfA">$a/$p</math>
+<math name="cosOfA" simplify="true">$b/$p</math>
+<boolean name="check1">$sol = $solRaw</boolean>
+</setup>
+
+
+<!--testing-->
+<!-- <p>p = $p</p>
+<p>b = $b</p>
+<p>bSq = $bSq</p>
+<p>a = $a</p>
+<p>sinOfA = $sinOfA</p>
+<p>cosOfA = $cosOfA</p>
+<p>sol = $sol</p>
+<p>solRaw = $solRaw</p>
+<p>check1 = $check1</p> -->
+<!--testing-->
+
+
+<p>Find <m name="expr">\tan\left(\frac{1}{2} \sin^{-1}\left($sinOfA\right)\right)</m>.</p>
+
+
+
+<!--*********************************************
+          User Input
+**********************************************-->
+
+  
+<setup>
+<boolean name="unSimplified">
+  <matchesPattern pattern="tan()">$userInput</matchesPattern> 
+</boolean>
+</setup>
+  
+<p><alert>Answer: </alert>
+  <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+    <mathInput name="userInput" />
+    <award name="correct1">
+      <when>$userInput = $sol and !$unSimplified</when>
+    </award>
+  </answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+    <feedback condition="$correct1 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$unSimplified and $ans1.justSubmitted">Apply the appropriate formula and simplify. Your answer should not contain any trigonometric functions.</feedback>
+
+
+
+<!--*********************************************
+          Graphing Tool
+**********************************************-->
+<!-- <aside><title>Graphing Tool</title>
+
+<div>
+<p><alert>Triangle 1</alert>: Angle <m>\theta</m>. Adjust the triangle below to match the given problem.</p>
+<number name="zeroFixed" fixed="true" hide="true">0</number>
+
+<sideBySide widths="30% 70%">
+<div>
+<p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
+<p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
+<p><m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)</p>
+<p hide="$actualLine3.length = $C">Triangle does not close.</p>
+<p><booleanInput name="viewHalfAngle">
+  <label>Visualize <m>\frac{\theta}{2}</m></label>
+</booleanInput></p>
+</div>
+
+<div>
+  <p>Check <m>\cos(\theta) = </m>
+  <answer name="checkCosA" weight="0">$cosOfA</answer>
+  </p>
+  <feedback condition="$checkCosA.creditAchieved = 0 and $checkCosA.submittedResponse = -$cosOfA">It looks like you made a sign error. Which quadrant is this triangle located in? What is the sign of its <m>x</m>-coordinate?</feedback>
+
+  <graph>
+    <point name="p1" styleNumber="2" coords="($zeroFixed,$zeroFixed)" />
+    <point name="p2" styleNumber="5" coords="($A,$zeroFixed)" />
+    <point name="p3" coords="($A, $B)" layer="2" />
+    <point name="p3UserC">($C cos($theta), $C sin($theta))</point>
+    <triangle name="userTri" vertices="$p1 $p2 $p3" styleNumber="6" />
+    <lineSegment name="line1" endpoints="$p1 $p2" styleNumber="2" applyStyleToLabel="true">
+      <label><m>s_1 = <mathInput displayDecimals="2" extend="$A" /></m></label>
+    </lineSegment>
+    <lineSegment name="line2" endpoints="$p2 $p3" styleNumber="3" labelPosition="upperright" applyStyleToLabel="true">
+      <label><m>s_2 = <mathInput displayDecimals="2" extend="$B" /></m></label>
+    </lineSegment>
+    <lineSegment name="line3" endpoints="$p3UserC $p1" styleNumber="4" labelPosition="upperleft" applyStyleToLabel="true">
+      <label><m>s_3 = <mathInput displayDecimals="2" extend="$C" /></m></label>
+    </lineSegment>
+    <lineSegment name="actualLine3" endpoints="$p3 $p1" hide="true" />
+    <angle name="thetaShow" styleNumber="2" through="$p2 $p1 $p3" radius="0.2 $line1.length">
+      <label><m>\theta</m></label>
+    </angle>
+    
+    <angle name="theta" through="(5,0) $p1 $p3" chooseReflexAngle="allowed" hide="!$viewHalfAngle" radius="0.2 $line1.length" />
+    <angle name="thetaDrag" through="(5,0) $p1 $dp1" styleNumber="4" radius="2" hide="!$viewHalfAngle">
+    </angle>
+    <conditionalContent condition="$thetaDrag = $theta/2">
+        <label anchor="($dp1.x + 0.5, $dp1.y + 0.5)" positionFromAnchor="upperright" styleNumber="4"><m>\displaystyle \frac{\theta}{2}</m></label>
+    </conditionalContent>
+    <point name="dp1" styleNumber="4" hide="!$viewHalfAngle" showCoordsWhenDragging="false">(7, 7)
+      
+        <attractTo>$halfLine $triLine</attractTo>
+      
+    </point>
+    <ray name="halfLine" endpoint="$p1" through="(cos($theta/2), sin($theta/2))" fixed="true" styleNumber="6" hide="!$viewHalfAngle" />
+    <line name="triLine" through="$p3UserC $p1" hide="true" />
+    <ray name="dragLine" endpoint="$p1" through="$dp1" styleNumber="4" hide="!$viewHalfAngle" />
+    <legend hide="!$viewHalfAngle">
+      <label forObject="$dp1">Drag to half-angle</label>
+    </legend>
+    
+  </graph>
+</div>
+</sideBySide>
+</div>
+
+</aside> -->
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>$expr = $sol</m></p>
+</solution>
+</problem>
+
+
+

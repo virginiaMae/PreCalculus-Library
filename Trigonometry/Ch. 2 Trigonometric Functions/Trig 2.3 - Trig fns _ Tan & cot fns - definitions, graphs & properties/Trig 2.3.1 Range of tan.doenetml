@@ -1,0 +1,85 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 4gqA4fQptzMKPGLJaW3nMT
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 3cbc87ff5f85fdd9
+-->
+<problem>
+    <title />
+    <setup>
+         <function name="f" simplify="numbersPreserveOrder" styleNumber="5">
+            tan(x) <label><m>f(x)</m></label>
+        </function> <math name="interval">(-infinity, infinity) </math>
+    </setup>
+
+    <!--testing--> <!-- <p>f = $f</p>
+<p>interval = $interval</p> --> <!--testing-->
+
+    <p>
+        What is the <alert>range</alert> of the function
+        <me>y = <math simplify="numbersPreserveOrder" extend="$f.formula" /></me>
+    </p>
+    <p><alert>Answer: </alert></p>
+  <answer name="ans1" shuffleOrder="true" maxNumAttempts="3" disableAfterCorrect="true">
+        <choice><m>\displaystyle -1 \leq y \leq 1</m></choice>
+        <choice><m>\displaystyle 0 \leq y \leq \pi</m></choice>
+        <choice>
+            <m>\displaystyle -\frac{\pi}{2} \leq y \leq \frac{\pi}{2}</m>
+        </choice>
+        <choice><m>\displaystyle -\frac{\pi}{2} &lt; y &lt; \frac{\pi}{2}</m></choice>
+        <choice credit="1"><m>\displaystyle -\infty &lt; y &lt; \infty</m></choice>
+    </answer>
+
+
+<!--*********************************************
+        Graphing Tool
+**********************************************-->
+<aside><title>Optional Graphing tool</title>
+<p>Graph function: <m>\;f(x) = </m><mathInput name="mi" /></p>
+  <setup>
+  <function name="miFunction">$mi</function>
+  <boolean name="info">$mi.rawRendererValue != <text /></boolean>
+  <boolean name="match">$mi = $f</boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info and $match">A $miFunction.styleDescription tangent function is shown. This function takes the shape of a series of periodic, vertical reversed "s" curves. There is a vertical asymptote at <m>y =\frac{\pi}{2}</m> and another at <m>y =-\frac{\pi}{2}</m>. These vertical asymptotes recur at regular intervals every <m>\pi</m> radians infinitely in the positive and negative x-directions. The central "s" curve passes through the origin.</case>
+      <else>The function you entered in the graphing tool does not match the given function, so no description is available.</else>
+    </conditionalContent>
+  </span>  
+  </setup>
+
+<figure>
+<graph ymin="-5" ymax="5" xTickScaleFactor="pi" xmin="-3pi" xmax="3pi">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  $miFunction
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>   
+  
+
+ 
+    <!--*********************************************
+            Feedbacks
+**********************************************-->
+    <setup>
+         <select name="correctFeedback" type="text">
+             <option>Awesome!</option> <option>Great job!</option> <option>
+                Fantastic!
+            </option> <option>Nice work!</option> <option>Amazing!</option> <option>
+                Excellent!
+            </option> <option>Right on!</option> <option>Perfect!</option>
+        </select>
+    </setup>
+    <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+
+    <!--*********************************************
+            Solution
+**********************************************-->
+    <solution><p><math>-infinity &lt; y &lt; infinity</math></p></solution>
+</problem>
+
+

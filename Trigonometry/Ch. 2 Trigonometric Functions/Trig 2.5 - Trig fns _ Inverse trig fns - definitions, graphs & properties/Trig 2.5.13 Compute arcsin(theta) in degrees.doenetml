@@ -1,0 +1,88 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: nHAVCzpq2EkibPUVBjBj52
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 72
+Doenet-Sync-Hash: 438730cf3465bb9d
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Student computes the arcsin of a given value (ranging through standard sine values on the unit circle). Precise answers in degrees are required.
+
+*************************************************************--> 
+<problem><title />
+<setup>
+  <select name="a">-1 -sqrt(3)/2 -sqrt(2)/2 -1/2 0 1/2 sqrt(3)/2 sqrt(2)/2 1</select>
+  <math name="sol" simplify="true">arcsin($a) (180/pi)</math>
+  <number name="solN">$sol</number>
+  <number name="zeroF" fixed="true">0</number>
+  <matchesPattern name="same1" pattern="sin^(-1)( )">$userAns</matchesPattern>
+  <matchesPattern name="same2" pattern="arcsin( )">$userAns</matchesPattern>
+  <boolean name="same">$same1 or $same2</boolean>
+</setup>
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>sol = $sol</p>
+<p>solN = $solN</p> -->
+<!--testing-->
+
+<p>Evaluate the inverse sine function at the specified input. Enter your answer in degrees, but do not enter the degree symbol.</p>
+  
+<p><alert>Answer: </alert> <m name="eq">\arcsin \left($a \right) = </m> <mathInput name="userAns" />
+  <answer name="ans1" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" disableAfterCorrect>
+    <award name="correct">
+      <when>$solN = $userAns</when>
+    </award>
+    <award>
+      <when><math format="latex">$solN^{\circ}</math> = <math name="m_userAns" format="latex">$userAns</math></when>
+    </award>
+    <award name="notInRange" credit="0">
+      <when>sin($userAns *pi/180) = $a and $userAns != $solN</when>
+    </award>
+  </answer><m>^{\circ}</m>
+</p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$correct2 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$notInRange"><p>Recall that the range of the function <m>y = \arcsin(x)</m> is <math>[-pi/2, pi/2]</math> (or, in degrees, <m>[-90^{\circ}, 90^{\circ}]</m>).</p>
+  <graph size="small" xmin="-2" xmax="2" ymin="-pi" ymax="pi">
+    <function>arcsin(x)</function>
+    <line fixed="true" styleNumber="6">y = pi/2</line>
+    <line fixed="true" styleNumber="6">y = -pi/2</line>
+  </graph>
+  </feedback>
+
+  <feedback condition="$same and $ans1.justSubmitted">Make sure you are responding with the function's value, rather than the expression of function evaluation. (Your answer will not contain the word "arcsin" or "sin^-1").</feedback>
+
+
+
+  
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>$eq $solN^{\circ}</m></p>
+</solution>
+
+</problem>
+
+

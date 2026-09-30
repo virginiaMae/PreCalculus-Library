@@ -1,0 +1,306 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 7LLahMbhCLLkGDz8dDRgCM
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 64f9a2e4ab556ef6
+-->
+<problem>
+  <title />
+  <setup>
+    <selectFromSequence name="a" from="4" to="8" /> 
+    <selectFromSequence name="b" from="10" to="18" /> 
+    <number name="C">90</number> 
+    <math name="A">arcsin($a/$c) (180/pi)</math> 
+    <math name="B">180 - $A - $C</math> 
+    <math name="c">sqrt($a^2 + $b^2)</math>
+
+    <number name="An" displayDecimals="1" padZeros="true">$A</number>
+    <number name="Bn" displayDecimals="1" padZeros="true">$B</number>
+    <number name="cn" displayDecimals="2" padZeros="true">$c</number>
+    <span name="lengthComparison">
+      <conditionalContent>
+        <case condition="$a > $b"> is shorter than</case>
+        <case condition="$b > $a">is longer than</case>
+        <else>appears to be the same length as</else>
+      </conditionalContent>
+    </span>
+  </setup>
+
+  <!--testing--> <!-- <p>A = $A</p>
+<p>B = $B</p>
+<p>C = $C</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>An = $An</p>
+<p>Bn = $Bn</p>
+<p>bn = $bn</p> -->
+  <!--testing-->
+
+  <p>
+    Given the following right triangle, determine the missing lengths and
+    angles. Express angles in degrees and round angles to the nearest <m>0.1</m>
+    degree. Round lengths to the nearest <m>0.01</m>.
+  </p>
+
+  <p>In the triangle below:</p>
+  <md>
+    <mrow>\text{side}\; a &amp;= $a</mrow> 
+    <mrow>\text{side}\; b &amp;= $b</mrow> 
+    <mrow>\angle \;C &amp;= $C^{\circ}</mrow>
+  </md>
+
+  <figure>
+  <graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-4" xmax="$b + 4" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+    <shortDescription>A right triangle consisting of acute angles A and B, with angle C a right angle. See disclosure triangle below the graph for more details.</shortDescription>
+    <description>Angles on the triangle are labeled with capital letters A, B, and C. Side lengths are labeled with lowercase letters "a", "b", and "c". Side lengths are named to correspond with the angle that is opposite to the side. The leftmost point coincides with angle A, and opposite to this, side length "a" has length $a. Point C is the right angle and is directly to the right of point A along a horizontal plane. Opposite to point C, side length "c"  is the hypotenuse, or longest leg of the triangle, and its length is unknown. Finally, point B is directly above point C. Opposite point B is the base of the triangle, side length "b" which has length $b. It appears from the triangle, which is to scale, that angle B is larger than angle A.</description>
+    <point name="pA" fixed="true" labelPosition="left" styleNumber="5">
+       (0,0) <label><m>A</m></label>
+    </point>
+    <point name="pB" fixed="true" styleNumber="5">
+       ($c cos($A pi/180), $c sin($A pi/180)) <label><m>B</m></label>
+    </point>
+    <point name="pC" fixed="true" styleNumber="5">
+       ($b,0) <label><m>C</m></label>
+    </point>
+    <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC" />
+    <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" />
+    <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" />
+
+    <triangle name="triABC" vertices="$pA $pC $pB" fixed="true" hide="true" />
+
+    <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2" />
+    <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" />
+    <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" />
+    <label name="bLabel" anchor="($pC.x/2 + 0.12$b, -1)"><m>b = $b</m></label>
+    <label name="aLabel" anchor="(($pB.x + $pC.x)/2 + 0.08$b, $pB.y/2)">
+       <m>a = $a</m>
+    </label>
+    <label name="c_label" anchor="($b/2 - 0.2$b, $a/2 + 1)"><m>c</m></label>
+  
+  </graph>
+    <caption>Graph of the given right triangle</caption>
+  </figure>
+
+
+<p><alert>Answer (3 parts):</alert></p>
+  <p>
+    <m>\angle \; A = </m><mathInput name="userA" disabled="$ans1.creditAchieved"/><m>^{\circ}</m>
+  </p>
+  <p>
+    <m>\angle \; B = </m><mathInput name="userB" disabled="$ans1.creditAchieved"/><m>^{\circ}</m>
+  </p>
+  <p><m>\text{side} \; c = </m><mathInput name="userc" disabled="$ans1.creditAchieved"/>
+
+  <setup>
+     <boolean name="Atrue" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">
+       $userA = $A
+    </boolean> 
+    <boolean name="Btrue" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">$userB = $B</boolean> 
+    <boolean name="ctrue" allowedErrorInNumbers="0.2" allowedErrorIsAbsolute="true">$userc = $c</boolean>
+
+    <boolean name="Aclose" allowedErrorInNumbers="2" allowedErrorIsAbsolute="true">
+       $userA = $A and $Atrue = false
+    </boolean>
+    <boolean name="Bclose" allowedErrorInNumbers="2" allowedErrorIsAbsolute="true">
+       $userB = $B and $Btrue = false
+    </boolean>
+    <boolean name="cclose" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">
+       $userc = $c and $ctrue = false
+    </boolean>
+    <boolean name="someRoundingError">$Aclose or $Bclose or $cclose</boolean>
+  </setup>
+
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+     <award name="correct"> 
+       <when>$Atrue and $Btrue and $ctrue</when> 
+     </award> 
+    <award name="rounding" credit="0"> 
+      <when>$Aclose or $Bclose or $cclose</when> 
+    </award>
+  </answer></p>
+
+  <!--*********************************************
+            Feedbacks
+**********************************************-->
+  <setup>
+     <select name="correctFeedback" type="text">
+       <option>Awesome!</option> <option>Great job!</option> <option>
+         Fantastic!
+      </option> <option>Nice work!</option> <option>Amazing!</option> <option>
+         Excellent!
+      </option> <option>Right on!</option> <option>Perfect!</option>
+    </select>
+  </setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">
+     $correctFeedback
+  </feedback>
+
+  <feedback condition="!$ctrue and $ans1.justSubmitted">
+     Your value for <m>c</m> is incorrect (or contains a rounding error).
+  </feedback>
+
+  <feedback condition="!$Atrue and $ans1.justSubmitted">
+     Your value for angle <m>A</m> is incorrect (or contains a rounding error).
+  </feedback>
+
+  <feedback condition="!$Btrue and $ans1.justSubmitted">
+     Your value for angle <m>B</m> is incorrect (or contains a rounding error).
+  </feedback>
+
+  <feedback condition="$someRoundingError and $ans1.creditAchieved != 1 and $ans1.responseHasBeenSubmitted">
+     Try carrying more decimal places throughout your computations. It looks like
+    you are close but you made a rounding error in one or more of your results!
+  </feedback>
+
+  <!--*********************************************
+            Solution
+**********************************************-->
+  <solution>
+    <p><m>\angle \; A \approx $An^{\circ}</m></p>
+    <p><m>\angle \; B \approx $Bn^{\circ}</m></p>
+    <p><m>\text{side} \; c \approx $cn</m></p>
+  </solution>
+</problem>
+
+
+
+  <!--*********************************************
+            Hint
+**********************************************-->
+  <hint name="helpSection">
+    <title>Worked Example</title>
+
+    <p>Here is a similar worked example:</p>
+    <example>
+       <setup>
+         <number name="a">3</number> <number name="c">7</number> <number name="C">90</number> <math name="A">arcsin($a/$c) (180/pi)</math> <math name="B">180 - $A - $C</math> <math name="b">sqrt($c^2 - $a^2)</math>
+
+        <number name="An" displayDecimals="1" padZeros="true">$A</number>
+        <number name="Bn" displayDecimals="1" padZeros="true">$B</number>
+        <number name="bn" displayDecimals="2" padZeros="true">$b</number>
+      </setup>
+
+      <p>
+        Given the following right triangle, determine the missing lengths and
+        angles. Express angles in degrees and round angles to the nearest
+        <m>0.1</m> degree. Round lengths to the nearest <m>0.01</m>.
+      </p>
+
+      <p>In the triangle below:</p>
+ 
+  <md>
+    <mrow>\text{side}\; a &amp;= $a</mrow> 
+    <mrow>\text{side}\;c &amp;= $c</mrow> 
+    <mrow>\angle \;C &amp;= $C^{\circ}</mrow>
+  </md>
+
+    <figure>
+      <graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-4" xmax="$b + 4" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+        <shortDescription>A right triangle consisting of acute angles A and B, with angle C a right angle. See disclosure triangle below the graph for more details.</shortDescription>
+    <description>Angles on the triangle are labeled with capital letters A, B, and C. Side lengths are labeled with lowercase letters "a", "b", and "c". Side lengths are named to correspond with the angle that is opposite to the side. The leftmost point coincides with angle A, and opposite to this, side length "a" has length $a. Point C is the right angle and is directly to the right of point A along a horizontal plane. Opposite to point C, side length "c"  is the hypotenuse, or longest leg of the triangle, and has length $c. Finally, point B is directly above point C. Opposite point B is the base of the triangle, which is labeled side "b". The length of side "b" is unknown. However, it is clear from the figure, which is to scale, that the length of side b $lengthComparison  side "a".</description>
+        <point name="pA" fixed="true" labelPosition="left" styleNumber="5">
+           (0,0) <label><m>A</m></label>
+        </point>
+        <point name="pB" fixed="true" styleNumber="5">
+           ($c cos($A pi/180), $c sin($A pi/180)) <label><m>B</m></label>
+        </point>
+        <point name="pC" fixed="true" styleNumber="5">
+           ($b,0) <label><m>C</m></label>
+        </point>
+        <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC" />
+        <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" />
+        <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" />
+
+        <triangle name="triABC" vertices="$pA $pC $pB" fixed="true" hide="true" />
+
+        <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2" />
+        <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" />
+        <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" />
+
+    
+        <label name="aLabel" anchor="(($pB.x + $pC.x)/2 + 0.07$b, $pB.y/2)">
+           <m>a = $a</m>
+        </label>
+        <label name="blabel" anchor="($pC.x/2 + 0.12$b, -1)"><m>b</m></label>
+        <label name="c_label" anchor="($pB.x/2 - 0.18$b, $pB.y/2)">
+           <m>c = $c</m>
+        </label>
+      </graph>
+        <caption>Graph of the given right triangle</caption>
+      </figure>
+
+      <p><alert><em>Solution.</em></alert></p>
+      <ul>
+        <li>
+          <p>
+            Our first step is to solve for side length <m>b</m> using the
+            Pythagorean Theorem.
+          </p>
+          <md>
+             <mrow>a^2 + b^2 &amp;= c^2</mrow> <mrow>$a^2 + b^2 &amp;= $c^2</mrow> <mrow>
+               b &amp;= \sqrt{49 - 9}
+            </mrow> <mrow>b &amp;= 2\sqrt{10} \approx $bn</mrow>
+          </md>
+          It will make our work more accurate throughout if we continue to use
+          the precise value, rather than the decimal approximation.
+        </li>
+        <li>
+          <p>
+            Next, we can compute the angles <m>A</m> or <m>B</m> using the
+            inverse trigonometric functions with our known side lengths. We'll
+            start with angle <m>A</m>.
+          </p>
+          <md>
+             <mrow>
+               \sin(A) &amp;= \bigg(\frac{a}{c}\bigg) \implies A = \sin^{-1} \bigg( \frac{a}{c}
+              \bigg)
+            </mrow> <mrow>
+               A &amp;= \sin^{-1} \bigg( \frac{$a}{$c} \bigg) \approx $An^{\circ}
+            </mrow>
+          </md>
+        </li>
+        <li>
+          <p>
+            Finally, we compute angle <m>B</m>. Since the sum of all angles in a
+            triangle is <m>180^{\circ}</m>, we can simply subtract angle
+            <m>A</m> and <m>C</m> from <m>180</m>.
+          </p>
+          <md>
+             <mrow>A + B + C &amp;= 180</mrow> <mrow>
+               B &amp;\approx 180 - $An - $C
+            </mrow> <mrow>B &amp;\approx $Bn</mrow>
+          </md>
+        </li>
+        <li>
+          <p>The final solution is:</p>
+          <p><m>\angle \; A \approx $An^{\circ}</m></p>
+          <p><m>\angle \; B \approx $Bn^{\circ}</m></p>
+          <p><m>\text{side} \; b \approx $bn</m></p>
+        </li>
+      </ul>
+    </example>
+  </hint>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

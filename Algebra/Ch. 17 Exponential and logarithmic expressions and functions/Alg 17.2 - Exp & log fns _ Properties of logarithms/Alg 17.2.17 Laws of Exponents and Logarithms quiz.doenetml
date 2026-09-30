@@ -1,0 +1,137 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 4FvBNn1EsHz94nysqJ11iP
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 0f39c2b81294226e
+-->
+<problem name="prob" aggregateScores="true" sectionWideCheckWork="true"><title />
+
+<p>The Laws of Exponents are given in the left hand column.</p>
+
+<p>Complete the corresponding Laws of Logarithms by filling in the right hand side of each equation in the right column. There are eight inputs to complete, with a single Check Work button at the bottom.</p>
+
+<p>The substitutions <m>b^m = x</m>, <m>b^n = y</m> and <m>\log_b{y} = n</m> can be used throughout.</p>
+  
+<!-- 
+<p>Test logs as math components: <mathInput name="mi1"/></p>
+<p>Simplified: <math simplify>$mi1</math></p> -->
+
+  
+<aside><title>Entering Logarithms</title>
+<p>To enter a logarithm with base <m>b</m>, such as <m>\log_b{(xy)}</m>, first type "<alert>log</alert>", followed by an underscore, "<alert>_</alert>" followed by the letter "<alert>b</alert>". Then, use the right arrow key to move the cursor back up to the main line to type the "<alert>(xy)</alert>".</p>
+
+<p>You can also use the math keyboard. The button to access the math keyboard is located in the lower left corner of the screen. The button to enter <m>\log_b</m> is located under the math functions tab labeled <m>f(x)</m>.</p>
+</aside>
+
+
+<setup>
+<row name="row1"><cell><m>b^0 = 1</m></cell><cell><m>\log_b{1} = </m>
+  <answer name="ans1" disableAfterCorrect>
+    <mathInput name="mi1" />
+    <award symbolicEquality="true" simplifyOnCompare="true">0</award>
+  </answer>
+</cell>
+</row>
+
+<row name="solrow1"><cell><m>b^0 = 1</m></cell><cell><m>\log_b{1} = 0</m></cell>
+</row>
+
+<row name="row2"><cell><m>b^1 = b</m></cell>
+  <cell><m>\log_b{b} = </m>
+  <answer name="ans2" disableAfterCorrect>
+    <mathInput name="mi2" />
+    <award symbolicEquality="true" simplifyOnCompare="true">1</award>
+  </answer>
+</cell>
+</row>
+
+<row name="solrow2"><cell><m>b^1 = b</m></cell><cell><m>\log_b{b} = 1</m></cell>
+</row>
+
+<row name="row3"><cell><m>b^m \cdot b^n = b^{m + n}</m></cell><cell><m>\log_b{x} + \log_b{y} = </m>
+  <answer name="ans3" disableAfterCorrect>
+    <mathInput name="mi3" />
+    <award symbolicEquality="true" simplifyOnCompare="true">log_b (xy)</award>
+    <award symbolicEquality="true" simplifyOnCompare="true">log_b xy</award>
+  </answer></cell>
+</row>
+
+<row name="solrow3"><cell><m>b^m \cdot b^n = b^{m + n}</m></cell><cell><m>\log_b{x} + \log_b{y} = \log_b{(xy)}</m></cell>
+</row>
+
+<row name="row4"><cell><m>\frac{b^m}{b^n}</m></cell><cell><m>\log_b{x} - \log_b{y} = </m>
+  <answer name="ans4" disableAfterCorrect>
+    <mathInput name="mi4" />
+    <award symbolicEquality="true" simplifyOnCompare="true">log_b(x/y)</award>
+  </answer></cell>
+</row>
+  
+<row name="solrow4"><cell><m>\frac{b^m}{b^n}</m></cell><cell><m>\log_b{x} - \log_b{y} = \log_b{\bigg(\displaystyle\frac{x}{y}\bigg)}</m></cell>
+</row>
+
+<row name="row5"><cell><m>b^{-m} = \frac{1}{b^m}</m></cell><cell><m>\log_b{\frac{1}{x}} = </m>
+ <answer name="ans5" disableAfterCorrect>
+    <mathInput name="mi5" />
+    <award name="correct" symbolicEquality="true" simplifyOnCompare="true">-log_b(x)</award>
+    <award symbolicEquality="true" simplifyOnCompare="true">-m</award>
+  </answer>
+</cell>
+</row>
+
+<row name="solrow5"><cell><m>b^{-m} = \frac{1}{b^m}</m></cell><cell><m>\log_b{\frac{1}{x}} = -\log_b{(x)}</m></cell>
+</row>
+
+<row name="row6"><cell /><cell><m>b^{\log_b{x}} = </m>
+  <answer name="ans6" disableAfterCorrect>
+    <mathInput name="mi6" />
+    <award symbolicEquality="true" simplifyOnCompare="true">x</award>
+  </answer></cell>
+</row>
+
+<row name="solrow6"><cell /><cell><m>b^{\log_b{x}} = x</m></cell>
+</row>
+  
+<row name="row7"><cell /><cell><m>\log_b{b^m} = </m>
+  <answer name="ans7" disableAfterCorrect>
+    <mathInput name="mi7" />
+    <award symbolicEquality="true" simplifyOnCompare="true">m</award>
+  </answer></cell>
+</row>
+
+<row name="solrow7"><cell /><cell><m>\log_b{b^m} = m</m></cell>
+</row>
+
+<row name="row8"><cell><m>(b^m)^n = b^{m \cdot n}</m></cell><cell><m>\log_b{x^n} = </m>
+  <answer name="ans8" disableAfterCorrect>
+    <mathInput name="mi8" />
+    <award symbolicEquality="true" simplifyOnCompare="true">n log_b (x)</award>
+  </answer></cell>
+</row>
+
+<row name="solrow8"><cell><m>(b^m)^n = b^{m \cdot n}</m></cell><cell><m>\log_b{x^n} = n \cdot \log_b{(x)}</m></cell>
+</row>
+</setup>
+
+
+<tabular top="minor" bottom="minor" left="minor" right="minor" height="500">
+  <row header="true"><cell>Laws of Exponents</cell><cell>Laws of Logarithms</cell></row>
+  <shuffle>
+  <row extend="$row1"/>
+  <row extend="$row2"/>
+  <row extend="$row3"/>
+  <row extend="$row4"/>
+  <row extend="$row5"/>
+  <row extend="$row6"/>
+  <row extend="$row7"/>
+  <row extend="$row8"/>
+  </shuffle>
+</tabular>
+</problem>
+
+<solution>
+<p>The order of the Laws in this solution will likely be different from the order presented in your problem.</p>
+<tabular top="minor" bottom="minor" left="minor" right="minor" height="500">
+  <row header="true"><cell>Laws of Exponents</cell><cell>Laws of Logarithms</cell></row>
+  $prob.solrow1 $prob.solrow2 $prob.solrow3 $prob.solrow4 $prob.solrow5 $prob.solrow6 $prob.solrow7 $prob.solrow8
+</tabular>
+</solution>

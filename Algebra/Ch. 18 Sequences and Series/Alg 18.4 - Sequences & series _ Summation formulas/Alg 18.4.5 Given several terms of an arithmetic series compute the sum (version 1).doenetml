@@ -1,0 +1,93 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: peQYYwMfFoU3cpasRxk7vX
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 91f2e89b47d0106a
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="n" from="45" to="70" />
+  <selectFromSequence name="d" from="2" to="7" />
+  <selectFromSequence name="m" from="3" to="17" />
+  <math name="a2" simplify="true">$m + $d</math>
+  <math name="a3" simplify="true">$m + 2$d</math>
+  <math name="a4" simplify="true">$m + 3$d</math>
+  <math name="an" simplify="true">$m + ($n - 1)$d</math>
+  <number name="sol">0.5 $n (2$m + ($n - 1)$d)</number>
+<!--   maths for incorrect answers -->
+  <number name="oneLess">0.5($n - 1)($m + $an)</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>n = $n</p>
+<p>d = $d</p>
+<p>m = $m</p>
+<p>a2 = $a2</p>
+<p>a3 = $a3</p>
+<p>a4 = $a4</p> -->
+<!--testing-->
+  
+<p>Find the sum
+
+  <me>S = $m + $a2 + $a3 + $a4 + ... + $an</me></p>
+      
+<p><alert>Answer:</alert>    
+  <answer name="ans1" disableAfterCorrect="true" forceFullCheckWorkButton="true">
+      <mathInput name="userInput" /> 
+      <award name="correct" credit="1">    
+        <when>
+      $userInput = $sol
+        </when>
+      </award>
+      <award name="wrongN" credit="0">
+        <when>$userInput = $oneLess</when>
+      </award>
+    </answer>
+  </p>
+
+ 
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.responseHasBeenSubmitted and $ans1.creditAchieved = 1">$correctFeedback</feedback> 
+  <feedback condition="$wrongN and $ans1.responseHasBeenSubmitted">Check your <m>n</m> value. Are you sure that you computed the correct number of terms?</feedback>
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<ul>
+    <li>First, solve for the common difference, <m>d</m>. Note that <m>$a4 - $a3 = $d</m> and <m>$a3 - $a2 = $d</m> and, finally, that <m>$a2 - $m = $d</m>. It seems likely that we are looking at an arithmetic sequence with common difference <m>$d</m>.</li>
+    <li>Apply the formula for the sum of an arithmetic sequence, 
+      <me>S_n = \frac{n(a_1 + a_n)}{2}</me>
+    </li>
+    <li>In order to apply this formula, we need to determine how many terms there are in the sequence. How many steps of length <m>d = $d</m> do we need to take between <m>$m</m> and <m>$an</m>? The number of terms is equal to the number of steps, plus one more.
+      We have
+      <me>n = <math>($an - $m)/$d + 1 = $n</math></me>
+    </li>
+   <li>Finally, applying the formula now with our computed <m>n</m>,
+      <me>S_n = <math>$n ($m + $an) / 2</math> = $sol</me>
+    </li>
+  </ul>
+</solution>
+</problem>
+
+

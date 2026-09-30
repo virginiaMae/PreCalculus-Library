@@ -1,0 +1,95 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: mSceuNgEgWLPtkXuZF87Tt
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 9434725ce3935762
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine how many sequences of heads and tails have a certain number of heads. Application of the standard formula for combinations.
+This problem is randomized with the number of total coin flips ranging from 4 to 10, and required number of heads ranging from 2 to 6.
+The Worked Example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <!-- <selectFromSequence name="k" from="2" to="6" type="math" />
+  <selectFromSequence name="b" from="2" to="4" /> -->
+
+  <number name="k">4</number>
+  <number name="b">4</number>
+  <math name="n" simplify="true">$k + $b</math>
+  <math name="combinationskOfN" simplify="true">$n!/($k!($n - $k)!)</math>
+</setup>
+
+
+<!--testing--> 
+<!-- <p>k = $k</p>
+<p>b = $b</p>
+<p>n = $n</p>
+<p>combinationskOfN = $combinationskOfN</p> -->
+<!--testing-->
+
+<p>When flipping $n coins, how many sequences of Heads and Tails have exactly $k Heads?</p>  
+<p><alert>Answer:</alert> <m>\;\text{Number of sequences} = </m></p>
+   <graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false"></graph>
+      
+    <!-- <answer name="ans2" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput" /> 
+      <award name="correct" symbolicEquality="true" simplifyOnCompare="true" credit="1">    
+        <when>
+      $userInput=$combinationskOfN
+        </when>
+      </award>
+    </answer>
+  </p> -->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<!-- <solution>
+<p>Use the formula for <m>C(n,k)</m>
+      <md>
+        <mrow>C(n,k) \amp= \frac{n!}{k!(n-k)!} \amp\text{general formula}</mrow>
+        <mrow>C($n,$k) \amp= \frac{$n!}{$k!($n-$k)!} \amp\text{substitute}</mrow>
+        <mrow> \amp= $combinationskOfN \amp\text{evaluate}</mrow>
+      </md></p>
+
+</solution> -->
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<!-- <hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>When flipping <m>$n</m> coins, how many sequences of Heads and Tails have exactly <m>$k</m> Heads?</em></p>
+
+<setup>
+  <math name="k">7</math>
+  <math name="b">5</math>
+  <math name="n" simplify="true">$k + $b</math>
+  <math name="combinationskOfN" simplify="true">$n!/($k!($n - $k)!)</math>
+</setup>
+
+  
+<p><em /></p> 
+
+<p><alert><em>Solution.</em></alert></p>
+<p>Use the formula for <m>C(n,k)</m>
+      <md>
+        <mrow>C(n,k) \amp= \frac{n!}{k!(n-k)!} \amp\text{general formula}</mrow>
+        <mrow>C($n,$k) \amp= \frac{$n!}{$k!($n-$k)!} \amp\text{substitute}</mrow>
+        <mrow> \amp= $combinationskOfN \amp\text{evaluate}</mrow>
+      </md></p>
+  
+</example>
+
+
+</hint> -->

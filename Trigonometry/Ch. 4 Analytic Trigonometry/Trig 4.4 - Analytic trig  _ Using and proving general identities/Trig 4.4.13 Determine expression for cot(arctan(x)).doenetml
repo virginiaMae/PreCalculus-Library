@@ -1,0 +1,78 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: udPrQY94iADSWKC6QVNpGv
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 8
+Doenet-Sync-Hash: b96bb2ff834d86b9
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine an expression for cot(arctan(x)). This problem has no variants.
+Optional graphing tool provided. 
+
+(TR-Inv #46 TR1636)
+*************************************************************--> 
+
+<problem><title></title>
+<setup>
+<math name="expr">cot(arctan(x))</math>
+<math name="sol">1/x</math>
+<math name="sol2">x^(-1)</math>
+</setup>
+
+<!--testing-->
+<!-- <p>sol = $sol</p>
+<p>sol2 = $sol2</p> -->
+<!--testing-->
+
+<p>If <m>y = \arctan(x)</m>, express <me>$expr</me> in terms of <m>x</m>.</p>
+
+  
+<p><alert>Answer: </alert> <m>$expr = </m>
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userAns"/>
+      <award name="correct" symbolicEquality>   
+        <when>
+          $userAns = $sol or $userAns = $sol2
+        </when>
+      </award>
+    </answer></p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+
+
+<!--*********************************************
+            Graphing tool
+**********************************************-->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>$expr = $sol</p>
+</solution>
+
+</problem>
+
+
+

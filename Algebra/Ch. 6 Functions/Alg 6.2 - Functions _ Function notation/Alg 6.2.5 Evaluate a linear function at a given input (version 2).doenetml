@@ -1,0 +1,67 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 9eoCZM13ToXLpaRv5XbE3v
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 6dbc7063d9954d19
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="2" to="5" />
+  <selectFromSequence name="b" from="3" to="9" />
+  <selectFromSequence name="c" from="2" to="4" />
+  <math name="expr" simplify="true">f(x) = $a x - $b</math>
+  <math name="sol" simplify="true">$a $c - $b</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>f = $f</p>
+<p>g = $g</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+
+<p>Evaluate $expr at <m>x = $c</m>.</p>
+
+<p><alert>Answer: </alert> <m>f($c) = </m> 
+  <answer name="ans1" symbolicEquality="true" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="mi" />
+    <award name="allCorrect">
+      <when>$mi = $sol</when>
+    </award>
+  </answer>
+</p>
+
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>f($c) = $sol</m></p>
+</solution>
+</problem>

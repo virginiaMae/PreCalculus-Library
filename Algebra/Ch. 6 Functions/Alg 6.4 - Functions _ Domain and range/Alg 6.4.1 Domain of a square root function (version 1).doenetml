@@ -1,0 +1,173 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 7Pajvagy2hHoT3RZP73e3i
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: d25aa574654b3dc9
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute the domain of a function with a square root. Users can answer using a graphical numberline, enter the interval in the input box using inequalities, or interval notation.
+
+A graphing tool is provided to help visualize the geometry of the problem, and a worked example. To remove the graphing tool, comment out the <aside> portion of the document. To remove the worked example, comment out the <hint>.
+
+(BA&#x2D;Fns #1 BA1701)
+
+*************************************************************-->
+
+
+<problem><title />
+<setup>
+  <select name="a">2 3 4</select>
+  <selectFromSequence name="b" from="2" to="6" />
+  <function name="f" simplify="numbersPreserveOrder" styleNumber="5">$a sqrt(x+$b)
+    <label><m>f(x)</m></label>
+  </function>
+   <math name="interval">[-$b, infinity)
+  </math>
+  <math name="endPt" simplify="true">(0, -$b)</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>f = $f</p>
+<p>interval = $interval</p> -->
+<!--testing-->
+
+ 
+<p>What is the <alert>domain</alert> of the function:</p>
+<m>\large{f(x) = <math simplify="numbersPreserveOrder" extend="$f.formula" />}</m>
+
+
+
+
+<p><alert>Answer:</alert> 
+  <answer name="ans1" disableAfterCorrect="true" forceFullCheckworkButton="true">
+    <description>You can enter the domain as an interval, such as <m>[0,a)</m> or an inequality involving <m>x</m>, such as <m>0 \leq x &lt; a</m></description>
+    <mathInput name="userDomain" />
+    <award name="allCorrect">
+      <when>$userDomain = $userDomain or $userDomain = <subsetOfReals name="ineq" displayMode="inequalities">$interval</subsetOfReals>
+      </when>
+    </award>
+  </answer>
+</p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+
+
+<!--*********************************************
+        Graphing Tool
+**********************************************-->
+  
+  
+<aside><title>Optional Graphing tool</title>
+<p>Graph function: <m>\;f(x) = </m><mathInput name="mi" /></p>
+  <setup>
+  <function name="miFunction">$mi</function>
+  <boolean name="info">$mi.rawRendererValue != <text /></boolean>
+  <boolean name="match">$mi = $f</boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info and $match">A $miFunction.styleDescription square root function is shown. This takes the shape of a curve that begins at the point $endPt, rises above the x-axis with a steep curvature, and then progresses upward and in the positive x-direction with a gradually decreasing curvature. If one zooms out on the graph, the curve appears to continue indefinitely in that direction.</case>
+      <else>The function you entered in the graphing tool does not match the given function, so no description is available.</else>
+    </conditionalContent>
+  </span>  
+  </setup>
+
+<figure>
+<graph>
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  $miFunction
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>    
+
+
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>$interval or $ineq</p>
+</solution>
+</problem>
+
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+
+<example>
+<setup>
+  <math name="a">5</math>
+  <math name="b">7</math>
+  <function name="f" simplify="numbersPreserveOrder" styleNumber="5">$a/sqrt(x+$b)
+    <label><m>f(x)</m></label>
+  </function>
+   <math name="interval">(-$b, infinity)
+  </math>
+</setup>
+
+<p><em>What is the <alert>domain</alert> of the function:</em></p>
+<m>\large{f(x) = <math simplify="numbersPreserveOrder" extend="$f.formula" />}</m>
+
+  
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li>First, although it's not required to solve the problem, it's always helpful to graph the function to get a sense of its behavior:
+    <figure>
+    <graph size="small" showNavigation="false">
+      <shortDescription>Please see disclosure triangle below the graph for more details.</shortDescription>
+      <description>A $f.styleDescription rational function is shown. From the left, the curve sweeps downward from positive infinity in the y-direction, along an apparent asymptote at around <m>x = -7</m>. It then crosses the y-axis at around <m>y = 1.9</m>, and gradually flattens out, extending towards positive infinity in the x-direction. It never crosses the x-axis.</description>
+    $f
+    </graph>
+      <caption>Graph of <m>f(x)</m></caption>
+    </figure>
+  </li>
+  <li><p>The <term>domain</term> of a function consists of the interval of input values over which the function is defined. Notice that the given function involves a square root operation. Since our function is defined for real numbers only, we know that the expression under the square root cannot evaluate to a negative number. Since the square root is in the denominator, we also cannot have <m>\sqrt{0}</m> in the denominator. So, for what values of the input, <m>x</m>, is the expression under the square root a positive number?
+    <md>
+      <mrow>x + $b &amp;> 0</mrow>
+      <mrow>x &amp;> -$b</mrow>
+    </md></p></li>
+
+  <li><p>What about values that are much larger than <m>-$b</m>? There is no reason we cannot evaluate arbitrarily large values of <m>x</m>, and still compute a function output. Therefore, the upper value of our domain interval is infinity.</p></li>
+
+  <li><p>In interval notation, we can write this as <math>(-$b,infinity)</math>.</p>
+  </li>
+</ul>
+</example>
+
+
+</hint>
+

@@ -1,0 +1,108 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: uAcQWeiKUZNpfq1mD1jvVB
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 80
+Doenet-Sync-Hash: 7494f01a1e29ac34
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Apply the definition of logarithms to determine x given an equation of the form log_10 (x) = &#x2D;m.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="2" to="6" />
+  <selectFromSequence name="b" from="-1" to="1" exclude="0" />
+  <math name="exponent">$a$b</math>
+  <number name="c">10^(<math simplify="true" extend="$exponent" />)</number>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>exponent = $exponent</p>
+<p>c = $c{simplify}</p> -->
+<!--testing-->
+
+
+<p>Find <m>x</m> if <m>\log_{10} x =  <math simplify="true" extend="$exponent" /></m></p> 
+
+<p><alert>Answer: </alert><m>x = </m> 
+  <answer name="ans38" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correct" symbolicEquality="true">
+      <when>$userAns = <math simplify="true" extend="$c" /></when>
+    </award>
+
+    <award name="correctNotSimplified" symbolicEquality="true" simplifyOnCompare="true">
+      <when>$userAns = <math simplify="true" extend="$c" /></when>
+    </award>
+
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  
+  <feedback condition="$ans38.numSubmissions > 2 and $ans38.creditAchieved != 1">The logarithm function returns the exponent that the base must be <em>raised to</em> that results in the input argument. Here you are given the base and the exponent, and asked to find the 
+ input argument, <m>x</m>.</feedback>
+
+
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Rewrite the logarithmic expression as an exponential:
+  <md>
+      <mrow>\log_a x \amp= y \;\;\text{implies}\;\;a^y = x \amp\text{general definition}</mrow>
+      <mrow>\log_{10} x \amp= <math simplify="true" extend="$exponent" />\;\;\text{implies}\;\;10^{<math simplify="true" extend="$exponent" />} = x \amp\text{rewrite given logarithm as an exponential}</mrow>
+      <mrow>x \amp= <math simplify="true" extend="$c" /> \;\;\amp x \;\text{must be equal to}\;\;<math simplify="true" extend="$c" />\;\;\text{for the equation to be true}</mrow>
+    </md></li>
+</ul>
+    
+</solution>
+</problem>
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>Find <m>\log_{12} 144</m></em></p> 
+
+<p><em><alert>Solution.</alert></em></p>
+    <md>
+      <mrow>\log_a x \amp= y \;\;\text{implies}\;\;a^y = x \amp\text{general definition}</mrow>
+      <mrow>\log_{12} {144} \amp= y \;\;\text{implies}\;\;12^y = 144 \amp\text{rewrite given logarithm as an exponential}</mrow>
+      <mrow>\log_{12} 144 \amp= 2 \;\;\amp y \;\text{must be equal to}\;\;2\;\;\text{for the equation to be true}</mrow>
+    </md>
+</example>
+ </hint>
+  

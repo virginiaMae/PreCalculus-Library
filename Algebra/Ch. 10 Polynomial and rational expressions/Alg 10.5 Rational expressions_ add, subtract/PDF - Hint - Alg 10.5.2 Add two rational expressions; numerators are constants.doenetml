@@ -1,0 +1,145 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: hvyntTSfZ6m1PQS8FLTT1D
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 25ae13bfd7c6220a
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Add two rational expressions, numerators are constants. 
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <!-- <selectFromSequence name="a" from="3" to="5" />
+  <selectFromSequence name="b" from="1" to="4" />
+  <selectFromSequence name="c" from="1" to="3" />
+  <selectFromSequence name="d" from="3" to="6" /> -->
+
+  <number name="a">4</number>
+  <number name="b">1</number>
+  <number name="c">3</number>
+  <number name="d">6</number>
+
+  <math name="p1">x + $c</math>
+  <math name="p2">x - $d</math>
+  <math name="expr">$a/$p1 + $b/$p2</math>
+  <math name="finalExprNumerator">($a + $b)x - $a$d + $c$b</math>
+  <math name="finalExprDenominator">$p1$p2</math>
+  <math name="exprSimple">$finalExprNumerator/$finalExprDenominator</math>
+
+  <math name="numeratorNegAns">- (-$finalExprNumerator)/$finalExprDenominator</math>
+  <math name="denominatorNegAns1">-($finalExprNumerator/(-$finalExprDenominator))</math>
+  <math name="denominatorNegAns2">-($finalExprNumerator/(-<math expand="true" extend="$finalExprDenominator" />))</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>p1 = $p1</p>
+<p>p2 = $p2</p>
+<p>expr = $expr</p>
+<p>exprSimple = $exprSimple</p>
+<p>exprSimple{simplify} = $exprSimple{simplify}</p>
+<p>numeratorNegAns = $numeratorNegAns</p>
+<p>denominatorNegAns1 = $denominatorNegAns1</p>
+<p>denominatorNegAns2 = $denominatorNegAns2</p> -->
+<!--testing-->  
+
+  
+<!-- <p>Add or subtract the fractions and simplify to express the answer as a single reduced fraction.
+  <me>$expr</me></p>
+
+  <p><alert>Answer:</alert></p>
+  <graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
+</graph> -->
+      <!-- 
+    <answer name="ans91" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userFraction" /> 
+      <award name="correct" symbolicEquality="true" simplifyOnCompare="true" expandOnCompare="true">
+        <when>$userFraction = $exprSimple
+        </when>
+      </award>
+
+      <award name="numeratorNegative" symbolicEquality="true" simplifyOnCompare="true" expandOnCompare="true" credit="1">           
+        <when>
+      $userFraction=$numeratorNegAns
+        </when>
+      </award>
+
+      <award name="denominatorNegative" symbolicEquality="true" simplifyOnCompare="true" expandOnCompare="true" credit="1">           
+        <when>
+      $userFraction=$denominatorNegAns1 or $userFraction=$denominatorNegAns2
+        </when>
+      </award>
+   
+      <award name="noChanges" credit="0">
+    <when>$userFraction=$expr</when>
+      </award>
+  </answer></p>
+ -->
+
+
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<!-- <solution>
+<ul>
+  <li>Find a common denominator. Since there are no common factors between the two fractions, use $finalExprDenominator.
+    <md>
+      <mrow>$expr \amp=\frac{$a}{$p1}\cdot\frac{($p2)}{($p2)} + \frac{$b}{$p2}\cdot\frac{($p1)}{($p1)}</mrow>
+      <mrow>\amp=\frac{$a($p2) + $b($p1)}{$finalExprDenominator}</mrow>
+      <mrow>\amp= <math simplify="true" extend="$exprSimple" /></mrow>
+    </md></li>
+</ul>
+</solution> -->
+</problem>
+
+
+  
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<section name="helpSection"><title>Worked Example</title>
+  <setup>
+  <math name="a">7</math>
+  <math name="b">5</math>
+  <math name="c">2</math>
+  <math name="d">8</math>
+
+  <math name="p1">x + $c</math>
+  <math name="p2">x - $d</math>
+  <math name="expr">$a/$p1 + $b/$p2</math>
+  <math name="finalExprNumerator">($a + $b)x - $a$d + $c$b</math>
+  <math name="finalExprDenominator">$p1$p2</math>
+  <math name="exprSimple">$finalExprNumerator/$finalExprDenominator</math>
+
+  <math name="numeratorNegAns">- (-$finalExprNumerator)/$finalExprDenominator</math>
+  <math name="denominatorNegAns1">-($finalExprNumerator/(-$finalExprDenominator))</math>
+  <math name="denominatorNegAns2">-($finalExprNumerator/(-<math expand="true" extend="$finalExprDenominator" />))</math>
+</setup>
+
+    <p>Add or subtract the fractions and simplify to express the answer as a single reduced fraction.
+  <me>$expr</me></p>
+
+    <p><em><alert>Solution.</alert></em></p>
+    <ul>
+  <li>Find a common denominator. Since there are no common factors between the two fractions, use $finalExprDenominator.
+    <md>
+      <mrow>$expr \amp=\frac{$a}{$p1}\cdot\frac{($p2)}{($p2)} + \frac{$b}{$p2}\cdot\frac{($p1)}{($p1)}</mrow>
+      <mrow>\amp=\frac{$a($p2) + $b($p1)}{$finalExprDenominator}</mrow>
+      <mrow>\amp= <math simplify="true" extend="$exprSimple" /></mrow>
+    </md></li>
+</ul>
+
+  </section>

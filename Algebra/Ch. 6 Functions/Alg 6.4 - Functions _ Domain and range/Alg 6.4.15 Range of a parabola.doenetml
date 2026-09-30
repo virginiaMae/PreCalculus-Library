@@ -1,0 +1,174 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: riF1XFuoW9j2ahCbwgkXtF
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 9fd4fa74150dc1bf
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute the range of a parabola. Intervals may be entered using a graphical tool, or using inequalities or intervals in the input box.
+*************************************************************-->
+
+<problem><title />
+  <setup>
+    <selectFromSequence name="a" from="-4" to="4" />
+    <select name="b">-1 -1/2 -1/3 -1/4 1 1/2 1/3 1/4</select>
+    <function name="f" simplify="numbersPreserveOrder" styleNumber="5">$b x^2 + $a
+      <label><m>f(x)</m></label>
+    </function>
+     <math name="interval">
+      <conditionalContent>
+        <case condition="$b < 0">
+          (-infinity, $a]
+        </case>
+        <case condition="$b > 0">
+          [$a,infinity)
+        </case>
+      </conditionalContent>
+    </math>
+    <text name="upDown">
+      <conditionalContent>
+        <case condition="$b < 0">
+          downward
+        </case>
+        <case condition="$b > 0">
+          upward
+        </case>
+      </conditionalContent>
+    </text>
+    <text name="minMax">
+      <conditionalContent>
+        <case condition="$b < 0">
+          maximum
+        </case>
+        <case condition="$b > 0">
+          minimum
+        </case>
+      </conditionalContent>
+    </text>
+    <math name="vertex">
+      <conditionalContent>
+        <case condition="$b < 0">
+          $f.maxima
+        </case>
+        <case condition="$b > 0">
+          $f.minima
+        </case>
+      </conditionalContent>
+    </math>
+  </setup>
+  
+  
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>f = $f</p>
+<p>upDown = $upDown</p>
+<p>vertex = $vertex</p>
+<p>interval = $interval</p> -->
+<!--testing-->
+  
+  
+  <p>What is the <alert>range</alert> of the function:</p>
+  <m>f(x) = <math name="fFormula" simplify="numbersPreserveOrder" extend="$f.formula" /></m>
+
+  <figure>
+<graph  showNavigation="false" showBorder="false">
+  <shortDescription>A parabola opening $upDown. See disclosure triangle below the graph for more details.</shortDescription>
+  <description>A quadratic function which opens $upDown with equation <m>f(x) =  $fFormula</m>. The function has a $minMax at $vertex</description>
+      $f
+    </graph>
+    <caption>Graph of function <m>f</m></caption>
+  </figure>
+
+  
+  <p><alert>Answer: </alert> 
+    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <description>You can enter the range as an interval, such as <m>[0,a)</m> or an inequality involving <m>y</m>, such as <m>0 \leq y < a</m></description>
+      <mathInput name="userDomain" />
+      <award name="allCorrect">
+        <when>$userDomain = $interval or $userDomain = <subsetOfReals name="ineq" displayMode="inequalities" variable="y">$interval</subsetOfReals>
+        </when>
+      </award>
+    </answer>
+  </p>
+
+  
+  
+  <!--*********************************************
+              Feedbacks
+  **********************************************-->
+  <setup>
+    <select name="correctFeedback" type="text">
+      <option>Awesome!</option>
+      <option>Great job!</option>
+      <option>Fantastic!</option>
+      <option>Nice work!</option>
+      <option>Amazing!</option>
+      <option>Excellent!</option>
+      <option>Right on!</option>
+      <option>Perfect!</option>
+    </select>
+  </setup>
+    <feedback condition="$allCorrect">$correctFeedback</feedback>
+  
+    
+
+  
+  <!--*********************************************
+              Solution
+  **********************************************-->
+  <solution>
+  <p>$interval or $ineq</p>
+  </solution>
+  </problem>
+
+  
+  <!--*********************************************
+              Hint
+  **********************************************-->
+  <hint name="helpSection"><title>Worked Example</title>
+  
+  <p>Here is a similar worked example:</p> 
+  
+  <example>
+  <setup>
+    <math name="a">2</math>
+    <function name="f" simplify="numbersPreserveOrder">(x - 3)^4 + $a
+      <label><m>f(x)</m></label>
+    </function>
+    <math name="interval">(-infinity,infinity)</math>
+    <math name="vertex">$f.minima</math>
+  </setup>
+  
+  <p><em>The range of the function, <m>f(x) = <math name="fFormula" simplify="numbersPreserveOrder" extend="$f.formula" /></m> <nbsp /><nbsp /> is:</em></p>
+
+
+  <figure>
+  <graph showNavigation="false">
+    <shortDescription>A quartic function opening upward. See disclosure triangle below the graph for more details.</shortDescription>
+  <description>A quartic function which opens upward with equation <m>f(x) =  $fFormula</m>. The function has a minimum at $vertex</description>
+      $f
+  </graph>
+    <caption>Graph of function <m>f</m></caption>
+  </figure>
+
+    
+  <p><em><alert>Solution.</alert></em></p>
+  <ul>
+    <li><p>The <term>range</term> of a function consists of the interval of output values mapped by the function over its entire domain. Since the function is a <m>4^{\text{th}}</m> degree polynomial, its <em>domain</em> is all real numbers (to see this, imagine plugging in any values for <m>x</m>, and notice that all real numbers result in a real value for <m>f(x))</m>.</p> 
+  <p>Next, observe the graph of the function and determine its range. The function appears to be at its minimum value at around <m>x = 3</m>. Looking at the equation for the function, we see that if <m>x > 3</m> or if <m>x &lt; 3</m>, the expression <m>(x-3)^4</m> is some positive number. However, if <m>x = 3</m>, the expression <m>(x-3)^4 = 0</m>.  Therefore, let's evaluate the function at <m>x = 3</m>
+      <me>f(3) =  (3 - 3)^4 + $a = $a.</me>
+  The minimum value of the function occurs at <m>x = 3</m> and is equal to <m>$a</m>. This is the low end of our range interval.</p>
+  <p>Since we can always evaluate the function at larger and larger values of <m>x</m> to obtain larger function output, the upper value for our range interval is infinity.</p>
+    </li>
+  
+    <li><p>In interval notation, we can write this as <math>[$a,infinity)</math>.</p>
+    </li>
+  </ul>
+  </example>
+  
+  </hint>
+    

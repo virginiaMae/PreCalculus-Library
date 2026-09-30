@@ -1,0 +1,55 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: k3jYr1kgZrUCohg7RepqTT
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: bfa05154e90a58e9
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Apply trigonometric formulas (angle sum, half&#x2D;angle, double&#x2D;angle) to determine an equivalent expression. The different versions of this problem correspond to different intial expressions. This problem is not randomized, although the order of choices is shuffled.
+
+*************************************************************-->
+<problem><title />
+
+
+<p>Which of the following equations is <alert>true</alert>?</p>
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->  
+<p><alert>Answer: </alert> <answer name="ans1" shuffleOrder="true" maxNumAttempts="2" disableAfterCorrect="true">
+  <choice><math>sin(A + B) = sin(A) + sin(B)</math></choice>
+  <choice><math>sin(2A) = 2sin(A)</math></choice>
+  <choice><math>sin(A/2) = 1/2 sin(A)</math></choice>
+  <choice credit="1"><math name="sol">tan(A - B) = (sin(A - B))/(cos(A - B))</math></choice>
+</answer>
+</p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+  <p>$sol is true.</p>
+ 
+</solution>
+</problem>

@@ -1,0 +1,316 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 8CmymeKtseT4BS9XBB52Ji
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: 5e040d741ada50c1
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine sin(A &#x2D; B) given sin(A) and tan(B). Graphing tool provided for visualization of the geometry of the problem. Answers are required to be exact, but full simplification is not enforced.
+
+*************************************************************-->
+<variantControl numVariants="26"/>
+<problem>
+    <title />
+    <setup>
+      <selectFromSequence name="s1" from="-5" to="5" numToSelect="4" exclude="0" /> 
+      <math name="a" extend="$s1[1]"/>
+      <math name="b" extend="$s1[2]"/>
+      <math name="c" extend="$s1[3]"/>
+      <math name="d" extend="$s1[4]"/>
+      <math name="p" simplify="true">sqrt($a^2 + $b^2)</math> 
+      <math name="q" simplify="true">sqrt($c^2 + $d^2)</math> 
+      <math name="sinOfA" simplify="true">$a/$p</math> 
+      <math name="cosOfA" simplify="true">$b/$p</math> 
+      <math name="tanOfB" simplify="true">$c/$d</math> 
+      <math name="sinOfB" simplify="true">$c/$q</math> 
+      <math name="cosOfB" simplify="true">$d/$q</math> 
+      <math name="r" simplify="true">$a^2 + $b^2</math> 
+      <math name="s" simplify="true">$c^2 + $d^2</math> 
+      <math name="solRaw">($sinOfA)($cosOfB) - ($sinOfB)($cosOfA)</math>
+      <math name="sol" simplify="true">($a $d - $b $c)/sqrt($r $s)</math>
+
+        <interval name="int1">
+             <conditionalContent>
+                 <case condition="$a > 0 and $b > 0">0 &lt; A &lt; pi/2</case> <case condition="$a > 0 and $b &lt; 0">pi/2 &lt; A &lt; pi</case> <case condition="$a &lt; 0 and $b &lt; 0">
+                    pi &lt; A &lt; 3pi/2
+                </case> <case condition="$a &lt; 0 and $b > 0">
+                    3pi/2 &lt; A &lt; 2pi
+                </case>
+            </conditionalContent>
+        </interval>
+
+        <interval name="int2">
+             <conditionalContent>
+                 <case condition="$c > 0 and $d > 0">0 &lt; B &lt; pi/2</case> <case condition="$c > 0 and $d &lt; 0">pi/2 &lt; B &lt; pi</case> <case condition="$c &lt; 0 and $d &lt; 0">
+                    pi &lt; B &lt; 3pi/2
+                </case> <case condition="$c &lt; 0 and $d > 0">
+                    3pi/2 &lt; B &lt; 2pi
+                </case>
+            </conditionalContent>
+        </interval>
+
+        <math name="sqrFact4" simplify="true">$r $s/4</math>
+        <math name="sqrFact9" simplify="true">$r $s/9</math>
+        <math name="sqrFact16" simplify="true">$r $s/16</math>
+        <math name="sqrFact25" simplify="true">$r $s/25</math>
+        <math name="sqrFact36" simplify="true">$r $s/36</math>
+        <math name="sqrFact49" simplify="true">$r $s/49</math>
+        <math name="sqrFact64" simplify="true">$r $s/64</math>
+        <math name="simplSol" simplify="true">
+             <conditionalContent>
+                 <case condition="mod($r $s, 4) = 0">
+                    ($a $d - $b $c)/ (2 sqrt($sqrFact4))
+                </case> <case condition="mod($r $s, 9) = 0">
+                    ($a $d - $b $c)/ (3 sqrt($sqrFact9))
+                </case> <case condition="mod($r $s, 16) = 0">
+                    ($a $d - $b $c)/ (4 sqrt($sqrFact16))
+                </case> <case condition="mod($r $s, 25) = 0">
+                    ($a $d - $b $c)/ (5 sqrt($sqrFact25))
+                </case> <case condition="mod($r $s, 36) = 0">
+                    ($a $d - $b $c)/ (6 sqrt($sqrFact36))
+                </case> <case condition="mod($r $s, 49) = 0">
+                    ($a $d - $b $c)/ (7 sqrt($sqrFact49))
+                </case> <case condition="mod($r $s, 64) = 0">
+                    ($a $d - $b $c)/ (8 sqrt($sqrFact64))
+                </case> <else>($a $d - $b $c)/sqrt($r $s)</else>
+            </conditionalContent>
+        </math>
+
+        <boolean name="check1">$sol = $simplSol</boolean> <boolean name="check2">$solRaw = $simplSol</boolean> <boolean name="isReduced" symbolicEquality="true">$sol != $simplSol</boolean>
+
+
+    </setup>
+
+    <!--testing--> <!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>p = $p</p>
+<p>q = $q</p>
+<p>r = $r</p>
+<p>s = $s</p>
+<p>sinOfA = $sinOfA</p>
+<p>cosOfA = $cosOfA</p>
+<p>tanOfB = $tanOfB</p>
+<p>sinOfB = $sinOfB</p>
+<p>cosOfB = $cosOfB</p>
+<p>solRaw = $solRaw</p>
+<p>sol = $sol</p>
+<p>simplSol = $simplSol</p>
+<p>check1 = $check1</p>
+<p>check2 = $check2</p>
+<p>isReduced = $isReduced</p>
+<p>int1 = $int1</p>
+<p>int2 = $int2</p> -->
+    <!--testing-->
+
+    <p>
+        If <m>\sin(A) = $sinOfA</m>, where $int1, and <m>\tan(B) = $tanOfB</m>, where
+        $int2, find <m>\sin(A - B)</m>. Do not use a calculator to give a decimal approximation.
+    </p>
+
+    <p><alert>Answer: </alert>
+    <m>\sin(A - B) = </m>
+    <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+             <mathInput name="userInput" /> <award>
+                <when>$userInput = $sol</when>
+            </award>
+        </answer>
+    </p>
+
+    <!--*********************************************
+            Feedbacks
+**********************************************-->
+    <setup>
+         <select name="correctFeedback" type="text">
+             <option>Awesome!</option> <option>Great job!</option> <option>
+                Fantastic!
+            </option> <option>Nice work!</option> <option>Amazing!</option> <option>
+                Excellent!
+            </option> <option>Right on!</option> <option>Perfect!</option>
+        </select>
+    </setup>
+    <feedback condition="$ans1.creditAchieved">$correctFeedback</feedback>
+
+    <!--*********************************************
+          Graphing Tool
+**********************************************-->
+    <!-- <aside>
+        <title>Graphing Tool</title>
+
+        <div>
+            <p>
+                <alert>Triangle 1</alert>: Angle <m>A</m>. Adjust the triangle
+                below to match the given problem.
+            </p>
+            <number name="zeroFixed" fixed="true" hide="true">0</number>
+
+            <sideBySide widths="30% 70%">
+                 <div>
+                    <p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
+                    <p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
+                    <p>
+                        <m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)
+                    </p>
+                    <p hide="$actualLine3.length = $C">
+                        Triangle does not close.
+                    </p>
+                </div>
+
+                <div>
+                    <p>
+                        Check <m>\cos(A) = </m>
+                        <answer name="checkCosA" weight="0">
+                            $cosOfA
+                        </answer>
+                    </p>
+                    <feedback condition="$checkCosA.creditAchieved = 0 and $checkCosA.submittedResponse = -$cosOfA">
+                        It looks like you made a sign error. Which quadrant is
+                        this triangle located in? What is the sign of its
+                        <m>x</m>-coordinate?
+                    </feedback>
+
+                    <p>
+                        <em>
+                            Note, this widget DOES check with the current
+                            problem data for accuracy.
+                        </em>
+                    </p>
+                    <graph>
+                        <point name="p1" styleNumber="2" coords="($zeroFixed,$zeroFixed)" />
+                        <point name="p2" styleNumber="5" coords="($A,$zeroFixed)" />
+                        <point name="p3" coords="($A, $B)" layer="2" />
+
+                        <point name="p3UserC">
+                            ($C cos($theta), $C sin($theta))
+                        </point>
+                        <triangle name="userTri" vertices="$p1 $p2 $p3" styleNumber="6" />
+                        <lineSegment name="line1" endpoints="$p1 $p2" styleNumber="2" applyStyleToLabel="true">
+                             <label><m>s_1 = <copy displayDecimals="2" source="$A" /></m></label>
+
+                        </lineSegment>
+                        <lineSegment name="line2" endpoints="$p2 $p3" styleNumber="3" labelPosition="upperright" applyStyleToLabel="true">
+                             <label><m>s_2 = <copy displayDecimals="2" source="$B" /></m></label>
+
+                        </lineSegment>
+                        <lineSegment name="line3" endpoints="$p3UserC $p1" styleNumber="4" labelPosition="upperleft" applyStyleToLabel="true">
+                             <label><m>s_3 = <copy displayDecimals="2" source="$C" /></m></label>
+
+                        </lineSegment>
+                        <lineSegment name="actualLine3" endpoints="$p3 $p1" hide="true" />
+                        <angle name="thetaShow" styleNumber="2" through="$p2 $p1 $p3" radius="0.2 $line1.length"> <label><m>A</m></label> </angle>
+                        <angle name="theta" through="(5,0) $p1 $p3" chooseReflexAngle="allowed" hide="true" />
+                    </graph>
+                </div>
+
+            </sideBySide>
+        </div>
+
+        <div>
+            <p>
+                <alert>Triangle 2</alert>: Angle <m>B</m>. Adjust the triangle
+                below to match the given problem.
+            </p>
+
+            <setup>
+                 <number name="zeroFixed" fixed="true">0</number> <boolean name="signMatchQ1">
+                    $c > 0 and $d > 0 and $userSinB > 0 and $userCosB
+                    > 0
+                </boolean> <boolean name="signMatchQ2">
+                    $c > 0 and $d &lt; 0 and $userSinB > 0 and $userCosB
+                    &lt; 0
+                </boolean> <boolean name="signMatchQ3">
+                    $c &lt; 0 and $d &lt; 0 and $userSinB &lt; 0 and $userCosB
+                    &lt; 0
+                </boolean> <boolean name="signMatchQ4">
+                    $c &lt; 0 and $d > 0 and $userSinB &lt; 0 and $userCosB
+                    > 0
+                </boolean> <boolean name="signMatch">
+                    $signMatchQ1 or $signMatchQ2 or $signMatchQ3 or $signMatchQ4
+                </boolean>
+            </setup>
+
+            <sideBySide widths="30% 70%">
+                 <div>
+                    <p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
+                    <p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
+                    <p>
+                        <m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)
+                    </p>
+                    <p hide="$actualLine3.length = $C">
+                        Triangle does not close.
+                    </p>
+
+
+                </div>
+
+                <div>
+                    <p>Check <m>\sin(B)</m> and <m>\cos(B)</m>:</p>
+                    <p><m>\sin B = </m><mathInput name="userSinB" /></p>
+                    <m>\cos B = </m><mathInput name="userCosB" /> <answer name="checkB" weight="0">
+                         <award>
+                             <when>
+                                $userSinB =$sinOfB and $userCosB =
+                                $cosOfB and $signMatch
+                            </when>
+                        </award> <award name="signError" credit="0">
+                             <when>
+                                <abs>$userSinB</abs> = <abs>$sinOfB</abs>
+                                and <abs>$userCosB</abs> =
+                                <abs>$cosOfB</abs> and $signMatch = false
+                            </when>
+                        </award>
+                    </answer>
+                    <feedback condition="$signError">
+                        It looks like you made a sign error. Which quadrant is
+                        this triangle located in? What are the signs of its
+                        <m>x</m> and <m>y</m>-coordinates?
+                    </feedback>
+                    <p>
+                        <em>
+                            Note, this widget DOES check with the current
+                            problem data for accuracy.
+                        </em>
+                    </p>
+                    <graph>
+                        <point name="p1" styleNumber="2" coords="($zeroFixed,$zeroFixed)" />
+                        <point name="p2" styleNumber="5" coords="($A,$zeroFixed)" />
+                        <point name="p3" coords="($A, $B)" layer="2" />
+
+                        <point name="p3UserC">
+                            ($C cos($theta), $C sin($theta))
+                        </point>
+                        <triangle name="userTri" vertices="$p1 $p2 $p3" styleNumber="6" />
+                        <lineSegment name="line1" endpoints="$p1 $p2" styleNumber="2" applyStyleToLabel="true">
+                             <label><m>s_1 = <copy displayDecimals="2" source="$A" /></m></label>
+
+                        </lineSegment>
+                        <lineSegment name="line2" endpoints="$p2 $p3" styleNumber="3" labelPosition="upperright" applyStyleToLabel="true">
+                             <label><m>s_2 = <copy displayDecimals="2" source="$B" /></m></label>
+
+                        </lineSegment>
+                        <lineSegment name="line3" endpoints="$p3UserC $p1" styleNumber="4" labelPosition="upperleft" applyStyleToLabel="true">
+                             <label><m>s_3 = <copy displayDecimals="2" source="$C" /></m></label>
+
+                        </lineSegment>
+                        <lineSegment name="actualLine3" endpoints="$p3 $p1" hide="true" />
+                        <angle name="thetaShow" styleNumber="2" through="$p2 $p1 $p3" radius="0.2 $line1.length"> <label><m>B</m></label> </angle>
+                        <angle name="theta" through="(5,0) $p1 $p3" chooseReflexAngle="allowed" hide="true" />
+                    </graph>
+                </div>
+
+            </sideBySide>
+
+        </div>
+
+    </aside> -->
+
+    <!--*********************************************
+            Solution
+**********************************************-->
+    <solution><p><m>\sin(A - B) = $simplSol</m></p></solution>
+</problem>
+

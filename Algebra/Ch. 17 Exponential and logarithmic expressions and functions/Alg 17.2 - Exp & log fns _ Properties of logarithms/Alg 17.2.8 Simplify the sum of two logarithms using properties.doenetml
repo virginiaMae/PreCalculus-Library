@@ -1,0 +1,142 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 852mBx5zJ35qH8pkwBW9kt
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 7e4fe974b75286d9
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem involves application of properties of logarithms to simplify the sum of 2 logarithms and, equating sides, determine the unknown argument on the right&#x2D;hand&#x2D;side.
+
+
+Full simplification and symbolic equality is enforced for answer checking.
+Delete or comment out the <hint> to remove the Worked Example.
+
+*************************************************************--> 
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="1" to="4" exclude="$b" />
+  <selectFromSequence name="b" from="1" to="3" />
+  <math name="c">2^$a 3^$b</math>
+  <math name="exprLHS" format="latex" simplify="numberspreserveorder">$a \log_b 2 + $b \log_b 3</math>
+  <math name="exprRHS" format="latex" simplify="numberspreserveorder">\log_b n</math>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c{simplify}</p>
+<p>exprLHS = $exprLHS{simplify}</p>
+<p>exprRHS = $exprRHS{simplify}</p> -->
+<!--testing-->
+
+
+<p>If <m>\;$exprLHS = $exprRHS</m>, find <m>n</m>.</p> 
+
+<p><alert>Answer: </alert> <m>n = </m> 
+  <answer name="ans26" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correct" symbolicEquality="true">
+      <when>$userAns = $c</when>
+    </award>
+
+    <award name="correctSimplified" symbolicEquality="true" simplifyOnCompare="true">
+      <when>$userAns = <math simplify="true" extend="$c" /></when>
+    </award>
+  </answer>
+</p>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct or $correctSimplified">$correctFeedback</feedback>
+
+   <feedback condition="$ans26.numSubmissions > 2 and $ans26.creditAchieved != 1">
+     <p>In order to solve this problem we need to use the properties of logarithms to simplify the expression on the right-hand side into one whose format resembles that of the expression on the left-hand side, and then equate corresponding terms.</p>
+   </feedback>
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Simplify the left-hand side,
+    <md>
+      <mrow>$a\log_b 2 + $b\log_b 3 \amp=\log_b 2^{$a} + \log_b 3^{$b}</mrow>
+      <mrow>\amp=\log_b (2^{$a} \cdot 3^{$b})</mrow>
+      <mrow>\amp=\log_b (<math simplify="true" extend="$c" />)</mrow>
+    </md></li>
+  <li>Compare simplified expression to the right-hand side and equate corresponding terms,
+    <md>
+      <mrow>\log_b (<math simplify="true" extend="$c" />)\amp= $exprRHS</mrow>
+      <mrow><math simplify="true" extend="$c" />\amp= n.</mrow>
+    </md></li>
+</ul>
+    
+</solution>
+</problem>
+
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+  
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>If <m>5\log_b 2 + 2\log_b 4 = \log_b n</m>, find <m>n</m>.</em></p> 
+  
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li>We apply the property of logarithms that
+    <me>\log_b x^n = n\log_b x</me>
+    and begin simplifying the left-hand side as follows:
+    <md>
+      <mrow>5\log_b 2 + 2\log_b 4 \amp= \log_b 2^5 + \log_b 4^2</mrow>
+    </md></li>
+  <li>Next, we combine the two terms on the left-hand side into a single term by applying the property of logarithms that
+    <me>\log_b xy = \log_b x + \log_b y.</me>
+    This will simplify the expression to a single term as follows:
+    <md>
+      <mrow>\log_b 2^5 + \log_b 4^2 \amp= \log_b (2^5 \cdot 4^2)</mrow>
+      <mrow>\amp= \log_b (32 \cdot 16)</mrow>
+      <mrow>\amp= \log_b 512</mrow>
+    </md></li>
+  <li>We can now compare our simplified expression to the right-hand side and equate corresponding terms to determine <m>n</m>,
+    <md>
+      <mrow>\log_b 512 \amp= \log_b n</mrow>
+      <mrow>512 \amp= n</mrow>
+    </md></li>
+</ul>
+</example>
+
+
+ </hint>
+  
+

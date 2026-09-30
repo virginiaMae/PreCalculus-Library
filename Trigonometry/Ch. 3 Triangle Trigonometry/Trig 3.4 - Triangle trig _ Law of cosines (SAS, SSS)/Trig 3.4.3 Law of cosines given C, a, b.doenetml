@@ -1,0 +1,157 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: qb7BxnJbC7Ng3XfR88sYtc
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: a82b1f0990e095a9
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem requires the student to use the Law of Cosines to calculate the missing geometry in a triangle. Side&#x2D;angle&#x2D;side given. Answers are fill&#x2D;in the blank with an approximate decimal value.
+*************************************************************--> 
+
+<problem><title />
+<setup>
+  <selectFromSequence name="C" from="40" to="125" />
+  <selectFromSequence name="a" from="4" to="15" />
+  <selectFromSequence name="b" from="4" to="15" />
+  <math name="c" simplify="true">sqrt($a^2 + $b^2 - 2$a $b cos($C pi/180))</math>
+  <math name="A" simplify="true">
+    arccos(($c^2 + $b^2 - $a^2)/(2 $b $c))(180/pi)</math>
+  <math name="B" simplify="true">180 - $A - $C</math>
+  <number name="cn" displayDecimals="2" padZeros="true">$c</number>
+  <number name="An" displayDecimals="1" padZeros="true">$A</number>
+  <number name="Bn" displayDecimals="1" padZeros="true">$B</number>
+  <number name="xmin">min(-4, $pB.x - 4)</number>
+  <number name="xmax">max($b + 4, $pB.x + 4)</number>
+</setup>
+  
+<!--testing-->
+<!-- <p>A = $A</p>
+<p>B = $B</p>
+<p>C = $C</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>bn = $bn</p>
+<p>An = $An</p>
+<p>Cn = $Cn</p> -->
+<!--testing-->
+
+<p>Find the missing parts of the triangle.  Round lengths to the nearest <m>0.01</m>, and angles to the nearest <m>0.1</m> degrees.</p>
+
+<p>In the triangle below:</p>
+  <md>
+    <mrow>\angle \;C &amp;= $C^{\circ}</mrow>
+    <mrow>\text{side}\;a &amp;= $a</mrow>
+    <mrow>\text{side}\;b &amp;= $b</mrow>
+  </md>
+
+<figure>
+<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+    <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>A sketch of the given triangle.
+    The lower-left corner of the triangle is point A which contains the unknown angle A. Angle C is in the lower-right corner and is labeled $angleC.degrees degrees. The apex of the triangle contains the unknown angle B . The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A and is $a units, side length "b" is the base of the triangle and is $b units, and side length "c" occurs opposite angle C.</description>
+  <point name="pA" fixed="true" labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+  <point name="pB" fixed="true" styleNumber="5" labelPosition="left">($c cos($A pi/180), $c sin($A pi/180))
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed="true" styleNumber="5">($b,0)
+    <label><m>C</m></label>
+  </point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC" />
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" />
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" />
+  
+  <triangle name="triABC" vertices="$pA $pC $pB" fixed="true" hide="true" />
+  
+  <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2" />
+  <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" emphasizeRightAngle="false" />
+
+  <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" emphasizeRightAngle="false">
+    <label><m>$angleC.degrees</m></label>
+  </angle>
+
+
+  <label name="alabel" anchor="(($pB.x + $pC.x)/2 + 0.25$b, $pB.y/2)"><m>a = $a</m></label>
+
+  <label name="blabel" anchor="($pC.x/2, -1)"><m>b = $b</m></label>
+
+</graph>
+<caption>Sketch of the given triangle</caption>
+</figure>
+
+<!-- <p><m>c = </m><mathInput name="userc" bindValueTo="$cinput" /></p>
+<p><m>A = </m><mathInput name="userA" bindValueTo="$Ainput" /><m>^{\circ}</m></p>
+<p><m>B = </m><mathInput name="userB" bindValueTo="$Binput" /><m>^{\circ}</m></p>   -->
+
+  
+<p><alert>Answer (3 parts):</alert></p>
+  <p>
+    <m>\text{side} \; c = </m><mathInput name="userc" disabled="$ans1.creditAchieved = 1" />
+  </p>
+  <p>
+    <m>\angle \; A = </m><mathInput name="userA" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m>
+  </p>
+  <p><m>\angle \; B = </m><mathInput name="userB" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m>
+
+  
+<setup>  
+  <boolean name="angleACorrect" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">$userA = $A</boolean>
+  <boolean name="angleBCorrect" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">$userB = $B</boolean>
+  <boolean name="sideCorrect" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userc = $c</boolean>
+</setup>
+
+<!--*********************************************
+            User Input
+**********************************************-->
+  
+    <answer name="ans1" disableAfterCorrect>
+      <award name="correct">   
+        <when>$angleACorrect and $angleBCorrect and $sideCorrect</when>
+      </award>
+    </answer></p>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$angleACorrect = false and $ans1.justSubmitted">Angle <m>A</m> is incorrect.</feedback>
+
+  <feedback condition="$angleBCorrect = false and $ans1.justSubmitted">Angle <m>B</m> is incorrect.</feedback>
+
+  <feedback condition="$sideCorrect = false and $ans1.justSubmitted">Side length <m>c</m> is incorrect.</feedback>
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>\text{side}\;c = $cn</m></p>
+<p><m>\angle\; A = $An ^{\circ}</m></p>
+<p><m>\angle\; B = $Bn ^{\circ}</m></p>
+</solution>
+</problem>
+
+
+

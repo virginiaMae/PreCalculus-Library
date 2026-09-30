@@ -1,0 +1,72 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: tpUQ2SSvCcHo5yoYhaCqzx
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 0de7a21eb60dd832
+-->
+<problem><title />
+<setup>
+  <!-- <selectFromSequence name="a" from="-3" to="6" exclude="0" />
+  <selectFromSequence name="b" from="-3" to="6" exclude="0" />
+  <selectFromSequence name="c" from="-3" to="5" exclude="-1 0 1" />
+  <selectFromSequence name="d" from="4" to="12" /> -->
+
+  <number name="a">-2</number>
+  <number name="b">2</number>
+  <number name="c">4</number>
+  <number name="d">11</number>
+  <math name="RHS1">$d</math>
+  <math name="LHS1" simplify="true">$a x + $b y</math>
+  <math name="RHS2" simplify="true">$c $d</math>
+  <math name="LHS2" simplify="true">$c $a x + $c $b y</math>
+  <line name="eq1">$LHS1 = $RHS1</line>
+  <line name="eq2">$LHS2 = $RHS2</line>
+  <boolean name="sameSlope">$eq1.slope = $eq2.slope</boolean>
+  <boolean name="sameLine">$eq1 = $eq2</boolean>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>sameSlope = $sameSlope</p>
+<p>sameLine = $sameLine</p>   -->
+<!--testing-->
+
+
+<!--testing-->
+
+<!--testing-->
+
+<p>Find the number of solutions to the system of equations below.</p>
+  <md>
+    <mrow>$LHS1 \amp= $RHS1</mrow>
+    <mrow>$LHS2 \amp= $RHS2</mrow>
+  </md>
+
+  
+
+
+<!--*********************************************
+            User&#x2D;input of answers
+**********************************************-->
+  
+
+<choiceInput>
+  <choice>No solutions</choice>
+  <choice>One solution</choice>
+  <choice credit="1">Infinitely many solutions</choice>
+</choiceInput>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<!-- <solution>
+<p>Infinitely many solutions</p>
+</solution> -->
+</problem>
+

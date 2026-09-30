@@ -1,0 +1,95 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: v2HMXgdmP6base2qPXrwEv
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: d5cd565737da6089
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="p1" from="2" to="9" />
+  <selectFromSequence name="b" from="-9" to="9" exclude="0" />
+  <selectFromSequence name="a1" from="-9" to="9" exclude="$p1 0" />
+  <gcd name="gcdA1P1">$p1 <abs>$a1</abs></gcd>
+  <math name="a" simplify="true">$a1/$gcdA1P1</math>
+  <math name="p" simplify="true">$p1/$gcdA1P1</math>
+  <math name="factor1" simplify="numberspreserveorder">($p x + $a)</math>
+  <math name="factor2" simplify="numberspreserveorder">(x + $b)</math>
+  <selectFromSequence name="q" from="-4" to="4" exclude="-1 0 1" />
+  <math name="factoredExpr">$q $factor1 $factor2</math>
+  <math name="expr" expand="true">$factoredExpr</math>
+
+</setup>
+
+
+<!--testing-->
+<!-- <p>a1 = $a1</p>
+<p>p1 = $p1</p>
+<p>gcdA1P1 = $gcdA1P1</p>
+<p>a = $a</p>
+<p>p = $p</p>
+<p>b = $b</p>
+<p>factor1 = $factor1</p>
+<p>factor2 = $factor2</p>
+<p>factoredExpr = $factoredExpr</p>
+<p>expr = $expr</p>
+<p>q = $q</p> -->
+<!--testing-->
+
+
+<p>Factor the polynomial 
+  <me>$expr</me></p>
+  <p><alert>Answer:</alert> <m>$expr = </m>
+    <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
+      <mathInput name="userExpr" />
+      <award>
+        <when>
+          <hasSameFactoring>$userExpr $factoredExpr</hasSameFactoring>
+        </when>
+      </award>
+      
+      <award name="noFactoring" credit="0" symbolicEquality="true" simplifyOnCompare="true">
+        $expr</award>
+    </answer></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+  <setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+
+  <feedback condition="$noFactoring and $ans1.justSubmitted">
+  <p>Check first to see if this expression has a greatest common factor, then proceed with factoring as usual.</p>
+  </feedback>
+
+
+
+<!--*********************************************
+            Hints
+**********************************************-->
+<!-- <hint name="helpSection"><title>Worked Example</title>
+
+
+</hint> -->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+  
+  
+<solution>
+<p><m>$expr = $factoredExpr</m></p>
+</solution>
+</problem>

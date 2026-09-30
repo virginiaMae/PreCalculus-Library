@@ -1,0 +1,167 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: dSBJ3fTkKbDdxt3Qtf6aD4
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: ce51d8cc6d5ae0c7
+-->
+<!--************************************************************
+Author: Virginia Mae / UMN
+Reviewed/Remixed by: 
+
+About the problem: Graph the given inequality. Toggles and buttons outside the 
+graph allow for the user to create the graph interactively in an accessible way. 
+The inequality is presented in slope-intercept form, however the graphing tools lend themselves to graphing using intercepts, since intercepts are integer values. 
+The user can decide.
+Inequalities selected can be less-than, greater-than, less-than-or-equal-to, or 
+greater-than-or-equal-to.
+*************************************************************-->
+<variantControl numVariants="26"/>
+
+
+<problem><title></title>
+<setup>
+  <selectFromSequence name="xint" from="-8" to="8" exclude="0"></selectFromSequence>
+  <selectFromSequence name="yint" from="-8" to="8" exclude="0"></selectFromSequence>
+  <select name="strictSol">
+    <option><boolean>true</boolean></option>
+    <option><boolean>false</boolean></option>
+  </select>
+  <select name="aboveSol">
+    <option><boolean>true</boolean></option>
+    <option><boolean>false</boolean></option>
+  </select>
+  <point name="xIntPoint" styleNumber="5">($xint,0)</point>
+  <point name="yIntPoint" styleNumber="5">(0,$yint)</point>
+  <line name="line" through="$xIntPoint $yIntPoint" styleNumber="$styleNumber" layer="2"/>
+  <styleDefinition styleNumber="10" lineStyle="dashed" lineColor="black" lineWidth="3" lineOpacity="1"/>
+  <styleDefinition styleNumber="11" lineStyle="solid" lineColor="black" lineWidth="3" lineOpacity="1"/>
+  <styleDefinition styleNumber="12" fillOpacity="0.2" lineWidth="0"/>
+  <number name="styleNumber">
+    <conditionalContent>
+      <case condition="$strict = true">10</case>
+      <case condition="$notStrict = true">11</case>
+    </conditionalContent>
+  </number>
+
+  <math name="ineq" simplify="numbersPreserveOrder">
+    <conditionalContent>
+      <case condition="$strictSol = true and $aboveSol = true">y > $line.slope x + $line.yintercept</case>
+      <case condition="$strictSol = false and $aboveSol = true">y >= $line.slope x + $line.yintercept</case>
+      <case condition="$strictSol = true and $aboveSol = false">y < $line.slope x + $line.yintercept</case>
+      <case condition="$strictSol = false and $aboveSol = false">y <= $line.slope x + $line.yintercept</case>
+    </conditionalContent>
+  </math>
+  <function name="fLine">$userLine.slope x + $userLine.yintercept</function>
+  <function name="fSolLine">$line.slope x + $line.yintercept</function>
+  <function name="fTop">50</function>
+  <function name="fBot">-50</function>
+
+<!-- booleans for answer validation -->
+  <boolean name="regionCorrect">$above = $aboveSol</boolean>
+  <boolean name="lineTypeCorrect">$strict = $strictSol</boolean>
+
+<!-- adaptive description elements for the interactive graph -->
+<span name="regionLocation">
+  <conditionalContent>
+    <case condition="$above = true">above the boundary line</case>
+    <case condition="$below = true">below the boundary line</case>
+  </conditionalContent>
+</span>
+</setup>
+
+<!-- testing -->
+<!-- <p>xint = $xint</p>
+<p>yint = $yint</p>
+<p>regionCorrect = $regionCorrect</p>
+<p>lineTypeCorrect = $lineTypeCorrect</p>
+<p>userLine = line? <boolean>$userLine = $line</boolean></p> -->
+<!-- /testing -->
+
+<p>Graph the given inequality <me>$ineq</me></p>
+
+<graph grid="1 1">
+  <shortDescription>This is an interactive graphing tool. Use sliders adjacent to the graph to adjust the location of the two points passing through the boundary line of the inequality. Use checkboxes below the graph to change the linetype from solid to dashed or to change the location of the shaded region. See disclosure triangle below the graph for a detailed description of the current state of the graph.</shortDescription>
+  <description>A $userLine.styleDescription boundary line for a shaded region passes through point A located at $dp1.coords and point B located at $dp2.coords. The region $regionLocation is shaded.</description>
+  <point name="dp1" styleNumber="5">(-6,6)<label><m>A</m></label><constrainToGrid/></point>
+  <point name="dp2" styleNumber="5">(6,6)<label><m>B</m></label><constrainToGrid/></point>
+  <line name="userLine" styleNumber="$styleNumber" through="$dp1 $dp2"/>
+  <regionBetweenCurves name="regionAbove" styleNumber="12" boundaryValues="-20 20" hide="$below = true">$fLine $fTop</regionBetweenCurves>
+  <regionBetweenCurves name="regionBelow" styleNumber="12" boundaryValues="-20 20" hide="$above = true">$fLine $fBot</regionBetweenCurves>
+</graph>
+  
+<sideBySide margins="2%">
+<stack>
+<p>
+<booleanInput name="strict" disabled="$notStrict = false" prefill="true">
+  <label>Dashed Boundary Line</label>
+</booleanInput>
+</p>
+<p>
+<booleanInput name="notStrict" disabled="$strict = false">
+  <label>Solid Boundary Line</label>
+</booleanInput>
+</p>
+<updateValue target="$strict" newValue="false" triggerWhen="$notStrict = true" type="boolean"/>
+<updateValue target="$notStrict" newValue="false" triggerWhen="$strict = true" type="boolean"/>
+</stack>
+
+<stack>
+<p>
+<booleanInput name="above" disabled="$below = false" prefill="true">
+  <label>Shade region above line</label>
+</booleanInput>
+</p>
+<p>
+<booleanInput name="below" disabled="$above = false">
+  <label>Shade region below line</label>
+</booleanInput>
+</p>
+<updateValue target="$above" newValue="false" triggerWhen="$below = true" type="boolean"/>
+<updateValue target="$below" newValue="false" triggerWhen="$above = true" type="boolean"/>
+</stack>
+</sideBySide>
+
+<p><answer name="answer1">
+     <label>Click here to check your graph: </label>
+  <award><when>
+    $userLine = $line and $regionCorrect and $lineTypeCorrect
+  </when></award>
+   </answer></p>
+
+
+<aside><title>Graphing Help</title>
+<p>Use point A and point B to drag the line to the correct location, or use the sliders provided to the left of the graph to adjust the location of the points. Click the buttons below the graph to change the type of boundary line and the location of the shading region.</p>
+</aside>
+
+<solution>
+<setup>
+  <!-- adaptive description elements for the solution graph -->
+<span name="regionLocationSol">
+  <conditionalContent>
+    <case condition="$aboveSol = true">above the boundary line</case>
+    <case condition="$aboveSol = false">below the boundary line</case>
+  </conditionalContent>
+</span>
+</setup>
+  
+  <graph grid="1 1" fixed>
+    <shortDescription>Graph of the given inequality. See disclosure triangle below the graph for additional information</shortDescription>
+    <description>A $line.styleDescription boundary line for a shaded region passes through two points located at $xIntPoint and $yIntPoint. The region $regionLocationSol is shaded.</description>
+    $line $xIntPoint $yIntPoint
+    <regionBetweenCurves name="regionSol" boundaryValues="-20 20" styleNumber="12">
+      <conditionalContent>
+        <case condition="$aboveSol">$fSolLine $fTop</case>
+        <case condition="!$aboveSol">$fSolLine $fBot</case>
+      </conditionalContent>
+    </regionBetweenCurves>
+  </graph>
+</solution>
+</problem>
+
+
+
+
+
+
+
+

@@ -1,0 +1,177 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: tzwTabLFve7egiWcJaC8Qv
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: bfbf7b9dce7e511f
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given the y&#x2D;intercept and slope of a line, express the equation in slope&#x2D;intercept form. Graphing tool provided for visualizing the geometry of the problem.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <!-- <selectFromSequence name="a" from="-6" to="6" />
+  <selectFromSequence name="b" from="-6" to="6" />
+  <selectFromSequence name="c" from="1" to="6" />
+  <selectFromSequence name="d" from="1" to="6" />
+  <selectFromSequence name="e" from="-1" to="1" exclude="0" />
+  <selectFromSequence name="f" from="-6" to="6" /> -->
+
+  <number name="a">-2</number>
+  <number name="b">5</number>
+  <number name="c">3</number>
+  <number name="d">4</number>
+  <number name="e">-1</number>
+  <number name="f">-4</number>
+
+  <math name="m">$c $e/$d</math>
+  <math name="correctEq">$m x + $b</math> 
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>f = $f</p>
+<p>m = $m</p>
+<p>correctEq = $correctEq</p> -->
+<!--testing-->
+
+
+<p>Find the equation of the line with <m>y</m>-intercept <m>$b</m> and a slope of <m><math simplify="true" extend="$m" /></m>. Express the equation of the line in <term>slope-intercept form</term>, <m>y = mx + b</m>.</p>
+
+
+<!--*********************************************
+            User&#x2D;input of answer
+**********************************************-->
+
+<!-- <p><alert>Answer: </alert> <m>y = </m></p>
+
+<graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
+</graph>
+   -->
+  <!-- <answer name="ans3" disableAfterCorrect forceFullCheckworkButton>
+  
+  <mathInput name="userEq" />
+    <award name="basicCorrect">
+      <when>$userEq = $correctEq</when>
+    </award>
+    <award name="correctPattern1">
+    <when> $userEq = $correctEq and 
+      <matchesPattern pattern="()x + ()" allowImplicitIdentities="true">$userEq</matchesPattern> 
+    </when>
+    </award>
+    <award name="correctPattern2">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="()x - ()" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+    <award name="correctPattern3">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="() + ()x" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+    <award name="correctPattern4">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="() - ()x" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+ 
+  <award name="correctAndZeroIntercept">
+    <conditionalContent condition="$b = 0">
+      <when> $userEq = $correctEq and <matchesPattern pattern="()x">$userEq</matchesPattern></when>
+    </conditionalContent>
+  </award>
+  <award name="noIntercept" credit="0">
+    <conditionalContent condition="$b != 0">
+      <when>$userEq = $m x</when>
+    </conditionalContent>
+  </award>
+    
+  <award name="notAnEquationInX" symbolicEquality="true" simplifyOnCompare="true" credit="0">  
+        <when>$userEq = $m + $b
+        </when>
+      </award>
+</answer></p>
+ -->
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<!-- 
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <line name="sol">y = $correctEq</line>
+  <boolean name="info">$userInt.rawRendererValue != <text></text> and $userSlope.rawRendererValue != <text></text> and $graphEq.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two lines and a $graphInt.styleDescription point are shown. The $line2.styleDescriptionWithNoun crosses the y-axis at <m>y = $line2.yIntercept</m>, and the slope of the $line2.styleDescriptionWithNoun is $userSlope. The second line is a $line1.styleDescriptionWithNoun which is constructed from your given equation, <m>y = $graphEq</m>. The two lines $result overlap.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$line1 = $line2">do</case>
+      <else>do not</else>
+    </conditionalContent>
+  </span>
+</setup>
+  
+<p>Enter the given slope of the line: <mathInput name="userSlope"/></p>
+<p>Enter the given <m>y</m>-intercept: <mathInput name="userInt"/></p>
+<p>Enter the proposed equation of the line: <m>y = </m> <mathInput name="graphEq" bindValueTo="$userEq"/></p>
+
+<figure>
+<graph name="g1" grid="true">
+    <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+    <point name="graphInt" fixed coords="(0,$userInt)">   
+    <label><m>y</m>-Int</label>
+  </point>
+  <line name="line1" equation="y=$graphEq" styleNumber="5">
+    <label>y = $graphEq</label>
+  </line>
+  <line name="line2" through="(0,$userInt)" slope="$userSlope" />
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+
+</aside>  
+   -->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>We are given that <m>m = <math simplify="true" extend="$m" /></m> and <m>b = $b</m>. Substituting these values into the equation, we have, 
+  <me>y = <math simplify="true" extend="$correctEq" />.</me></p>
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<!-- <section name="helpSection"><title>Worked Example</title>
+
+
+<p><em>Find the equation of the line with <m>y</m>-intercept <m>8</m> and a slope of <m>-\frac{10}{3}</m>. Express the equation of the line in <term>slope-intercept form</term>.</em></p>
+<p><em><alert>Solution.</alert></em></p>
+<p>We are given that <m>m = -\frac{10}{3}</m> and <m>b = 8</m>. Substituting these values into the equation, we have, 
+  <me>y = -\frac{10}{3} x + 8.</me></p>
+
+
+</section> -->
+  
+

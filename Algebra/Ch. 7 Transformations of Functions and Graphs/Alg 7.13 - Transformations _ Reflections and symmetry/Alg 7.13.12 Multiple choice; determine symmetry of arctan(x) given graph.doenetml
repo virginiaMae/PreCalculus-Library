@@ -1,0 +1,124 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: gSy4v1JGz8U2RL5D7n7QLR
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 8
+Doenet-Sync-Hash: e115c5d484736ef6
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine the type of symmetry (symmetric with respect to x&#x2D;axis, symmetric with respect to y&#x2D;axis, or symmetric with respect to origin...) given the graph of a function that is symmetric with respect to the origin. 
+
+*************************************************************-->
+<problem><title />
+<setup>
+<function name="f">arctan(x)</function>
+<function name="g1" domain="[0,infinity)">arctan(x)</function>
+<function name="g2" domain="[0,infinity)" styleNumber="8">arctan(-x)</function>
+<function name="g3" domain="[0,infinity)" styleNumber="8">-arctan(-x)</function>
+</setup>
+
+<!--******************************************************
+            Begin testing
+*******************************************************-->
+<!-- <p>f(x) = $f</p>
+<p>g1(x) = $g1</p>
+<p>g2(x) = $g2</p>
+<p>g3(x) = $g3</p> -->
+<!--******************************************************
+            End testing
+*******************************************************-->
+
+  
+<p>What is the symmetry of the following graph?</p>
+<me>f(x) = $f</me>
+
+<figure>
+<graph xmin="-15" xmax="15" ymin="-3pi/4" ymax="3pi/4" yTickScaleFactor="pi">
+<shortDescription>Please see disclosure triangle below the graph for details</shortDescription>
+  <description>A $f.styleDescriptionWithNoun is shown. This function is increasing throughout its domain. In the negative x-direction, the function approaches a horizontal asymptote from above at <math>y = -pi/2</math>. The function crosses the y-axis at the origin, and continues increasing as x increases in the positive x-direction as it approaches another horizontal asymptote from below at <math>y = pi/2</math>.</description>
+ $f
+  <line styleNumber="6">y = pi/2</line>
+  <line styleNumber="6">y = -pi/2</line>
+</graph>
+<caption>Graph of function <m>f</m></caption>
+</figure>
+
+<!--*********************************************
+            User solution input
+**********************************************-->  
+<p><alert>Answer:</alert></p>
+  <answer name="ans1" disableAfterCorrect="true" maxNumAttempts="2">
+  <choice>Symmetric with respect to the <m>x</m>-axis</choice>
+  <choice>Symmetric with respect to the <m>y</m>-axis</choice>
+  <choice credit="1">Symmetric with respect to the origin</choice>
+  <choice>All of the above</choice>
+  <choice>None of the above</choice>
+</answer>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+  <p>Symmetric with respect to the origin (or <term>odd symmetry</term>). This means that the following statement holds:
+  <me>f(x) = -f(-x)</me>
+  </p>
+  <!-- <p>You can imagine this by visualizing two transformations in your mind.</p>
+  <ul>
+    <li><alert>First transformation:</alert> a reflection across the <m>y</m>-axis (imagine the graph is on a piece of paper that is folded over at its vertical axis)
+  <graph displayYAxis="false" displayXAxis="false" size="small" xmin="-3" xmax="3" ymin="-1.4" ymax="1.4">
+    $g1 $g2
+    <line styleNumber="13" fixed="true">x=0</line>
+    <ray styleNumber="5" fixed="true" endpoint="(0,0)" direction="(1,0)" />
+    <ray styleNumber="6" fixed="true" endpoint="(0,0)" direction="(-1,0)" />
+    <legend position="lowerleft">
+      <label><m>f(x)</m></label>
+      <label><m>f(-x)</m></label>
+    </legend>
+    <vector name="v" fixed="true" styleNumber="5" tail="(-1,1)" head="(-0.4,1)" />
+    <label anchor="$v.tail" positionFromAnchor="upperright">Fold</label>
+  </graph>  
+    </li>
+    <li>
+  <p><alert>Second transformation:</alert> a reflection across the <m>x</m>-axis (imagine the paper is folded once more across its horizontal axis). If these two functions directly overlap, then the function is symmetric with respect to the origin.</p>
+    <graph displayYAxis="false" displayXAxis="false" size="small" xmin="-3" xmax="3" ymin="-1.4" ymax="1.4">
+      $g1 $g3
+      <ray styleNumber="13" fixed="true" endpoint="(0,0)" direction="(0,1)" />
+      <ray styleNumber="13" fixed="true" endpoint="(0,0)" direction="(1,0)" />
+      <ray styleNumber="6" fixed="true" endpoint="(0,0)" direction="(-1,0)" />
+      <ray styleNumber="6" fixed="true" endpoint="(0,0)" direction="(0,-1)" />
+      <legend position="lowerleft">
+        <label><m>f(x)</m></label>
+        <label><m>-f(-x)</m></label>
+      </legend>
+      <vector name="v2" fixed="true" styleNumber="5" tail="(0.8,-0.8)" head="(0.8,-0.4)" />
+      <label anchor="$v2.tail + (0.1,0.1)" positionFromAnchor="right">Second Fold</label>
+    </graph>  
+    </li>
+  </ul> -->
+</solution>
+</problem>

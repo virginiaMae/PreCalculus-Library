@@ -1,0 +1,156 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 3icFcRhjZTdBa2WG9zhg7z
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 950b9264d57f1764
+-->
+<setup><number copy="$xmin" name="ref1" /><number copy="$xmax" name="ref2" /><number copy="$ymin" name="ref3" /><number copy="$ymax" name="ref4" /></setup><problem><title />
+<setup>
+  <selectFromSequence name="h" from="-4" to="4" />
+  <selectFromSequence name="k" from="-4" to="4" />
+  <selectFromSequence name="a" from="1" to="4" />
+  <selectFromSequence name="b" from="1" to="4" />
+  <math name="sol" simplify="numberspreserveorder">(x - $h)^2/$a^2 - (y - $k)^2/$b^2 = 1</math>
+  <line name="asymptotePos" styleNumber="6">y = ($b/$a)(x - $h) + $k</line>
+  <line name="asymptoteNeg" styleNumber="6">y = -($b/$a)(x - $h) + $k</line>
+  <number name="xmin">min($p1.x - 3, -1)</number>
+  <number name="xmax">max($p3.x + 3, 1)</number>
+  <number name="ymax">max($p3.y + 3, 1)</number>
+  <number name="ymin">min($p1.y - 3, -1)</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>h = $h</p>
+<p>k = $k</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>sol = $sol</p>
+<p>p1 = $p1</p>
+<p>p2 = $p2</p>
+<p>p3 = $p3</p>
+<p>p4 = $p4</p> -->
+<!--testing-->
+
+
+<p>For the graph of the hyperbola below whose equation is of the form,
+  <me><math>(x - h)^2/a^2 - (y - k)^2/b^2 = 1</math></me>
+enter the values of <m>h</m>, <m>k</m>, <m>a</m>, and <m>b</m>.</p>
+
+  <figure>
+  <graph grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
+     <shortDescription>Graph of a hyperbola opening horizontally. Please see the disclosure triangle below the graph for additional details.</shortDescription>
+      <description>
+        A hyperbola opening horizontally with center at <m>($h, $k)</m>. 
+        The vertices are located at <m>$v1</m> and <m>$v2</m>. 
+        A central rectangle is plotted with corners at <m>($p1.x, $p1.y)</m>, <m>($p2.x, $p2.y)</m>, <m>($p3.x, $p3.y)</m>, and <m>($p4.x, $p4.y)</m>.
+        The two dashed diagonal asymptote for this hyperbola pass through the center and the corners of this rectangle.
+      </description>
+    <curve variable="t">($a cosh(t) + $h, $b sinh(t) + $k)</curve>
+    <curve variable="t">(-$a cosh(t) + $h, $b sinh(t) + $k)</curve>
+    <point name="center" styleNumber="5">($h, $k)</point>
+    <label styleNumber="1" anchor="($center.x + 0.5, $center.y)" positionFromAnchor="upperright">$center.coords</label>
+    <point name="v1" applyStyleToLabel="true" labelPosition="right">($h + $a, $k)
+      <label>$v1.coords</label>
+    </point>
+    <point name="v2" applyStyleToLabel="true" labelPosition="left">($h - $a, $k)
+      <label>$v2.coords</label>
+    </point>
+    <label anchor="($p1.x - 0.25, $p1.y)" positionFromAnchor="upperleft">$p1.coords</label>
+    <label anchor="($p2.x + 0.25, $p2.y)" positionFromAnchor="upperright">$p2.coords</label>
+    <label anchor="($p3.x + 0.25, $p3.y)" positionFromAnchor="lowerright">$p3.coords</label>
+    <label anchor="($p4.x - 0.25, $p4.y)" positionFromAnchor="lowerleft">$p4.coords</label>
+
+    <rectangle name="rectangle" vertices="($h - $a, $k - $b) ($h + $a, $k + $b)" styleNumber="5" />
+    <point name="p1" styleNumber="6">$rectangle.vertices[1]</point>
+    <point name="p2" styleNumber="6">$rectangle.vertices[2]</point>
+    <point name="p3" styleNumber="6">$rectangle.vertices[3]</point>
+    <point name="p4" styleNumber="6">$rectangle.vertices[4]</point>
+
+    <curve variable="t" styleNumber="2" layer="2">($user_a cosh(t) + $user_h,$user_b sinh(t) + $user_k)</curve>
+    <curve variable="t" styleNumber="2" layer="2">(-$user_a cosh(t) + $user_h,-$user_b sinh(t) + $user_k)</curve>
+    $asymptotePos
+    $asymptoteNeg
+  </graph>
+  <caption>Graph of the Given Hyperbola</caption>
+</figure>
+
+
+
+
+<p><alert>Answer (4 parts):</alert></p>
+
+<p>
+  <mathInput name="user_h" disabled="$ans1.creditAchieved = 1">
+    <label><m>h = </m> </label>
+  </mathInput> , 
+  <mathInput name="user_k" disabled="$ans1.creditAchieved = 1">
+    <label><m>k = </m> </label>
+  </mathInput>
+</p>
+
+<p>
+  <mathInput name="user_a" disabled="$ans1.creditAchieved = 1">
+    <label><m>a = </m> </label>
+  </mathInput> , 
+  <mathInput name="user_b" disabled="$ans1.creditAchieved = 1">
+    <label><m>b = </m> </label>
+  </mathInput>
+
+   <answer name="ans1">
+    <award name="correct">
+      <when>$user_h = $h and $user_k = $k and $user_a = $a and $user_b = $b</when>
+    </award>
+  </answer>
+</p>
+
+
+<p>Your equation is: <math simplify="numberspreserveorder">(x - $user_h)^2/($user_a^2) - (y - $user_k)^2/($user_b^2)</math></p>
+<setup>
+  <boolean name="hIncorrect">$user_h != $h and $ans1.justSubmitted</boolean>
+  <boolean name="kIncorrect">$user_k != $k and $ans1.justSubmitted</boolean>
+  <boolean name="aIncorrect">$user_a != $a and $ans1.justSubmitted</boolean>
+  <boolean name="bIncorrect">$user_b != $b and $ans1.justSubmitted</boolean>
+</setup>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$hIncorrect">Your <m>h</m> value is incorrect.</feedback>
+  <feedback condition="$kIncorrect">Your <m>k</m> value is incorrect.</feedback>
+  <feedback condition="$aIncorrect">Your <m>a</m> value is incorrect.</feedback>
+  <feedback condition="$bIncorrect">Your <m>b</m> value is incorrect.</feedback>
+
+  
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>h = $h</m></p>
+<p><m>k = $k</m></p>
+<p><m>a = $a</m></p>
+<p><m>b = $b</m></p>
+<p>The equation is: <m>$sol</m></p>
+</solution>
+</problem>
+

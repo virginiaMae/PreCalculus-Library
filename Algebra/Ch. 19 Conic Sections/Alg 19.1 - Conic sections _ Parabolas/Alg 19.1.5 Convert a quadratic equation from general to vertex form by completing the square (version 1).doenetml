@@ -1,0 +1,128 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: o9z4eYsCCV9JY7tDdeDQ3v
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 80
+Doenet-Sync-Hash: a048d87a9b6bc58f
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="p" from="-5" to="5" exclude="0" />
+  <number name="b">2 $p</number>
+  <math name="genForm" simplify="numberspreserveorder">x^2 + $b x + $p^2</math>
+  <math name="factForm" simplify="numberspreserveorder">(x + $p)^2</math>
+  <math name="exprFactForm">(x + p)^2</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>p = $p</p>
+<p>genForm = $genForm</p>
+<p>factForm = $factForm</p>
+<p>exprFactForm = $exprFactForm</p> -->
+<!--testing-->
+
+<p> Write $genForm in the form $exprFactForm.  Find <m>p</m>.  Note: <m>p</m> may be negative.</p>
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+<p><alert>Answer: </alert>
+
+  <answer name="ans1" disableAfterCorrect="true" forceFullCheckWorkButton="true">
+    <mathInput name="userP">
+      <label> <m>p = </m></label>
+    </mathInput>
+    <award name="allCorrect">
+      <when>$userP = $p</when>
+    </award>
+    <award name="signError" credit="0">
+      <when>$userP = -$p</when>
+    </award>    
+</answer></p>
+
+<p>Your equation is: <math simplify="numberspreserveorder">y = (x + $userP)^2</math></p>  
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$signError">Check the sign of your answer.</feedback>
+  <feedback condition="$ans1.numSubmissions > 1 and $ans1.creditAchieved != 1">Try graphing both forms to check your answer.</feedback>
+
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+<p>Graph parabola with given equation:</p>
+   <p> <mathInput name="eq1">
+      <label><m>y = </m> </label>
+    </mathInput>
+  </p>
+
+  <p>Graph parabola in the form <m>y = (x + p)^2</m></p>
+  <p><mathInput name="eq2" >
+    <label><m>y = </m> </label>
+  </mathInput>
+  </p>
+
+
+<setup>
+  <boolean name="info">$eq1.rawRendererValue != <text /> and $eq2.rawRendererValue != <text /></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two parabolas are shown. The $givenParabola.styleDescription parabola has equation <m>y = $eq1</m> and the $userParabola.styleDescription parabola has equation <m>y = $eq2</m>. The two parabolas $result overlay one another.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$eq1 = $eq2">do</case>
+      <else>do not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+<figure> 
+<graph name="g1">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola" styleNumber="1">$eq1</function>
+  <function name="userParabola" styleNumber="2" layer="2">$eq2</function>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+  
+
+<p>If your solution is correct the two parabolas will overlay one another.</p>
+
+</aside>  
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>p = $p</m></p>
+</solution>
+</problem>

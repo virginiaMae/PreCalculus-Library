@@ -1,0 +1,150 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: ma2k5nRhD48qjsMUAMTRmV
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 90
+Doenet-Sync-Hash: 1bdc7c99b29d0afd
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Factor and simplify a rational expression. Numerator is cubic with GCF of x.
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="1" to="3" />
+  <selectFromSequence name="b" from="2" to="7" />
+  <selectFromSequence name="c" from="4" to="8" />
+ 
+  <math name="commonFactor">(x - $b)</math>
+  <math name="numerator">x(x + $a)(x - $b)</math>
+  <math name="numeratorSimp">x(x + $a)</math>
+  <math name="denominator">(x - $b)(x + $c)</math>
+  <math name="denominatorSimp">(x + $c)</math>
+  <math name="fullExprExp"><math expand="true" extend="$numerator" />/<math expand="true" extend="$denominator" /></math>
+  <math name="factoredExpr">$numerator/$denominator</math>
+  <math name="factoredExprSimp">$numeratorSimp/$denominatorSimp</math>
+  <math name="numeratorNegAns">-x(-x - $a)/$denominatorSimp</math>
+  <math name="denominatorNegAns">$numeratorSimp/(-(-x - $c))</math>
+  <!--incorrect responses for feedbacks-->
+  <math name="forgotGCFAns">(x + $a)/(x + $c)</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>fullExprExp = $fullExprExp</p>
+<p>factoredExpr = $factoredExpr</p>
+<p>factoredExprSimp = $factoredExprSimp</p>
+<p>$numeratorNegAns = $numeratorNegAns{simplify}</p>
+<p>$denominatorNegAns = $denominatorNegAns{simplify}</p> -->
+<!--testing-->
+  
+<p>Factor the numerator and denominator and cancel any common factors to reduce the fraction to simplest terms. 
+  <me>$fullExprExp</me>
+</p>
+  <p><alert>Answer: </alert>
+    <answer name="ans80" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userFraction" /> 
+      <award name="correct" symbolicEquality="true" simplifyOnCompare="true">     
+        <when>
+      $userFraction=$factoredExprSimp
+        </when>
+      </award>
+
+
+      <award name="noCancelling" symbolicEquality="true" simplifyOnCompare="true" credit="1/4">           
+        <when>
+      $userFraction=$factoredExpr
+        </when>
+      </award>
+
+      <award name="numeratorNegative" symbolicEquality="true" simplifyOnCompare="true" credit="1">           
+        <when>
+      $userFraction=$numeratorNegAns
+        </when>
+      </award>
+
+      <award name="denominatorNegative" symbolicEquality="true" simplifyOnCompare="true" credit="1">           
+        <when>
+      $userFraction=$denominatorNegAns
+        </when>
+      </award>
+
+      <award name="noGCFAns" credit="0">
+    <when>$userFraction=$forgotGCFAns</when>
+      </award>
+
+      <award name="noChanges" credit="0">
+    <when>$userFraction=$fullExprExp</when>
+      </award>
+  </answer></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+  <feedback condition="$correct or $numeratorNegative or $denominatorNegative">Awesome!</feedback>
+  
+  <feedback condition="$noCancelling">
+  <p>Do you see any common factors that can be cancelled?</p>
+<p><em>How to check</em>: Look for common binomial terms (terms that look like <m>(x + a)</m>). If you have binomial terms that are exactly the same in the numerator and the denominator, they will cancel out, because <me>\frac{(x+a)}{(x+a)} = 1.</me></p>
+  </feedback>
+
+  <feedback condition="$forgotGCF">
+    <p>Do you miss a greatest common factor in the numerator?</p>
+  </feedback>
+
+  <feedback condition="$noChanges">
+    <div name="helpText">
+    <p>First, check to see if the terms in either the numerator or the denominator have a greatest common factor that can be factored out first. Then, factor the numerator and the denominator separately.</p>
+
+  <p>Finally, look for common factors in the numerator and the denominator that can be cancelled out. Here is a similar worked example:
+    <md>
+      <mrow>\frac{x^3 - 8x^2 - 20x}{x^2 - 100} \amp= \frac{x(x - 10)(x + 2)}{(x - 10)(x + 10)}\;\;\text{factor numerator and denominator}</mrow>
+      <mrow>\amp=\frac{x(x+2)}{x + 10}\;\;\text{cancel common factors}</mrow>
+    </md> 
+  </p>  
+<p><em>How to check</em>: Always FOIL it out to see if it matches your original expression.</p>
+    </div>
+  </feedback>
+
+  
+  <feedback condition="$ans80.numSubmissions > 2 and $ans80.creditAchieved != 1">
+    $helpText
+  </feedback>
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>The numerator, <m><math expand="true" extend="$numerator" /></m> can be factored into <m><math simplify="true" extend="$numerator" /></m>.</p>
+<p>The denominator, <m><math expand="true" extend="$denominator" /></m> can be factored into <m><math simplify="true" extend="$denominator" /></m>.</p>
+<p>Therefore, the fraction becomes
+  <me><math simplify="true" extend="$factoredExpr" /></me>
+which can be simplified by cancelling the common factor <m>(<math simplify="true" extend="$commonFactor" />)</m>. We then have
+  <me>$factoredExprSimp.</me></p>
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+    <p>First, check to see if the terms in either the numerator or the denominator have a greatest common factor that can be factored out first. Then, factor the numerator and the denominator separately.</p>
+
+  <p>Finally, look for common factors in the numerator and the denominator that can be cancelled out. Here is a similar worked example:
+    <md>
+      <mrow>\frac{x^3 - 8x^2 - 20x}{x^2 - 100} \amp= \frac{x(x - 10)(x + 2)}{(x - 10)(x + 10)}\;\;\text{factor numerator and denominator}</mrow>
+      <mrow>\amp=\frac{x(x+2)}{x + 10}\;\;\text{cancel common factors}</mrow>
+    </md>
+  </p>  
+
+  </hint>

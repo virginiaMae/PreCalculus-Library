@@ -1,0 +1,112 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: gpyRmX3XWTt5v79v7RBwkt
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 8cd661c387e82ddf
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Simplify a complex rational expression. Response format is multiple choice.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-9" to="9" exclude="0" />
+  <selectFromSequence name="d" from="4" to="9" />
+  <selectFromSequence name="b" from="-9" to="9" exclude="-$a 0" />
+  <selectFromSequence name="e" from="-4" to="3" exclude="0" />
+  <selectFromSequence name="c" from="1" to="9" />
+  <math name="numC" expand="true">$a(x - $c) + $b(x + $c)</math>
+  <math name="denC" expand="true">$d(x + $c) - $e(x - $c)</math>
+  <math name="expr">($a/(x + $c) + $b/(x - $c))/($d/(x - $c) -  ($e/(x + $c)))</math>
+  <math name="sol" simplify="numberspreserveorder">$numC / $denC</math>
+
+<!--   maths for incorrect answers below-->
+  <math name="numInc_1" simplify="true" expand="true">($a + $b)($d - $e)</math>
+  <math name="denInc_1" simplify="true" expand="true">(x - $c)(x + $c)</math>
+  <math name="incorrect1" simplify="numberspreserveorder">$numInc_1 / $denInc_1</math>
+  <math name="incorrect2" simplify="numberspreserveorder">($a + $b)/($d - $e)</math>
+  <math name="numInc_3" expand="true">$a(x + $c) + $b(x - $c)</math>
+  <math name="denInc_3" expand="true">$d(x + $c) + $e(x - $c)</math>
+  <math name="incorrect3" simplify="numberspreserveorder">$numInc_3 / $denInc_3</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>numC = $numC</p>
+<p>denC = $denC</p>
+<p>expr = $expr</p>
+<p>sol = $sol</p>
+<p>sol = expr? <boolean>$sol = $expr</boolean></p>
+<p>numInc_1 = $numInc_1</p>
+<p>denInc_1 = $denInc_1</p>
+<p>incorrect1 = $incorrect1</p>
+<p>choices.displacement[1] = $choices.displacement[1]</p>
+<p>choices.displacement[1] = sol test: 
+  <boolean>$choices.displacement[1] = $sol</boolean></p>
+<p>i = $i</p>
+<p>j = $j</p>
+<p>k = $k</p>
+<p>l = $l</p> -->
+<!--testing-->
+
+
+<p>Simplify the following expression. Express the answer as a single reduced fraction or integer.</p>
+
+  <me>\displaystyle $expr</me>
+
+
+
+<!--*********************************************
+            User&#x2D;input of answers
+**********************************************-->
+<setup>
+  <vector name="choices">($sol, $incorrect1, $incorrect2, $incorrect3)</vector>
+  <selectFromSequence name="s1" from="1" to="4" numToSelect="4" />
+  <math name="i" extend="$s1[1]"/>
+  <math name="j" extend="$s1[2]"/>
+  <math name="k" extend="$s1[3]"/>
+  <math name="l" extend="$s1[4]"/>
+</setup>
+
+<p><alert>Answer: </alert></p>
+
+<answer name="ans1" disableAfterCorrect maxNumAttempts="2">
+  <choice credit="$choices.displacement[$i] = $sol"><m>\displaystyle $choices.displacement[$i]</m></choice>
+  <choice credit="$choices.displacement[$j] = $sol"><m>\displaystyle $choices.displacement[$j]</m></choice>
+  <choice credit="$choices.displacement[$k] = $sol"><m>\displaystyle $choices.displacement[$k]</m></choice>
+  <choice credit="$choices.displacement[$l] = $sol"><m>\displaystyle $choices.displacement[$l]</m></choice>
+  <choice>none of the above</choice>
+</answer>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>$sol</p>
+</solution>
+</problem>
+

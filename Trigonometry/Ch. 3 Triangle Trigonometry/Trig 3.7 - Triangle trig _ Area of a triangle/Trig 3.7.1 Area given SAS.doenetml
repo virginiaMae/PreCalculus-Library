@@ -1,0 +1,138 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: e5akzTNV5FrFFKbtRb3Qov
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: fbe13718f49c9766
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem requires the student to use right triangle trigonometry to calculate the area of a trianble given SAS. Answers are fill-in the blank with an approximate decimal value.
+*************************************************************--> 
+
+<problem><title/>
+<setup>
+  <selectFromSequence name="b" from="8" to="15"/>
+  <selectFromSequence name="c" from="6" to="12"/>
+  <selectFromSequence name="A" from="20" to="74"/>
+  <math name="a" simplify>sqrt($b^2 + $c^2 - 2 $b $c cos($A pi/180))</math>
+  <math name="B" simplify>arccos(($a^2 + $c^2 - $b^2)/(2 $a $c))(180/pi)</math>
+  <math name="C" simplify>180 - $A - $B</math>
+  <math name="h" simplify>$c sin($A pi/180)</math>
+  <math name="area" simplify>$b $h / 2</math>
+  <number name="areaN">$area</number>
+  <number name="An">$A</number>
+  <number name="Bn">$B</number>
+  <number name="Cn">$C</number>
+  <number name="an">$a</number>
+  <number name="xmin">min(-3, $pB.x - 3)</number>
+  <number name="xmax">max($b + 3, $pB.x + 3)</number>
+</setup>
+  
+<!--testing-->
+<!-- <p>A = $A</p>
+<p>B = $B</p>
+<p>C = $C</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>An = $An</p>
+<p>Bn = $Bn</p>
+<p>Cn = $Cn</p>
+<p>h = $h</p>
+<p>area = $area</p> -->
+<!--testing-->
+
+<p>Find the area of the triangle below.  (Note: <m>b</m> is the length of the entire side connecting <m>A</m> to <m>C</m>.)  Round your answer to the nearest 0.01.</p>
+  <md>
+    <mrow>\angle\;A &= $A^{\circ}</mrow>
+    <mrow>\text{side}\;b &= $b</mrow>
+    <mrow>\text{side}\;c &= $c</mrow>
+  </md>
+
+<figure>
+<graph name="g1" size="medium" fixAxes displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3" ymax="$pB.y + 3" identicalAxisScales>
+  <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>A sketch of the given triangle.
+    The lower-left corner of the triangle is point A and is labelled $A degrees. Angle C is in the lower-right corner. The apex of the triangle contains angle B. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A and its length is unknown, side length "b" is the base of the triangle and is $b units, and side length "c" occurs opposite angle C and is $c units. A straight, vertical $hSeg.styleDescriptionWithNoun labelled "h" is drawn from the elevation of the base to point B at the apex.</description>
+  <point name="pA" fixed labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+  <point name="pB" fixed styleNumber="5" labelPosition="left">($c cos($A pi/180), $c sin($A pi/180))
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed styleNumber="5">($b,0)
+    <label><m>C</m></label>
+  </point>
+  <point name="pH" fixed hide>($c cos($A pi/180), 0)</point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC">
+    <label><m>a</m></label>
+  </lineSegment>
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC"/>
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB"/>
+  <lineSegment name="hSeg" styleNumber="6" endpoints="$pB $pH" labelPosition="lowerleft">
+    <label><m>h</m></label>
+  </lineSegment>
+  
+  <triangle name="triABC" vertices="$pA $pC $pB" fixed hide/>
+  
+  <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2">
+    <label>$angleA.degrees</label>
+  </angle>
+  <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" emphasizeRightAngle="false"/>
+  <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" emphasizeRightAngle="false"/>
+
+  <label name="blabel" anchor="($pC.x/2, -1)"><m>b = $b</m></label>
+
+  <label name="clabel" anchor="($pB.x/2 - 0.18$b, $pB.y/2)"><m>c = $c</m></label>
+</graph>
+<caption>Sketch of the given triangle</caption>
+</figure>
+
+  
+<p><alert>Answer:</alert> <m>\text{Area} = </m>
+ 
+    <answer name="ans1" forceFullCheckWorkButton disableAfterCorrect>
+      <mathInput name="userArea" />
+      <award name="correct" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute>   
+        <when>$userArea = $areaN</when>
+      </award>
+    </answer></p>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$rounding and $ans1.creditAchieved != 1">Try carrying more decimal places in your computation. It looks like you are close but you made a rounding error!</feedback>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>\text{Area} = $areaN</m></p>
+</solution>
+</problem>
+
+

@@ -1,0 +1,283 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 6ENvn3Pm91YY2urYoNobCi
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: f14716ba33eb8412
+-->
+<!--************************************************************
+Author: Virginia Mae / UMN
+Reviewed/Remixed by: 
+
+About the problem: Given the graph of a linear inequality, write the inequality. 
+Any format that is mathematically correct will be accepted.
+Variants include less-than, greater-than, less-than-or-equal-to, or 
+greater-than-or-equal-to.
+*************************************************************-->
+<variantControl numVariants="26"/>
+
+<problem><title></title>
+<setup>
+<selectFromSequence name="a" from="-5" to="-2"/>
+<selectFromSequence name="b" from="2" to="5"/>
+<selectFromSequence name="c" from="2" to="7" exclude="($b + 1) ($b - 1)"/>
+<selectFromSequence name="d" from="2" to="5"/>
+<select name="mult">-1 1</select>
+<point name="A" coords="($a,0)" styleNumber="5" labelIsName/>
+<point name="B" coords="(0,$mult*$b)" styleNumber="5" labelIsName/>
+<point name="C" coords="(0,$mult*$c)" styleNumber="5" labelIsName/>
+<point name="D" coords="($d,0)" styleNumber="5" labelIsName/>
+<line name="lineAB" through="$A $B" styleNumber="$styleNumberAB"/>
+<line name="lineCD" through="$C $D" styleNumber="$styleNumberCD"/>
+<function name="fAB">$lineAB.slope x + $lineAB.yintercept</function>
+<function name="fCD">$lineCD.slope x + $lineCD.yintercept</function>
+<point name="fABleft">(-100, $$fAB(-100))</point>
+<point name="fABright">(100, $$fAB(100))</point>
+<point name="fCDleft">(-100, $$fCD(-100))</point>
+<point name="fCDright">(100, $$fCD(100))</point>
+  
+<number name="styleNumberAB">
+  <conditionalContent>
+    <case condition="$lineABType = Dashed">10</case>
+    <case condition="$lineABType = Solid">11</case>
+    <else>6</else>
+  </conditionalContent>
+</number>
+<number name="styleNumberCD">
+  <conditionalContent>
+    <case condition="$lineCDType = Dashed">10</case>
+    <case condition="$lineCDType = Solid">11</case>
+    <else>6</else>
+  </conditionalContent>
+</number>
+
+<styleDefinition styleNumber="10" lineStyle="dashed" lineColor="black" lineWidth="3" lineOpacity="1"/>
+<styleDefinition styleNumber="11" lineStyle="solid" lineColor="black" lineWidth="3" lineOpacity="1"/>
+<styleDefinition styleNumber="12" fillOpacity="0.2" lineWidth="0"/>
+
+  <math name="ineq" simplify="numbersPreserveOrder">
+    <conditionalContent>
+      <case condition="$strictSol = true and $aboveSol = true">y > $line.slope x + $line.yintercept</case>
+      <case condition="$strictSol = false and $aboveSol = true">y >= $line.slope x + $line.yintercept</case>
+      <case condition="$strictSol = true and $aboveSol = false">y < $line.slope x + $line.yintercept</case>
+      <case condition="$strictSol = false and $aboveSol = false">y <= $line.slope x + $line.yintercept</case>
+    </conditionalContent>
+  </math>
+</setup>
+
+<!-- testing -->
+<p>A = $A</p>
+<p>B = $B</p>
+<p>C = $C</p>
+<p>D = $D</p>
+<p>ip = $ip</p>
+<p>mult = $mult</p>
+<p>ineq = $ineq</p>
+<!-- /testing -->
+
+
+<p>Select the region in the graph below which represents the solution to the system of linear inequalities. Then, select the correct linetype (solid or dashed) for each boundary line.</p> 
+
+
+<graph grid>
+  $A $B $C $D
+  $lineAB $lineCD
+  <angle name="angle1" through="$fABleft $ip $fCDright" radius="100" styleNumber="1" hide="!$regionSelected = 1"/>
+  <angle name="angle2" through="$fCDright $ip $fABright" radius="100" styleNumber="2" hide="!$regionSelected = 2"/>
+  <angle name="angle3" through="$fABright $ip $fCDleft" radius="100" styleNumber="3" hide="!$regionSelected = 3"/>
+  <angle name="angle4" through="$fCDleft $ip $fABleft" radius="100" styleNumber="4" hide="!$regionSelected = 4"/>
+  <intersection name="ip">$lineAB $lineCD</intersection>
+</graph>
+  
+<sideBySide margins="2%">
+<stack>
+<choiceInput name="regionSelected">
+  <label>Select Region:</label>
+  <choice name="region1">1</choice>
+  <choice name="region2">2</choice>
+  <choice name="region3">3</choice>
+  <choice name="region4">4</choice>
+</choiceInput>
+</stack>
+
+<stack>
+<choiceInput name="lineABType">
+  <label>Boundary Line AB:</label>
+  <choice name="dashedAB">Dashed</choice>
+  <choice name="solidAB">Solid</choice>
+</choiceInput>
+</stack>
+
+<stack>
+<choiceInput name="lineCDType">
+  <label>Boundary Line CD:</label>
+  <choice name="dashed2">Dashed</choice>
+  <choice name="solid2">Solid</choice>
+</choiceInput>
+</stack>
+</sideBySide>
+  
+
+
+
+</problem>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <stack>
+<p>
+<booleanInput name="strict1" disabled="$notStrict1 = false" prefill="true">
+  <label>Dashed Boundary Line 1</label>
+</booleanInput>
+</p>
+<p>
+<booleanInput name="notStrict1" disabled="$strict1 = false">
+  <label>Solid Boundary Line 1</label>
+</booleanInput>
+</p>
+<updateValue target="$strict1" newValue="false" triggerWhen="$notStrict1 = true" type="boolean"/>
+<updateValue target="$notStrict1" newValue="false" triggerWhen="$strict1 = true" type="boolean"/>
+</stack>
+
+<stack>
+<p>
+<booleanInput name="strict2" disabled="$notStrict2 = false" prefill="true">
+  <label>Dashed Boundary Line 2</label>
+</booleanInput>
+</p>
+<p>
+<booleanInput name="notStrict2" disabled="$strict2 = false">
+  <label>Solid Boundary Line 2</label>
+</booleanInput>
+</p>
+<updateValue target="$strict2" newValue="false" triggerWhen="$notStrict2 = true" type="boolean"/>
+<updateValue target="$notStrict2" newValue="false" triggerWhen="$strict2 = true" type="boolean"/>
+</stack> -->
+
+
+
+
+
+
+
+
+
+<!-- ## DESCRIPTION
+##   Linear Inequality: Graphical
+## ENDDESCRIPTION
+
+## Tagged by nhamblet
+
+## DBsubject(Algebra)
+## DBchapter(Systems of equations and inequalities)
+## DBsection(Inequalities)
+## Institution(ASU)
+## Level(2)
+## KEYWORDS('Inequalities', 'Linear')
+
+#
+# First comes some stuff that appears at the beginning of every problem
+#
+
+DOCUMENT();        # This should be the first executable line in the problem.
+
+loadMacros(
+  "PGstandard.pl",
+  "PGchoicemacros.pl",
+  "PGgraphmacros.pl",
+  "PGasu.pl",
+  "PGcourse.pl"
+);
+
+TEXT(beginproblem());
+
+$NO_SPACE = '@{}';
+$rrr = 'r@{}r@{}r@{}r';
+
+@systems = ('
+\begin{array}{'."$rrr".'}
+ 3 x & -2 y & \ge & 0 \\
+2 x & + 3 y & \ge & 6
+\end{array}  ',
+
+'\begin{array}{'."$rrr".'}
+ 3 x & -2 y & \ge & 0 \\
+2 x & + 3 y & \le & 6
+\end{array} ',
+
+' \begin{array}{'."$rrr".'}
+ 3 x & -2 y & \le & 0 \\
+2 x & + 3 y & \le & 6
+\end{array}  ',
+
+' \begin{array}{'."$rrr".'}
+ 3 x & -2 y & \le & 0 \\
+2 x & + 3 y & \ge & 6
+\end{array}');
+
+@answers = ("a","b","c","d");
+
+$tag = random(0,3,1);
+
+
+$graph1 = init_graph(-3,-3,4,4,'axes'=>[0,0],'grid'=>[7,7]);
+$dom = 4;
+$f1 = FEQ("3/2*x for x in <-$dom,$dom> using color:blue and weight:2");
+$f2 = FEQ("2-2/3*x for x in <-$dom,$dom> using color:black and weight:2");
+($fref2) = plot_functions( $graph1, $f1,$f2);
+
+
+# Label some points
+$label1 = new Label(3, 9/4, "A",'black','center');
+$label2 = new Label(3/2, -1, "B",'black','left');
+$label3 = new Label(-1,1,"C",'black','left');
+$label4 = new Label(1,3,"D",'black','left');
+
+$graph1->lb($label1,$label2,$label3,$label4);
+
+
+BEGIN_TEXT
+
+\{ image(insertGraph($graph1)) \} 
+
+$PAR
+
+Determine which of the regions A, B, C or D, in the figure above, represents the graph 
+of the given
+system of linear inequalities:
+$BR
+
+
+$PAR
+The regions A, B, C and D are nonoverlapping regions bounded by the indicated lines.
+(to get a better look at the graph, you can click on it).
+
+$BR
+
+
+\[ \left\lbrace $systems[$tag] \right. \]
+
+$BR
+$PAR
+
+Region: \{ans_rule(10)\} $BITALIC enter A, B, C or D $EITALIC
+
+END_TEXT
+
+$ans = "$answers[$tag]" ;
+
+ANS(str_cmp($ans));
+
+
+ENDDOCUMENT();        # This should be the last executable line in the problem.
+ -->

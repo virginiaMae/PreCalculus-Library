@@ -1,0 +1,212 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: pJc7TiF7Wutqakbej476dv
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: bfdb2d40f1e3a697
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given general form, rewrite equation in slope&#x2D;intercept form. Graphing tool provided for visualizing the geometry of the problem.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <selectFromSequence name="s1" from="2" to="8" numToSelect="2" />
+  <math name="p" extend="$s1[1]"/>
+  <math name="q" extend="$s1[2]"/>
+  <selectFromSequence name="r" from="2" to="6" />
+  <math name="m">$p/$q</math>
+  <math name="b">-$r</math>
+  <math name="rhs" simplify="true">$r $q</math>
+  <math name="standardFormEq">$p x - $q y = $rhs</math>
+  <math name="sol" simplify="true">$m x + $b</math>
+  <math name="userEq">y = $userRHS</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>p = $p</p>
+<p>q = $q</p>
+<p>r = $r</p>
+<p>m = $m</p>
+<p>b = $b</p>
+<p>rhs = $rhs</p>
+<p>correctForm = $correctForm</p>
+<p>standardFormEq = $standardFormEq</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+
+<p>Rewrite the line $standardFormEq in <term>slope-intercept form</term> <m>y = mx+b</m>. Then, identify the constants <m>m</m> and <m>b</m>.</p>
+
+
+<!--*********************************************
+            User&#x2D; input for answer
+**********************************************-->
+<p><alert>Answer:</alert></p>
+<ol>
+  <li><p><m>y = </m> 
+    <mathInput name="userRHS" disabled="$ans1.creditAchieved = 1">
+      <description>Enter equation</description>
+    </mathInput>
+  </p></li>
+  <li><p><m>m = </m>
+    <mathInput name="userM" disabled="$ans1.creditAchieved = 1">
+      <description>Enter slope</description>
+    </mathInput>
+  </p></li>
+  <li><p><m>b = </m>
+    <mathInput name="userB" disabled="$ans1.creditAchieved = 1">
+      <description>Enter y-intercept</description>
+    </mathInput>
+  </p></li>
+</ol>
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <award name="allCorrect" matchPartial="true">
+      <when>
+        $userRHS = $sol and 
+        $userM = $m and
+        $userB = $b
+      </when>
+    </award>
+</answer>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  <feedback condition="$correctForm = false and $ans1.responseHasBeenSubmitted">Remember to write your equation in slope-intercept form.</feedback>
+  <feedback condition="$userM != $m and $ans1.responseHasBeenSubmitted">The value you've entered for slope is incorrect.</feedback>
+  <feedback condition="$userB != $b and $ans1.responseHasBeenSubmitted">The value you've entered for the <m>y</m>-intercept is incorrect.</feedback>
+  
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+  <setup>
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $eq2.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two lines are shown. The $result</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$line1.equation = $line2.equation">lines overlay each other, therefore the two equations are equivalent.</case>
+      <else>lines do not overlay each other; therefore the equations are not equivalent.</else>
+    </conditionalContent>
+  </span>
+  </setup>
+  
+<p>Enter the given equation of the line (note, this is called standard form, Ax + By = C): <mathInput name="eq1" /></p>
+
+   <p>Enter proposed equation for the line in slope-intercept form: <m>y = </m> <mathInput name="eq2" bindValueTo="$userRHS" /></p>
+
+  <p>If your conversion is correct the second line will be on top of the first.</p>
+
+<figure>
+<graph name="g1">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <line name="line1" equation="$eq1">
+    <label>Line 1</label>
+  </line>
+  <line name="line2" equation="$userEq" styleNumber="2">
+    <label>Line 2</label>
+  </line>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>  
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>Equation: <m>y = $sol</m></p>
+<p>Slope: <m>m = $m</m></p>
+<p><m>y</m>-intercept: <m>b = $b</m></p>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+
+<p>Here is a similar worked example:</p>
+
+<example>
+<p><em>Rewrite the line $standardFormEq in <term>slope-intercept form</term> <m>y = mx+b</m>. Then, identify the constants <m>m</m> and <m>b</m>.</em></p>
+
+<setup>
+  <math name="standardFormEq">x + 4y = 8</math>
+  <math name="yIntEq">y = 2 - 1/4 x</math>
+</setup>
+  
+
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li><p>We are given the equation of the line in standard form (<m>x</m> and <m>y</m> are on the same side), and need to convert it to slope-intercept form (<m>y</m> is by itself, with a coefficient of 1). We perform the following steps to get <m>y</m> by itself.</p>
+    <md>
+      <mrow>x + 4y &amp;= 8\;\;\;\text{subtract x from both sides}</mrow>
+      <mrow>4y &amp;= 8 - x\;\;\;\text{divide both sides by 4}</mrow>
+      <mrow>y &amp;= 2 - \frac{1}{4}x \;\;\;\text{slope-intercept form}</mrow>
+    </md>
+  </li>
+  <li><p>Comparing this equation to the general equation, <m>y = mx + b</m>, we can tell that our slope is the coefficient of the <m>x</m>-term, or <m name="slope">m = -\frac{1}{4}</m> and our <m>y</m>-intercept is the constant term, or <m name="yInt">b = 2</m>.</p>
+  </li>
+  <li>As a check on our final equation, we graph both equations. Since the second line lies on top of the first, our conversion is correct.
+
+<example boxed><title>Example of using the Graphing Tool</title>
+  <p>Enter the given equation of the line (note, this is called standard form, Ax + By = C):</p> 
+  <p><mathInput name="eq1" prefill="$standardFormEq" disabled/></p>
+
+   <p>Enter proposed equation for the line in slope-intercept form:</p> 
+   <p><mathInput name="eq2" bindValueTo="$yIntEq" disabled/></p>
+
+
+<figure>  
+<graph name="g1">
+  <shortDescription>Two lines are graphed on a coordinate grid and lie on top of eachother. See disclosure triangle below the graph for more details.</shortDescription>
+  <description>A $line1.styleDescriptionWithNoun is labeled with "Line 1: $standardFormEq". On top of this line, the solution line is labeled "Line 2: $yIntEq" and is shown as a $line2.styleDescriptionWithNoun. Both lines overlap, have the same shallow downward slope of $slope, and cross the y-axis at $yInt.</description>
+  <line name="line1" equation="$eq1" labelPosition="lowerleft" applyStyleToLabel>
+    <label>Line 1: $standardFormEq</label>
+  </line>
+  <line name="line2" equation="$eq2" styleNumber="2" applyStyleToLabel>
+    <label>Line 2: $yIntEq</label>
+  </line>
+</graph>
+<caption>How to use the graphing tool; graph of given line and solution line</caption>
+</figure>
+</example>
+  </li>
+</ul>
+</example>
+</hint>
+  
+

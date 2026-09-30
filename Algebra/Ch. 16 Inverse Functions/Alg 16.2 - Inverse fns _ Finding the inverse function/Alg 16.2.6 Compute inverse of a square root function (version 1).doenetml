@@ -1,0 +1,136 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: ciD9SHcMW8f3yfrTTKhA1i
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 4b1a18f84a0c6ceb
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute the inverse of a function involving a square rrot. Graphing tool provided to help visualize the geometry of the problem. Response format is an input box. This problem has two versions
+Version 1: sqrt(ax + b)
+Version 2: sqrt(ax) + b
+The worked example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="2" to="4" />
+  <selectFromSequence name="b" from="1" to="5" />
+  <function name="f" simplify="numbersPreserveOrder">sqrt($a x + $b)
+    <label><m>f(x)</m></label>
+  </function>
+   <math name="sol" simplify="numbersPreserveOrder">(x^2 - $b)/$a</math>
+  <math name="endPt" simplify>-$b/$a</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>f = $f</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+ 
+<p>Find the <alert>inverse</alert> of the function:</p>
+<me>f(x) = <math name="expr" simplify="numbersPreserveOrder" extend="$f.formula" /></me>
+
+
+
+<p><alert>Answer: </alert> <m>f^{-1}(x) = </m> 
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userInverse" bindValueTo="$mi" />
+    <award name="allCorrect">
+      <when>$userInverse = $sol</when>
+    </award>
+  </answer>
+</p>
+
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+
+
+<!--******************************************************
+            Graphing Tool
+*******************************************************-->
+  
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <boolean name="info">$mi.rawRendererValue != <text /></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two functions are shown. The $f.styleDescription square root function is the given function which has equation <m>y = $expr</m>. This curve begins at the point <m>($endPt, 0)</m> and extends upward with a steep curvature in the positive x and positive y-direction. The curvature then decreases gradually as the function continues on to infinity in the first quadrant. The $miFunction.styleDescription function has equation <m>y = $mi</m>. $result1 Finally, there is also a $diagonal.styleDescription diagonal line which passes through the origin with slope <m>m = 1</m>. The $miFunction.styleDescription function $result2 the mirror image of the given function across the diagonal line.</case>
+    </conditionalContent>
+  </span>
+  <span name="result1">
+    <conditionalContent>
+      <case condition="$mi = $sol">This curve begins at the point <m>(0, $endPt)</m> , then rises up and to the right with a steep curvature, which gradually decreases as the curve continues on to infinity in the positive x and positive y-direction. Note that the domain of this graphed curve has been restricted to correspond to the valid function values of the $f.styleDescription function.</case>
+      <else>The exact shape of this curve is unknown.</else>
+    </conditionalContent>
+  </span>
+  <span name="result2">
+    <conditionalContent>
+      <case condition="$mi = $sol">is</case>
+      <else>is not</else>
+    </conditionalContent>
+  </span>
+</setup>
+  
+<p>Graph inverse function: <m>\;f^{-1}(x) = </m><mathInput name="mi" /></p>
+  <setup>
+    <function name="miFunction" styleNumber="2" domain="(0,infinity)">$mi</function>
+  </setup>
+  <p>Recall, <em>graphically</em> the inverse of a function is the same as the original function when it has been reflected about the diagonal line <m>y = x</m>.</p>
+  <p>If you graph your computed inverse, it should look as if the original function has been mirrored across this diagonal line.</p>
+
+  
+<figure> 
+<graph name="g1">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  $miFunction
+  <line name="diagonal" styleNumber="6" fixed="true">y = x</line>
+  $f
+  <legend position="lowerright">
+    <label><m>f^{-1}(x)</m></label>
+    <label><m>y = x</m></label>
+    <label><m>f(x) = $f.formula</m></label>
+  </legend>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>  
+
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>f^{-1} (x) = $sol</m></p>
+</solution>
+</problem>
+

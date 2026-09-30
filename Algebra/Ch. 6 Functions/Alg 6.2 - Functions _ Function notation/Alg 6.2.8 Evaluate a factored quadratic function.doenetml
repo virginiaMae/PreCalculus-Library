@@ -1,0 +1,110 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: jKNVi7nWoHWizxMW6moisi
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: e98aa1f33e395632
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Evaluate a factored quadratic function at a given input. Graphing tool provided to help with visualizing the geometry of the problem.
+
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-8" to="-5" />
+  <selectFromSequence name="b" from="1" to="9" />
+  <selectFromSequence name="c" from="2" to="4" />
+  <selectFromSequence name="d" from="2" to="4" />
+  <selectFromSequence name="e" from="3" to="5" />
+  <math name="expr">f(x) = $f</math>
+  <function name="f" simplify="false">-($b + $c x)($d + $e x)</function>
+  <math name="sol" simplify="true">$$f($a)</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>f(a) = $$f($a)</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+
+<p>Evaluate <m>$expr</m> if <m>x = $a</m>.</p>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<!-- 
+<aside><title>Graphing tool</title>
+<setup>
+  <number name="xmin">min(-10, $a - 10)</number>
+  <number name="xmax">max(10, -$a + 10)</number>
+  <number name="ymin">min(-10, $sol + 0.2$sol)</number>
+  <number name="ymax">max(10, -0.2$sol)</number>
+</setup>
+  
+<sideBySide margins="5%" widths="30% 70%">
+  
+<div><p>Enter the given function:</p> 
+  <p><m>f(x) = </m><mathInput name="eq1" /></p>
+
+  <p>Enter the proposed solution :</p> 
+  <p><m>f($a) = </m> <mathInput name="graphSol" bindValueTo="$mi" /></p>
+</div>
+
+  
+<graph name="g1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
+  <function name="graphFunc">$eq1</function>
+  $graphPt
+</graph>  
+</sideBySide>
+  
+<p>The proposed solution gives the point:</p>
+  <p><m>(x, f(x)) = </m><point name="graphPt" fixed="true" styleNumber="5">($a, $graphSol)</point></p>
+</aside>  -->
+
+  
+<p><alert>Answer: </alert> <m>f($a) = </m> 
+  <answer name="ans1" symbolicEquality="true" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="mi" />
+    <award name="allCorrect">
+      <when>$mi = $sol</when>
+    </award>
+  </answer>
+</p>
+
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>f($a) = $sol</m></p>
+</solution>
+</problem>

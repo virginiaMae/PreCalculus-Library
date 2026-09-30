@@ -1,0 +1,194 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: syFwJWnRgd1aHuXKTe4d1i
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 08068da8d92087d5
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem requires the student to use right triangle trigonometry as well as Law of sines to calculate the area of a trianble given SSA. Answers are fill&#x2D;in the blank with an approximate decimal value.
+
+There are 2 versions to this problem:
+Version 1: the number of solutions varies; 0, 1, or 2 are possible
+
+Version 2: there are always 2 solutions; this is given in the problem statement
+
+*************************************************************--> 
+
+<problem><title />
+<setup>
+  <selectFromSequence name="A" from="16" to="29" />
+  <selectFromSequence name="a" from="11" to="15" />
+  <selectFromSequence name="c" from="16" to="20" />
+  <math name="h" simplify="true">$c sin($A pi/180)</math>
+  <math name="areaL" simplify="true">(0.5 + 0.5(<abs>$a - $h</abs>/($a - $h)))*(0.5 $h*($c cos($A pi/180) + sqrt($a^2 - $h^2)))</math>
+  <number name="areaLN">$areaL</number>
+
+  <math name="areaS" simplify="true">(0.5 + 0.5(<abs>$a - $h</abs>/($a - $h))) * 
+    (0.5 + 0.5(<abs>$c -  $a</abs>/($c - $a))) *
+    (0.5 $h*($c cos($A pi/180) - sqrt($a^2 - $h^2)))
+  </math>
+  <number name="areaSN">$areaS</number>
+</setup>
+  
+<!--testing-->
+<!-- <p>A = $A</p>
+<p>a = $a</p>
+<p>c = $c</p>
+<p>h = $h</p>
+<p>areaL = $areaL</p>
+<p>areaLN = $areaLN</p>
+<p>areaS = $areaS</p>
+<p>areaSN = $areaSN</p>
+<p>h = $h</p> -->
+<!--testing-->
+
+<p>Three parts of an SSA triangle are given. Compute the areas of the triangles, rounding to the nearest <m>0.01</m> square units.  There will be two possible answers.</p>
+
+<p>In the triangle shown (not drawn to scale):</p>
+  <md>
+    <mrow>A &amp;= $A^{\circ}</mrow>
+    <mrow>a &amp;= $a</mrow>
+    <mrow>c &amp;= $c</mrow>
+  </md>
+
+
+ 
+
+<!--*********************************************
+            User Input
+**********************************************-->
+
+<figure>
+<graph name="g1"  fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="13" ymin="-2" ymax="9" identicalAxisScales="true">  
+    <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>An unscaled sketch of a general triangle is shown, with no dimensions labeled.
+    The lower-left corner of the triangle is point A which contains the angle A. Angle C is in the lower-right corner. The apex of the triangle contains the angle B. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A, side length "b" is the base of the triangle, and side length "c" occurs opposite angle C. Finally, a perpendicular line, or altitude, is drawn from the apex to the base of the triangle. Since the apex at B is between points A and C, the altitude terminates within the extents of the base of the triangle.</description>
+  <point name="pA" fixed="true" labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+  <point name="pB" fixed="true" styleNumber="5" labelPosition="top">(8, 6)
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed="true" styleNumber="5" labelPosition="right">(10,0)
+    <label><m>C</m></label>
+  </point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC">
+    <label><m>a</m></label>
+  </lineSegment>
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" labelPosition="lowerright">
+    <label><m>b</m></label>
+  </lineSegment>
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" labelPosition="upperleft">
+    <label><m>c</m></label>
+  </lineSegment>
+  <lineSegment name="hSeg" styleNumber="6" endpoints="$pB ($pB.x, 0)" labelPosition="lowerleft">
+    <label><m>h</m></label>
+  </lineSegment>  
+  <angle name="angleA" through="$pB $pA $pC" styleNumber="2" />
+  <angle name="angleB" through="$pA $pB $pC" styleNumber="3" />
+  <angle name="angleC" through="$pA $pC $pB" styleNumber="4" />
+   <angle name="angleH" through="$pB ($pB.x, 0) $pA" styleNumber="6" radius="0.75" />
+  <label anchor="(3,6.5)">Not to scale</label>
+</graph>
+<caption>SSA Triangle Case 1: altitude inside the base</caption>
+</figure>
+<p><alert>Answer 1:</alert> <m>A_1 = </m><mathInput name="userA1" disabled="$ans1.creditAchieved = 1"/>square units</p>
+
+<figure>
+<graph name="g2" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="13" ymin="-2" ymax="9" identicalAxisScales="true">
+  <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>An unscaled sketch of a general triangle is shown, with no dimensions labeled.
+    The lower-left corner of the triangle is point A which contains the angle A. Angle C is in the lower-right corner, and is greater than 90 degrees.  The apex of the triangle contains the angle B. In this case, the apex extends out farther to the right than the base, giving the entire triangle a rightward slanting shape. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A, side length "b" is the base of the triangle, and side length "c" occurs opposite angle C. Finally, a perpendicular line, or altitude, is drawn from the apex to the elevation of the base of the triangle. Since the triangle slants to the right, the perpendicular line terminates outside the extent of the base of the triangle.</description>
+  <point name="pA" fixed="true" labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+  <point name="pB" fixed="true" styleNumber="5" labelPosition="top">(8, 6)
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed="true" styleNumber="5" labelPosition="lowerright">(6,0)
+    <label><m>C</m></label>
+  </point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC" labelPosition="upperleft">
+    <label><m>a</m></label>
+  </lineSegment>
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" labelPosition="lowerright">
+    <label><m>b</m></label>
+  </lineSegment>
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" labelPosition="upperleft">
+    <label><m>c</m></label>
+  </lineSegment>
+  <lineSegment name="hSeg" styleNumber="6" endpoints="$pB ($pB.x, 0)" labelPosition="lowerright">
+    <label><m>h</m></label>
+  </lineSegment>
+  <lineSegment name="hor" styleNumber="6" endpoints="$C ($pB.x, 0)" />  
+  <angle name="angleA" through="$pB $pA $pC" styleNumber="2" />
+  <angle name="angleB" through="$pA $pB $pC" styleNumber="3" />  
+  <angle name="angleC" through="$pA $pC $pB" styleNumber="4" />
+  <angle name="angleH" through="$pB ($pB.x, 0) $pC" styleNumber="6" radius="0.75" />
+  <label anchor="(3,6.5)">Not to scale</label>
+</graph>
+<caption>SSA Triangle Case 2: altitude outside the base</caption>
+</figure>
+
+<p><alert>Answer 2:</alert> <m>A_2 = </m><mathInput name="userA2" disabled="$ans1.creditAchieved = 1"/>square units
+
+      
+<setup>
+  <mathList name="userSols" unordered="true">$userA1 $userA2</mathList>
+  <mathList name="solList" unordered="true">$areaLN $areaSN</mathList>
+  <boolean name="errorInSol1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userA1 != $areaLN and $userA1 != $areaSN</boolean>
+  <boolean name="errorInSol2" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userA2 != $areaLN and $userA2 != $areaSN</boolean>
+</setup>
+
+
+<!-- testing -->
+<!-- <p>userSols = $userSols</p>
+<p>solList = $solList</p> -->    
+<!-- /testing -->
+       
+<answer name="ans1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" disableAfterCorrect>
+  <award name="correct">
+    <when>$userSols = $solList</when>
+  </award>
+</answer> </p>
+  
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+ 
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$ans1.creditAchieved != 1 and $ans1.responseHasBeenSubmitted and $errorInSol1">There is an error in <alert>Solution 1</alert>.</feedback>
+  <feedback condition="$ans1.creditAchieved != 1 and $ans1.responseHasBeenSubmitted and $errorInSol2">There is an error in <alert>Solution 2</alert>.</feedback>
+  
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>A_1 = $areaLN</m> square units, and <m>A_2 = $areaSN</m> square units.</p>
+    <p>For validation, it does not matter in which order the solutions are entered.</p>
+</solution>
+</problem>
+
+
+

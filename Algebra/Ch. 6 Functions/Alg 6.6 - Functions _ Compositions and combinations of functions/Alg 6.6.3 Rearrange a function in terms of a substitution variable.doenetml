@@ -1,0 +1,93 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: oeUnroCvHQdDJYqgVLb7t4
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: ce571247b88698f1
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Make a substitution, where the substitution variable is a linear expression in x. Simplify, then record the values for the coefficients of the parabola in general form in terms of the substitution variable.
+
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="3" to="7" />
+  <selectFromSequence name="b" from="1" to="3" />
+  <selectFromSequence name="c" from="1" to="3" />
+  <math name="solb" simplify="true">$a + 2 $c</math>
+  <math name="solc" simplify="true">$c^2 + $a $c + $b</math>
+  <math name="expr">f(x) = x^2 + $a x + $b</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>f(a) = $$f($a)</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+<p>For the function <me>$expr</me> find <m>f(x + $c)</m>.</p> <p>Multiply out your answer to get a function of the form <m>f(x + $c) = a x^2 + b x + c</m>. Enter the values of <m>a</m>, <m>b</m>, <m>c</m>.</p> 
+
+
+<!--*********************************************
+            User input
+**********************************************-->
+<p><alert>Answer: </alert></p>
+<p><m>f(x + $c) = </m> 
+  <mathInput name="mi_a" disabled="$ans1.creditAchieved = 1">
+    <shortDescription>1 of 3; enter coefficient of x squared term</shortDescription>
+  </mathInput>
+  <m>x^2 + </m> 
+  <mathInput name="mi_b" disabled="$ans1.creditAchieved = 1" >
+    <shortDescription>2 of 3; enter coefficient of x term</shortDescription>
+  </mathInput>
+    <m>x + </m> <mathInput name="mi_c" disabled="$ans1.creditAchieved = 1">
+      <shortDescription>3 of 3; enter constant term</shortDescription>
+  </mathInput>
+  <answer name="ans1" disableAfterCorrect>
+    <description>If the coefficient <m>a</m>, <m>b</m> , or <m>c</m> is equal to 1, enter a "1" in the box</description>
+    <award name="allCorrect">
+      <when>$mi_a = 1 and $mi_b = $solb and $mi_c = $solc</when>
+    </award>
+  </answer>
+</p>
+
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$ans1.justSubmitted and $mi_a != 1">Your <m>a</m> value is incorrect.</feedback>
+  <feedback condition="$ans1.justSubmitted and $mi_b != $solb">Your <m>b</m> value is incorrect.</feedback>
+  <feedback condition="$ans1.justSubmitted and $mi_c != $solc">Your <m>c</m> value is incorrect.</feedback>
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>f(x + $c) = x^2 + $solb x+ $solc</m></p>
+</solution>
+</problem>

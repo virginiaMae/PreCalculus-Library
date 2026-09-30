@@ -1,0 +1,152 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: hzGSgKNTT4Muh7CRTDRgKX
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 9da34cb150e7aa1e
+-->
+<setup><number copy="$xmin" name="ref1" /><number copy="$xmax" name="ref2" /><number copy="$ymin" name="ref3" /><number copy="$ymax" name="ref4" /></setup><problem><title />
+<setup>
+  <selectFromSequence name="t" from="3" to="6" />
+  <selectFromSequence name="h" from="-8" to="8" />
+  <selectFromSequence name="k" from="-8" to="8" />
+  <selectFromSequence name="u" from="1" to="4" />
+  <selectFromSequence name="v" from="1" to="4" />
+  <selectFromSequence name="s1" from="-1" to="1" exclude="0" numToSelect="2" />
+  <number name="a" extend="$s1[1]"/>
+  <number name="b" extend="$s1[2]"/>
+  <math name="xOft" simplify="numberspreserveorder">$h + $a $u t</math>
+  <math name="yOft" simplify="numberspreserveorder">$k + $b $v t</math>
+  <point name="pi" styleNumber="5">($h, $k)</point>
+  <math name="x_final" simplify="true">$h + $a $u $t</math>
+  <math name="y_final" simplify="true">$k + $b $v $t</math>
+  <point name="pf" styleNumber="5">($x_final, $y_final)</point>
+  <number name="xmin">min(-3, $pi.x - 3, $pf.x - 3)</number>
+  <number name="xmax">max(3, $pi.x + 3, $pf.x + 3)</number>
+  <number name="ymin">min(-3, $pi.y - 3, $pf.y - 3)</number>
+  <number name="ymax">max(3, $pi.y + 3, $pf.y + 3)</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>t = $t</p>
+<p>h = $h</p>
+<p>k = $k</p>
+<p>u = $u</p>
+<p>v = $v</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>xOft = $xOft</p>
+<p>yOft = $yOft</p> -->
+<!--testing-->
+
+<p>Write a set of parametric equations for the line segment which begins at the point $pi at time <m>t = 0</m> and moves at a constant speed until finishing at the point $pf at time <m>t = $t</m>.</p> 
+
+<p>Note: The answers should be functions of <m>t</m>.</p>
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+<p><alert>Answer (2 Parts):</alert></p>
+<p><mathInput name="user_xOft" disabled="$ans1.creditAchieved = 1">
+  <label><m>x(t) = </m> </label>
+</mathInput>
+</p>
+<p><mathInput name="user_yOft" disabled="$ans1.creditAchieved = 1">
+<label><m>y(t) = </m> </label>
+</mathInput>
+
+  <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+    <award name="allCorrect">
+      <when>$user_xOft = $xOft and $user_yOft = $yOft</when>
+    </award>       
+</answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$user_xOft != $xOft and $ans1.justSubmitted">Your response for <m>x(t)</m> is incorrect.</feedback>
+  <feedback condition="$user_yOft != $yOft and $ans1.justSubmitted">Your response for <m>y(t)</m> is incorrect.</feedback>
+ 
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <number name="tGraph">0</number>
+  <function name="fx" variable="t">$user_xOft</function>
+  <function name="fy" variable="t">$user_yOft</function>
+
+  <boolean name="info">$user_xOftGraph.rawRendererValue != <text></text> and $user_yOftGraph.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two $pi.styleDescription points are shown, the first point is at $pi and the second is at $pf. A $shadow.styleDescriptionWithNoun is drawn between these points. If the graph is animated and the parametric functions are correct, a $pGraph.styleDescriptionWithNoun will start at the first point and trace out a $animationLine.styleDescriptionWithNoun to the second point. Based on the given equations, <m>x(t) = $user_xOftGraph</m> and <m>y(t) = $user_yOftGraph</m>, the $pGraph.styleDescriptionWithNoun $result end at the second point (in other words, it $result trace out the correct line segment.)</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$user_xOftGraph = $xOft and $user_yOftGraph = $yOft">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+<p>
+  <mathInput name="user_xOftGraph" bindValueTo="$user_xOft">
+    <label><m>x(t) = </m> </label>
+  </mathInput>
+</p>
+<p>
+  <mathInput name="user_yOftGraph" bindValueTo="$user_yOft">
+    <label><m>y(t) = </m> </label>
+  </mathInput>
+</p>
+
+<booleanInput name="animationOn"><label>Animate</label></booleanInput>
+
+<animateFromSequence target="$tGraph" from="0" to="$t" animationOn="$animationOn" animationInterval="100" step="0.15" />
+
+
+<figure> 
+<graph name="g1" grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
+    <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  $pi $pf
+  <line name="shadow" styleNumber="6" through="$pi $pf" />
+  <point name="pGraph" styleNumber="2">($$fx($tGraph), $$fy($tGraph))</point>
+  <lineSegment name="animationLine" endpoints="$pi $pGraph" styleNumber="2" />
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>  
+
+
+
+  
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>x(t) = $xOft</m></p>
+<p><m>y(t) = $yOft</m></p>
+</solution>
+
+</problem>

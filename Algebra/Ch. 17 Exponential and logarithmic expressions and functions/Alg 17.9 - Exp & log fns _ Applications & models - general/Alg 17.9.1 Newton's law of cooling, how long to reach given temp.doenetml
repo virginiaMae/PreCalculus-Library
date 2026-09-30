@@ -1,0 +1,178 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: qDHtVEbNNcuE8WxyyicvYv
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 4cbf13a88cc0c896
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Newton's Law of Cooling application &#x2D; determine the time for the liquid to cool to a certain temperature, given the original temperature, the temperature of the environment, and the time elapsed to cool to another given temperature.
+
+A graphing tool is provided to help with visualizing the geometry of the problem.
+
+Delete or comment out the <hint> to remove the Worked Example.
+
+*************************************************************--> 
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="64" to="72" />
+  <selectFromSequence name="b" from="96" to="128" />
+  <selectFromSequence name="t" from="2" to="5" />
+  <selectFromSequence name="c" from="75" to="90" />
+  <math name="initialTemp" simplify="true">$a + $b</math>
+  <math name="secondTemp" simplify="true">$a + $c</math>
+  <math name="finalTime">$t (ln(130 - $a) - ln($b))/(ln($c) - ln($b))</math>
+  <math name="delta2">$secondTemp - $a</math>
+  <math name="delta1">$initialTemp - $a</math>
+  <math name="delta3">130 - $a</math>
+  
+  <math name="k">-ln(<math simplify="true" extend="$delta2" />/<math simplify="true" extend="$delta1" />)/$t</math>
+  <number name="kNumerical">$k</number>
+
+  <number name="finalTimeNumerical">$finalTime</number>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>t = $t</p>
+<p>d = $d</p>
+
+<p>k = $k</p>
+<p>kNumerical = $kNumerical</p>
+<p>finalTime = $finalTime</p>
+<p>finalTimeNumerical = $finalTimeNumerical</p> -->
+<!--testing-->
+  
+<p>At time <m>t = 0</m>, a cup of coffee at <m>$initialTemp^{\circ} F</m> is placed in a room at <m>$a^{\circ} F</m> .  After <m>t = $t</m> minutes, the coffee has cooled to a temperature of <m>$secondTemp^{\circ} F</m>.</p>
+<p>
+In how many minutes will the coffee reach <m>130^{\circ} F</m>?  Round your answer to the nearest <m>0.01</m> minutes.</p>
+
+
+
+  
+<p><alert>Answer: </alert> <m>\text{Time} = </m> 
+  <answer name="ans50" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correctNumerical" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
+      <when>$userAns = $finalTimeNumerical</when>
+    </award>
+
+    <award name="correctSymbolic" symbolicEquality="true" simplifyOnCompare="true">
+      <when>$userAns = $finalTime</when>
+    </award>
+
+    <award name="roundingError1" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true" credit="0">
+      <when>$userAns = $finalTimeNumerical</when>
+    </award>
+
+    <award name="answeredWithK" credit="0" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
+      <when>$userAns = $k or $userAns = $kNumerical</when>
+    </award>
+
+  </answer>  <m>\text{minutes}</m>.
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correctNumerical or $correctSymbolic">$correctFeedback</feedback>
+  <feedback condition="$roundingError1">It looks like you may have rounded incorrectly. Try again but keep more decimal values in your intermediate computations, or keep your solution symbolic until the last step.</feedback>
+
+  <feedback condition="$answeredWithK">It looks like you've solved for the decay rate <m>k</m>, but this is only the first step. What is the final answer the problem is asking for?</feedback>
+  
+  <feedback condition="$ans50.numSubmissions > 2 and $ans50.creditAchieved != 1">We need to use the formula for Newton's Law of Cooling, 
+    <me>(T_t - T_m) = (T_0 - T_m) e^{-k t}</me>
+where <m>T_t</m> is the tempertaure of the substance at time <m>t</m>, <m>T_0</m> is the initial temperature, <m>T_m</m> is the temperature of the medium (the surrounding enviornment) and <m>k</m> is the rate of cooling (or heating)..</feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<!-- 
+<aside><title>Optional Graphing tool</title>
+
+<setup>
+  <number name="xmin">&#x2D;1</number>
+  <number name="xmax">$finalTime + 5</number>
+  <number name="ymin">&#x2D;5</number>
+  <number name="ymax">$initialTemp + 10</number>
+</setup>
+  <p>Data point at initial amount:</p> 
+  <p><m>(t_0, T_0 &#x2D; T_m) = </m></p>
+  <p><m>\bigg(</m> <mathInput name="t0_g" /><m>,</m>
+  <mathInput name="T0_g" /><m> \bigg)</m> </p>
+
+  <p>Data point at <m>t = $t</m>:</p> 
+  <p><m>($t, T_3 &#x2D; T_m) = </m></p>
+  <p><m>\bigg(</m> <mathInput name="tint_g" /><m>,</m>
+  <mathInput name="Tint_g" /><m> \bigg)</m> </p>
+
+  <p>Data point at final time:</p> 
+  <p><m>(t_f, T_f &#x2D; T_m) = </m></p>
+  <p><m>\bigg(</m> <mathInput name="tf_g" bindValueTo="$userAns" /><m>,</m>
+  <mathInput name="Tf_g" /><m> \bigg)</m> </p>
+
+  
+<graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax">
+  <xLabel><m>t</m></xLabel>
+  <yLabel><m>T^*(t) = (T_t &#x2D; T_m)</m></yLabel>
+  <function name="graphExpFunc" variables="t" styleNumber="5">$eq1</function>
+  <point name="p0" coords="($t0_g, $T0_g)" />
+  <point name="ph" coords="($tint_g, $Tint_g)" />
+  <point name="pf" coords="($tf_g, $Tf_g)" />
+</graph>  
+<p>Enter the exponential decay function:</p>
+  <p><m>T^*(t) = (T_t &#x2D; T_m) = (T_0 &#x2D; T_m)e^{&#x2D;kt}</m>:</p>
+  <p><m>T^*(t) = </m> <mathInput name="eq1" /></p>
+</aside>   -->
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Using Newton's Law of Cooling, we substitute the information given for <m>t = $t</m> to solve for <m>k</m>,
+    <me>(T_t - T_m) = (T_0 - T_m) e^{-k t}</me>
+    we have,
+    <md>
+      <mrow>($delta2) \amp= ($delta1)e^{-$t k}\;\; \amp\text{substitute known information}</mrow>
+      <mrow>\frac{\ln(\frac{<math simplify="true" extend="$delta2" />}{<math simplify="true" extend="$delta1" />})}{-$t} \amp= k\;\;\amp\text{simplify}</mrow>
+      <mrow>$k \amp= k\;\;\amp\text{simplify}</mrow>
+    <mrow><number displayDecimals="8" extend="$kNumerical" /> \amp= k\;\amp\text{keep 8 decimal places, or retain symbolic expression}</mrow>
+    </md></li>  
+
+  <li>Use <m>k = <number displayDecimals="8" extend="$kNumerical" /></m> to solve for <m>t</m>:
+    <md>
+      <mrow>($delta3) \amp= ($delta1)e^{-<number displayDecimals="8" extend="$kNumerical" /> t} \;\;\;\; \text{substitute known information}</mrow>
+      <mrow>\frac{\ln(\frac{<math simplify="true" extend="$delta3" />}{<math simplify="true" extend="$delta1" />})}{-$kNumerical} \amp= t \;\;\;\;\text{simplify}</mrow>
+    <mrow><number displayDecimals="2" extend="$finalTimeNumerical" />\;\text{minutes} \amp= t \;\;\;\;\text{evaluate, rounding to 2 decimal places}</mrow>
+    </md></li> 
+ 
+</ul>
+
+    
+</solution>
+</problem>
+
+

@@ -1,0 +1,97 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 4vzkt6fpYFN866xvnAEEAM
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 732269321fa27d6c
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Factor a quadratic trinomial where the leading coefficient is 1.  
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+
+<setup>
+  <selectFromSequence name="a" from="-9" to="9" exclude="0" />
+  <selectFromSequence name="b" from="-9" to="9" exclude="0 $a" />
+    
+  <math name="c">$a + $b</math>
+  <math name="d">$a $b</math>
+  <math name="fullExprExp" simplify="numberspreserveorder">x^3 + $c x^2 + $d x</math>
+  <math name="factoredExp">x $factor1 $factor2</math>
+  <math name="factor1" simplify="true">x + $a</math>
+  <math name="factor2" simplify="true">x + $b</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>fullExprExp = $fullExprExp{simplify}</p>
+<p>factoredExp = $factoredExp</p>
+<p>factor1= $factor1</p>
+<p>factor2= $factor2</p>
+<p>check fullExprExp = $factoredExp: <boolean>$fullExprExp = $factoredExp</boolean></p> -->
+<!--testing-->
+
+
+
+
+  
+<p>Factor 
+  <me>$fullExprExp</me>
+</p>
+  <p><alert>Answer: </alert> <m>$fullExprExp = </m>
+    <answer name="ans9" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userFactored" /> 
+      <award>
+        <when>
+          <hasSameFactoring>$userFactored $factoredExp</hasSameFactoring>
+        </when>
+      </award>
+      <award name="noFactoring" credit="0">
+        <when>
+          $userFactored = <math expand="true" extend="$factoredExp" />
+        </when>
+      </award>
+    </answer></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+  <setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+   <feedback condition="$signError">
+    <p>It looks like you have a sign error somewhere.</p>
+  <p><em>How to check</em>: FOIL out your factored answer to see if it matches your original, expanded quadratic expression.</p></feedback>
+
+  <feedback condition="$noFactoring">
+  <p>To factor the quadratic expression <m>(<math expand="true" extend="$factoredExp" />)</m>, means to split it into two or more factors, if possible. The first step is to look for a greatest common factor that can be factored out, whether it's an <m>x</m>, an integer, or both. Once you have factored out the greatest common factor, factor the remaining polynomial expression.</p>
+  </feedback>
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>$fullExprExp = $factoredExp</m></p>
+</solution>
+</problem>

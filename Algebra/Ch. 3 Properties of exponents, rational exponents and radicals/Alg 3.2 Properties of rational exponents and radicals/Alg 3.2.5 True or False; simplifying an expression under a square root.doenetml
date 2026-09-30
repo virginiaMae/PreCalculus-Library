@@ -1,0 +1,36 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: fpETsZWjrCUoqgsGLEb9mi
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 66b6dd1c5fe26698
+-->
+<problem><title />
+
+<setup>
+
+</setup>
+
+<!--testing-->
+
+<!--testing-->
+
+<p>True or False?</p>
+  <me>\sqrt{a^2 + b^2} = a + b</me>
+  <p><alert>Answer: </alert>
+    <answer name="ans_1" maxNumAttempts="1" disableAfterCorrect>
+      <choice>True</choice>
+      <choice credit="1">False</choice>
+    </answer></p>
+
+
+  
+<solution>
+<p>This is false. Consider what would happen if we square both sides of this expression. </p>
+  <md>
+    <mrow>\bigg( \sqrt{a^2 + b^2}\bigg)^2 &amp;= (a + b)^2\;\;\text{square both sides}</mrow>
+    <mrow>a^2 + b^2 &amp;= a^2 + 2ab + b^2\;\;\text{not true}</mrow>
+  </md>
+<p>The second line is clearly not true. The takeaway is that we cannot separate the terms that are added and subtracted under a square root and consider them individually. We can only apply this process to factors (terms that are multiplied) under a square root.</p>
+
+</solution>
+</problem>

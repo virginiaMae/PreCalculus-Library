@@ -1,0 +1,205 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: oc1L7V3gHahvKmZY9D4BB8
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 7681a88c463f76ab
+-->
+<setup><number copy="$xmin1" name="ref1" /><number copy="$xmax1" name="ref2" /><number copy="$ymin1" name="ref3" /><number copy="$ymax1" name="ref4" /></setup><!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given two populations of an exponentially growing bacteria and different times, compute the population at a third time.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <selectFromSequence name="r" from="2" to="4" />
+  <selectFromSequence name="p0" from="2" to="7" />
+  <selectFromSequence name="t1" from="1" to="4" />
+  <selectFromSequence name="t2" from="$t1 + 2" to="$t1 + 4" />
+  <selectFromSequence name="t3" from="$t2 + 1" to="$t2 + 5" />
+
+  <math name="p1" simplify="true">$p0 $r^($t1)</math>
+  <math name="p2" simplify="true">$p0 $r^($t2)</math>
+  <math name="p3" simplify="true">$p0 $r^($t3)</math>
+ 
+  <math name="formula">$p0 $r^n</math>
+  <!--maths for incorrect responses-->
+
+  <number name="xmin1">-2</number>
+  <number name="xmax1">$t3 + 2</number>
+  <number name="ymin1">-0.1*$ymax1</number>
+  <number name="ymax1">$p3 + 0.1*$p3</number>
+
+</setup>
+
+
+<!--******************************************************
+            Begin testing
+*******************************************************-->
+<!-- <p>r = $r</p>
+<p>p0 = $p0</p>
+<p>t1 = $t1</p>
+<p>t2 = $t2</p>
+<p>t3 = $t3</p>
+<p>p1 = $p1</p>
+<p>p2 = $p2</p>
+<p>p3 = $p3</p> -->
+  
+<!--******************************************************
+            End testing
+*******************************************************-->
+<p>A bacteria population grows exponentially every hour. If the population is at $p1 cells after <m>$t1</m> hours and $p2 cells after <m>$t2</m> hours, then what will the population be after <m>$t3</m> hours?</p>
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->    
+<p><alert>Answer:</alert> <m>p_{$t3} = </m>     
+    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userP3" />
+      <award><when>$userP3 = $p3</when></award>
+    </answer> cells
+  </p>
+
+ 
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$notAnEquationInN"><p>It looks like this expression is missing an exponent <m>n</m>.</p></feedback>
+  <feedback condition="$noG_0"><p>It looks like this expression is missing a <m>g_0</m> term.</p></feedback>
+
+  <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+    <div name="helpText">
+      The explicit formula for a geometric sequence has the form 
+    <me>g_n = g_0 \cdot r^n</me>
+    where <m>g_n</m> is the <m>n^{\text{th}}</m> term in the sequence, <m>g_0</m> is the <m>0^{\text{th}}</m> term in the sequence, and <m>r</m> is the common ratio.
+    </div>
+  </feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<aside><title>Optional Graphing Tool</title>
+<setup>
+  <function name="graphFunc" variables="n" styleNumber="6">$graphExpr</function>
+  <boolean name="info">$userValue1 =  $p1 and $userValue2 = $p2 and $graphExpr.rawRendererValue != <text /></boolean>
+  <point name="sample" styleNumber="2"/>
+  <span name="description">
+  <conditionalContent>
+    <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+    <case condition="$info">Two given sequence points are each graphed as a $sample.styleDescriptionWithNoun and these points trace out a curve. This curve is exponentially increasing with a horizontal asymptote at <m>y = 0</m>. The shape of this curve is defined by the proposed general expresion you entered.  The given sequence values $result1 on this graphed curve. Finally, the proposed population at $t3 hours $result2 on this graphed curve.</case>
+  </conditionalContent>
+</span>
+
+<span name="result1">
+  <conditionalContent>
+    <case condition="$graphExpr = $formula">do lie</case>
+    <else>do not lie</else>
+  </conditionalContent>
+</span>
+<span name="result2">
+  <conditionalContent>
+    <case condition="$graphP3 = $p3">does lie</case>
+    <else>does not lie</else>
+  </conditionalContent>
+</span>
+</setup>
+  
+
+  <p>Plot known points of the sequence:</p>
+  <p>1. Term number $t1 of the sequence has value: <mathInput name="userValue1" /></p>
+  <p>2. Term number $t2 of the sequence has value: <mathInput name="userValue2" /></p>
+  <p>Plot general expression: <m>p_n = </m><mathInput name="graphExpr" bindValueTo="$userInput">
+    <description>This expression should contain the variable <m>n</m>.</description>
+  </mathInput>
+  </p>
+  <p>Check population after <m>$t3</m> hours: <m>p_{$t3} = </m><mathInput name="graphP3" bindValueTo="$userP3" /></p>
+
+  
+<graph xmin="$xmin1" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <point layer="2" styleNumber="2" labelPosition="lowerright">($t1, $userValue1)
+    <label><m>g_{$t1}</m></label>
+  </point>
+  <point layer="2" styleNumber="2" labelPosition="lowerright">($t2, $userValue2)
+    <label><m>p_{$t2}</m></label>
+  </point>
+  <point layer="2" styleNumber="2" labelPosition="lowerright">(0, $$graphFunc(0))
+    <label><m>p_0</m></label>
+  </point>
+  <point layer="2" styleNumber="2" labelPosition="lowerright">(0, $$graphFunc(0))
+    <label><m>p_0</m></label>
+  </point>
+  $graphFunc
+  <point layer="2" coords="($t3, $graphP3)" labelPosition="lowerright">
+    <label><m>p_{$tt3}</m></label>
+  </point>
+  <repeatForSequence from="0" to="$n_m + 2" valueName="i">
+      <point styleNumber="6">($i, $$graphFunc($i))</point>
+    </repeatForSequence>
+</graph>
+</aside>
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+  <setup>
+    <math name="step" simplify="true">$t2 - $t1</math>
+    <math name="p2Overp1" simplify="true">$p2/$p1</math>
+    <math name="stepBack" simplify="true">-$t1</math>
+  </setup>
+<ul>
+    <li>The explicit formula for the geometric sequence describing this growth takes the form <me>p_n = p_0 \cdot r^n</me></li>
+    <li>First, use the given information to solve for <m>r</m>. There are <m>$t2 - $t1 = $step</m> steps between the <m>p_{$t2}</m> term and the <m>p_{$t1}</m> term. Each step correponds to multiplication by <m>r</m> one time. Therefore,
+      <md>
+        <mrow>p_{$t2} \amp= p_{$t1} \cdot r^{$step} \quad\quad\text{general formula, starting from n = $t1}</mrow>
+        <mrow>$p2 \amp= $p1 \cdot r^{$step}  \quad\quad\text{substitute given values}</mrow>
+        <mrow>\frac{$p2}{$p1} \amp= r^{$step} \quad\quad\text{simplify}</mrow>
+        <mrow>
+        <conditionalContent>
+          <case condition="$step = 2">\sqrt{$p2Overp1} \amp= \sqrt{r^2} \quad\quad\text{solve for }\;r</case>
+          <else>\sqrt[$step]{$p2Overp1} \amp= \sqrt[$step]{r^{$step}} \quad\quad\text{solve for }\;r</else>
+        </conditionalContent>
+        </mrow>
+        <mrow>$r \amp= r \quad\quad\text{simplify}</mrow>
+      </md>
+    </li>
+    <li>Calculate <m>p_0</m>. There are <m>0 - $t1 = $stepBack</m> steps between the <m>p_{$t1}</m> term and the <m>p_0</m> term. Each step backward in the sequence corresponds to division by <m>r</m> one time. Therefore,
+      <md>
+        <mrow>p_0 \amp= <math>$p1  r^$stepBack</math> \quad\quad\text{general formula}</mrow>
+        <mrow>p_0 \amp= <math>$p1/r^($t1)</math>\quad\quad\text{simplify}</mrow>
+        <mrow>p_0 \amp= <math>$p1/$r^($t1)</math>\quad\quad\text{substitute known values}</mrow>
+        <mrow>p_0 \amp= $p0</mrow>
+      </md>
+    </li>
+    <li>The explicit formula, substituting the values we computed for <m>r</m> and <m>p_0</m> is
+      <me>p_n = $formula</me></li>
+  <li>Using the explicit formula, we can calculate the population at <m>$t3</m> hours,
+    <me>p_3 = $p0 \cdot $r^{$t3} = $p3\quad\text{cells}</me>
+  </li>
+  </ul>
+</solution>
+</problem>
+

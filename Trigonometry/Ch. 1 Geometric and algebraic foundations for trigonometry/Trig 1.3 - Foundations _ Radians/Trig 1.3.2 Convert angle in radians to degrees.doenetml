@@ -1,0 +1,120 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: tHJ6yxFMajYo1KMoZV8vqP
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 6bbf87514a42816b
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem asks the student to convert an angle given in radians to degrees. The angles range from pi/12 to 7pi/12 radians.
+*************************************************************--> 
+
+
+<problem>
+<setup>
+  <select name="a">36 72 108 144 216 252 30 60 90 120 150 180 210 240 270 300 45 135 225 315 15 75 105 165</select>
+  <math name="gcf"><gcd>$a 180</gcd></math>
+  <math name="num" simplify="true">$a pi/$gcf</math>
+  <math name="den" simplify="true">180/$gcf</math>
+  <math name="angle" simplify="true">$num/$den</math>
+  <math name="unsimple">$a pi/180</math>
+  <text name="quad">
+    <conditionalContent>
+      <case condition="$angle < pi/2">in the first quadrant</case>
+      <case condition="$angle = pi/2">on the positive y-axis</case>
+      <case condition="$angle > pi/2 and $angle < pi">in the second quadrant</case>
+      <case condition="$angle = pi">on the negative x-axis</case>
+      <case condition="$angle > pi and $angle < 3pi/2">third</case>
+      <case condition="$angle = 3pi/2">on the negative y-axis</case>
+      <case condition="$angle > 3pi/2 and $angle < 2pi">fourth</case>
+    </conditionalContent>
+  </text>
+  <text name="angleGDesc">$angleG.styleDescription</text>
+</setup>
+  
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>gcf = $gcf</p>
+<p>num = $num</p>
+<p>den = $den</p>
+<p>sol = $sol</p>
+<p>unsimple = $unsimple</p>
+<p>angleGDesc = $angleGDesc</p> -->
+<!--testing-->
+
+<p>Convert the angle <m>\alpha = $angle</m> radians to degrees.</p>
+  
+<p>
+  <answer name="ans1">
+    <mathInput name="userAngle">
+    <label><m>\alpha = </m> </label>
+  </mathInput>
+      <award name="correct">   
+        <when>
+          $userAngle = $a
+        </when>
+      </award>
+    </answer> degrees</p>
+
+<graph size="small" xmin="-2" xmax="2" ymin="-2" ymax="2" fixAxes="true" displayXAxisTickLabels="false" displayYAxisTickLabels="false">
+  <shortDescription>A visualization of the angle $angle radians. The unit circle is shown with two angles: a red angle for reference that extends from 0 radians to pi radians and terminates on the negative x-axis, and a second blue angle corresponding to the given angle of alpha equals $angle radians that terminates  $quad</shortDescription>
+  <angle degrees="$a" radius="1" fixed="true">
+    <label><m>\alpha</m></label>
+  </angle>
+  <circle name="circ" radius="1" styleNumber="5"/>
+  <angle name="angleG" radians="pi" radius="0.5" fixed="true" styleNumber="2" />
+  <label styleNumber="2" anchor="(-0.5,-0.2)"><m>\pi</m> radians</label>
+</graph>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  
+  <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">Your answer will be an integer value.
+  </feedback>
+
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>Convert the angle <m>\alpha = \frac{\pi}{9}</m> radians to degrees.</em></p>
+  
+<p><alert><em>Solution.</em></alert></p>
+<p>If you recall the one fact that <m>180^{\circ}</m> is the same as <m>\pi</m> radians, you will always remember the unit fraction required for conversion: <m>\frac{180}{\pi}</m>. Multiply by this <term>unit fraction</term><footnote>A unit fraction is a fraction whose value is equal to <m>1</m>. They are often used for conversions between different units.</footnote> to convert any angle from radians to degrees:
+  <me>\frac{\pi}{9} = \frac{\pi}{9} \left(\frac{180}{\pi}\right) = 20^{\circ}</me></p>
+</example>
+
+</hint>
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<m><m>\alpha = </m>$a degrees</m>
+</solution>
+</problem>
+
+
+

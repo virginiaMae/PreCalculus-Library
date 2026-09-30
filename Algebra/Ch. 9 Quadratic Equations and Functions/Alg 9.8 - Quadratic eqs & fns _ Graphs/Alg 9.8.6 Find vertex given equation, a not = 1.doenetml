@@ -1,0 +1,187 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: vemaMkixX5Yhb9aSJLdupB
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f3469a96a621c375
+-->
+<setup><math copy="$ymax" name="ref1" /><math copy="$ymin" name="ref2" /></setup>
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Find the axis of symmetry given equation in general form. Graphing tool provided for visualization of the geometry of the problem.
+The Worked Example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="h" from="1" to="5" />
+  <selectFromSequence name="k" from="-5" to="5" />
+  <selectFromSequence name="e" from="-1" to="1" exclude="0" />
+  <select name="d">
+    <option><math>-3</math></option>
+    <option><math>-2</math></option>
+    <option><math>2</math></option>
+    <option><math>3</math></option>
+  </select>
+  <math name="factoredExpr">$d (x - $e $h)^2 + $k</math>
+  <math name="hAns">$e $h</math>
+  <math name="a">$d</math>
+  <math name="b">-2 $d $e $h</math>
+  <math name="c">$d($e$h)^2 + $k</math>
+  
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>h = $h</p>
+<p>k = $k</p>
+<p>e = $e</p>
+<p>d = $d</p>
+<p>b = $b{simplify}</p>
+<p>factoredExpr = $factoredExpr</p>
+<p>factoredExpr{expand} = $factoredExpr{expand}</p>
+<p>hAns = $hAns</p> -->
+
+<!--testing-->
+
+
+<p>Find the vertex of the parabola</p>
+  <me>y = <math expand="true" extend="$factoredExpr" /></me>
+
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+<p><alert>Answer: </alert> <m>(h,k) = \bigg(</m> <mathInput name="userH" disabled="$ans4.creditAchieved">
+  <description>Enter x-coordinate of vertex</description>
+</mathInput>
+  <m>,</m>
+  <mathInput name="userK" disabled="$ans4.creditAchieved">
+    <description>Enter y-coordinate of vertex</description>
+</mathInput>
+    <m> \bigg)</m> 
+  
+<answer name="ans4" disableAfterCorrect forceFullCheckworkButton>
+    <award name="allCorrect">
+      <when><mathInput isResponse="true" extend="$userH" /> = $hAns and <mathInput isResponse="true" extend="$userK" /> = $k</when>
+    </award>
+    <award name="hkReverse" credit="0">
+      <when><mathInput isResponse="true" extend="$userH" /> = $k and <mathInput isResponse="true" extend="$userK" /> = $hAns</when>
+    </award>
+</answer></p>
+
+  
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+   <feedback condition="$userK != $k and $ans4.justSubmitted"><p>Your <m>k</m> value is incorrect.</p></feedback>
+  <feedback condition="$userH != $hAns and $ans4.justSubmitted"><p>Your <m>h</m> value is incorrect.</p></feedback>
+  <feedback condition="$hkReverse"><p>Check the order of your coordinates, the point should have the format <m>(x,y)</m>.</p>
+  </feedback>
+  <feedback condition="$ans4.numSubmissions > 2 and $ans4.creditAchieved != 1"> 
+  <p>We can find the vertex from the given quadratic equation <me>ax^2 + bx + x</me> several different ways:</p>
+  <ul>
+    <li><p>Use the formula for the <m>x</m>-coordinate of the vertex given by <me>x = -\frac{b}{2a}.</me></p></li>
+    <li><p>Complete the square to obtain an equation in vertex form, i.e. transform the given equation into one that resembles <me>y = a(x - h)^2 + k.</me>.</p></li>
+  </ul>
+  </feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+
+<aside name="aside"><title>Optional Graphing tool</title>
+
+<setup>
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $graphH.rawRendererValue != <text></text> and $graphK.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A $givenParabola.styleDescription parabola and a $graphVertex.styleDescription point are shown. The parabola has equation <m>y = $eq1</m> and the point is located at $graphVertex. The $graphVertex.styleDescription point $result located at the vertex of the parabola.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$graphVertex = ($hAns,$k) and $eq1 = $factoredExpr">is</case>
+      <else>is not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+  
+<setup>
+  <number name="ymax">max($k + 10, 5)</number>
+  <number name="ymin">min($k - 10, -5)</number>
+</setup>
+  
+<p>Graph parabola with given equation: <m>y = </m> <mathInput name="eq1" /></p>
+
+<p>Graph point at the proposed vertex:<m>(h,k) = \bigg(</m> <mathInput name="graphH" bindValueTo="$userH" /><m>,</m>
+  <mathInput name="graphK" bindValueTo="$userK" /><m> \bigg)</m> </p>
+
+
+<figure>
+<graph name="g1" ymax="$ymax" ymin="$ymin">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola" >$eq1</function>
+  <point name="graphVertex" coords="($aside.graphH, $aside.graphK)" styleNumber="5"/>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside> 
+
+
+
+
+
+  
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+<li>Using the formula for the <m>x</m>-coordinate of the vertex,
+  <md>
+    <mrow>x \amp= -\frac{b}{2a}</mrow>
+    <mrow>\amp= -\frac{<math simplify="true" extend="$b" />}{2(<math simplify="true" extend="$a" />)}</mrow>
+    <mrow>\amp= <math simplify="true" extend="$hAns" /></mrow>
+  </md></li>
+<li>Substitute the value for <m>x</m> into the original quadratic equation to determine the <m>k</m> value of the vertex,
+  <md>
+    <mrow>y \amp= <math expand="true" extend="$factoredExpr" /></mrow>
+    <mrow>\amp= <math simplify="true" extend="$a" />(<math simplify="true" extend="$hAns" />)^2 + <math simplify="true" extend="$b" />(<math simplify="true" extend="$hAns" />) + <math simplify="true" extend="$c" /></mrow>
+    <mrow>\amp= $k</mrow>
+  </md></li>
+  <li>The vertex is located at <m>(<math simplify="true" extend="$hAns" />, $k).</m></li>
+</ul>
+    
+
+</solution>
+</problem>
+
+
+
+

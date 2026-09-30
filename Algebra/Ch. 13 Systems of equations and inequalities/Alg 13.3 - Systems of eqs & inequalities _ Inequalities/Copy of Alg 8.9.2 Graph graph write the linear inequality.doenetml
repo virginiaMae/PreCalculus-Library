@@ -1,0 +1,104 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: oq6ywXtpo8ZCYXsej3k7K4
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: 1aadbce62948cf9f
+-->
+<!--************************************************************
+Author: Virginia Mae / UMN
+Reviewed/Remixed by: 
+
+About the problem: Given the graph of a linear inequality, write the inequality. 
+Any format that is mathematically correct will be accepted.
+Variants include less-than, greater-than, less-than-or-equal-to, or 
+greater-than-or-equal-to.
+*************************************************************-->
+<variantControl numVariants="26"/>
+
+
+<problem><title></title>
+<setup>
+  <selectFromSequence name="yint" from="-8" to="8" exclude="0"></selectFromSequence>
+  <selectFromSequence name="xint" from="-8" to="8" exclude="0"></selectFromSequence>
+  <select name="strictSol">
+    <option><boolean>false</boolean></option>
+    <option><boolean>true</boolean></option>
+  </select>
+  <select name="aboveSol">
+    <option><boolean>false</boolean></option>
+    <option><boolean>true</boolean></option>
+  </select>
+  <point name="xIntPoint" styleNumber="5">($xint,0)<label>$xIntPoint.coords</label></point>
+  <point name="yIntPoint" styleNumber="5">(0,$yint)<label>$yIntPoint</label></point>
+  <line name="line" through="$xIntPoint $yIntPoint" styleNumber="$styleNumber"/>
+  <styleDefinition styleNumber="10" lineStyle="dashed" lineColor="black" lineWidth="3" lineOpacity="1"/>
+  <styleDefinition styleNumber="11" lineStyle="solid" lineColor="black" lineWidth="3" lineOpacity="1"/>
+  <styleDefinition styleNumber="12" fillOpacity="0.2" lineWidth="0"/>
+  <number name="styleNumber">
+    <conditionalContent>
+      <case condition="$strictSol = true">10</case>
+      <case condition="!$strictSol = true">11</case>
+    </conditionalContent>
+  </number>
+
+  <math name="ineq" simplify="numbersPreserveOrder">
+    <conditionalContent>
+      <case condition="$strictSol = true and $aboveSol = true">y > $line.slope x + $line.yintercept</case>
+      <case condition="$strictSol = false and $aboveSol = true">y >= $line.slope x + $line.yintercept</case>
+      <case condition="$strictSol = true and $aboveSol = false">y < $line.slope x + $line.yintercept</case>
+      <case condition="$strictSol = false and $aboveSol = false">y <= $line.slope x + $line.yintercept</case>
+    </conditionalContent>
+  </math>
+  <function name="fSolLine">$line.slope x + $line.yintercept</function>
+  <function name="fTop">50</function>
+  <function name="fBot">-50</function>
+
+<!-- adaptive description elements for the solution graph -->
+<span name="regionLocationSol">
+  <conditionalContent>
+    <case condition="$aboveSol = true">above the boundary line</case>
+    <case condition="$aboveSol = false">below the boundary line</case>
+  </conditionalContent>
+</span>
+
+</setup>
+
+<!-- testing -->
+<!-- <p>xint = $xint</p>
+<p>yint = $yint</p>
+<p>ineq = $ineq</p> -->
+<!-- /testing -->
+
+<p>Given the graph below, write the inequality it represents.</p>
+
+  <graph grid="1 1" fixed>
+    <shortDescription>Graph of the given inequality. See disclosure triangle below the graph for additional information</shortDescription>
+    <description>A $line.styleDescription boundary line for a shaded region passes through two points located at $xIntPoint and $yIntPoint. The region $regionLocationSol is shaded.</description>
+    $line $xIntPoint $yIntPoint
+    <regionBetweenCurves name="regionSol" boundaryValues="-20 20" styleNumber="12">
+      <conditionalContent>
+        <case condition="$aboveSol">$fSolLine $fTop</case>
+        <case condition="!$aboveSol">$fSolLine $fBot</case>
+      </conditionalContent>
+    </regionBetweenCurves>
+  </graph>
+
+<p><answer name="answer1">
+     <label>Enter inequality: </label>
+    <award>$ineq</award>
+   </answer></p>
+
+
+  
+<givenAnswer>
+<p>$ineq</p>
+</givenAnswer>
+</problem>
+
+
+
+
+
+
+
+

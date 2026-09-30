@@ -1,0 +1,170 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 5BXxjywjSE1p6fGcJL52zK
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 46a952d7b47edc8c
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Use the distance formula to calculate the distance to a point C that is twice as far from A as a given point B. Provide an exact response.
+
+(BA&#x2D;Basics #99 BA1601)
+
+
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="s1" numToSelect="2" from="-5" to="5" withReplacement="true" />
+  <math name="h" extend="$s1[1]"/>
+  <math name="k" extend="$s1[2]"/>
+  <selectFromSequence name="a" from="1" to="8" />
+  <selectFromSequence name="b" from="-8" to="8" exclude="0" />
+  <selectFromSequence name="styleNumber" from="1" to="5"/>
+  <point name="C" fixed="true" styleNumber="$styleNumber" labelPosition="$labelPosition">($h + 2 $a, $k + 2 $b)
+    <label><m>C</m></label>
+  </point>
+  <point name="A" fixed="true" styleNumber="$styleNumber" labelPosition="$labelPosition">($h, $k)
+    <label><m>A</m></label>
+  </point>
+  <point name="B" fixed="true" styleNumber="$styleNumber" labelPosition="$labelPosition">($h + $a, $k + $b)
+    <label><m>B</m></label>
+  </point>
+  <math name="distance" simplify="true">2 sqrt($a^2 + $b^2)</math>
+  <math name="xmin">min($A.x - 3,$B.x - 3, $C.x - 3, -6)</math>
+  <math name="xmax">max($A.x + 3,$B.x + 3, $C.x + 3, 6)</math>
+  <math name="ymin">min($A.y - 3,$B.y - 3, $C.y - 3, -6)</math>
+  <math name="ymax">max($A.y + 3,$B.y + 3, $C.y + 3, 6)</math>
+  <text name="labelPosition">
+  <conditionalContent>
+      <case condition="$b > 0">upperleft</case>
+      <case condition="$b &lt; 0">upperright</case>
+  </conditionalContent>
+    </text>
+  <!--maths for incorrect responses-->
+  <number name="numericalAns">$distance</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>h = $h</p>
+<p>k = $k</p>
+<p>C = $C</p>
+<p>distance = $distance</p>
+<p>labelPosition = $labelPosition</p>
+<p>A.labelPosition = $A.labelPosition</p> -->
+<!--testing-->
+  
+<p>Two points, <m>A \; $A</m> and <m>B \; $B</m> lie on a line with point <m>C</m>. Point <m>C</m> is twice as far from <m>A</m> as it is from <m>B</m>.</p>
+  <ul>
+    <li>What are the coordinates of point <m>C</m> ?</li>
+    <li>What is the distance from point <m>A</m> to point <m>C</m> ?</li>
+  </ul>
+<p>Express the distance precisely, using a square root if necessary.</p>
+
+  
+<!--*********************************************
+            Graph
+**********************************************-->
+<setup>
+  <span name="slope">
+    <conditionalContent>
+      <case condition="$lineAB.slope > 0">positive</case>
+      <case condition="$lineAB.slope < 0">negative</case>
+      <else>0</else>
+    </conditionalContent>
+  </span>
+  <span name="relX">
+    <conditionalContent>
+      <case condition="$C.x > 0">$C.x units to the right of</case>
+      <case condition="$C.x < 0"><abs>$C.x</abs> units to the left of</case>
+      <else>on</else>
+    </conditionalContent>
+  </span>
+  <span name="relY">
+    <conditionalContent>
+      <case condition="$C.y > 0">$C.y units above</case>
+      <case condition="$C.y < 0"><abs>$C.y</abs> units below</case>
+      <else>on</else>
+    </conditionalContent>
+  </span>
+</setup>
+<figure>
+ <graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" grid="1 1">
+   <shortDescription>See disclosure triangle below the graph to see details</shortDescription>
+  <description>A line with $slope slope passes through three $A.styleDescription points labeled, <m>A</m>, <m>B</m>, and <m>C</m>. A 1-to-1 coordinate grid is also shown to visually locate the points. Point <m>A</m> is located at $A, point <m>B</m> is located at $B and point <m>C</m> is located $relX the y-axis and $relY the x-axis.</description>
+    $A $B $C
+  <line name="lineAB" through="$A $B" fixed="true" styleNumber="$styleNumber" />
+  </graph>
+<caption>Graph of the given line along with points <m>A</m>, <m>B</m>, and <m>C</m></caption>
+</figure>
+
+<!--*********************************************
+            Main problem
+**********************************************-->
+
+<p><alert>Answer (2 parts):</alert></p>
+  <p><m>C = </m> <mathInput name="userC" disabled="$ans1.creditAchieved = 1"/></p>
+  <p><m>\overline{AC} = </m> <mathInput name="userDistance" disabled="$ans1.creditAchieved = 1">
+    <description>If you need to enter a square root symbol, type "sqrt"</description>
+  </mathInput>
+    <answer name="ans1" disableAfterCorrect>
+      <award name="correct">     
+        <when>
+          $userDistance = $distance and $userC = $C.coords
+        </when>
+      </award>
+      <award name="numerical" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" credit="0.5">
+        <when>$userDistance = $numericalAns and $userC = $C.coords</when>
+      </award>
+    <award name="cIncorrect" credit="0.5">
+        <when>$userDistance = $distance and $userC != $C.coords</when>
+      </award>
+    </answer>
+  </p>
+
+
+
+ 
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+ <feedback condition="$numerical"><p>For full credit, express your answer precisely, with a square root or as an integer. There should be no decimal in your response.</p>
+    <p>If you accidentally deleted the square root symbol, you can type "<c>sqrt</c>" or you can use the square root symbol by expanding the math keyboard at the bottom of the page.</p></feedback>
+
+  <feedback condition="$cIncorrect"><p>The coordinates for <m>C</m> are incorrect.</p></feedback>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<!-- <hint><title>Worked Example</title>
+<p>Here is a similar worked example:</p>
+</hint> -->
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>C = $C</m></p>
+<p><m>\overline{AC} = $distance</m></p> 
+</solution>
+</problem>
+

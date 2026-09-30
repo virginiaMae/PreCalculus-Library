@@ -1,0 +1,70 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: kXte8c1jcq8ihQpB3Kjc3H
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: c224fd6013c7c228
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine the wavelength of the graph of a cosine function given only the equation.
+
+Variants involve amplitudes ranging from 2 to 8 and vertical shifts ranging from &#x2D;5 to 5. The coeficient on the angle also varies between 2 to 4, and the horizontal shift parameter, c, ranges from &#x2D;2pi/3 to 2pi/3.
+
+*************************************************************-->
+<problem>
+    <title />
+    <setup>
+         <selectFromSequence name="a" from="2" to="8" /> <selectFromSequence name="b" from="2" to="4" /> <selectFromSequence name="d" from="-5" to="5" exclude="0" /> <select name="c">pi/6 pi/4 pi/3 pi/2 2pi/3 -pi/6 -pi/4 -pi/3 -pi/2 -2pi/3</select> <function name="f">$a cos($b x + $c) + $d</function> <math name="p" simplify="true">2/$b</math> <math name="lambda" simplify="true">$p pi</math>
+    </setup>
+
+    <!--testing--> <!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>d = $d</p>
+<p>ymin = $ymin</p>
+<p>ymax = $ymax</p>
+<p>f = $f.formula</p>
+<p>g = $g.formula</p>
+<p>n = $n</p>
+<p>lambda = $lambda</p> -->
+    <!--testing-->
+
+<p>Find the wavelength of the graph of <me>$f.formula.</me></p>
+
+<p><alert>Answer: </alert>
+    <m>\text{wavelength} = </m> 
+    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <description>You might need to use the symbol for <m>\pi</m>...To do so, just type "pi".</description>
+      <mathInput name="userAns" />
+         <award name="correct"> <when> $userAns = $lambda </when> </award> <award name="usedB" credit="0"> <when>$userAns = $b</when> </award> <award name="usedFreq" credit="0"> <when>$userAns = 1/$lambda</when> </award>
+    </answer>
+</p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+    <setup>
+         <select name="correctFeedback" type="text">
+             <option>Awesome!</option> <option>Great job!</option> <option>
+                 Fantastic!
+            </option> <option>Nice work!</option> <option>Amazing!</option> <option>
+                 Excellent!
+            </option> <option>Right on!</option> <option>Perfect!</option>
+        </select>
+    </setup>
+    <feedback condition="$correct">$correctFeedback</feedback>
+    <feedback condition="$usedB">
+         Your answer looks like the compression/stretching factor of the wave equation,
+        or the <m>B</m> parameter in <m>y = A \cos(B x) + D</m>. This isn't the
+        same value as the wavelength.
+    </feedback>
+    <feedback condition="$usedFreq">
+         Your answer looks like the <em>reciprocal</em> of the wavelength, which is known as the frequency.
+    </feedback>
+
+    <!--*********************************************
+            Solution
+**********************************************-->
+  <solution><p><m>\text{wavelength} = $lambda </m></p></solution>
+</problem>

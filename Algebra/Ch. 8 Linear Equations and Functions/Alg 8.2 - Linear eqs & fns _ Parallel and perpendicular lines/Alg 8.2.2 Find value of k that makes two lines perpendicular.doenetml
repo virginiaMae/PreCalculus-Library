@@ -1,0 +1,263 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 7HXNBNC1sQTN3mHNfFvBDB
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 614f8a54f1ae1563
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Find the value of k (y&#x2D;coordinate of a point on second line) that makes two lines perpendicular.  Graphing tool provided for visualizing the geometry of the problem.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-6" to="3" />
+  <selectFromSequence name="b" from="-4" to="4" />
+  <selectFromSequence name="c" from="2" to="5" />
+  <selectFromSequence name="d" from="-4" to="4" exclude="0" />
+  <selectFromSequence name="e" from="-3" to="4" />
+  <selectFromSequence name="f" from="0" to="7" />
+  <selectFromSequence name="g" from="2" to="5" />
+  <math name="line1x2" simplify="true">$a + $c</math>
+  <math name="line1y2" simplify="true">$b + $d</math>
+  <math name="line2x2" simplify="true">$e + $g</math>
+  <math name="sol" simplify="true">$f - ($g $c)/$d</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>f = $f</p>
+<p>g = $g</p>
+<p>line1x2 = $line1x2</p>
+<p>line1y2 = $line1y2</p>
+<p>line2x2 = $line2x2</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+
+<p>Find the value of <m>k</m> so that the two lines are perpendicular.</p>
+
+<p>Line 1 contains the points <m>($a, $b)</m> and <m>($line1x2, $line1y2)</m>. </p>
+<p>Line 2 contains the points <m>($e, $f)</m> and <m>($line2x2, k)</m>. </p>
+
+
+
+<p><alert>Answer: </alert> <m>k = </m>
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>$sol</answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+
+
+
+
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+  <setup>
+  <boolean name="info">$p1.rawRendererValue != <text></text> and $p2.rawRendererValue != <text></text> and $p3.rawRendererValue != <text></text> and $p4.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two lines are shown. The $line1.styleDescriptionWithNoun passes through $p1 and $p2. The $line2.styleDescriptionWithNoun passes through $p3 and $p4. The lines $result perpendicular. </case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$line1.slope = -1/$line2.slope">are</case>
+      <else>are not</else>
+    </conditionalContent>
+  </span>
+</setup>
+<p>Graph line through first two points: <m>P_1 = </m> <mathInput name="p1" />, <m>P_2 = </m> <mathInput name="p2" /></p>
+
+  <p>Graph line through second two points: <m>P_3 = </m> <mathInput name="p3" /> , <m>P_4 = </m> <mathInput name="p4" /></p>
+
+
+<figure>  
+<graph name="g1">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <line name="line1" through="$P1 $P2">
+    <label>Line 1</label>
+  </line>
+  <point name="P1" fixed="true" coords="$p1">
+    <label>$P1.coords</label>
+  </point>
+  <point name="P2" fixed="true" coords="$p2">
+    <label>$P2.coords</label>
+  </point>
+  <line name="line2" through="$P3 $P4" styleNumber="2">
+    <label>Line 2</label>
+  </line>
+  <point name="P3" fixed="true" coords="$p3" styleNumber="2">
+    <label>$P3.coords</label>
+  </point>
+  <point name="P4" fixed="true" coords="$p4" styleNumber="2">
+    <label>$P4.coords</label>
+  </point>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>  
+
+
+
+
+  
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<!-- To-do: show a right-angle symbol revealed when lines are correct. -->
+  <!-- 
+<aside><title>Optional Graphing tool</title>
+<sideBySide margins="5%" widths="30% 70%">
+<div><p>Graph line through first two points:</p> 
+  <p><m>P_1 = </m> <mathInput name="p1" /></p>
+  <p><m>P_2 = </m> <mathInput name="p2" /></p>
+
+  <p>Graph line through second two points:</p> 
+  <p><m>P_3 = </m> <mathInput name="p3" /></p>
+  <p><m>P_4 = </m> <mathInput name="p4" /></p>
+</div>
+
+  
+  
+<graph name="g1">
+  <line name="line1" through="$P1 $P2">
+    <label>Line 1</label>
+  </line>
+  <point name="P1" fixed="true" coords="$p1">
+    <label>$P1.coords</label>
+  </point>
+  <point name="P2" fixed="true" coords="$p2">
+    <label>$P2.coords</label>
+  </point>
+  <line name="line2" through="$P3 $P4" styleNumber="2">
+    <label>Line 2</label>
+  </line>
+  <point name="P3" fixed="true" coords="$p3" styleNumber="2">
+    <label>$P3.coords</label>
+  </point>
+  <point name="P4" fixed="true" coords="$p4" styleNumber="2">
+    <label>$P4.coords</label>
+  </point>
+</graph>
+  
+</sideBySide>
+
+</aside>  
+ -->
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>k = $sol</m></p>
+
+</solution>
+</problem>
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<div>  
+<setup>
+  <math name="a">8</math>
+  <math name="b">5</math>
+  <math name="c">1</math>
+  <math name="d">6</math>
+  <math name="e">4</math>
+  <math name="f">1</math>
+  <math name="g">2</math>
+  <math name="line1x2" simplify="true">$a + $c</math>
+  <math name="line1y2" simplify="true">$b + $d</math>
+</setup>
+<p>Here is a similar worked example:</p>
+
+<example>
+<p><em>Find the value of <m>k</m> so that the two lines are perpendicular.</em></p>
+<p><em>Line 1 contains the points <m>($a, $b)</m> and <m>($line1x2, $line1y2)</m>. </em></p>
+<p><em>Line 2 contains the points <m>(3, 9)</m> and <m>(15, k)</m>.</em></p>
+
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li><p>When two lines are perpendicular, their slopes are opposite in sign and reciprocal values. We first  compute the slope given the two points indicated for Line 1.</p></li>
+  <li><p><m>m = \frac{y_2 - y_1}{x_2 - x_1} = <math name="m1">($line1y2 - $b)/($line1x2 - $a)</math> = <math simplify="true" extend="$m1" /></m></p>
+  </li>
+  <li>The slope for Line 1 tells us that the slope for its perpendicular, Line 2, is <math name="mPerp">-1/6</math>. Therefore, we can substitute this value in the slope formula for Line 2, and solve for <m>k</m>
+    <md>
+      <mrow>$mPerp &amp;= <math>(k - 9)/(15 - 3)</math></mrow>
+      <mrow><math>$mPerp (12)</math> &amp;= k - 9</mrow>
+      <mrow>7 &amp;= k</mrow>
+    </md>
+  </li>
+  <li><p>We can graph our solution to check our answer:</p>
+    <figure>
+    <graph xmin="-1" xmax="19" ymin="-1" ymax="19">
+      <shortDescription>Two perpendicular intersecting lines on a coordinate plane. See disclosure triangle below the graph for further details.</shortDescription>
+      <description>A $line1.styleDescriptionWithNoun, with a steep positive slope passes through two points located at $P1 and $P2. A $line2.styleDescriptionWithNoun, with a shallow negative slope passes through two points located at $P3 and $P4. The two lines cross eachother at right angles, and a right angle symbol is shown at their point of intersection.</description>
+      <line name="line1" through="$P1 $P2">
+        <label>Line 1</label>
+      </line>
+      <point name="P1" fixed="true" coords="($a, $b)">
+        <label>$P1.coords</label>
+      </point>
+      <point name="P2" fixed="true" coords="($line1x2, $line1y2)">
+        <label>$P2.coords</label>
+      </point>
+      <line name="line2" through="$P3 $P4" styleNumber="2">
+        <label>Line 2</label>
+      </line>
+      <point name="P3" fixed="true" coords="(15,7)" styleNumber="2">
+        <label>$P3.coords</label>
+      </point>
+      <point name="P4" fixed="true" coords="(3,9)" styleNumber="2">
+        <label>$P4.coords</label>
+      </point>
+      <angle betweenLines="$line1 $line2"/>
+    </graph>
+      <caption>Graph of two lines through the given points</caption>
+    </figure>
+  </li>
+</ul>
+
+
+</example>
+</div>
+
+  </hint>
+

@@ -1,0 +1,177 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: kULAKQjEvxM9NCjpdz38qv
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: bd1c8f4dbe5df2fb
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Find the minimum of a quadratic function; parabola expressed in general form. Graphing tool provided for visualization of the geometry of the problem.
+The Worked Example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="h" from="1" to="5" />
+  <selectFromSequence name="k" from="-5" to="5" />
+  <selectFromSequence name="e" from="-1" to="1" exclude="0" />
+  <select name="a">
+    <option><math>3</math></option>
+    <option><math>2</math></option>
+    <option selectWeight="2"><math>1</math></option>
+  </select>
+
+  <math name="factoredExpr" expand="true" simplify="numberspreserveorder">$a(x - $e $h)^2 + $k</math>
+  <math name="hAns">$e $h</math>
+  <math name="b">-2 $a $e $h</math>
+  <math name="c">$a($e$h)^2 + $k</math>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>h = $h</p>
+<p>k = $k</p>
+<p>e = $e</p>
+<p>factoredExpr = $factoredExpr</p>
+<p>factoredExpr{expand} = $factoredExpr{expand}</p>
+<p>hAns = $hAns</p> -->
+
+<!--testing-->
+
+<p>Find the minimum value of the function 
+  <me>f(x) = $factoredExpr.</me>
+  <em>Note that the minimum value is a number.</em></p> 
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+
+  
+<p><alert>Answer: </alert> <m>\text{min} = </m> 
+  <answer name="ans9" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userMin" />
+    <award name="correct">
+      <when><mathInput isResponse="true" extend="$userMin" /> = $k</when>
+    </award>
+
+    <award name="usedH" credit="0">
+      <when><mathInput isResponse="true" extend="$userMin" /> = $hAns</when>
+    </award>
+  </answer>
+</p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  
+  <feedback condition="$usedH"><p>It looks like you computed the location of the minimum, rather than the min itself.</p>
+  </feedback>
+  <feedback condition="$ans9.numSubmissions > 2 and $ans9.creditAchieved != 1"> 
+    <p>The minimum of a quadratic function is equal to the value of the function at the vertex, when the parabola opens upwards (or, equivalently, when <m>a > 0</m>). We can determine the vertex from the given quadratic function <me>f(x) = ax^2 + bx + c</me> several different ways:</p>
+  <ul>
+    <li><p>Use the formula for the <m>x</m>-coordinate of the vertex given by <me>x = -\frac{b}{2a}.</me> For more information, see the textbook link labeled "Optimization using Parabolas" below.</p></li>
+    <li><p>Complete the square to obtain an equation in vertex form, i.e. transform the given equation into one that resembles <me>y = a(x - h)^2 + k.</me></p></li>
+  </ul>
+  </feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+<setup>
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $userX.rawRendererValue != <text></text> and $userMinGraph.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A parabola and a point are shown on the graph. The $givenParabola.styleDescription parabola has equation <m>y = $eq1</m> and opens upward.  The proposed minimum point is shown as a $userVertex.styleDescriptionWithNoun and is located at $userVertex. The proposed minimum point $result occur at the minimum of the function.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$userVertex = $givenParabola.minima">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+  
+<p>Graph parabola with given equation:</p> 
+  <p><m>f(x) = </m> <mathInput name="eq1" /></p>
+
+  <p>Graph a point at the proposed minimum value. How to find the coordinates of the vertex of a parabola from general form? Recall, there is a simple formula for the <m>x</m> value of the vertex, <math>x = -b/(2a)</math></p> 
+  <p><m>(x, f(x)) = \bigg( </m><mathInput name="userX" >
+    <shortDescription>Enter x coordinate</shortDescription>
+  </mathInput>, <mathInput name="userMinGraph" bindValueTo="$userMin" >
+    <shortDescription>Enter y coordinate or minimum value</shortDescription>
+  </mathInput> <m>\bigg)</m></p>
+
+
+<figure>
+<graph name="g1">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola">$eq1</function>
+  <point name="userVertex" fixed="true" styleNumber="5">($userX, $userMinGraph)
+    <label>$userVertex.coords</label>
+  </point>
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>  
+
+
+<p>If your solution is correct the graphed point will occur at the minimum value of the graphed function.</p>
+
+</aside>  
+
+    
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+<li>Using the formula for the <m>x</m>-coordinate of the vertex,
+  <md>
+    <mrow>x \amp= -\frac{b}{2a}</mrow>
+    <mrow>\amp= -\frac{<math simplify="true" extend="$b" />}{2(<math simplify="true" extend="$a" />)}</mrow>
+    <mrow>\amp= <math simplify="true" extend="$hAns" /></mrow>
+  </md></li>
+<li>Evaluate the function <m>f</m> at the input value <m>x = <math simplify="true" extend="$hAns" /></m>
+  <md>
+    <mrow>f(x) \amp= <math expand="true" extend="$factoredExpr" /></mrow>
+    <mrow>f(<math simplify="true" extend="$hAns" />)\amp= <math><math simplify="true" extend="$a" />(<math simplify="true" extend="$hAns" />)^2 + <math simplify="true" extend="$b" />(<math simplify="true" extend="$hAns" />) + <math simplify="true" extend="$c" /></math></mrow>
+    <mrow>\amp= $k</mrow>
+  </md></li>
+  <li>The minimum value of the function is <m>$k.</m></li>
+</ul>
+    
+
+</solution>
+</problem>
+
+

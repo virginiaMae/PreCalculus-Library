@@ -1,0 +1,146 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 7gE5djQYBW9GVjtcGjkPaK
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: c58ee6eca9307704
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given the endpoints of a vector, write it out in component form. Graphing tool provided for visualization of the geometry of the problem.
+
+*************************************************************-->
+<problem><title />
+<setup>
+<selectFromSequence name="s1" numToSelect="4" from="-5" to="5" />
+  <number name="xa" extend="$s1[1]"/>
+  <number name="xb" extend="$s1[2]"/>
+  <number name="ya" extend="$s1[3]"/>
+  <number name="yb" extend="$s1[4]"/>
+<point name="P" coords="($xa, $ya)" />
+<point name="Q" coords="($xb, $yb)" />
+<math name="solx" simplify="true">$xb - $xa</math>
+<math name="soly" simplify="true">$yb - $ya</math>
+</setup>
+  
+<!-- testing -->
+<!-- <p>xa = $xa</p>
+<p>xb = $xb</p>
+<p>ya = $ya</p>
+<p>yb = $yb</p>
+<p>v.displacement[1] = $v.displacement[1]</p>
+<p>solx = $solx</p>
+<p>soly = $soly</p> -->
+<!--testing-->
+
+<p>Find the vector <m>\overrightarrow{PQ}</m> that begins at the point $P and ends at the point $Q.</p>
+
+<!--*********************************************
+           User Input
+**********************************************-->
+<p><alert>Answer (2 parts)</alert></p>
+<p><mathInput name="userPQx" disabled="$ans1.creditAchieved = 1"><label><m>x</m>-component of vector = </label></mathInput></p>  
+<p><mathInput name="userPQy" disabled="$ans1.creditAchieved = 1"><label><m>y</m>-component of vector = </label></mathInput>
+
+
+  <answer name="ans1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" disableAfterCorrect>
+     <award name="correct1">
+      <when>$userPQx = $solx and $userPQy = $soly</when>
+    </award>
+  </answer></p>
+  
+<p>In Cartesian form, your vector is <m>\overrightarrow{PQ} = \langle $userPQx, $userPQy \rangle</m></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct1 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+
+
+<!--*********************************************
+          Graphing Tool
+**********************************************-->
+<aside><title>Optional Graphing Tool</title>
+<p>Enter the given coordinates of the points for the vector's head and tail, or just drag the head and tail of the vector to the correct locations. Then you can visually read the <m>x</m>-component and <m>y</m>-components of the vector's displacement from the grid.</p>
+
+<setup>
+  <boolean name="info">$graphCompTail.rawRendererValue != <text></text> and $graphCompHead.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A $v.styleDescriptionWithNoun is shown. The tail of the vector is located at $graphCompTail and the head of the vector is located at $graphCompHead. From tail to head, the "motion" of the vector is <math><abs>$v.x1</abs></math> $dir1 in the horizontal direction and <math><abs>$v.x2</abs></math> $dir2 in the vertical direction.</case>
+    </conditionalContent>
+  </span>
+  <span name="dir1">
+    <conditionalContent>
+      <case condition="$v.x1 > 0">spaces to the right</case>
+      <case condition="$v.x1 < 0">spaces to the left</case>
+      <case condition="$v.x1 = 0">spaces</case>
+    </conditionalContent>
+  </span>
+   <span name="dir2">
+    <conditionalContent>
+      <case condition="$v.x2 > 0">spaces upward</case>
+      <case condition="$v.x2 < 0">spaces downward</case>
+      <case condition="$v.x2 = 0">spaces</case>
+    </conditionalContent>
+  </span>
+</setup>
+
+<p>Beginning (tail) of vector: 
+  <mathInput name="graphCompTail" prefill="(0,0)">
+    <label><m>\langle x , y \rangle = </m></label>
+    <description>delete and enter new coordinates</description>
+  </mathInput>
+</p>
+
+<p>End (head) of vector: 
+  <mathInput name="graphCompHead" prefill="(4,0)">
+    <label><m>\langle x , y \rangle = </m></label>
+    <description>delete and enter new coordinates</description>
+  </mathInput>
+</p>
+
+<figure>
+<graph grid="1 1" xmin="-6" xmax="6" ymin="-6" ymax="6">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+<point name="pT" layer="2" hide="true">$graphCompTail
+  <constrainToGrid />
+</point>
+<point name="pH" layer="2" hide="true">$graphCompHead
+  <constrainToGrid />
+</point>
+<vector name="v" head="$pH" tail="$pT" />
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+
+</aside>
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>  
+<p><m>\overrightarrow{PQ} = \langle $solx, $soly \rangle</m></p>
+</solution>
+</problem>
+
+
+

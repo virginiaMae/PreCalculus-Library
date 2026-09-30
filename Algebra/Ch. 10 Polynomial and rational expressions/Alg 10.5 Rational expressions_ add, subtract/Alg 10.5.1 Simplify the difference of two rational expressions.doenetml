@@ -1,0 +1,84 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: gB7ZRTX1LXPp6GtwhYPpxg
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 86cf6c7b56f60075
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Factor and simplify a difference of two rational expressions. Find the common denominator of two rational expressions. Expand and simplify the difference in the numerator.
+Step&#x2D;by&#x2D;step solution provided.
+*************************************************************-->
+<problem><title />
+
+<setup>
+  <selectFromSequence name="a" from="1" to="12" />
+  <math name="c" simplify="true">$a - $b</math>
+  <selectFromSequence name="b" from="-5" to="5" exclude="$a 0" />
+  <math name="topLeftFactor" simplify="true">x-$a</math>
+  <math name="xPlusBFactor" simplify="true">x+$b</math>
+  <math name="bottomLeftFactor">(x + $a)(x - $c)</math>
+  <math name="bottomRightFactor">(x + $a)(x + $b)</math>
+  <math name="fullExpression"><math expand="true" extend="$topLeftFactor" />/<math expand="true" extend="$bottomLeftFactor" /> - x/<math expand="true" extend="$bottomRightFactor" /></math>
+  <math name="sol" simplify="true">-$a $b</math>
+  <math name="fullSol" simplify="true">$sol/((x+$a)(x-$c)(x+$b))</math>
+</setup>
+<!--Parameters are selected to force a single constant term in the final numerator. This constant term will be equal to &#x2D;$a$b  -->
+
+<!--testing-->
+<!-- <p>sol from parameters = $sol</p>
+<p>full expr from parameters= $fullSol</p>
+<p><boolean name="checkWork">$fullSol = $fullExpression</boolean></p> -->
+<!--testing-->
+
+
+
+  <p>When <me>$fullExpression</me> is combined into a single fraction, the <alert>numerator</alert> will be</p>
+    
+<p><alert>Answer:</alert> The numerator is <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>-$a $b</answer></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  
+<hint>
+<p>Process:</p>
+    <ul>
+      <li>Factor the denominators</li>
+      <li>Find a common denominator by suppling the missing factors</li>
+      <li>Expand the numerators</li>
+      <li>Combine like terms in the numerator.</li>
+    </ul>
+    <p>Warning: be careful with the negative sign</p>
+    <p>Hint: the numerator will be a constant</p>
+</hint>
+
+
+  
+<solution>
+<p>Remember, the problem is just asking for the value in the numerator after simplification. Your final response then is just a number.</p>
+  <md>
+    <mrow>$fullExpression \amp= \frac{$topLeftFactor}{$bottomLeftFactor} - \frac{x}{$bottomRightFactor}</mrow>
+    <mrow>\amp=\frac{(x-$a)($xPlusBFactor)}{(x+$a)(x-$c)($xPlusBFactor)} - \frac{x(x-$c)}{(x+$a)(x-$c)($xPlusBFactor)}</mrow>
+    <mrow>\amp= \frac{(x-$a)($xPlusBFactor) - x(x-$c)}{(x+$a)(x-$c)($xPlusBFactor)}</mrow>
+    <mrow>\amp= \frac{$sol}{(x+$a)(x-$c)($xPlusBFactor)} \;\; \text{simplification complete!}</mrow>
+  </md>
+<p><alert>Answer:</alert> The numerator is $sol.</p>
+</solution>
+</problem>

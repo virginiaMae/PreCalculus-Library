@@ -1,0 +1,122 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: kP85uNr3RWiZrBHVKpUJiX
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 87d54ed2d22fa309
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: A randomized multiple-choice problem in which the student determines which x value satisfies a given inequality. The algebraic manipulations always result in the need to reverse the direction of inequality for this version (if x is solved for on the left hand side). There are 3 versions of the problem.
+
+Version 1: ax + c >= bx + d ; always reverse direction of inequality
+Version 2: c - ax >= d  - bx ; never reverse direction of inequality
+Version 3: ax + c <= d + bx ; sometimes reverse direction of inequality
+
+(BA-Basics #101 BA1750)
+
+
+*************************************************************-->
+<problem>
+<setup>
+  <selectFromSequence name="a" from="2" to="5" />
+  <selectFromSequence name="b" from="6" to="10" />
+  <selectFromSequence name="c" from="-4" to="4" exclude="0" />
+  <selectFromSequence name="f" from="-5" to="5" exclude="0" />
+  <math name="q" simplify="true">($a - $b)*$f</math>
+  <math name="d" simplify="true">$q + $c</math>
+  <math name="expr" simplify="numberspreserveorder">$a x + $c >= $b x + $d</math>
+  <math name="choice1" simplify="numberspreserveorder">x &lt;= ($d - $c)/($a - $b)</math>
+  <math name="choice2" simplify="numberspreserveorder">x >= -($d - $c)/($a - $b)</math>
+  <math name="choice3" simplify="numberspreserveorder">x &lt;= -($d - $c)/($a - $b) </math>
+  <math name="choice4" simplify="numberspreserveorder">x >= ($d + $c)/($a - $b)</math>
+  <math name="choice5" simplify="numberspreserveorder">x &lt;= ($d + $c)/($a - $b)</math>
+
+</setup>
+
+<!--******************************************************
+            Begin testing
+*******************************************************-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>f = $f</p>
+<p>q = $q</p>
+<p>expr = $expr</p>
+<p>choice1 = $choice1</p>
+<p>choice2 = $choice2</p>
+<p>choice3 = $choice3</p>
+<p>choice4 = $choice4</p>
+<p>choice5 = $choice5</p> -->
+<!--******************************************************
+            End testing
+*******************************************************-->
+
+<p>Which <m>x</m> value satisfies the following inequality? </p>
+  <me>$expr</me>
+
+<!--*********************************************
+            User solution input
+**********************************************-->  
+
+
+<p><alert>Answer:</alert></p>
+<answer name="ans1" disableAfterCorrect shuffleOrder maxNumAttempts="2">
+  <choice credit="1">$choice1</choice>
+  <choice>$choice2</choice>
+  <choice>$choice3</choice>
+  <choice>$choice4</choice>
+  <choice>$choice5</choice>
+</answer>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+  <p><m>$choice1</m></p>
+</solution>
+</problem>
+<!--******************************************************
+        Style Definitions
+*******************************************************-->  
+<setup>
+<styleDefinitions>
+<!--blue, styleNumber 1 corrolary-->
+<styleDefinition styleNumber="7" fillColor="#648FFF" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#648FFF" />
+<!--red, styleNumber 2 corrolary-->
+<styleDefinition styleNumber="8" fillColor="#D4042D" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#D4042D" lineColor="#D4042D" lineOpacity="0.7" lineWidth="4" />
+<!--orange, styleNumber 3 corrolary-->
+<styleDefinition styleNumber="9" fillColor="#F19143" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#F19143" lineColor="#F19143" lineOpacity="0.7" lineWidth="4" />
+<!--purple, styleNumber 4 corrolary-->
+<styleDefinition styleNumber="10" fillColor="#644CD6" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#644CD6" lineColor="#644CD6" lineOpacity="0.7" lineWidth="4" />
+<!--black, styleNumber 5 corrolary-->
+<styleDefinition styleNumber="11" fillColor="black" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="black" lineColor="black" lineOpacity="0.7" lineWidth="4" />
+<!--green, styleNumber 1 but green corrolary-->
+<styleDefinition styleNumber="12" fillColor="#469152" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#469152" lineColor="#469152" lineOpacity="0.7" lineWidth="4" />
+</styleDefinitions>
+</setup>
+

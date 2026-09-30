@@ -1,0 +1,122 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 19H7eBxn3ZHQuHZfA7utHk
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: e883ba2374214db0
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute the domain of a function with a square root. Users can answer using a graphical numberline, enter the interval in the input box using inequalities, or interval notation.
+
+A graphing tool is provided to help visualize the geometry of the problem, and a worked example. To remove the graphing tool, comment out the <aside> portion of the document. To remove the worked example, comment out the <hint>.
+
+(BA&#x2D;Fns #16 BA1704)
+
+*************************************************************-->
+
+
+<problem><title />
+<setup>
+  <select name="a">2 3 4</select>
+  <selectFromSequence name="b" from="-6" to="6" exclude="-1 0 1" />
+  <function name="f" simplify="numbersPreserveOrder" styleNumber="5">sqrt($a x + $b)
+    <label><m>f(x)</m></label>
+  </function>
+   <math name="interval" simplify="numberspreserveorder">[-$b/$a, infinity)
+  </math>
+  <math name="ineqSol" simplify="numberspreserveorder">x >= -$b/$a
+  </math>
+  <math name="endPt" simplify>(-$b/$a,0)</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>f = $f</p>
+<p>interval = $interval</p>
+<p>ineqSol = $ineqSol</p> -->
+<!--testing-->
+
+ 
+<p>What is the <alert>domain</alert> of the function:</p>
+<me>f(x) = <math simplify="numbersPreserveOrder" extend="$f.formula" /></me>
+
+
+
+<p><alert>Answer:</alert> 
+  <answer name="ans1" disableAfterCorrect="true" forceFullCheckworkButton="true">
+    <description>You can enter the domain as an interval, such as <m>[0,a)</m> or an inequality involving <m>x</m>, such as <m>0 \leq x &lt; a</m></description>
+    <mathInput name="userDomain" />
+    <award name="allCorrect">
+      <when>$userDomain = $interval or $userDomain = $ineqSol
+      </when>
+    </award>
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+  
+<aside><title>Optional Graphing tool</title>
+<p>Graph function: <m>\;f(x) = </m><mathInput name="mi" /></p>
+  <setup>
+  <function name="miFunction">$mi</function>
+  <boolean name="info">$mi.rawRendererValue != <text /></boolean>
+  <boolean name="match">$mi = $f</boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info and $match">A $miFunction.styleDescription square root function is shown. This takes the shape of a curve that begins at the point $endPt, rises above the x-axis with a steep curvature, and then progresses upward and in the positive x-direction with a gradually decreasing curvature. If one zooms out on the graph, the curve appears to continue indefinitely in that direction.</case>
+      <else>The function you entered in the graphing tool does not match the given function, so no description is available.</else>
+    </conditionalContent>
+  </span>  
+  </setup>
+
+<figure>
+<graph>
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  $miFunction
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>    
+
+
+
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>$interval or $ineqSol</p>
+</solution>
+</problem>
+
+

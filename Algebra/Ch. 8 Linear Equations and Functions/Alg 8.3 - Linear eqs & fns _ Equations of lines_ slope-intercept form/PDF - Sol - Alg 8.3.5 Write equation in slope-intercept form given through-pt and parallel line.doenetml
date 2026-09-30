@@ -1,0 +1,183 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: ii15yYE9Wp3LtUbNszvEyZ
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 97e537ba1bca0ba1
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Write equation in slope&#x2D;intercept form given a through&#x2D;pt and parallel line.  Graphing tool provided for visualizing the geometry of the problem.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <!-- <selectFromSequence name="a" from="-6" to="6" />
+  <selectFromSequence name="b" from="-6" to="6" />
+  <selectFromSequence name="c" from="1" to="6" />
+  <selectFromSequence name="d" from="1" to="6" />
+  <selectFromSequence name="e" from="-1" to="1" exclude="0" />
+  <selectFromSequence name="f" from="-6" to="6" /> -->
+
+  <number name="a">6</number>
+  <number name="b">3</number>
+  <number name="c">4</number>
+  <number name="d">6</number>
+  <number name="e">1</number>
+  <number name="f">-1</number>
+  <math name="m" simplify="true">($c$e)/($d)</math>
+  <math name="yInt">-$c$e$a/$d + $b</math>
+  <math name="correctEq">$m x + $yInt</math> 
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>f = $f</p>
+<p>m = $m</p>
+<p>yInt = $yInt</p>
+<p>yInt = $yInt{simplify}</p>
+<p>correctEq = $correctEq{simplify}</p> -->
+<!--testing-->
+
+
+<p>Find the equation of the line through the point <m>($a, $b)</m> and parallel to the line <m>y = <math name="dispEq"><math simplify="numbersPreserveOrder" extend="$m"/> x + $f</math></m>.  Express the equation of the line in <term>slope-intercept form</term>, <m>y = mx + b</m>.</p>
+
+
+
+<!-- <p><alert>Answer:</alert> <m>y = </m></p>
+<graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
+</graph>  -->
+  
+  
+  <!-- <answer name="ans15" disableAfterCorrect forceFullCheckworkButton>
+  
+  <mathInput name="userEq" />
+    <award name="basicCorrect">
+      <when>$userEq = $correctEq</when>
+    </award>
+    <award name="correctPattern1">
+    <when> $userEq = $correctEq and 
+      <matchesPattern pattern="()x + ()" allowImplicitIdentities="true">$userEq</matchesPattern> 
+    </when>
+    </award>
+    <award name="correctPattern2">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="()x - ()" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+    <award name="correctPattern3">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="() + ()x" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+    <award name="correctPattern4">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="() - ()x" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+ 
+  <award name="correctAndZeroIntercept">
+    <conditionalContent condition="$yInt = 0">
+      <when> $userEq = $correctEq and <matchesPattern pattern="()x">$userEq</matchesPattern></when>
+    </conditionalContent>
+  </award>
+  <award name="noIntercept" credit="0">
+    <conditionalContent condition="$yInt != 0">
+      <when>$userEq = $m x</when>
+    </conditionalContent>
+  </award>
+    
+  <award name="notAnEquationInX" symbolicEquality="true" simplifyOnCompare="true" credit="0">  
+        <when>$userEq = $m + $yInt
+        </when>
+      </award>
+</answer></p> -->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Since we are given the parallel line, we know that the slope must be <m>m = <math simplify="true" extend="$m" /></m>.
+  <li>Determine the <m>y</m>-intercept, using the given point <m>($a,$b)</m>:
+    <md>
+  <mrow>y \amp= $m x + b \amp\text{slope-intercept form}</mrow>
+  <mrow>$b \amp= $m \cdot $a + b\amp\text{substitute known values}</mrow>
+  <mrow><math simplify="true" extend="$yInt" /> \amp= b \amp\text{simplify}</mrow>
+</md></li>
+<p>With known slope and <m>y</m>-intercept, we can now write the equation of the line:
+  <me>y = <math simplify="true" extend="$correctEq" />.</me></p>
+  </li>
+</ul>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<!-- <hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p>
+<example>
+<p><em>Find the equation of the line through the point <m>($a, $b)</m> and parallel to the line <m>y = <math simplify="numbersPreserveOrder"><math simplify="true" extend="$m" /> x + $f</math></m></em></p>
+
+
+<setup>
+  <math name="a">2</math>
+  <math name="b">12</math>
+  <math name="c">3</math>
+  <math name="d">8</math>
+  <math name="e">4</math>
+  <math name="f">5</math>
+  <math name="m" simplify="true">($c$e)/($d)</math>
+  <math name="yInt" simplify="true">-$c$e$a/$d + $b</math>
+  <math name="correctEq">$m x + $yInt</math> 
+</setup>
+
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li>Since we are given the parallel line, we know that the slope must be <m>m = <math simplify="true" extend="$m" /></m>.
+  <li>Determine the <m>y</m>-intercept, using the given point <m>($a,$b)</m>:
+    <md>
+  <mrow>y \amp= $m x + b \amp\text{slope-intercept form}</mrow>
+  <mrow>$b \amp= $m \cdot $a + b\amp\text{substitute known values}</mrow>
+  <mrow><math simplify="true" extend="$yInt" /> \amp= b \amp\text{simplify}</mrow>
+</md></li>
+<p>With known slope and <m>y</m>-intercept, we can now write the equation of the line:
+  <me>y = <math simplify="true" extend="$correctEq" />.</me></p>
+  </li>
+</ul>
+
+<p>We can check by graphing:</p>
+  <figure>
+  <graph grid="true" xmin="-4" ymin="-4" xmax="10" ymax="20">
+    <description>A $main.styleDescriptionWithNoun with positive slope is shown passing through two points on a coordinate grid. This line is our solution and has the equation <m>y = $correctEq</m>. The left-most point is the y-intercept and is located at <m>(0,9)</m>. Above and to the right, the second point is located at <m>(2,12)</m>. A parallel $parLine.styleDescriptionWithNoun is shown with to the right of the $main.styleDescriptionWithNoun with equation <m>y = $m x + $f</m>.</description>
+    <line name="main" fixed="true" applyStyleToLabel="true" labelPosition="upperleft">y = $correctEq
+      <label><m>y = <math simplify="true" extend="$correctEq" /></m></label>
+    </line>
+    <point name="knownPoint" fixed="true" styleNumber="2" labelPosition="lowerright" applyStyleToLabel="true">($a,$b)
+      <label><m>($a,$b)</m></label>
+    </point>
+    <point name="yIntDemo" fixed="true" styleNumber="5" applyStyleToLabel="true" labelPosition="left">(0,$yInt)
+      <label><m>(0,$yInt)</m></label>
+    </point>
+    <line name="parLine" fixed="true" applyStyleToLabel="true" labelPosition="lowerRight" styleNumber="3">y = $m x + $f
+      <label><m>y = $m x + $f</m></label>
+    </line>
+  </graph>
+    <caption>Graph of <m>$y = $correctEq</m> and parallel line</caption>
+  </figure>
+</example>
+
+  </hint>
+   -->

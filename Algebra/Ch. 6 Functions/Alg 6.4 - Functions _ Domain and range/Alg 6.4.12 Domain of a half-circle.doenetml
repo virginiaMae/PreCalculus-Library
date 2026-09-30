@@ -1,0 +1,145 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 2LnKNnoUYWEfdzbYWs7Mqn
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: b839016b7bcee8bf
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute the domain of a half circle. Intervals may be entered using a graphical tool, or using inequalities or intervals in the input box.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="1" to="10" />
+  <math name="b" simplify="true">$a^2</math>
+  <select name="c">-1 1</select>
+  <function name="f" simplify="numbersPreserveOrder" styleNumber="5">$c sqrt($b - x^2)
+    <label><m>f(x)</m></label>
+  </function>
+  <math name="interval">[-$a,$a]</math>
+  <subsetOfReals name="ineq">[-$a,$a]</subsetOfReals>
+  <math simplify name="yInt">$c sqrt($b)</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>f = $f</p>
+<p>interval = $interval</p>
+<p>yInt = $yInt</p> -->
+<!--testing-->
+
+
+
+
+<p>What is the <alert>domain</alert> of the function:</p>
+<m>f(x) = <math simplify="numbersPreserveOrder" extend="$f.formula" /></m>
+
+
+<figure>
+<graph  xmin="-$a-2" xmax="$a + 2" ymin="-$a - 2" ymax="$a + 2" showNavigation="false" showBorder="false">
+  <shortDescription>A semicircular function. See disclosure triangle below the graph for more details.</shortDescription>
+  <description>A semicircular function that intersects the x-axis at negative $a and $a, and intersects the y-axis at $yInt</description>
+  c
+  $f
+</graph>
+<caption>Graph of function <m>f</m></caption>
+</figure>
+
+
+  
+<p><alert>Answer: </alert> 
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <description>You can enter the domain as an interval, such as <m>[0,a)</m> or an inequality involving <m>x</m>, such as <m>0 \leq x < a</m></description>
+    <mathInput name="userDomain" />
+    <award name="allCorrect">
+      <when>$userDomain = $interval or $userDomain = <subsetOfReals displayMode="inequalities">$interval</subsetOfReals></when>
+    </award>
+  </answer>
+</p>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+  
+ 
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>$interval or <subsetOfReals displayMode="inequalities">$interval</subsetOfReals></p>
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+
+<example>
+  <setup>
+  <math name="a">12</math>
+  <math name="b" simplify="true">$a^2</math>
+  <function name="f" styleNumber="5">sqrt($b - x^2)</function>
+  <math name="interval">[-$a,$a]</math>
+  <math simplify name="yInt">$c sqrt($b)</math>
+</setup>
+<p><em>The domain of the function, <m>f(x) = $f</m> <nbsp /><nbsp /> is:</em></p>
+
+
+
+<figure>
+<graph  xmin="-$a-2" xmax="$a + 2" ymin="-$a - 2" ymax="$a + 2" showNavigation="false">
+  <shortDescription>A semicircular function. See disclosure triangle below the graph for more details.</shortDescription>
+  <description>A semicircular function that intersects the x-axis at negative $a and $a, and intersects the y-axis at $yInt</description>
+    $f
+</graph>
+<caption>Graph of function <m>f</m></caption>
+</figure>
+
+  
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li><p>The <term>domain</term> of a function consists of the interval of input values over which the function is defined. Notice that the given function involves a square root operation. Since our function is defined for real numbers only, we know that the expression under the square root cannot evaluate to a negative number. For what values of the input, <m>x</m>, is the expression under the square root a non-negative number?
+    <md>
+      <mrow>$b - x^2 &amp;\geq 0</mrow>
+      <mrow>$b &amp;\geq x^2</mrow>
+      <mrow>\pm \sqrt{$b} &amp;\geq x</mrow>
+      <mrow>\pm $a &amp;\geq x</mrow>
+    </md>
+Notice that we must also consider negative values for <m>x</m>, since <m>x</m> is squared in our original expression.</p></li>
+
+  <li><p>We now know that our function is defined everywhere between <m>-$a</m> and <m>$a</m>. In interval notation, we can write this as <math>[-$a,$a]</math>.</p>
+  </li>
+</ul>
+</example>
+
+</hint>
+  
+

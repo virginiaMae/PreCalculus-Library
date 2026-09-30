@@ -1,0 +1,16 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: hb1BAznN3qs1qzdZvJg5pc
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: bee3b208a861fbc0
+-->
+<!-- Suppose A is in [Quadrant] and [Trigonometric Function (A)] = x, and B is in [Quadrant] and [Trigonometric Function (B)] = y. Write an expression for [Trigonometric Expression] in terms of x and y. -->
+
+<p>Suppose <m>A</m> is in 
+  <choiceInput inline name="QuadA">
+    <choice>Quad I</choice>
+    <choice>Quad II</choice>
+    <choice>Quad III</choice>
+    <choice>Quad IV</choice>
+  </choiceInput>.
+</p>

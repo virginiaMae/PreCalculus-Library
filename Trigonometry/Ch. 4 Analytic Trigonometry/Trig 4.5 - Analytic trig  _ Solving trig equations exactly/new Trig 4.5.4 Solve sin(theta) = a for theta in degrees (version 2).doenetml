@@ -1,0 +1,243 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: m5PPqmyBZPKTthTmoqvpJH
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: 160d2d7749c9ceac
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Solve the trigonometric equation sin(theta) = a for theta, where a values are selected from the unit circle. Four nonnegative solutions and two negative solutions for theta are required, as well as the period. A graphical tool is provided for visualization of solutions (graph the curve; do the solution points lie on the curve?)
+
+This problem has two variants:
+Variant 1: positive a values
+Variant 2: negative a values
+
+The remaining <option> components may be un&#x2D;commented to condense the problem into a single variant.
+
+*************************************************************--> 
+
+<variantControl numVariants="26"/>
+<problem><title />
+<setup>
+ <select name="s1" >
+   <option>
+     <math>-1/2</math>
+     <math>330</math>
+     <math>330</math>
+     <math>210</math>
+   </option>
+   <option>
+     <math>-sqrt(2)/2</math>
+     <math>315</math>
+     <math>315</math>
+     <math>225</math>
+   </option>
+   <option>
+     <math>-sqrt(3)/2</math>
+     <math>300</math>
+     <math>300</math>
+     <math>240</math>
+   </option>
+   <option>
+     <math>-1</math>
+     <math>270</math>
+     <math>270</math>
+     <math>270</math>
+   </option>
+ </select>
+  <math name="a" extend="$s1[1][1]"/>
+  <math name="theta1" extend="$s1[1][2]"/>
+  <math name="offset1" extend="$s1[1][3]"/>
+  <math name="offset2" extend="$s1[1][4]"/>
+  <boolean name="test">$a = sin($theta1 pi/180)</boolean>
+  <number name="zeroF" fixed="true">0</number>
+  <math name="eq">sin(theta) = $a</math>
+  <math name="period">2pi</math>
+  <math name="periodD">360</math>
+  
+  <periodicSet name="sol" period="$periodD" offsets="$offset1 $offset2" minIndexAsList="-2" maxIndexAsList="4" />
+
+
+</setup>
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>theta1 = $theta1</p>
+<p>offset1 = $offset1</p>
+<p>offset2 = $offset2</p>
+<p>eq = $eq</p>
+<p>test = $test</p>
+<p>period = $period</p>
+<p>periodD = $periodD</p> -->
+<!--testing-->
+
+<p>Find the angles in degrees that solve the equation below. Enter two angles and how often the pattern repeats (the period). Then, check to make sure the periodic set that is shown accurately represents your solution.</p> 
+  
+<p>Express your answer in degrees (but do not write the degree symbol in your answer.)</p>
+<me>$eq</me>
+
+
+<setup>
+  <boolean name="theta1Valid" allowedErrorInNumbers="0.00001" allowedErrorIsAbsolute="true">sin($userTheta1 pi/180) = $a</boolean>
+
+  
+  <math name="refAngle2">$userTheta2 - $userTheta1</math>
+  <boolean name="theta2Valid" allowedErrorInNumbers="0.00001" allowedErrorIsAbsolute="true">sin($userTheta2 pi/180) = $a</boolean>
+  <boolean name="theta2Unique">
+  $userTheta2 != $userTheta1</boolean>  
+
+  <boolean name="periodCorrect">$userPeriod = $periodD</boolean>
+</setup>
+
+
+
+<p><alert>Answer:</alert> </p>
+  
+<p>List two angles from the set of solutions, and the period.</p>
+<p><mathInput name="userTheta1" disabled="$ans1.creditAchieved = 1">
+  <label><m>\theta_1 = </m></label></mathInput><m>^{\circ}</m>, <mathInput name="userTheta2" disabled="$ans1.creditAchieved = 1">
+  <label><m>\;\theta_2 = </m></label></mathInput><m>^{\circ}</m></p>
+ 
+<p><mathInput name="userPeriod" disabled="$ans1.creditAchieved = 1"><label><m>\text{Period} = </m></label></mathInput><m>^{\circ}</m></p>
+
+<setup>
+    <periodicSet name="userSet" period="$userPeriod" offsets="$userTheta1 $userTheta2" minIndexAsList="-2" maxIndexAsList="4" /> 
+</setup>
+<p>The set of solutions you have entered is: 
+
+  <m>\theta = \{$userSet.asList\}^{\circ}</m></p>
+
+<p>
+<answer name="ans1" disableAfterCorrect>
+  <award name="correct">
+    <when>$userSet = $sol and $periodCorrect and $theta2Unique</when>
+  </award>
+</answer></p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$periodD != $userPeriod and $ans1.responseHasBeenSubmitted">The period is incorrect.</feedback>
+
+  <feedback condition="$theta2Unique = false and $ans1.responseHasBeenSubmitted = true">Provide two unique angles.</feedback>
+
+
+
+
+  
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<ul> 
+<li><p>
+  <m>\theta = \{$sol.asList\}^{\circ}</m></p>
+</li>
+<li>
+<p>The period is <m>$periodD^{\circ}</m></p></li>
+</ul>
+</solution>
+
+
+
+
+
+
+<!--*********************************************
+           Graphing Tool
+**********************************************-->
+<!-- 
+<aside><title>Graphing Tool</title>
+
+<setup>
+  <function name="userF" variables="theta">$userEq</function>
+  <line name="userLine" styleNumber="8">y = $userRHS</line>
+  <point name="p1" styleNumber="9" showCoordsWhenDragging="false" fixLocation="true">($userTheta1G pi/180, $a)
+    <label><m>P_1</m></label>
+  </point>
+  <point name="p2" styleNumber="10" showCoordsWhenDragging="false" fixLocation="true">($userTheta2G pi/180, $a)
+    <label><m>P_2</m></label>
+  </point>
+  <point name="p3" styleNumber="11" showCoordsWhenDragging="false" fixLocation="true">($userTheta3G pi/180, $a)
+    <label><m>P_3</m></label>
+  </point>
+  <point name="p4" styleNumber="12" showCoordsWhenDragging="false" fixLocation="true">($userTheta4G pi/180, $a)
+    <label><m>P_4</m></label>
+  </point>
+  <point name="p5" styleNumber="11" showCoordsWhenDragging="false" fixLocation="true">($userTheta5G pi/180, $a)
+    <label><m>P_5</m></label>
+  </point>
+  <point name="p6" styleNumber="12" showCoordsWhenDragging="false" fixLocation="true">($userTheta6G pi/180, $a)
+    <label><m>P_6</m></label>
+  </point>
+  <function name="onePeriodF" domain="[$p1.x, $p1.x + $period]" styleNumber="9">$userF</function>
+</setup>
+  
+<sideBySide widths="30% 70%">
+<div>
+  <p>Enter the left-hand side of the given equation as a function of <m>\theta</m><footnote>To enter the greek letter, type "theta"</footnote>:</p>
+  <p><m>f(\theta) = </m><mathInput name="userEq" /></p>
+  <p>Graph the right-hand side as a line.</p>
+  <p><m>y = </m><mathInput name="userRHS" /></p>
+  
+  <p>Note, <m>f(\theta) = y</m> at the intersection points.</p>
+</div>
+
+<div>  
+  <graph xmin="-4pi" xmax="9pi" ymin="-2" ymax="2" displayXAxisTickLabels="false" aspectRatio="4/3">
+   $userF $userLine $p1 $p2 $p3 $p4 $p5 $p6
+    <function extend="$onePeriodF" hide="!$highlight" />
+    <regionBetweenCurveXAxis name="region" function="$onePeriodF" styleNumber="3" boundaryValues="$p1.x ($p1.x + $period)" hide="!$highlight" />
+    <label anchor="(5pi, -1.5)">Note, angles entered in degrees have been converted to radians for graphing.</label>
+  </graph>
+  <booleanInput name="highlight" prefill="true">
+    <label>Highlight one period</label>
+  </booleanInput><footnote>Enter the function value, and a value for the first point to activate this feature.</footnote>
+</div>
+</sideBySide>
+
+  
+<sideBySide>
+<div>
+  <p>Check non-negative intersection points, <m>(\theta, $a)</m>:</p>
+  <p><m>P_1 = \bigg( </m> <mathInput name="userTheta1G" bindValueTo="$userTheta1" /><m>^{\circ}, $a\bigg)</m></p>
+  
+  <p><m>P_2 = \bigg( </m> <mathInput name="userTheta2G" bindValueTo="$userTheta2" /><m>^{\circ}, $a\bigg)</m></p>
+
+  <p><m>P_3 = \bigg( </m> <mathInput name="userTheta3G" bindValueTo="$userTheta3" /><m>^{\circ}, $a\bigg)</m></p>
+
+  <p><m>P_4 = \bigg( </m> <mathInput name="userTheta4G" bindValueTo="$userTheta4" /><m>^{\circ}, $a\bigg)</m></p>
+</div>
+
+<div>
+  <p>Check negative intersection points, <m>(\theta, $a)</m>:</p>
+  <p><m>P_5 = \bigg( </m> <mathInput name="userTheta5G" bindValueTo="$userTheta5" /><m>^{\circ}, $a\bigg)</m></p>
+  
+  <p><m>P_6 = \bigg( </m> <mathInput name="userTheta6G" bindValueTo="$userTheta6" /><m>^{\circ}, $a\bigg)</m></p>
+</div>
+</sideBySide>
+  
+</aside> -->
+
+
+
+</problem>
+

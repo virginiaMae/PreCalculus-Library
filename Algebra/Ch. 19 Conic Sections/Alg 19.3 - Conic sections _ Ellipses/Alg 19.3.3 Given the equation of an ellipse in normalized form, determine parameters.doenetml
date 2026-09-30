@@ -1,0 +1,171 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 5eCirrfkMSL1muF5EgAE2p
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 3f47eaa93ffdba52
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="h" from="-4" to="4" exclude="0" />
+  <selectFromSequence name="k" from="-4" to="4" exclude="0" />
+  <selectFromSequence name="a" from="1" to="5" />
+  <selectFromSequence name="b" from="1" to="5" exclude="$a" />
+
+  <math name="exprRHS" simplify="numbersPreserveOrder">1</math>
+  <math name="exprLHS" simplify="numbersPreserveOrder">(x- $h)^2/$a^2 + (y - $k)^2/$b^2</math>
+  <math name="form">(x - h)^2/a^2 + (y - k)^2/b^2</math>
+  <math name="expr">$exprLHS = $exprRHS</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>h = $h</p>
+<p>k = $k</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>exprLHS = $exprLHS</p> -->
+<!--testing-->
+
+
+<p>Find <m>h</m>, <m>k</m>, <m>a</m>, and <m>b</m> for the ellipse given by the equation 
+  <me>$exprLHS = $exprRHS</me></p>
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+<p><alert>Answer (4 parts)</alert></p>
+<p><m>\text{Center} = \bigg(</m> <mathInput name="userH" disabled="$ans1.creditAchieved = 1">
+  <shortDescription>Enter x-coordinate of the center</shortDescription></mathInput>, <mathInput name="userK" disabled="$ans1.creditAchieved = 1"><shortDescription>Enter y-coordinate of the center</shortDescription></mathInput> <m>\bigg)</m></p>
+
+<p><mathInput name="user_a" disabled="$ans1.creditAchieved = 1">
+<label><m>a = </m> </label>
+</mathInput> , <mathInput name="user_b" disabled="$ans1.creditAchieved = 1">
+  <label><m>b = </m></label>
+</mathInput>
+
+  <answer name="ans1">
+    <award name="allCorrect">
+      <when>$h = $userH and $k = $userK and $a = $user_a and $b = $user_b</when>
+    </award>
+    <award name="symbolic" credit="0">
+      <when>a = <mathInput isResponse="true" extend="$user_a" /> and b = <mathInput isResponse="true" extend="$user_b" /> and h = <mathInput isResponse="true" extend="$userH" /> and k = <mathInput isResponse="true" extend="$userK" /></when>
+    </award>        
+</answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$symbolic">Please enter numerical values for <m>h, k, a, b</m> that correspond to the given ellipse.</feedback>
+  <feedback condition="$user_a != $a and $ans1.responseHasBeenSubmitted">Your <m>a</m> value is incorrect.</feedback>
+  <feedback condition="$user_b != $b and $ans1.responseHasBeenSubmitted">Your <m>b</m> value is incorrect.</feedback>
+  <feedback condition="$userH != $h and $ans1.responseHasBeenSubmitted">Your <m>h</m> value is incorrect.</feedback>
+  <feedback condition="$userK != $k and $ans1.responseHasBeenSubmitted">Your <m>k</m> value is incorrect.</feedback>
+  <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+    <div name="helpText">
+      <p>This question involves applying the standard equation for an ellipse:
+    <me>$form = $exprRHS</me> to determine key parameters of the ellipse when you are given the equation.</p>
+    </div>
+  </feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <math name="eq2" simplify="numberspreserveorder">$exprLHS = $exprRHS</math>
+  <boolean name="info">$userHGraph.rawRendererValue != <text></text> and $userKGraph.rawRendererValue != <text></text> and $user_aGraph.rawRendererValue != <text></text> and $user_bGraph.rawRendererValue != <text></text> and $eq1.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two ellipses are shown. The given $g1.ellipse.styleDescription ellipse has the given equation $eq1 and the $userCurve.styleDescription ellipse has center at $userCenter, with parameters <m>a = $user_aGraph</m> and <m>b = $user_bGraph</m>. The two ellipses $result overlay one another.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$h = $userHGraph and $k = $userKGraph and $a = $user_aGraph and $b = $user_bGraph">do</case>
+      <else>do not</else>
+    </conditionalContent>
+  </span>
+</setup>
+  
+<p> 
+  <mathInput name="eq1" >
+    <label>Graph ellipse with given equation:</label>
+  </mathInput>
+</p>
+  
+<p>Graph ellipse with center, <m>a</m> and <m>b</m>:</p> 
+<p><m>\text{Center} = </m><m>\bigg(</m> <mathInput name="userHGraph" bindValueTo="$userH">
+  <shortDescription>Enter h value for center</shortDescription></mathInput>, <mathInput name="userKGraph" bindValueTo="$userK"><shortDescription>Enter k value for center</shortDescription></mathInput> <m>\bigg)</m></p>
+
+<p><mathInput name="user_aGraph" bindValueTo="$user_a">
+ <label><m>a = </m> </label></mathInput> , <mathInput name="user_bGraph" bindValueTo="$user_b"><label><m>b = </m> </label></mathInput></p>
+
+
+
+<figure>  
+<graph name="g1">
+<shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <conditionalContent condition="$eq1 = $expr">
+  <curve name="ellipse" variable="t" styleNumber="5">($h + $a cos(t), $k + $b sin(t))</curve>
+  </conditionalContent>
+  <point name="userCenter" styleNumber="1">($userH, $userK)</point>
+  <curve name="userCurve"  variable="t" styleNumber="1">($userH + $user_a cos(t), $userK + $user_b sin(t))</curve>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+
+<p>If your solution is correct the two ellipses will overlay one another.</p>
+</aside>  
+
+
+  
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+<li>The standard form for the equation of an ellipse is 
+  <me>$form = $exprRHS</me></li>
+  
+<li>From the given equation
+  <me>$exprLHS = $exprRHS</me>
+we can equate corresponding terms to find that 
+  <md>
+    <mrow>h \amp= $h</mrow>
+    <mrow>k \amp= $k</mrow>
+    <mrow>a^2 \amp= <math name="aSquared" simplify="true">$a^2</math> \implies a = \sqrt{$aSquared}</mrow>
+    <mrow>a \amp= $a</mrow>
+    <mrow>b^2 \amp= <math name="bSquared" simplify="true">$b^2</math> \implies b = \sqrt{$bSquared}</mrow>
+    <mrow>b \amp= $b</mrow>
+  </md>
+</li>
+  <li>Our center is <m>($h,$k)</m> and <m>a = $a,\;\; b = $b</m>.</li>
+</ul>     
+
+</solution>
+
+</problem>
+
+

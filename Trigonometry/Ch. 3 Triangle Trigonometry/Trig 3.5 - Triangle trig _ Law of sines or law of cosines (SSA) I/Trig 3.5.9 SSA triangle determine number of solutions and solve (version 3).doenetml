@@ -1,0 +1,272 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 2zCTazPq69DN16zhayHt96
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 6c06d5cfdc9e2beb
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: SSA triangle, solve for angle B, C, and side length b. Number of solutions varies with the variant
+
+version 1: more variants with 2 solutions
+version 2: more variants with 1 solution
+version 3: more variants with 1 solution
+
+*************************************************************--> 
+
+
+
+<problem><title />
+<setup>
+  <selectFromSequence name="A" from="20" to="119"/>
+  <selectFromSequence name="a" from="8" to="13"/>
+  <selectFromSequence name="c" from="3" to="8" exclude="$a"/>
+  <math name="sinC" simplify>($c/$a)sin($A pi/180)</math>
+  <math name="C" simplify>arcsin($sinC) 180 / pi</math>
+  <number name="Calt">180 - $C</number>
+  <number name="sumACalt">$A + $Calt</number>
+  <boolean name="invalidAlt">$Balt < 0</boolean>
+  <math name="b" simplify>($a/sin($A pi/180))*sin($B pi/180) </math>
+  <math name="B" simplify>180 - $A - $C</math>
+  <math name="balt" simplify>($a/sin($A pi/180))*sin($Balt pi/180) </math>
+  <math name="Balt" simplify>180 - $A - $Calt</math>
+  <number name="an">$a</number>
+  <number name="bn">$b</number>
+  <number name="baltn">$balt</number>
+  <number name="Bn">$B</number>
+  <boolean name="invalidBn">$Bn < 0</boolean>
+  <number name="Cn">$C</number>
+  <number name="sinCn" displayDecimals="3">$sinC</number>
+  <math name="num" simplify>(0.5 + 0.5 |$a - $c sin($A pi/180)| / ($a - $c sin($A pi/180)))(1.5 - 0.5 |$a - $c|/($a - $c))</math>
+  <number name="numN">$num</number>
+  <number name="solN">
+    <conditionalContent>
+      <case condition="$numN = 2 and $invalidAlt = true and $invalidBn = false">1</case>
+      <case condition="$numN = 2 and $invalidAlt = false">2</case>
+      <case condition="$numN = 2 and $invalidBn = true">0</case>
+      <case condition="$numN = 1 and $invalidBn = true">0</case>
+      <case condition="$numN = 1 and $invalidBn = false">1</case>
+      <case condition="$numN = 0">0</case>
+    </conditionalContent>
+  </number>
+</setup>
+  
+<!--testing-->
+<!-- <p>numN = $numN</p>
+<p>solN = $solN</p>
+<p>A = $A</p>
+<p>c = $c</p>
+<p>k = $k</p>
+<p>a = $a</p>
+<p>h = $h</p>
+<p>hN = $hN</p>
+<p>C = $C</p>
+<p>Cn = $Cn</p>
+<p>sinCn = $sinCn</p>
+<p>Calt = $Calt</p>
+<p>sumACalt = $sumACalt</p>
+<p>B = $B</p>
+<p>Bn = $Bn</p>
+<p>bn = $bn</p>  
+<p>invalidBn = $invalidBn</p>
+<p>Balt = $Balt</p>
+<p>baltn = $baltn</p>
+<p>invalidAlt = $invalidAlt</p>
+<p>num = $num</p> -->
+<!--testing-->
+
+
+<p>This is a two-part problem. In the triangle shown (not drawn to scale):</p>
+  <md>
+    <mrow>\angle \;A &amp;= $A^{\circ}</mrow>
+    <mrow>\text{side}\;a &amp;= $a</mrow>
+    <mrow>\text{side}\;c &amp;= $c</mrow>
+  </md>
+
+ 
+
+<figure>
+<graph name="g1" size="small" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="13" ymin="-2" ymax="9" identicalAxisScales="true">
+  <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>An unscaled sketch of a general triangle is shown, with no dimensions labeled.
+    The lower-left corner of the triangle is point A which contains the angle A. The unknown Angle C is in the lower-right corner. The apex of the triangle contains the unknown angle B. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A, side length "b" is the base of the triangle, and side length "c" occurs opposite angle C.</description>
+  <point name="pA" fixed="true" labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+  <point name="pB" fixed="true" styleNumber="5" labelPosition="top">(4, 6)
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed="true" styleNumber="5" labelPosition="right">(10,0)
+    <label><m>C</m></label>
+  </point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC">
+    <label><m>a</m></label>
+  </lineSegment>
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" labelPosition="lowerright">
+    <label><m>b</m></label>
+  </lineSegment>
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" labelPosition="upperleft">
+    <label><m>c</m></label>
+  </lineSegment>
+  
+  <angle name="angleA" through="$pB $pA $pC" styleNumber="2" />
+
+  <angle name="angleB" through="$pA $pB $pC" styleNumber="3" />
+  
+  <angle name="angleC" through="$pA $pC $pB" styleNumber="4" />
+
+  <label anchor="(9.5,6.5)">Not to scale</label>
+</graph>
+<caption>Sketch of a general triangle</caption>
+</figure>
+
+ <p><alert>Part I:</alert> How many solutions exist for this triangle?</p>
+
+    <choiceInput name="ci1">
+      <choice name="noSol" credit="$solN = 0">No solutions</choice>
+      <choice name="oneSol" credit="$solN = 1">One solution</choice>
+      <choice name="twoSol" credit="$solN = 2">Two solutions</choice>
+    </choiceInput> 
+
+
+<!--*********************************************
+            User Input
+**********************************************-->
+<p><alert>Part II:</alert><nbsp /><nbsp /><nbsp />  <em hide="$ci1.selectedIndices = 1 or $ci1.selectedIndices = 2 or $ci1.selectedIndices = 3">Answer Part I. to proceed to Part II.</em>  
+  <nbsp /><nbsp /><nbsp />  <em hide="!($ci1.selectedIndices = 2 or $ci1.selectedIndices = 3)">Round angles to the nearest <m>0.01^{\circ}</m> and lengths to the nearest <m>0.01</m>.</em></p>
+  <conditionalContent>
+     <case condition="$ci1.selectedIndices = 1">
+       <answer name="ans1NoSol">
+         <award name="correct0"><when>$solN = 0</when></award>
+       </answer>
+     </case>
+     <case condition="$ci1.selectedIndices = 2 or $ci1.selectedIndices = 3">
+  <sideBySide>
+    <div>
+      <p><alert>Solution 1:</alert></p>
+      <p><m>\angle \;B_1 = </m><mathInput name="userB2sol1" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m></p>
+      <p><m>\angle \;C_1 = </m><mathInput name="userC2sol1" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m></p>
+      <p><m>\text{side}\;b_1 = </m><mathInput name="userbsol1" disabled="$ans1.creditAchieved = 1" /></p>
+    </div>
+    <div hide="$ci1.selectedIndices = 2">
+      <p><alert>Solution 2:</alert></p>
+      <p><m>\angle \;B_2 = </m><mathInput name="userB2sol2" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m></p>
+      <p><m>\angle \;C_2 = </m><mathInput name="userC2sol2" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m></p>
+      <p><m>\text{side}\;b_2 = </m><mathInput name="userbsol2" disabled="$ans1.creditAchieved = 1" /></p>
+    </div>
+  </sideBySide>
+       
+<setup>
+  <mathList name="zeroSol">(0,0,0) (0,0,0)</mathList>
+  <vector name="userSol1">
+    ($userB2sol1, $userC2sol1, $userbsol1)</vector>
+  <vector name="userSol2">
+    ($userB2sol2, $userC2sol2, $userbsol2)</vector>
+  <mathList name="userSols" unordered="true">
+    $userSol1 $userSol2
+  </mathList>
+  <vector name="sol2_1">($Bn, $Cn, $bn)</vector>
+  <vector name="sol2_2">($Balt, $Calt, $balt)</vector>
+  <mathList name="sol2List" unordered="true">
+    $sol2_1 $sol2_2</mathList>
+  <boolean name="errorInSol1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userSol1 != $sol2_1 and $userSol1 != $sol2_2</boolean>
+  <boolean name="errorInSol2" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userSol2 != $sol2_1 and $userSol2 != $sol2_2</boolean>
+</setup>
+
+
+<!-- testing -->
+<!-- <p>userSol1 = $userSol1</p>
+<p>userSol2 = $userSol2</p>
+<p>userSols = $userSols</p>
+<p>sol2_1 = $sol2_1</p>
+<p>sol2_2 = $sol2_2</p>
+<p>sol2List = $sol2List</p> -->
+<!-- /testing -->
+       
+<answer name="ans1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" disableAfterCorrect="true">
+  <award name="correct1">
+    <when>$solN = 1 and $ci1.selectedIndices = 2 and $userSol1 = $sol2_1</when>
+  </award>
+  <award name="correct2">
+    <when>$solN = 2 and $userSols = $sol2List</when>
+  </award>
+</answer>
+     </case>
+  </conditionalContent>
+
+  
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct0 and $ans1NoSol.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$correct1 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$correct2 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$solN = 0 and $ci1.selectedIndices != 1 and $ans1.creditAchieved != 1 and $ans1.responseHasBeenSubmitted">Check that you have computed the correct number of solutions.</feedback>
+  <feedback condition="$solN = 1 and $ans1.creditAchieved != 1 and $ans1.responseHasBeenSubmitted and $ci1.selectedIndices != 2">Check that you have computed the correct number of solutions.</feedback>
+
+  <feedback condition="$solN = 2 and $ans1.creditAchieved != 1 and $ans1.responseHasBeenSubmitted and $errorInSol1">There is an error in <alert>Solution 1</alert>.</feedback>
+  <feedback condition="$solN = 2 and $ans1.creditAchieved != 1 and $ans1.responseHasBeenSubmitted and $errorInSol2">There is an error in <alert>Solution 2</alert>.</feedback>
+  
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<conditionalContent>
+  <case condition="$solN = 0 and $invalidBn = false">
+    <p>There are no solutions. The invalid value for <m>\sin(C)</m> that is computed from the <alert>Law of Sines</alert> is <m>$sinCn</m>. Since we know that the <m>\text{sine}</m> of any angle must be between <m>-1</m> and <m>1</m> (inclusive), no triangle can be drawn with the given geometry.</p>
+  </case>
+  <case condition="$solN = 0 and $invalidBn = true">
+    <p>There are no solutions. Although we can compute a valid value for <m>\sin(C) = $sinCn</m> from the <alert>Law of Sines</alert>, the resulting angle for <m>C</m> is too large. Taking <m>B = 180 - A - C = 180 - $A - $Cn = $Bn</m>. Therefore, no triangle can be drawn with the given geometry.</p>
+  </case>
+  <case condition="$solN = 1">
+    <p>There is only one solution for the given geometry.</p> 
+    <ul>
+      <li><m>\angle \; B_1 = $Bn ^{\circ}</m></li>
+      <li><m>\angle \;C_1 = $Cn ^{\circ}</m></li>
+      <li><m>\text{side}\;b_1 = $bn</m></li>
+    </ul>
+    <p><em>The invalid solution</em>: If you try to use the second-quadrant positive sin value for angle <m>C</m>, you will compute a value of <m>$Calt ^{\circ}</m>. This makes the sum of angles <m>A</m> and <m>C</m> equal to <m>$sumACalt ^{\circ}</m>. Since this value is already greater than <m>180^{\circ}</m>, the second computed angle for <m>C</m> does not yield a valid solution.
+    </p>
+  </case>
+  <case condition="$solN = 2">
+    <p>There are two solutions for the given geometry.</p> 
+    <p><alert>Solution 1:</alert></p>
+    <ul>
+      <li><m>\angle \;B_1 = $Bn ^{\circ}</m></li>
+      <li><m>\angle \;C_1 = $Cn ^{\circ}</m></li>
+      <li><m>\text{side}\;b_1 = $bn</m></li>
+    </ul>
+    <p><alert>Solution 2:</alert></p>
+    <ul>
+      <li><m>B_2 = $Balt ^{\circ}</m></li>
+      <li><m>C_2 = $Calt ^{\circ}</m></li>
+      <li><m>\text{side}\;b_2 = $baltn</m></li>
+    </ul>
+    <p>The order in which the solutions are entered does not matter.</p>
+  </case>
+</conditionalContent>
+
+  
+</solution>
+</problem>

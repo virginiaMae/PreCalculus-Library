@@ -1,0 +1,116 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: kZJTwuoiDWpnec6FHHYVXg
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: d3bfad1cd2a628a7
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given an equation in multiple variables, solve for a randomly selected variable.
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem name="p1"><title/>
+<setup>
+  <!-- <select name="var" numToSelect="3">x y z</select> -->
+  <math name="x">y</math>
+  <math name="y">x</math>
+  <math name="z">z</math>
+
+  <!-- <selectFromSequence name="s1" from="-10" to="10" exclude="0" numToSelect="4" />
+  <number name="a" extend="$s1[1]" />
+  <math name="b" extend="$s1[2]" />
+  <math name="c" extend="$s1[3]" />
+  <math name="d" extend="$s1[4]" /> -->
+  <number name="a">-6</number>
+  <number name="b">3</number>
+  <number name="c">4</number>
+  <number name="d">-1</number>
+  <math name="term1">$a $x $z</math>
+  <math name="term2">$b $y</math>
+  <math name="term3">$c $x</math>
+  <math name="term4">$d $y $z</math>
+  <math name="LHS" simplify="true">$term1 + $term2</math>
+  <math name="RHS" simplify="numbersPreserveOrder">$term3 + $term4</math>
+  <me name="expr">$LHS = $RHS</me>
+  <math name="sol" simplify="true">($c $x - $b $y)/($a $x - $d $y)</math>
+</setup>
+  
+<!--testing-->
+<!-- <p>x = $x</p>
+<p>y = $y</p>
+<p>z = $z</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>term1 = $term1</p>
+<p>term2 = $term2</p>
+<p>term3 = $term3</p>
+<p>term4 = $term4</p>
+<p>LHS = $LHS</p>
+<p>RHS = $RHS</p>
+<p>expr = $expr</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+<p>Solve for $z. $expr </p>
+
+<!--<p><alert>Answer:</alert> <m>$z = </m></p>
+<graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false"></graph>     -->
+  
+  <!-- <answer name="ans1" disableAfterCorrect="true" forceFullCheckworkButton>
+      <mathInput name="userFraction" />
+      <award name="correct">   
+        <when>$userFraction = $sol</when>
+      </award>
+    </answer></p> -->
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>$p1.z = $p1.sol</m></p>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<!-- <section name="helpSection"><title>Worked Example</title>
+
+<setup>
+  <math name="a">11</math>
+  <math name="b">-2</math>
+  <math name="c">14</math>
+  <math name="d">5</math>
+  <math name="term1">$a x z</math>
+  <math name="term2">$b y</math>
+  <math name="term3">$c x</math>
+  <math name="term4">$d y z</math>
+  <math name="LHS" simplify="true">$term1 + $term2</math>
+  <math name="RHS" simplify="numbersPreserveOrder">$term3 + $term4</math>
+  <me name="expr">$LHS = $RHS</me>
+  <math name="sol" simplify="true">($term4 - $term2)/($a z - $c)</math>
+</setup>
+  
+<p><em>Solve for x $expr</em></p>
+
+ 
+<p><alert>Solution.</alert></p>
+<p>First, combine the two terms that contain <m>x</m>. To do this, we subtract <m>($term3)</m> from both sides
+  <me><math simplify="numbersPreserveOrder">$term1 - $term3 + $term2</math> = $term4.</me>
+Next, we add <m>(2y)</m> to both sides so that only terms containing <m>x</m> remain on the left-hand side
+  <me>$term1 - $term3 = <math name="step1" simplify="true">$term4 - $term2</math>.</me>
+Now, we can factor out an <m>x</m> from the expression on the left hand side
+  <me><m>x</m>(11z - 14) = $step1.</me>
+Finally, divide both sides by <m>(11z - 14)</m> to get <m>x</m> by itself.
+  <me>x = $sol.</me></p>
+ 
+</section>
+ -->

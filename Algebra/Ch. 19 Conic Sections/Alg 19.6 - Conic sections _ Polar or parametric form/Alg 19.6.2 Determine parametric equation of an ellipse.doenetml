@@ -1,0 +1,177 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: jvLjQcezAoTZfVYoTh2DN2
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f53b80422b8b46bc
+-->
+<setup><number copy="$xmin" name="ref1" /><number copy="$xmax" name="ref2" /><number copy="$ymin" name="ref3" /><number copy="$ymax" name="ref4" /></setup><problem><title />
+<setup>
+  <selectFromSequence name="h" from="-4" to="4" />
+  <selectFromSequence name="k" from="-4" to="4" />
+  <selectFromSequence name="a" from="1" to="4" />
+  <selectFromSequence name="b" from="1" to="4" />
+  <selectFromSequence name="c" from="2" to="4" />
+  <math name="t0">0</math>
+  <math name="t1" simplify="true">pi/(2$c)</math>
+  <math name="t2" simplify="true">pi/($c)</math>
+  <math name="t3" simplify="true">3pi/(2$c)</math>
+  <math name="t4" simplify="true">2pi/($c)</math>
+  <math name="x0" simplify="true">$h + $a</math>
+  <math name="y0" simplify="true">$k</math>
+  <point name="p0" styleNumber="5" labelPosition="right">($x0, $y0)
+    <label>$p0.coords</label>
+  </point>
+
+  <math name="x1" simplify="true">$h</math>
+  <math name="y1" simplify="true">$k + $b</math>
+  <point name="p1" styleNumber="5" labelPosition="top">($x1, $y1)
+    <label>$p1.coords</label>
+  </point>
+
+  <math name="x2" simplify="true">$h - $a</math>
+  <math name="y2" simplify="true">$k</math>
+  <point name="p2" styleNumber="5" labelPosition="left">($x2, $y2)
+    <label>$p2.coords</label>
+  </point>
+
+  <math name="x3" simplify="true">$h</math>
+  <math name="y3" simplify="true">$k - $b</math>
+  <point name="p3" styleNumber="5" labelPosition="bottom">($x3, $y3)
+    <label>$p3.coords</label>
+  </point>
+
+  
+  <math name="xOft" simplify="numberspreserveorder">$h + $a cos($c t)</math>
+  <math name="yOft" simplify="numberspreserveorder">$k + $b sin($c t)</math>
+
+  <number name="xmin">min(-1.5, $p0.x - 1.5, $p1.x - 1.5, $p2.x - 1.5, $p3.x - 1.5)</number>
+  <number name="xmax">max(1.5, $p0.x + 1.5, $p1.x + 1.5, $p2.x + 1.5, $p3.x + 1.5)</number>
+  <number name="ymin">min(-1.5, $p0.y - 1.5, $p1.y - 1.5, $p2.y - 1.5, $p3.y - 1.5)</number>
+  <number name="ymax">max(1.5, $p0.y + 1.5, $p1.y + 1.5, $p2.y + 1.5, $p3.y + 1.5)</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>tf = $tf</p>
+<p>h = $h</p>
+<p>k = $k</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>xOft = $xOft</p>
+<p>yOft = $yOft</p> -->
+<!--testing-->
+
+
+<p>Write a set of parametric equations for the ellipse which begins at the point $p0 at time <m>t = 0</m>, then passes through $p1 at time <m>t = $t1</m>, 
+$p2 at time <m>t = $t2</m>, $p3 at time <m>t = $t3</m>, before returning to $p0 at time <m>t = $t4</m>.</p>
+  
+<p>Note: The answers should be functions of <m>t</m>.</p>
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+<p><alert>Answer (2 Parts):</alert></p>
+<p><mathInput name="user_xOft" disabled="$ans1.creditAchieved = 1">
+  <label><m>x(t) = </m> </label>
+</mathInput>
+</p>
+<p><mathInput name="user_yOft" disabled="$ans1.creditAchieved = 1">
+<label><m>y(t) = </m> </label>
+</mathInput>
+
+  <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+    <award name="allCorrect">
+      <when>$user_xOft = $xOft and $user_yOft = $yOft</when>
+    </award>       
+</answer></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$user_xOft != $xOft and $ans1.justSubmitted">Your response for <m>x(t)</m> is incorrect.</feedback>
+  <feedback condition="$user_yOft != $yOft and $ans1.justSubmitted">Your response for <m>y(t)</m> is incorrect.</feedback>
+ 
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <number name="tGraph">0</number>
+  <function name="fx" variable="t">$user_xOft</function>
+  <function name="fy" variable="t">$user_yOft</function>
+
+  <boolean name="info">$user_xOftGraph.rawRendererValue != <text></text> and $user_yOftGraph.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Four $p0.styleDescription points are shown, at $p0, $p1, $p2 and $p3. If the graph is animated and the parametric functions are correct, a $pGraph.styleDescriptionWithNoun will start at the first point and trace out a $animationCurve.styleDescriptionWithNoun through all points to form a closed ellipse. Based on the given equations, <m>x(t) = $user_xOftGraph</m> and <m>y(t) = $user_yOftGraph</m>, the $pGraph.styleDescriptionWithNoun $result trace out the correct ellipse.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$user_xOftGraph = $xOft and $user_yOftGraph = $yOft">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+<p>
+  <mathInput name="user_xOftGraph" bindValueTo="$user_xOft">
+    <label><m>x(t) = </m> </label>
+  </mathInput>
+</p>
+<p>
+  <mathInput name="user_yOftGraph" bindValueTo="$user_yOft">
+    <label><m>y(t) = </m> </label>
+  </mathInput>
+</p>
+
+<booleanInput name="animationOn"><label>Animate</label></booleanInput>
+
+<animateFromSequence target="$tGraph" from="0" to="$t4" animationOn="$animationOn" animationInterval="200" step="pi/32" />
+
+
+<figure> 
+<graph name="g1" grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
+    <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+    $p0 $p1 $p2 $p3
+  <curve name="solCurve" variable="t" parMin="0" parMax="$t4" hide="true">($xOft, $yOft)</curve>
+  <point name="pGraph" styleNumber="2">($$fx($tGraph), $$fy($tGraph))</point>
+  <curve name="animationCurve" variable="t" styleNumber="2" parMin="0" parMax="$tGraph">($$fx(t), $$fy(t))
+  </curve>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>  
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>x(t) = $xOft</m></p>
+<p><m>y(t) = $yOft</m></p>
+</solution>
+
+</problem>

@@ -1,0 +1,92 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: gYb3sc3szePDXQaJfktmtk
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: d5366b87a716a254
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="2" to="5" />
+  <selectFromSequence name="b" from="-2" to="3" exclude="0" />
+  <selectFromSequence name="m" from="3" to="8" exclude="0" />
+  <select name="n">12 15 20 25 30</select>
+  <math name="eq" simplify="numberspreserveorder">$a k + $b</math>
+  <me name="expr">\displaystyle \sum_{k = $m}^{$n} $eq</me>
+  <math name="initialTerm" simplify="true">$a $m + $b</math>
+  <math name="finalTerm" simplify="true">$a $n + $b</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>n = $n</p>
+<p>initialTerm = $initialTerm</p>
+<p>finalTerm = $finalTerm</p> -->
+<!--testing-->
+  
+<p>What are the initial and final terms in the sum $expr</p>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+
+
+
+<!--*********************************************
+           User Input of solution
+**********************************************-->
+<p><alert>Answer:</alert></p>
+  <p>
+    <mathInput name="userInit" disabled="$ans1.creditAchieved">
+      <label>Initial term = </label>
+    </mathInput>
+  </p>
+  <p>
+    <mathInput name="userFinal" disabled="$ans1.creditAchieved">
+      <label>Final term = </label>
+    </mathInput>
+
+    <answer name="ans1" disableAfterCorrect>
+      <award name="correct" credit="1" matchPartial="true">    
+        <when>$userInit = $initialTerm and $userFinal = $finalTerm</when>
+      </award>
+    </answer></p>
+
+ 
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.responseHasBeenSubmitted and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$userFinal != $finalTerm and $ans1.responseHasBeenSubmitted">Check your final term.</feedback>
+  <feedback condition="$userInit != $initialTerm and $ans1.responseHasBeenSubmitted">Check your initial term.</feedback>
+ 
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>Initial term: <m>$initialTerm</m></p>
+<p>Final term: <m>$finalTerm</m></p>
+</solution>
+</problem>
+
+

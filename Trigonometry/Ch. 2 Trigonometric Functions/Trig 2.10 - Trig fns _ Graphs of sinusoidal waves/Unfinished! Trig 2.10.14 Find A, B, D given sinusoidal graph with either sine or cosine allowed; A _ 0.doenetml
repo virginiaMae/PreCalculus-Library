@@ -1,0 +1,159 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: qosrZgp2zugc6pftc4wQAV
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 477b160a98e915d9
+-->
+<!-- <setup><number copy="$xmin" name="ref1" /><number copy="$xmax" name="ref2" /><number copy="$ymin" name="ref3" /><number copy="$ymax" name="ref4" /></setup>-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine the equation parameters A, B, and D given the graph of Asin(Bx) + D or Acos(Bx) + D. User selects preferred function. Variants involve amplitudes ranging from &#x2D;4 to &#x2D;1 and vertical shifts ranging from &#x2D;4 to 4. The coeficient on the angle also varies between 1/4 to 4.
+
+*************************************************************-->
+<problem> 
+<title />
+  Note - for labeling purposes this problem needs two versions; one sine and one cosine
+<setup>
+  <selectFromSequence name="a" from="-4" to="-1" /> 
+  <selectFromSequence name="d" from="-4" to="4" exclude="0" /> 
+  <select name="b">1/3 1/2 2/3 3/2 2 3 4 4/3 1/4</select> 
+  <select name="s">
+    <option><function>$a cos($b x) + $d</function></option> 
+    <!-- <option><function>$a sin($b x) + $d</function></option> -->
+    </select> 
+  <function name="f" extend="$s[1]"/>
+  <function name="g" styleNumber="4">$userEq</function> 
+  <number name="ymin">min($a - 4, $d + $a - 4, $d - $a - 4)</number> 
+  <number name="ymax">
+        max($a + 4, $d + $a + 4, $d - $a + 4)
+    </number> 
+  <number name="xmin">-$twoLambda - 0.5</number> 
+  <number name="xmax">$twoLambda + 0.5</number> 
+  <number name="n">0</number> 
+  <number name="zeroFixed" fixed="true">0</number> 
+  <math name="lambda" simplify="true">2pi / $b</math> 
+  <math name="halfLambda" simplify="true">pi/$b</math> 
+  <math name="threeHalfLambda" simplify="true">3pi/$b</math> 
+  <math name="twoLambda" simplify="true">4pi/$b</math> 
+  <repeatForSequence from="1" to="10" name="posLabels" valueName="i">
+      <math simplify="true">($i/($b))pi</math>
+    </repeatForSequence> 
+  <repeatForSequence from="-1" to="-10" step="-1" name="negLabels" valueName="i">
+    <math simplify="true">($i/($b))pi</math>
+  </repeatForSequence>
+<!--  <m name="xDistlabel">
+         <conditionalContent>
+             <case condition="$wavePointRight.x = -$twoLambda">
+                x = -$twoLambda
+            </case> <case condition="$wavePointRight.x = -$threeHalfLambda">
+                x = -$threeHalfLambda
+            </case> <case condition="$wavePointRight.x = -$lambda">
+                x = -$lambda
+            </case> <case condition="$wavePointRight.x = -$halfLambda">
+                x = -$halfLambda
+            </case> <case condition="$wavePointRight.x = $lambda/2">
+                x = $halfLambda
+            </case> <case condition="$wavePointRight.x = $lambda">
+                x = $lambda
+            </case> <case condition="$wavePointRight.x = $threeHalfLambda">
+                x = $threeHalfLambda
+            </case> <case condition="$wavePointRight.x = $twoLambda">
+                x = $twoLambda
+            </case>
+        </conditionalContent>
+    </m> -->
+</setup>
+
+    <!--testing--> <!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>d = $d</p>
+<p>ymin = $ymin</p>
+<p>ymax = $ymax</p>
+<p>f = $f.formula</p>
+<p>g = $g.formula</p>
+<p>n = $n</p>
+<p>lambda = $lambda</p> -->
+    <!--testing-->
+
+<p>
+    Find the equation of the graph below. Your answer should be in the form
+
+    <me name="format">
+        y = A\cos(Bx) + D\;\;\text{or}\;\;y = A\sin(Bx) + D
+    </me>
+</p>
+
+<p>Note: <m>A</m>, <m>D</m> may be negative.</p>
+
+
+<!-- <graph xmin="$ref1" xmax="$ref2" xTickScaleFactor="pi" ymin="$ref3" ymax="$ref4" aspectRatio="3/2" size="large"> -->
+<graph xmin="$xmin" xmax="$xmax" xTickScaleFactor="pi" ymin="$ymin" ymax="$ymax" aspectRatio="3/2" size="large" grid="pi/2 1">
+  <shortDescription>Please see the disclosure triangle below the graph for additional details</shortDescription>
+      <description>A sinusoidal wave function with repeating maxima at <m>y = $peak</m> and repeating minima at <m>y = $valley</m>. A $midline.styleDescriptionWithNoun representing the midline of the wave is described at <m>y = $d</m>. Several highlighted extrema on the function are labelled as follows: There is a valley at <m>x = $negLabels[3]</m>, a peak at <m>x = $negLabels[2]</m>, and a valley at <m>x = $negLabels[1]</m>. To the right of the y-axis, there is a peak at <m>x = $posLabels[1]</m>, a valley at <m>x = $posLabels[2]</m>, and a peak at <m>x = $posLabels[3]</m>. </description>
+    $f
+    $g
+  <function name="h" extend="$f" styleNumber="5" hide/>
+  <group name="extrema" styleNumber="5">$h.extrema</group>
+    <repeatForSequence from="1" to="6" name="posLabelsDisp" valueName="i">
+        <label anchor="($posLabels[$i], $$f($posLabels[$i])) + (0.15,0.15)" positionFromAnchor="upperright" styleNumber="10"><m>x = $posLabels[$i]</m> 
+        </label>
+    </repeatForSequence>
+    <repeatForSequence from="1" to="6" name="negLabelsDisp" valueName="i">
+      <label anchor="($negLabels[$i], $$f($negLabels[$i])) + (0.15,0.15)" positionFromAnchor="upperright"> 
+        <m>x = $negLabels[$i]</m>
+      </label>
+    </repeatForSequence>
+    <!-- <point name="dp1" styleNumber="2" layer="2">
+        (-pi/2, 0)  <attractTo>$f</attractTo> 
+    </point>
+    <point name="fp1" styleNumber="3">
+        ($dp1.x, 0.75)
+         <attractTo>$midlineHidden</attractTo> 
+    </point>
+    <lineSegment name="measure" endpoints="$dp1 $fp1" styleNumber="6">
+         <label>$measure.length</label>
+    </lineSegment> -->
+    <!-- <line name="horizontal" through="$dp1" slope="0" styleNumber="2" />
+    <line name="midline" through="$fp1" slope="0" styleNumber="3" applyStyleToLabel="true"><label>Drag to midline</label></line> -->
+    <line name="midline" fixed="true" styleNumber="6">y = $d</line>
+    <!-- <repeatForSequence from="-6" to="6" step="0.5" name="maxMinMap" valueName="i"><point name="wvPt">($lambda $i, $$f($lambda $i)) </point>
+    </repeatForSequence> -->
+    <!-- <point name="wavePointLeft" styleNumber="4">
+        ($zeroFixed,$wavePointRight.y)
+    </point>
+    <point name="wavePointRight" styleNumber="4">
+        ($n, $$f($n)) 
+             <attractTo>$maxMinMap</attractTo>
+    </point> -->
+    <!-- <lineSegment endpoints="$wavePointLeft $wavePointRight" styleNumber="6" labelPosition="lowerright"> <label>$xDistlabel</label> </lineSegment>
+    <line name="vert" styleNumber="4">x = $wavePointRight.x</line>
+    <regionBetweenCurveXAxis function="$f" styleNumber="1" boundaryValues="$wavePointLeft.x $wavePointRight.x" /> -->
+</graph>
+  
+<p>$format</p>
+
+<p>
+    <m>y = </m><mathInput name="userEq" /> <answer name="ans1"> <award name="correct"> <when> $userEq = $f.formula </when> </award> </answer>
+</p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+     <select name="correctFeedback" type="text">
+         <option>Awesome!</option> <option>Great job!</option> <option>
+            Fantastic!
+        </option> <option>Nice work!</option> <option>Amazing!</option> <option>
+            Excellent!
+        </option> <option>Right on!</option> <option>Perfect!</option>
+    </select>
+</setup>
+<feedback condition="$correct">$correctFeedback</feedback>
+
+<!--*********************************************
+            Solution
+**********************************************-->
+    <solution><p><m>y = $f.formula </m></p></solution>
+</problem>

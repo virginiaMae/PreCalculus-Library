@@ -1,0 +1,163 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: txKVvzyCwoLZGYkLymJwE6
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 43ad6e6befa2f77e
+-->
+<setup><number copy="$xmin" name="ref1" /><number copy="$xmax" name="ref2" /><number copy="$ymin" name="ref3" /><number copy="$ymax" name="ref4" /><number copy="$xmin" name="ref5" /><number copy="$xmax" name="ref6" /><number copy="$ymin" name="ref7" /><number copy="$ymax" name="ref8" /></setup><problem><title />
+<setup>
+  <selectFromSequence name="h" from="-4" to="4" exclude="0" />
+  <selectFromSequence name="k" from="-4" to="4" exclude="0" />
+  <selectFromSequence name="a" from="1" to="5" />
+  <selectFromSequence name="b" from="1" to="5" exclude="$a" />
+  <math name="exprRHS" simplify="numbersPreserveOrder">1</math>
+  <math name="exprLHS" simplify="numbersPreserveOrder">(x- $h)^2/$a^2 + (y - $k)^2/$b^2</math>
+  <math name="form">(x - h)^2/a^2 + (y - k)^2/b^2</math>
+  <math name="expr">$exprLHS = $exprRHS</math>
+  <number name="xmin">$phl.x - 3</number>
+  <number name="xmax">$phr.x + 3</number>
+  <number name="ymin">$pvb.y - 3</number>
+  <number name="ymax">$pvt.y + 3</number>
+  
+</setup>
+
+
+<!--testing-->
+<!-- <p>h = $h</p>
+<p>k = $k</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>exprLHS = $exprLHS</p> -->
+<!--testing-->
+
+<p>For the graph of the ellipse below whose equation is of the form <m>$form = $exprRHS</m>, enter the values of <m>h</m>, <m>k</m>, <m>a</m>, and <m>b</m>.</p>
+
+
+
+
+
+<figure>
+<graph name="g1" displayXAxis="false" displayYAxis="false" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true">
+  <shortDescription name="shortD">Graph of the given ellipse. See disclosure triangle below the graph for more details</shortDescription>
+  <description name="description">An ellipse and four $phr.styleDescription points are shown. Two of the points are located at the left and right sides of the widest portion of the ellipse. The left point is located at $phl and the right point is located at $phr. Two of the points are located at the top and bottom of the tallest portion of the ellipse. The top point is located at $pvt and the bottom point is located at $pvb.</description>
+  <point name="phr" styleNumber="5" labelPosition="upperright">($h + $a, $k)
+    <label><m>$phr.coords</m></label>
+  </point>
+  <point name="phl" styleNumber="5" labelPosition="upperleft">($h - $a, $k)
+    <label><m>$phl.coords</m></label>
+  </point>
+  <point name="pvt" styleNumber="5" labelPosition="upperright">($h, $k + $b)
+    <label><m>$pvt.coords</m></label>
+  </point>
+  <point name="pvb" styleNumber="5" labelPosition="lowerright">($h, $k - $b)
+    <label><m>$pvb.coords</m></label>
+  </point>
+  <curve name="ellipse" variable="t">($h + $a cos(t), $k + $b sin(t))</curve>
+  <point name="userCenter"  styleNumber="2" applyStyleToLabel="true">($userH, $userK)
+    <label><m>$userCenter.coords</m></label>
+  </point>
+  <curve name="userCurve" variable="t" styleNumber="2">($userH + $user_a cos(t), $userK + $user_b sin(t))</curve>
+</graph>
+<caption>Graph of the Given Ellipse</caption>
+</figure>
+<!--*********************************************
+            User solution input
+**********************************************-->
+<p><alert>Answer (4 parts)</alert></p>
+<p><m>\text{Center} = \bigg(</m> <mathInput name="userH" disabled="$ans1.creditAchieved = 1">
+  <shortDescription>Enter x-coordinate of the center</shortDescription></mathInput>, <mathInput name="userK" disabled="$ans1.creditAchieved = 1"><shortDescription>Enter y-coordinate of the center</shortDescription></mathInput> <m>\bigg)</m></p>
+
+<p><mathInput name="user_a" disabled="$ans1.creditAchieved = 1">
+<label><m>a = </m> </label>
+</mathInput>
+</p>
+<p> <mathInput name="user_b" disabled="$ans1.creditAchieved = 1">
+  <label><m>b = </m></label>
+</mathInput>
+
+
+  <answer name="ans1">
+    <award name="allCorrect">
+      <when>$h = $userH and $k = $userK and $a = $user_a and $b = $user_b</when>
+    </award>
+    <award name="symbolic" credit="0">
+      <when>a = <mathInput isResponse="true" extend="$user_a" /> and b = <mathInput isResponse="true" extend="$user_b" /> and h = <mathInput isResponse="true" extend="$userH" /> and k = <mathInput isResponse="true" extend="$userK" /></when>
+    </award> 
+</answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$symbolic">Please enter numerical values for <m>h, k, a, b</m> that correspond to the given ellipse.</feedback>
+  <feedback condition="$user_a != $a and $ans1.responseHasBeenSubmitted">Your <m>a</m> value is incorrect.</feedback>
+  <feedback condition="$user_b != $b and $ans1.responseHasBeenSubmitted">Your <m>b</m> value is incorrect.</feedback>
+  <feedback condition="$userH != $h and $ans1.responseHasBeenSubmitted">Your <m>h</m> value is incorrect.</feedback>
+  <feedback condition="$userK != $k and $ans1.responseHasBeenSubmitted">Your <m>k</m> value is incorrect.</feedback>
+  <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+    <div name="helpText">
+      <p>This question involves applying the standard equation for an ellipse:
+    <me>$form = $exprRHS</me> to determine key parameters of the ellipse when you are given the equation.</p>
+    </div>
+  </feedback>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+<li>From the given graph, we locate the center <m>(h, k)</m> at <m>($h, $k)</m> by taking the halfway point between the two points along the horizontal axis to determine <m>h</m>, and along the vertical axis to determine <m>k</m>.
+  <figure>
+  <graph name="g2" displayXAxis="false" displayYAxis="false" xmin="$ref5" xmax="$ref6" ymin="$ref7" ymax="$ref8" identicalAxisScales="true" size="small">
+      <shortDescription name="shortD">Graph of the given ellipse. See disclosure triangle below the graph for more details</shortDescription>
+    <description>$description Two lines representing the horizontal and vertical axes are also shown, a horizontal axis passing through the left and right points and a vertical axis passing through the top and bottom points. A $center.styleDescriptionWithNoun at the intersection of the two axes is located at $center.</description>
+    $ellipse $phl $phr $pvt $pvb
+    <point name="center" styleNumber="2" labelPosition="lowerleft" applyStyleToLabel="true">($h,$k)
+      <label>$center.coords</label>
+    </point>
+    <line name="axis" through="$center $phl" styleNumber="6" />
+    <line through="$center $pvt" styleNumber="6" />
+  </graph>
+    <caption>Graph of the Given Ellipse</caption>
+  </figure>
+</li>
+<li>In this problem, since we are given the intersection points of the ellipse and the horizontal axis, we can take half the distance between these two intersection points as our <m>a</m> value. Here, <m>a = $a</m>.
+  <figure>
+   <graph extend="$g2" name="g3">
+     <description>$description A $hor.styleDescriptionWithNoun is drawn from the center point to the right perimeter point and is labelled <m>a = $a</m>.</description>
+     <lineSegment name="hor" endpoints="$center ($h + $a, $k)" styleNumber="2" layer="2">
+       <label><m>a = $a</m></label>
+     </lineSegment>
+     <point styleNumber="2" layer="2">$hor.endpoints[2]</point>
+   </graph> 
+    <caption>Graph of the Given Ellipse</caption>
+    </figure>
+</li>
+<li>In this problem, since we are given the intersection points of the ellipse and the vertical axis, we can take half the distance between these two intersection points as our <m>b</m> value. Here, <m>b = $b</m>.
+   <graph extend="$g3" name="g4">
+     <description>$description A $ver.styleDescriptionWithNoun is drawn from the center point to the top perimeter point and is labelled <m>b = $b</m>.</description>
+     <lineSegment name="ver" endpoints="$center ($h, $k + $b)" styleNumber="3" layer="2">
+       <label><m>b = $b</m></label>
+     </lineSegment>
+     <point styleNumber="3" layer="2">$ver.endpoints[2]</point>
+   </graph> 
+</li>
+</ul>   
+
+</solution>
+</problem>
+

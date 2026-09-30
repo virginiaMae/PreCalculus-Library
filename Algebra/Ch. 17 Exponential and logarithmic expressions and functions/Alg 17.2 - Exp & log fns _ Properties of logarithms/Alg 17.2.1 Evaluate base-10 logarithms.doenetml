@@ -1,0 +1,117 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: tLq4ftsB1RaPkmXVoRKSF4
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 88
+Doenet-Sync-Hash: e62f137445a77ee8
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Evaluate log_10 of a decimal number involving powers of 10 ranging from &#x2D;5 to 5.
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+
+(BA&#x2D;ExpLog #1 BA3802)
+*************************************************************-->
+<problem><title />
+<setup>
+  <math name="a">10</math>
+  <selectFromSequence name="b" from="-5" to="5" />
+  <number name="c" displayDecimals="5">$a^$b</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p> -->
+<!--testing-->
+
+
+<p>Simplify <m>y = \log_{$a} $c</m></p> 
+
+<p><alert>Answer: </alert> <m>y = </m> 
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correct" symbolicEquality="true">
+      <when>$userAns = $b</when>
+    </award>
+
+    <award name="multiplied" credit="0">
+      <when>$userAns = $a$c</when>
+    </award>
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  <feedback condition="$multiplied">The logarithm function returns the exponent that the base must be <em>raised to</em> that results in the input argument, <m><number simplify="true" extend="$c" /></m>. It looks like you took the product of <m>$a</m> and <m><number simplify="true" extend="$c" /></m>, which is not the correct operation.</feedback>
+  <feedback condition="$c = 1 and $ans1.creditAchieved != 1 and $ans1.responseHasBeenSubmitted">
+<p>Recall, that any number raised to the <m>0^{th}</m> power is equal to <m>1</m>, so for any <m>a</m>, 
+    <me>a^0 = 1.</me></p>
+    <p>Now, applying this fact to the logarithm function, we have that the logarithm function, evaluated at <m>1</m> for any base <m>a</m> must be equal to <m>0</m>,
+      <me>\log_a 1 = 0 \;\;\text{implies}\;\;a^0 = 1</me></p>
+  </feedback>
+
+    <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+      <p>The definition of the logarithm functionis:
+  <me>\log_a x = y \;\;\text{implies}\;\;a^y = x</me>
+where <m>a >0, a \neq 1</m> and <m> x > 0</m>. The first step when computing the logarithm without a calculator is to rewrite the equation in exponential form. Then, ask yourself, "what exponent must <m>a</m> be <em>raised to</em> to result in <m>x</m>?" The answer to this question is the exponent <m>y</m>.</p>
+    </feedback>
+  
+
+
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>Rewrite the logarithmic expression as an exponential:
+  <md>
+      <mrow>\log_a x \amp= y \;\;\text{implies}\;\;a^y = x \;\;\;(\text{general definition})</mrow>
+      <mrow>\log_{$a} <number simplify="true" extend="$c" /> \amp= y \;\;\text{implies}\;\;$a^y = <number simplify="true" extend="$c" /> \;\;\;(\text{rewrite given logarithm as an exponential})</mrow>
+      <mrow>\log_{$a} <number simplify="true" extend="$c" /> \amp= $b,\;\;\; (y \;\text{must be equal to}\;$b\;\;\text{for the equation to be true})</mrow>
+    </md>
+</p>
+    
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+  
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>Find <m>\log_{12} 144</m></em></p> 
+
+<p><em><alert>Solution.</alert></em></p>
+    <md>
+      <mrow>\log_a x \amp= y \;\;\text{implies}\;\;a^y = x \amp\text{general definition}</mrow>
+      <mrow>\log_{12} 144 \amp= y \;\;\text{implies}\;\;12^y = 144 \amp\text{rewrite given logarithm as an exponential}</mrow>
+      <mrow>\log_{12} 144 \amp= 2 \;\;\amp y \;\text{must be equal to}\;\;2\;\;\text{for the equation to be true}</mrow>
+    </md>
+</example>
+
+ </hint>

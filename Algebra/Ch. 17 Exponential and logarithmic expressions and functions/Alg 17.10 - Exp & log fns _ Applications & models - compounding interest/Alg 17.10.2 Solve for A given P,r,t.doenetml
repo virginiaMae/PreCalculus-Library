@@ -1,0 +1,218 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: m5Hf25JNRqjhX57uEmVEXk
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 0573a67c8937b9d9
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Continuously compounding interest problem: given P, r and t solve for A. A graphing tool is provided to help visualize the geometry of the problem.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="p" from="10000" to="20000" step="1000" />
+  <selectFromSequence name="t" from="6" to="20" />
+  <selectFromSequence name="r" from="0.02" to="0.08" step="0.005" />
+  <math name="a">$p e^($r $t)</math>
+  <number name="aNumerical">$a</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>r = $r</p>
+<p>p = $p</p>
+<p>t = $t</p>
+<p>a = $a</p>
+<p>aNumerical = $aNumerical</p>
+<intcomma>$aNumerical</intcomma> -->
+<!--testing-->
+
+
+<p>If a principal of <m>\$ $p</m> is invested at an interest rate of <m><math simplify="true">$r*100</math> \%</m>, how much will have accrued at the end of <m>$t</m> years?</p> 
+
+<p>Assume continuously compounding interest, <m>A = Pe^{rt}</m>.</p> 
+
+<p><em>Input your reponse as a decimal, rounding to the nearest <m>\$ 0.01</m>. Do not include commas in your answer.</em></p>
+
+<!--*********************************************
+            User answer input
+**********************************************-->  
+<p><alert>Answer:</alert></p>
+<p><m>A = \$</m> 
+  <answer name="ans9" disableAfterCorrect forceFullCheckworkButton>  
+    <description>Do not include any commas to indicate place-value in your response.</description>
+    <mathInput name="userAns" />  
+    <award name="correctNumerical" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
+      <when><mathInput isResponse="true" extend="$userAns" /> = $aNumerical</when>
+    </award>
+
+    <award name="correctSymbolic" symbolicEquality="true" simplifyOnCompare="true">
+      <when><mathInput isResponse="true" extend="$userAns" /> = $a</when>
+    </award>
+
+    <award name="roundingError1" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true" credit="0">
+      <when><mathInput isResponse="true" extend="$userAns" /> = $aNumerical</when>
+    </award>
+
+    <award name="commas" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" credit="1">
+      <when>$userAns.rawRendererValue = <intComma>$aNumerical.value</intComma></when>
+    </award>
+  </answer>
+
+  
+</p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correctNumerical or $correctSymbolic or $commas">$correctFeedback</feedback>
+  <feedback condition="$roundingError1">It looks like you may have rounded incorrectly. Try again but keep more decimal values in your intermediate computations, or keep your solution symbolic until the last step.</feedback>
+
+  <feedback condition="$ans9.numSubmissions > 2 and $ans9.creditAchieved != 1">
+    <div name="helpText">We need to use the formula for continuously compounding interest, 
+    <me>A = P e^{r t}</me>
+where <m>A</m> is the accrual, or value at time <m>t</m>, <m>P</m> is the Principal, and <m>r</m> is the interest rate.
+    </div>
+  </feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+<setup>
+  <number name="xmin">-5</number>
+  <number name="xmax">$t+5</number>
+  <number name="ymin">-3000</number>
+  <number name="ymax">$aNumerical + 5000</number>
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $tFinal.rawRendererValue != <text></text> and $finalAmount.rawRendererValue != <text></text></boolean>
+  <boolean name="ptCheck" allowedErrorInNumbers="0.1">$finalAmount = $$graphExpFunc($tFinal)</boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">An increasing exponential function is shown. The $graphExpFunc.styleDescriptionWithNoun has equation <m>A(t) = $eq1</m> and the $pT.styleDescriptionWithNoun is located at $pT.coords. A vertical $align.styleDescriptionWithNoun passes through the $pT.styleDescriptionWithNoun to help visually locate the point's x-coordinate. The point $result occur at the graphed function at <m>t = $tFinal</m>.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$ptCheck = true">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+  
+
+  <p>Enter the given exponential function <m>A(t) = Pe^{rt}</m>:</p>
+  <p><m>A(t) = </m> <mathInput name="eq1" /></p>
+
+  <p>Check data point at final time: <m>(t, A(t)) = \bigg(</m> <mathInput name="tFinal" /><m>,</m>
+  <mathInput name="finalAmount" bindValueTo="$userAns" displayDecimals="2" padZeros="true" /><m> \bigg)</m> </p>
+
+<figure>  
+<graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="graphExpFunc" variables="t" >$eq1</function>
+  <point name="pT" coords="($tFinal, $finalAmount)" />
+  <line name="align" styleNumber="6">x = $tFinal</line>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>  
+
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+
+    <md>
+      <mrow>A \amp= P e^{r t} \amp\text{formula for continously compounding interest}</mrow>
+      <mrow>A \amp= $p e^{$r ($t)} \amp\text{substitute known information}</mrow>
+      <mrow>A \amp= <math displayDecimals="2" extend="$aNumerical" /> \amp\text{evaluate}</mrow>
+    </md>    
+
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+
+  
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>If a principal of <m>\$ $p</m> is invested at an interest rate of <m><math simplify="true">$r*100</math> \%</m>, how much will have accrued at the end of <m>$t</m> years?</em></p> 
+
+<p><em>Assume continuously compounding interest, <m>A = Pe^{rt}</m>.</em></p> 
+
+
+
+<setup>
+  <math name="r">0.015</math>
+  <math name="p">21000</math>
+  <math name="t">25</math>
+  <math name="a">$p e^($r $t)</math>
+  <number name="aNumerical">$a</number>
+</setup>
+
+  
+<p><em><alert>Solution.</alert></em></p>
+
+<md>
+    <mrow>A \amp= P e^{r t} \amp\text{formula for continously compounding interest}</mrow>
+    <mrow>A \amp= $p e^{$r ($t)} \amp\text{substitute known information}</mrow>
+    <mrow>A \amp=  <math displayDecimals="2" extend="$aNumerical" /> \amp\text{evaluate}</mrow>
+  </md>    
+
+<p>Tip: Do not include any commas to indicate place-value in your response.</p>
+
+</example>
+ </hint>
+  
+
+<!--******************************************************
+        Style Definitions
+*******************************************************-->  
+
+<setup>
+
+<!--blue, styleNumber 1 corrolary-->
+<styleDefinition styleNumber="7" fillColor="#648FFF" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#648FFF" />
+<!--red, styleNumber 2 corrolary-->
+<styleDefinition styleNumber="8" fillColor="#D4042D" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#D4042D" lineColor="#D4042D" lineOpacity="0.7" lineWidth="4" />
+<!--orange, styleNumber 3 corrolary-->
+<styleDefinition styleNumber="9" fillColor="#F19143" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#F19143" lineColor="#F19143" lineOpacity="0.7" lineWidth="4" />
+<!--purple, styleNumber 4 corrolary-->
+<styleDefinition styleNumber="10" fillColor="#644CD6" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#644CD6" lineColor="#644CD6" lineOpacity="0.7" lineWidth="4" />
+<!--black, styleNumber 5 corrolary-->
+<styleDefinition styleNumber="11" fillColor="black" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="black" lineColor="black" lineOpacity="0.7" lineWidth="4" />
+<!--green, styleNumber 1 but green corrolary-->
+<styleDefinition styleNumber="12" fillColor="#469152" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#469152" lineColor="#469152" lineOpacity="0.7" lineWidth="4" />
+
+</setup>

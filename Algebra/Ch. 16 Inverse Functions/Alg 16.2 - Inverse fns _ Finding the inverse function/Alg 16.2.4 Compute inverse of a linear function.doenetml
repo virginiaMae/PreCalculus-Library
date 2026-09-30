@@ -1,0 +1,202 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 1N3pZpYnekFLi6GWRy2JFB
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 4ef7f75aa060611a
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute the inverse of a linear function. Graphing tool provided to help visualize the geometry of the problem. Response format is an input box.
+The worked example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <selectFromSequence name="m" from="2" to="6" />
+  <selectFromSequence name="b" from="1" to="8" />
+  <function name="f" simplify="numbersPreserveOrder">$m x + $b
+    <label><m>f(x)</m></label>
+  </function>
+  <math name="sol">(x - $b)/$m</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>m = $m</p>
+<p>b = $b</p>
+<p>f = $f</p>
+<p>sol = $sol</p>
+ -->
+<!--testing-->
+
+ 
+<p>Find the <alert>inverse</alert> of the function:</p>
+<m>f(x) = <math name="expr" simplify="numbersPreserveOrder" extend="$f.formula" /></m>
+  
+<p><alert>Answer: </alert> <m>f^{-1}(x) = </m> 
+  <answer name="ans1" disableAfterCorrect="true" forceFullCheckworkButton="true">
+    <mathInput name="userInverse" bindValueTo="$mi" />
+    <award name="allCorrect">
+      <when>$userInverse = $sol</when>
+    </award>
+  </answer>
+</p>
+
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+
+
+<!--******************************************************
+            Graphing Tool
+*******************************************************-->
+  
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <boolean name="info">$mi.rawRendererValue != <text /></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two functions are shown. The $f.styleDescription line is the given function which has equation <m>y = $expr</m> and the $miFunction.styleDescription function has equation <m>y = $mi</m>. There is also a $diagonal.styleDescription diagonal line passes through the origin with slope <m>m = 1</m>. The $miFunction.styleDescription function $result the mirror image of the given function across the diagonal line.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$mi = $sol">is</case>
+      <else>is not</else>
+    </conditionalContent>
+  </span>
+</setup>
+  
+<p>Graph inverse function: <m>\;f^{-1}(x) = </m><mathInput name="mi" /></p>
+  <setup>
+    <function name="miFunction" styleNumber="2">$mi</function>
+  </setup>
+  <p>Recall, <em>graphically</em> the inverse of a function is the same as the original function when it has been reflected about the diagonal line <m>y = x</m>.</p>
+  <p>If you graph your computed inverse, it should look as if the original function has been mirrored across this diagonal line.</p>
+
+  
+<figure> 
+<graph name="g1">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  $miFunction
+  <line name="diagonal" styleNumber="6" fixed="true">y = x</line>
+  $f
+  <legend position="lowerright">
+    <label><m>f^{-1}(x)</m></label>
+    <label><m>y = x</m></label>
+    <label><m>f(x) = $f.formula</m></label>
+  </legend>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>  
+  
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>f^{-1} (x) = $sol</m></p>
+</solution>
+</problem>
+
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+
+<example>
+<setup>
+  <math name="m">1/2</math>
+  <number name="mreciprocal">1/$m</number>
+  <math name="b">-3</math>
+  <function name="f" simplify="numbersPreserveOrder">$m x + $b
+    <label><m>f(x)</m></label>
+  </function>
+   <math name="sol">(x - $b)/$m</math>
+   <math name="step3" simplify="numbersPreserveOrder">$mreciprocal (y - $b)</math>
+   <math name="final" simplify="numbersPreserveOrder">$mreciprocal (x - $b)</math>
+</setup>
+
+<p><em>Find the <alert>inverse</alert> of the function:</em></p>
+<m>\large{f(x) = <math simplify="numbersPreserveOrder" extend="$f.formula" />}</m>
+
+  
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li><p>First, although it's not required to solve the problem, it's always helpful to graph the function to get a sense of its behavior:</p>
+  <figure>
+  <graph name="g1">
+    <shortDescription>A graph of the given line and the line <m>y = x</m>. See disclosure triangle below the graph for further details</shortDescription>
+    <description>One function is shown. The $f.styleDescription line is the given function which has equation <m>y = $expr</m>. There is also a $diagonal.styleDescription diagonal line passes through the origin with slope <m>m = 1</m>.</description>
+    <line name="diagonal" styleNumber="6" fixed="true">y = x</line>
+    $f
+    <legend position="upperleft">
+      <label><m>y = x</m></label>
+      <label><m name="function">f(x) = $f.formula</m></label>
+    </legend>
+  </graph>
+    <caption>Graph of $function</caption>
+  </figure>
+  <p>Now, when we compute the inverse, we can check to see if it mirrors our original function across the line <m>y = x</m>!</p>
+  </li>
+  <li><p>The process for computing the inverse function is as follows: 
+    <ol level="1">
+      <li>Begin with the equation <m>y = f(x)</m></li>
+      <li>Interchange <m>x</m> and <m>y</m></li>
+      <li>Solve for <m>y</m></li>
+    </ol></p>
+      
+  <p>Proceeding with these steps for our given function,
+    <md>
+      <mrow>y &amp;= $f.formula</mrow>
+      <mrow>x &amp;= <math>(1/2) y - 3</math></mrow>
+      <mrow>x + 3 &amp;= \bigg(\frac{1}{2} \bigg) y</mrow>
+      <mrow>2(x + 3) &amp;= y</mrow>
+    </md></p></li>
+
+
+  <li><p>We have just solved for the inverse of our original function, so <m>y = f^{-1}(x)</m> and our final answer is
+    <me>f^{-1}(x) = $final.</me>
+  </p>
+  </li>
+  <li><p>We check by graphing our inverse function and it does indeed mirror our original function across the diagonal <m>y = x</m>.</p>
+    <graph extend="$g1">
+      <description>Two functions are shown. The $f.styleDescription line is the given function which has equation <m>y = $expr</m> and the $miFunction.styleDescription function has equation <m>y = <math expand extend="$final"/></m>. There is also a $diagonal.styleDescription diagonal line passes through the origin with slope <m>m = 1</m>. The $miFunction.styleDescription function is the mirror image of the given function across the diagonal line.</description>
+      <function styleNumber="2">$final</function>
+      <legend extend="$_legend1">
+        <label><m>f^{-1}(x)</m></label>
+      </legend>
+    </graph>
+  </li>
+</ul>
+</example>
+</hint>

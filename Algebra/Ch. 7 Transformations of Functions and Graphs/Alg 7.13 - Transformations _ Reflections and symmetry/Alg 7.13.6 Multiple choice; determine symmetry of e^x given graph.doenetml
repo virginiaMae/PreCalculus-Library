@@ -1,0 +1,84 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 2iiG8zPBPXwK2uj3nJiWmz
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 8
+Doenet-Sync-Hash: 6293a37153bc09f9
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine the type of symmetry (symmetric with respect to x&#x2D;axis, symmetric with respect to y&#x2D;axis, or symmetric with respect to origin...) given the graph of a function that is not symmetric. 
+
+*************************************************************-->
+<problem><title />
+<setup>
+<function name="f">e^x</function>
+</setup>
+
+<!--******************************************************
+            Begin testing
+*******************************************************-->
+<!-- <p>f(x) = $f</p> -->
+<!--******************************************************
+            End testing
+*******************************************************-->
+
+  
+<p>What is the symmetry of the following graph?</p>
+<me>f(x) = $f</me>
+
+<figure>
+<graph xmin="-3" xmax="3" ymin="-1.2" ymax="6.2">
+  <shortDescription>Please see disclosure triangle below the graph for details</shortDescription>
+  <description>A $f.styleDescriptionWithNoun is shown. This function is increasing throughout its domain. In the negative x-direction, the function approaches a horizontal asymptote at <m>y = 0</m>. The function crosses the y-axis at <m>y = 1</m>, and continues increasing as x increases in the positive x-direction</description>
+ $f
+</graph>
+<caption>Graph of function <m>f</m></caption>
+</figure>
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->  
+<p><alert>Answer:</alert></p>
+  <answer name="ans1" disableAfterCorrect="true" maxNumAttempts="2">
+  <choice>Symmetric with respect to the <m>x</m>-axis</choice>
+  <choice>Symmetric with respect to the <m>y</m>-axis</choice>
+  <choice>Symmetric with respect to the origin</choice>
+  <choice>All of the above</choice>
+  <choice credit="1">None of the above</choice>
+</answer>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+  <p>None of the above.</p>
+</solution>
+</problem>
+
+

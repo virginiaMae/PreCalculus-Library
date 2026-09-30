@@ -1,0 +1,154 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: pWqmUdzjeNjeuWhw3Tz3EM
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 8376ac42f391f271
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Combined scalar multiplication and vector addition. Graphing tool provided for visualization of the geometry of the problem.
+
+There are two versions to this problem:
+Version 1: Abstracts given vectors u and v, then asks for a*u + b*v
+Version 2: Expression a*u + b*v is given 
+
+
+(TR&#x2D;Vectors #12 TR2804)
+*************************************************************-->
+<problem><title />
+<setup>
+<selectFromSequence name="s1" numToSelect="4" from="-5" to="5" />
+  <number name="xa" extend="$s1[1]"/>
+  <number name="xb" extend="$s1[2]"/>
+  <number name="ya" extend="$s1[3]"/>
+  <number name="yb" extend="$s1[4]"/>
+<selectFromSequence name="s2" numToSelect="2" from="2" to="6" />
+  <number name="a" extend="$s2[1]"/>
+  <number name="b" extend="$s2[2]"/>
+<vector name="u" displayWithAngleBrackets="true">($xa, $ya)</vector>
+<vector name="v" displayWithAngleBrackets="true">($xb, $yb)</vector>
+<vector name="sol">$a$u + $b$v</vector>
+<math name="solx" simplify="true">$sol.displacement[1]</math>
+<math name="soly" simplify="true">$sol.displacement[2]</math>
+</setup>
+  
+<!-- testing -->
+<!-- <p>xa = $xa</p>
+<p>xb = $xb</p>
+<p>ya = $ya</p>
+<p>yb = $yb</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>v = $v</p>
+<p>u = $u</p>
+<p>sol = $sol</p>
+<p>solx = $solx</p>
+<p>soly = $soly</p> -->
+<!--testing-->
+
+<p>If <m>\vec{u} = $u</m> and <m>\vec{v} = $v</m>,
+find <m name="expr">$a \vec{u} + $b \vec{v}</m></p>
+
+
+<!--*********************************************
+           User Input
+**********************************************-->
+
+  
+<p><alert>Answer (2 parts)</alert></p>
+<p><mathInput name="userSumx" disabled="$ans1.creditAchieved = 1"><label><m>x</m>-component of <m>$a \overrightarrow{u} + $b \overrightarrow{v} = </m></label></mathInput></p>  
+<p><mathInput name="userSumy" disabled="$ans1.creditAchieved = 1"><label><m>y</m>-component of <m>$a \overrightarrow{u} + $b \overrightarrow{v} = </m></label></mathInput>
+
+
+  <answer name="ans1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" disableAfterCorrect>
+     <award name="correct1">
+      <when>$userSumx = $solx and $userSumy = $soly</when>
+    </award>
+  </answer></p>
+  
+<p>In Cartesian form, your sum vector is <m>$a \overrightarrow{u} + $b \overrightarrow{v} = \langle $userSumx, $userSumy \rangle</m></p>
+
+ 
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct1 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+
+<!--*********************************************
+          Graphing Tool
+**********************************************-->
+<!-- <aside><title>Graphing Tool</title>
+<p>Let <m>\vec{R}</m> be the sum of the two vectors. Drag the heads of the vectors to be added, as well as the sum vector <m>R</m>, to the correct locations.</p>
+<p><alert>Graphing tip:</alert> The sum vector is the diagonal of the parallelogram formed by vectors <m>$a \vec{u}</m> and <m>$b \vec{v}</m></p>
+
+<p>Check sum vector <m>\vec{R}</m> displacements:</p>
+<p>
+  <m>\Delta x = </m>
+    <answer name="xGraph" weight="0">
+      <mathInput name="userXS" bindValueTo="$userSumx" />
+      <award><when>$userXS = $sumG.displacement[1]</when></award>
+    </answer>
+</p>
+<p>
+  <m>\Delta y = </m>
+    <answer name="yGraph" weight="0">
+      <mathInput name="userYS" bindValueTo="$userSumy" />
+      <award><when>$userYS = $sumG.displacement[2]</when></award>
+    </answer>
+</p>
+
+<graph grid="1 1" xmin="-20" xmax="20" ymin="-20" ymax="20" size="full" aspectRatio="3/2">
+<point name="pT" fixLocation="true" styleNumber="5">(0,0)</point>
+<point name="pH_u" layer="2" hide="true">(4,0)
+  <constrainToGrid />
+</point>
+<vector name="uG" head="$pH_u" tail="$pT" styleNumber="13" />
+<label anchor="$pH_u" positionFromAnchor="upperright"><m>\langle $pH_u.x, $pH_u.y \rangle</m></label>
+
+<point name="pH_v" layer="2" hide="true">(0,4)
+  <constrainToGrid />
+</point>
+<vector name="vG" head="$pH_v" tail="$pT" styleNumber="14" />
+<label anchor="$pH_v" positionFromAnchor="upperleft"><m>\langle $pH_v.x, $pH_v.y \rangle</m></label>
+
+<point name="pH_sum" layer="2" hide="true">(4,4)
+  <constrainToGrid />
+</point>
+<vector name="sumG" head="$pH_sum" tail="$pT" styleNumber="10" />
+<label anchor="$pH_sum" positionFromAnchor="top"><m>\vec{R} = \langle $pH_sum.x, $pH_sum.y \rangle</m></label>
+
+
+<polygon name="outline" vertices="$pH_u $pH_sum $pH_v  $pT" styleNumber="6" />
+</graph>
+
+<p><em>Note:</em> the above checkboxes check to see if the displacements match the graph that you've drawn. For a full check on the problem, click the  "Check Work" button below.</p>
+
+
+</aside> -->
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>  
+<p><m>$expr= \langle $solx, $soly \rangle</m></p>
+</solution>
+</problem>
+
+
+

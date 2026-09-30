@@ -1,0 +1,96 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: cAnpGsKy4RJeRouHAuD8at
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 24cdbba44aef1a4e
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a1" from="-144" to="144" step="12" exclude="0" />
+  <select name="b">1 2 3</select>
+  <selectFromSequence name="c" from="2" to="4" exclude="$b" />
+  <math name="r" simplify="true">$b / $c</math>
+  <math name="expr">$r a_(n-1)</math>
+  <math name="a2" simplify="true">$a1 ($r)</math>
+  <math name="a3" simplify="true">$a1 ($r)^2</math>
+  <math name="a4" simplify="true">$a1 ($r)^3</math>
+  <math name="a5" simplify="true">$a1 ($r)^4</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a1 = $a1</p>
+<p>b = $b</p>
+<p>r = $r</p>
+<p>expr = $expr</p>
+<p>a2 = $a2</p>
+<p>a3 = $a3</p>
+<p>a4 = $a4</p>
+<p>a5 = $a5</p> -->
+<!--testing-->
+  
+<p>If <m>a_1 = $a1</m> and <m>a_n = $expr</m>, find <m>a_2</m> through <m>a_5</m>.</p>
+
+<p><alert>Answer: </alert></p>
+<p>
+  <mathInput name="usera2" disabled="$ans1.creditAchieved = 1">
+    <label><m>a_2 = </m></label>
+  </mathInput>
+</p>
+<p>
+  <mathInput name="usera3" disabled="$ans1.creditAchieved = 1">
+    <label><m>a_3 = </m></label>
+  </mathInput>
+</p>
+<p>
+  <mathInput name="usera4" disabled="$ans1.creditAchieved = 1">
+    <label><m>a_4 = </m></label>
+  </mathInput>
+</p>
+<p>
+  <mathInput name="usera5" disabled="$ans1.creditAchieved = 1">
+    <label><m>a_5 = </m></label>
+  </mathInput>
+
+      
+    <answer name="ans1" disableAfterCorrect>
+      <award name="correct">    
+        <when>$usera2 = $a2 and $usera3 = $a3 and $usera4 = $a4 and $usera5 = $a5</when>
+      </award>
+    </answer></p>
+
+
+
+ 
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  <feedback condition="$usera2 != $a2 and $ans1.justSubmitted">Your response for <m>a_2</m> is incorrect.</feedback>
+  <feedback condition="$usera3 != $a3 and $ans1.justSubmitted">Your response for <m>a_3</m> is incorrect.</feedback>
+  <feedback condition="$usera4 != $a4 and $ans1.justSubmitted">Your response for <m>a_4</m> is incorrect.</feedback>
+  <feedback condition="$usera5 != $a5 and $ans1.justSubmitted">Your response for <m>a_5</m> is incorrect.</feedback>
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>a_2 = $a2</m></p>
+<p><m>a_3 = $a3</m></p>
+<p><m>a_4 = $a4</m></p>
+<p><m>a_5 = $a5</m></p>
+</solution>
+</problem>
+
+

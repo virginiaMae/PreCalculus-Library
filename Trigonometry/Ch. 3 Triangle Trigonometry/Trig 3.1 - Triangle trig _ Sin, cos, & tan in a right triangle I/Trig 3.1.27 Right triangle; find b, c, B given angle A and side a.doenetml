@@ -1,0 +1,163 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: p8RofXhZT5E52Za1bYsM3i
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 2050d70c2ddc4f3b
+-->
+<problem>
+  <title />
+  <setup>
+    <selectFromSequence name="A" from="15" to="40" /> 
+   <selectFromSequence name="a" from="4" to="8" /> 
+   <number name="C">90</number> 
+   <math name="b">$c cos($A pi/180)</math> 
+   <math name="c">$a / sin($A pi/180)</math> 
+   <math name="B" simplify="true">90 - $A</math>
+
+    <number name="bn" displayDecimals="2" padZeros="true">$b</number>
+    <number name="cn" displayDecimals="2" padZeros="true">$c</number>
+    <number name="Bn" displayDecimals="1" padZeros="true">$B</number>
+  </setup>
+
+  <!--testing--> <!-- <p>A = $A</p>
+<p>B = $B</p>
+<p>C = $C</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>An = $An</p>
+<p>Bn = $Bn</p>
+<p>bn = $bn</p> -->
+  <!--testing-->
+
+  <p>
+    Given the following right triangle, determine the missing lengths and
+    angles. Express angles in degrees and round angles to the nearest <m>0.1</m>
+    degree. Round lengths to the nearest <m>0.01</m>.
+  </p>
+
+  <p>In the triangle below:</p>
+  <md>
+    <mrow>\text{side}\; a &amp;= $a</mrow> 
+    <mrow>\angle \;A &amp;= $A^{\circ}</mrow> 
+    <mrow>\angle \;C &amp;= $C^{\circ}</mrow> 
+  </md>
+
+  <figure>
+  <graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-4" xmax="$b + 4" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+    <shortDescription>A right triangle consisting of acute angles A and B, with angle C a right angle. See disclosure triangle below the graph for more details.</shortDescription>
+    <description>Angles on the triangle are labeled with capital letters A, B, and C. Side lengths are labeled with lowercase letters "a", "b", and "c". Side lengths are named to correspond with the angle that is opposite to the side. The leftmost point coincides with angle A which is labeled $angleA.degrees degrees, and opposite to this, side length "a" has length $a. Point C is the right angle and is directly to the right of point A along a horizontal plane. Opposite to point C, side length "c"  is the hypotenuse, or longest leg of the triangle, and its length is unknown. Finally, point B is directly above point C. Opposite point B is the base of the triangle, side length "b" which has unknown length.</description>
+    <point name="pA" fixed="true" labelPosition="left" styleNumber="5">
+       (0,0) <label><m>A</m></label>
+    </point>
+    <point name="pB" fixed="true" styleNumber="5">
+       ($c cos($A pi/180), $c sin($A pi/180)) <label><m>B</m></label>
+    </point>
+    <point name="pC" fixed="true" styleNumber="5">
+       ($b,0) <label><m>C</m></label>
+    </point>
+    <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC" />
+    <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" />
+    <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" />
+
+    <triangle name="triABC" vertices="$pA $pC $pB" fixed="true" hide="true" />
+
+    <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2">
+      <label>$angleA.degrees</label>
+    </angle>
+    <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" />
+    <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" />
+    <label name="bLabel" anchor="($pC.x/2 + 0.12$b, -1)"><m>b</m></label>
+    <label name="aLabel" anchor="(($pB.x + $pC.x)/2 + 0.08$b, $pB.y/2)">
+       <m>a = $a</m>
+    </label>
+    <label name="c_label" anchor="($b/2 - 0.2$b, $a/2 + 1)"><m>c</m></label>
+  
+  </graph>
+    <caption>Graph of the given right triangle</caption>
+  </figure>
+
+
+<p><alert>Answer (3 parts):</alert></p>
+  <p><m>\text{side} \; b = </m><mathInput name="userb" disabled="$ans1.creditAchieved" /></p>
+  <p><m>\text{side} \; c = </m><mathInput name="userc" disabled="$ans1.creditAchieved" /></p>
+  <p>
+    <m>\angle \; B = </m><mathInput name="userB" disabled="$ans1.creditAchieved" /><m>^{\circ}</m>
+
+
+
+<setup> 
+  <boolean name="Btrue" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">$userB = $B</boolean> 
+  <boolean name="btrue" allowedErrorInNumbers="0.2" allowedErrorIsAbsolute="true">$userb = $b</boolean>
+   <boolean name="ctrue" allowedErrorInNumbers="0.2" allowedErrorIsAbsolute="true">$userc = $c</boolean>
+
+  <boolean name="cclose" allowedErrorInNumbers="2" allowedErrorIsAbsolute="true">
+     $userc = $c and $ctrue = false
+  </boolean>
+  <boolean name="Bclose" allowedErrorInNumbers="2" allowedErrorIsAbsolute="true">
+     $userB = $B and $Btrue = false
+  </boolean>
+  <boolean name="bclose" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">
+     $userb = $b and $btrue = false
+  </boolean>
+  <boolean name="someRoundingError">$cclose or $Bclose or $bclose</boolean>
+</setup>
+
+  <answer name="ans1" disableAfterCorrect="true" forceFullCheckworkButton="true">
+     <award name="correct"> 
+       <when>$ctrue and $Btrue and $btrue</when> 
+     </award> 
+    <award name="rounding" credit="0"> 
+      <when>$cclose or $Bclose or $bclose</when> 
+    </award>
+  </answer></p>
+
+  <!--*********************************************
+            Feedbacks
+**********************************************-->
+  <setup>
+     <select name="correctFeedback" type="text">
+       <option>Awesome!</option> <option>Great job!</option> <option>
+         Fantastic!
+      </option> <option>Nice work!</option> <option>Amazing!</option> <option>
+         Excellent!
+      </option> <option>Right on!</option> <option>Perfect!</option>
+    </select>
+  </setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">
+     $correctFeedback
+  </feedback>
+
+  <feedback condition="!$btrue and $ans1.justSubmitted">
+     Your value for <m>b</m> is incorrect (or contains a rounding error).
+  </feedback>
+
+  <feedback condition="!$ctrue and $ans1.justSubmitted">
+     Your value for <m>c</m> is incorrect (or contains a rounding error).
+  </feedback>
+
+  <feedback condition="!$Btrue and $ans1.justSubmitted">
+     Your value for angle <m>B</m> is incorrect (or contains a rounding error).
+  </feedback>
+
+  <feedback condition="$someRoundingError and $ans1.creditAchieved != 1 and $ans1.responseHasBeenSubmitted">
+     Try carrying more decimal places throughout your computations. It looks like
+    you are close but you made a rounding error in one or more of your results!
+  </feedback>
+
+<!--*********************************************
+            Solution
+**********************************************-->
+  <solution>
+    <p><m>\text{side} \; b \approx $bn</m></p>
+    <p><m>\text{side} \; c \approx $cn</m></p>
+    <p><m>\angle \; B \approx $Bn^{\circ}</m></p>
+  </solution>
+</problem>
+
+
+
+
+
+
+

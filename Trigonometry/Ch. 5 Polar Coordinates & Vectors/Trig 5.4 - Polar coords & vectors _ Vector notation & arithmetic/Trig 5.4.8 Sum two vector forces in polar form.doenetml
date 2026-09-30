@@ -1,0 +1,171 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: iG5VgNuhe4Rmtb4nWonGCZ
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: ee81da5b8ca36e31
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Sum of two vector forces; answer in polar form. Graphing tool provided for visualization of the geometry of the problem.
+
+*************************************************************-->
+<problem><title />
+<setup>
+<selectFromSequence name="s1"  numToSelect="2" from="10" to="50" />
+  <number name="a" extend="$s1[1]"/>
+  <number name="c" extend="$s1[2]"/>
+<selectFromSequence name="s2" numToSelect="2" from="1" to="179" />
+  <number name="b" extend="$s2[1]"/>
+  <number name="d" extend="$s2[2]"/>
+<math name="mag">sqrt(($a cos($b pi/180) + $c cos($d pi/180))^2 + ($a sin($b pi/180) + $c sin($d pi/180))^2)</math>
+<number name="magN" displayDecimals="1" padZeros="true">$mag</number>
+<math name="baseAngle">
+  arctan(($a sin($b pi/180) + $c sin($d pi/180))/ ($a cos($b pi/180) + $c cos($d pi/180))) *180/pi</math>
+<math name="dir">
+  <conditionalContent>
+    <case condition="$baseAngle > 0">
+      $baseAngle
+    </case>
+    <case condition="$baseAngle &lt; 0">
+      $baseAngle + 180
+    </case>
+    <case condition="$baseAngle = infinity or $baseAngle= -infinity">
+      90
+    </case>
+  </conditionalContent>
+</math>
+<number name="dirN" displayDecimals="1" padZeros="true">$dir</number>
+
+</setup>
+  
+<!-- testing -->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>mag = $mag</p>
+<p>magN = $magN</p>
+<p>baseAngle = $baseAngle</p>
+<p>dir = $dir</p>
+<p>dirN = $dirN</p> -->
+<!--testing-->
+
+<p>Two forces <m>F_1</m> and <m>F_2</m> act on an object.  <m>F_1</m> has a magnitude of <m>$a \;N</m> and direction angle <m>$b^{\circ}</m>.  <m>F_2</m> has a magnitude of <m>$c \;N</m> and direction angle <m>$d^{\circ}</m>.  Find the magnitude and direction of the resultant force <m>F_1 + F_2</m>. </p> 
+
+<p><em>Round the force and the direction angle to the nearest <m>0.1</m>.  Do not include the units in your answer.</em></p> 
+
+
+
+<!--*********************************************
+           User Input
+**********************************************-->
+  
+<p><alert>Answer (2 parts):</alert></p> 
+<p><mathInput name="userMag" disabled="$ans1.creditAchieved = 1"><label>Magnitude: </label></mathInput><m>N</m></p>
+  
+<p><mathInput name="userDir" disabled="$ans1.creditAchieved = 1"><label>Direction angle: </label></mathInput><m>\text{degrees}</m>
+
+<setup>
+<boolean name="correctMag" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">$userMag = $mag</boolean>
+<boolean name="correctDir" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">$userDir = $dir</boolean>
+</setup>
+  
+  <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+     <award name="correct1">
+      <when>$correctMag and $correctDir</when>
+    </award>
+  </answer></p>
+  
+
+<!--*********************************************
+          Graphing Tool
+**********************************************-->
+<aside><title>Optional Graphing Tool</title>
+<setup>
+  <boolean name="info">$f1MagG.rawRendererValue != <text></text> and $f1DirG.rawRendererValue != <text></text> and $f2MagG.rawRendererValue != <text></text> and $f2DirG.rawRendererValue != <text></text> and $userMagG.rawRendererValue != <text></text> and $userDirG.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Three vectors are shown and each vector has its tail at the origin. The $f1G.styleDescriptionWithNoun has magnitude $f1MagG and direction angle $f1DirG degrees. The $f2G.styleDescriptionWithNoun has magnitude $f2MagG and direction angle $f2DirG degrees. Finally, the sum of vector that you provided is a $sumG.styleDescriptionWithNoun. From tail to head, the "motion" of the $sumG.styleDescriptionWithNoun is <math><abs>$sumG.x1</abs></math> $dir1 in the horizontal direction and <math><abs>$sumG.x2</abs></math> $dir2 in the vertical direction. $result</case>
+    </conditionalContent>
+  </span>
+  <boolean name="matchGiven">$f1MagG = $a and $f1DirG = $b and $f2MagG = $c and $f2DirG = $d</boolean>
+  <boolean name="correctSum" allowedErrorInNumbers="1" allowedErrorIsAbsolute>$userMagG = $mag and $userDirG = $dir</boolean>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$matchGiven and $correctSum">This sum vector does correctly define a diagonal of the parallelogram formed by the given force vectors <m>F_1</m> and <m>F_2</m>.</case>
+      <case condition="$matchGiven and !$correctSum">This sum vector does not correctly define the diagonal of a parallelogram formed by the given force vectors <m>F_1</m> and <m>F_2</m>. In other words, there is an error in the sum vector.</case>
+      <case condition="!$matchGiven">The force vectors you supplied do not match the given force vectors, therefore no additional information is available.</case>
+    </conditionalContent>
+  </span>
+</setup>
+
+<p><alert>Graphing tip:</alert> The sum vector is the diagonal of the parallelogram formed by vectors <m>F_1</m> and <m>F_2</m></p>
+
+<p>Magnitude of <m>F_1 = </m><mathInput name="f1MagG" />, Direction angle: <mathInput name="f1DirG" /></p>
+
+<p>Magnitude of <m>F_2 = </m><mathInput name="f2MagG" />, Direction angle:<mathInput name="f2DirG" /></p>
+  
+<p>Check sum vector, <m>F_1 + F_2</m>:</p>
+<p><mathInput name="userMagG" bindValueTo="$userMag"><label>Magnitude: </label></mathInput>
+, <mathInput name="userDirG" bindValueTo="$userDir"><label>Direction angle: </label></mathInput>
+</p>
+
+<figure>  
+<graph xmin="-60" xmax="60" ymin="-60" ymax="60">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+<point name="pT" fixLocation="true" styleNumber="5">(0,0)</point>
+<point name="pH_f1" layer="2" hide="true">($f1MagG cos($f1DirG pi/180), $f1MagG sin($f1DirG pi/180))
+</point>
+<vector name="f1G" head="$pH_f1" tail="$pT" styleNumber="2" />
+
+<point name="pH_f2" layer="2" hide="true">($f2MagG cos($f2DirG pi/180), $f2MagG sin($f2DirG pi/180))
+</point>
+<vector name="f2G" head="$pH_f2" tail="$pT" styleNumber="3" />
+<point name="pH_sum" layer="2" hide="true">($userMagG cos($userDirG pi/180), $userMagG sin($userDirG pi/180))</point>
+<vector name="sumG" head="$pH_sum" tail="$pT" applyStyleToLabel="true">
+  <label><m>F_1 + F_2</m></label>
+</vector>
+
+<polygon name="poly" vertices="$pH_f1 $pH_sum $pH_f2  $pT" styleNumber="6" />
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+
+</aside>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct1 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="!$correctMag and $ans1.justSubmitted">Your magnitude is incorrect (or contains a rounding error).</feedback>
+  <feedback condition="!$correctDir and $ans1.justSubmitted">Your direction angle is incorrect (or contains a rounding error).</feedback>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>  
+<p>Magnitude: <m>$magN \;\;N</m></p>
+  
+<p>Direction angle: <m>$dirN ^{\circ}</m></p>
+</solution>
+</problem>
+
+
+

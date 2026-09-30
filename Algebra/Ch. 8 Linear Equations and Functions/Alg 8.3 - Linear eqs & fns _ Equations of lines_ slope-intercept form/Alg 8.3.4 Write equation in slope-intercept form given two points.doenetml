@@ -1,0 +1,236 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: bfJEYH7z21Vhsiqv7XaX3z
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 8e4ddc94194ed3bc
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Write equation in slope&#x2D;intercept form given two points.  Graphing tool provided for visualizing the geometry of the problem.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-6" to="6" />
+  <selectFromSequence name="b" from="-6" to="6" />
+  <selectFromSequence name="c" from="1" to="6" />
+  <selectFromSequence name="d" from="-6" to="6" />
+  <selectFromSequence name="e" from="-1" to="1" exclude="0" />
+  <point name="p2">($a + $c$e, $d)</point>
+  <math name="m">($d - $b)/($c$e)</math>
+  <math name="yInt">$b - $a$m</math>
+  <math name="correctEq">$m x + $yInt</math> 
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>m = $m</p>
+<p>yInt = $yInt</p>
+<p>yInt = $yInt{simplify}</p>
+<p>correctEq = $correctEq{simplify}</p> -->
+<!--testing-->
+
+
+<p>Find the equation of the line through the points <m>($a, $b)</m> and <m>$p2</m>. Express the equation of the line in <term>slope-intercept form</term>, <m>y = mx + b</m>.</p>
+
+
+<!--*********************************************
+            User&#x2D;input of answer
+**********************************************-->
+  
+<p><alert>Answer: </alert> <m>y = </m>
+  <answer name="ans10" disableAfterCorrect forceFullCheckworkButton>
+  
+  <mathInput name="userEq"/>
+    <award name="basicCorrect">
+      <when>$userEq = $correctEq</when>
+    </award>
+    <award name="correctPattern1">
+    <when> $userEq = $correctEq and 
+      <matchesPattern pattern="()x + ()" allowImplicitIdentities="true">$userEq</matchesPattern> 
+    </when>
+    </award>
+    <award name="correctPattern2">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="()x - ()" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+    <award name="correctPattern3">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="() + ()x" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+    <award name="correctPattern4">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="() - ()x" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+ 
+  <award name="correctAndZeroIntercept">
+    <conditionalContent condition="$yInt = 0">
+      <when> $userEq = $correctEq and <matchesPattern pattern="()x">$userEq</matchesPattern></when>
+    </conditionalContent>
+  </award>
+  <award name="noIntercept" credit="0">
+    <conditionalContent condition="$yInt != 0">
+      <when>$userEq = $m x</when>
+    </conditionalContent>
+  </award>
+    
+  <award name="notAnEquationInX" symbolicEquality="true" simplifyOnCompare="true" credit="0">  
+        <when>$userEq = $m + $yInt
+        </when>
+      </award>
+</answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$basicCorrect or $correctPattern1 or $correctPattern2 or $correctPattern3 or $correctPattern4 or $correctAndZeroIntercept">$correctFeedback</feedback>
+  <feedback condition="$notAnEquationInX"><p>It looks like this expression is missing an <m>x</m>.</p></feedback>
+  <feedback condition="$noIntercept"><p>It looks like this expression is missing the slope-intercept.</p></feedback>
+   <feedback condition="$ans10.numSubmissions > 2 and $ans10.creditAchieved != 1">
+     <p>In this problem, we are given two known points on the line. In order to write the equation of the line in <term>slope-intercept form</term>, we must first calculate the slope and the <m>y</m>-intercept. To accomplish this, we can substitute the coordinates of the two known points in the <term>slope equation</term>. Then, we can choose one of the known points to substitute for <m>x</m> and <m>y</m> in the slope-intercept equation, and solve for the <m>y</m>-intercept, <m>b</m>.</p>
+   </feedback>
+
+  
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<!-- 
+<aside><title>Optional Graphing tool</title>
+<sideBySide margins="5%" widths="30% 70%">
+<div>
+  <p>Drag the $dragPoint1.styleDescriptionWithNoun to the location of the first given point.</p>
+  <p>Drag the $dragPoint2.styleDescriptionWithNoun to the location of the second given point.</p>
+  
+  <p>Enter proposed equation for the line in slope-intercept form:</p> 
+   <p><m>y = </m><mathInput name="eq1" bindValueTo="$userEq" /></p>
+  
+</div>
+
+  
+<graph name="g1" grid="1 1">
+  <point name="dragPoint1">(0,0)
+    
+      <constrainToGrid />
+    
+    <label><m>P_1</m></label>
+  </point>
+  <point name="dragPoint2" styleNumber="2">(5,0)
+    
+      <constrainToGrid />
+    
+    <label><m>P_2</m></label>
+  </point>
+  <line name="line1" equation="y=$eq1">
+    <label>y = $eq1</label>
+  </line>
+  <line name="line2" through="$dragPoint1 $dragPoint2" styleNumber="2" />
+
+</graph>
+  
+</sideBySide>
+  
+<p>A $line2.styleDescriptionWithNoun is automatically drawn between these two points. Next, enter your proposed equation. If your work is correct, the lines will overlap.</p>
+</aside>  -->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Calculate slope:
+    <md>
+  <mrow>m \amp= \frac{y_2 - y_1}{x_2 - x_1} \amp\text{slope equation}</mrow>
+  <mrow> \amp=<math name="slopeCalc">($p2.y - ($b))/($p2.x - ($a))</math> \amp\text{substitute known values}</mrow>
+  <mrow>\amp=<math simplify="true" extend="$slopeCalc" /> \amp\text{simplify}</mrow>
+</md></li>
+  <li>Calculate <m>y</m>-intercept:
+<md>
+  <mrow>y \amp= mx + b \amp\text{slope-intercept form equation}</mrow>
+  <mrow>$b \amp= <math simplify="true" extend="$m" /> ($a) + b \amp\text{substitute}\;x\;,y\;\text{values}</mrow>
+  <mrow>$b - (<math simplify="true">$m $a</math>)\amp= b \amp\text{solve for b}</mrow>
+  <mrow><math simplify="true" extend="$yInt" /> \amp= b \amp\text{simplify}</mrow>
+</md>
+  </li>
+  <li>
+<p>With known slope and <m>y</m>-intercept, we can now write the equation of the line:
+  <me>y = <math simplify="true" extend="$correctEq" />.</me></p>
+  </li>
+</ul>
+</solution>
+</problem>
+
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+  
+<p>Here is a similar worked example:</p>
+
+<example>
+<p><em>Find the equation of the line through the points <m>(-10,-12)</m> and <m>(5,9)</m>. Express the equation of the line in <term>slope-intercept form</term>, <m>y = mx + b</m>.</em></p>
+
+<p><em><alert>Solution.</alert></em></p>
+<md>
+  <mrow>m \amp= \frac{y_2 - y_1}{x_2 - x_1} \amp\text{slope equation}</mrow>
+  <mrow> \amp=\frac{9 - (-12)}{5 - (-10)} \amp\text{substitute known values}</mrow>
+  <mrow>\amp=\frac{21}{15} = \frac{7}{5} \amp\text{simplify}</mrow>
+</md>
+<p>Now, use the slope <m>m = \frac{7}{5}</m> and choose either point to solve for the <m>y</m>-intercept. We choose the point <m>(5,9)</m>.</p>
+  <md>
+    <mrow>y \amp= mx + b \amp\text{slope-intercept form equation}</mrow>
+    <mrow>9 \amp=\frac{7}{5}\cdot 5 + b \amp\text{substitute known values}</mrow>
+    <mrow>2 \amp= b \amp\text{simplify}</mrow>
+  </md>
+<p>With known slope and <m>y</m>-intercept, we can now write the equation of the line in slope-intercept form:
+  <me>y = \frac{7}{5}x + 2.</me></p>
+
+<p>We can check by graphing:</p>
+  <graph grid="true" xmin="-15" ymin="-15" xmax="15" ymax="15">
+    <description>A line with positive slope is shown passing through two points on a coordinate grid. The left-most point is $knownPoint.styleDescription and is located at <m>(-10,-12)</m>. Above and to the right, the second point is $yIntDemo.styleDescription and is located at <m>(5,9)</m>. The line is labeled with the equation <m>y = \frac{7}{5}x + 2</m></description>
+    <line fixed="true" applyStyleToLabel="true" labelPosition="upperleft">y =7x/5 + 2
+      <label><m>y = \frac{7}{5} x + 2</m></label>
+    </line>
+    <point name="knownPoint" fixed="true" styleNumber="2" labelPosition="right" applyStyleToLabel="true">(-10,-12)
+      <label><m>(-10,-12)</m></label>
+    </point>
+    <point name="yIntDemo" fixed="true" styleNumber="5" applyStyleToLabel="true">(5,9)
+      <label><m>(5,9)</m></label>
+    </point>
+  </graph>
+</example>
+
+  
+  </hint>
+
+

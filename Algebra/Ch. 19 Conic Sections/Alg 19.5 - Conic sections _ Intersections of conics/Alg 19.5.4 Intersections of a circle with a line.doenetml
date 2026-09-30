@@ -1,0 +1,148 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: cCN3HwR8RcvA3k3UdQg86T
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 5c4e4a6c8fe85090
+-->
+<problem><title />
+<setup>
+  <select name="sol1">(0,5) (0,-5) (5,0) (-5,0)</select>
+  <select name="sol2">(3,4) (-3,4) (-3,-4) (3,-4) (4,3) (-4,3) (-4,-3) (4,-3)</select>
+  <circle name="circle" radius="5" fixed="true" />
+  <point name="p1" coords="$sol1" styleNumber="5" fixed="true">
+    <label><m>P_1</m></label>
+  </point>
+  <point name="p2" coords="$sol2" styleNumber="2" fixed="true">
+    <label><m>P_2</m></label>
+  </point>
+  <line name="line" styleNumber="2" through="$p1 $p2" fixed="true" />
+  <math name="eq" simplify="true">$line.coeffVar2 y = -$line.coeff0 - $line.coeffVar1 x</math>
+  <mathList name="solList" unordered="true">$sol1 $sol2</mathList>
+  <mathList name="userSols" unordered="true">$user_P1 $user_P2</mathList>
+
+  <boolean name="P1incorrect">$user_P1 != $sol1 and $user_P1 != $sol2</boolean>
+  <boolean name="P2incorrect">$user_P2 != $sol1 and $user_P2 != $sol2</boolean>
+</setup>
+
+
+<!--testing-->
+<!-- <p>sol1 = $sol1</p>
+<p>sol2 = $sol2</p>
+<p>eq = $eq</p>
+<p>P1incorrect = $P1incorrect</p>
+<p>P2incorrect = $P2incorrect</p>   -->
+<!--testing-->
+
+<p>Find the points of intersection of the circle <m name="circEq">x^2+y^2 = 25</m> with the line <m>$eq</m>.</p>
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+
+<p><alert>Answer (1 of 2):</alert><m>P_1 = </m> 
+  <mathInput name="user_P1" disabled="$ans1.creditAchieved = 1">
+    <description>Enter in the format of a coordinate pair, (a,b)</description>
+  </mathInput>
+</p>
+<p><alert>Answer (2 of 2):</alert><m>P_2 = </m> 
+  <mathInput name="user_P2" disabled="$ans1.creditAchieved = 1">
+    <description>Enter in the format of a coordinate pair, (a,b)</description>
+  </mathInput>
+
+  <answer name="ans1" disableAfterCorrect>
+    <award name="correct">
+      <when>$userSols = $solList</when>
+    </award>        
+  </answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$P1incorrect and $ans1.justSubmitted">There is an error in intersection point <m>P_1</m>.</feedback>
+  <feedback condition="$P2incorrect and $ans1.justSubmitted">There is an error in intersection point <m>P_2</m>.</feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <boolean name="info">$userRSq.rawRendererValue != <text></text> and $eq1.rawRendererValue != <text></text> and $graphP1.rawRendererValue != <text></text> and $graphP2.rawRendererValue != <text></text></boolean>
+  <boolean name="correctData">$userRSq = 25 and $eq1 = $eq</boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info and !$correctData">One or both of the equations you provided do not match the given problem, so no description is available. </case>
+      <case condition="$info and $correctData">A $circ.styleDescription circle with equation $circEq and a $graphLine.styleDescription line with equation $eq1 are shown. Two points are also shown, a $$graphP1Point.styleDescriptionWithNoun and a $$graphP2Point.styleDescriptionWithNoun. The $graphP1Point.styleDescriptionWithNoun, located at $graphP1Point , $result1 occur at an intersection of the line and the circle. The  $graphP2Point.styleDescriptionWithNoun, located at $graphP2Point $result2 occur at an intersection of the line and the circle. </case>
+    </conditionalContent>
+  </span>
+  <span name="result1">
+    <conditionalContent>
+      <case condition="$graphP1 = $sol1 or $graphP1 = $sol2">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+  <span name="result2">
+    <conditionalContent>
+      <case condition="$graphP2 = $sol1 or $graphP2 = $sol2">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+<p>Graph circle with given equation: <m>x^2 + y^2 = </m> <mathInput name="userRSq" /></p>
+
+  <p>Graph line (enter full equation): <mathInput name="eq1" /></p>
+
+    <p>Check points of intersection: <m>P_1 = </m><mathInput name="graphP1" bindValueTo="$user_P1" /> , <m>P_2 = </m><mathInput name="graphP2" bindValueTo="$user_P2" /></p>
+
+<figure> 
+<graph name="g1" ymin="-7" ymax="7" xmin="-7" xmax="7">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <circle name="circ" radius="sqrt($userRSq)" fixed="true" />
+  <line name="graphLine" styleNumber="2" fixed="true">$eq1</line>
+  <point name="graphP1Point" coords="$graphP1" styleNumber="5" />
+  <point name="graphP2Point" coords="$graphP2" styleNumber="2" />
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+  
+
+</aside>  
+
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>P_1 = $sol1</m>, <m>P_2 = $sol2</m>. Note that points can be entered in either order.</p>
+ 
+<graph name="gsol" grid="1 1" ymin="-7" ymax="7" xmin="-7" xmax="7">
+  $circle $line $p1 $p2
+</graph>
+</solution>
+</problem>
+
+

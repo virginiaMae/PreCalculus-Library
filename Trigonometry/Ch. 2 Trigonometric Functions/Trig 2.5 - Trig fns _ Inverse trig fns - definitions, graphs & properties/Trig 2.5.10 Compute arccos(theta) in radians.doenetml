@@ -1,0 +1,133 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: nFH1Ay9uDzUjarQ3i2gXs2
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 72
+Doenet-Sync-Hash: 7a6b5b8b8a5edac0
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Student computes the arccos of a given value (ranging through standard cosine values on the unit circle). Precise answers in radians are required.
+
+*************************************************************--> 
+<problem><title />
+<setup>
+  <select name="s1">
+    <option>
+      <math>-1</math>
+      <math>pi</math>
+    </option>
+    <option>
+      <math>-sqrt(3)/2</math>
+      <math>5pi/6</math>
+    </option>
+    <option>
+      <math>-sqrt(2)/2</math>
+      <math>3pi/4</math>
+    </option>
+    <option>
+      <math>-1/2</math>
+      <math>2pi/3</math>
+    </option>
+    <option>
+      <math>0</math>
+      <math>pi/2</math>
+    </option>
+    <option>
+      <math>1/2</math>
+      <math>pi/3</math>
+    </option>
+    <option>
+      <math>sqrt(3)/2</math>
+      <math>pi/6</math>
+    </option>
+    <option>
+      <math>sqrt(2)/2</math>
+      <math>pi/4</math>
+    </option>
+    <option>
+      <math>1</math>
+      <math>0</math>
+    </option>
+  </select>
+  <math name="a" extend="$s1[1][1]"/>
+  <math name="sol" extend="$s1[1][2]"/>
+  <number name="solN">$sol</number>
+  <number name="zeroF" fixed="true">0</number>
+  <boolean name="invalid">cos($userAns) = $a and $userAns != $sol</boolean>
+  <matchesPattern name="same1" pattern="cos^(-1)( )">$userAns</matchesPattern>
+  <matchesPattern name="same2" pattern="arccos( )">$userAns</matchesPattern>
+  <boolean name="same">$same1 or $same2</boolean>
+</setup>
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>sol = $sol</p>
+<p>solN = $solN</p>
+<p>invalid = $invalid</p> -->
+<!--testing-->
+
+
+<p>Evaluate the inverse cosine function at the specified input. Your answer should be in the form of an exact fraction in radians, not a decimal approximation. </p>
+
+<p><alert>Answer: </alert> <m name="eq">\arccos \left($a \right) = </m> 
+  <answer name="ans1" disableAfterCorrect="true" forceFullCheckworkButton="true">
+    <description>Type "pi" to enter the <m>\pi</m> symbol.</description>
+    <mathInput name="userAns" />
+    <award name="correct">
+      <when>$sol = $userAns and !$same</when>
+    </award>
+    <award name="notInRange" credit="0">
+      <when>$invalid</when>
+    </award>
+    <award name="numerical" credit="0" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
+      <when>$solN = $userAns and !$same</when>
+    </award>
+  </answer> radians
+</p>
+
+  
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+
+  <feedback condition="$notInRange"><p>Recall that the range of the function <m>y = \arccos(x)</m> is <math>[0, pi]</math> (or, in degrees, <m>[0^{\circ}, 180^{\circ}]</m>).</p>
+  <graph size="small" xmin="-2" xmax="2" ymin="-pi/2" ymax="3pi/2">
+    <function>arccos(x)</function>
+    <line fixed="true" styleNumber="6">y = 0</line>
+    <line fixed="true" styleNumber="6">y = pi</line>
+  </graph>
+  </feedback>
+
+  <feedback condition="$numerical">It looks like your answer is close to the correct value, but not exact. Make sure you are using an exact fraction, rather than a decimal approximation (for example, <m>\frac{\pi}{3}</m> is an exact response but <m>1.05</m> is an approximation...)</feedback>
+
+  <feedback condition="$same and $ans1.justSubmitted">Make sure you are responding with the function's value, rather than the expression of function evaluation. (Your answer will not contain the word "arccos" or "cos^-1").</feedback> 
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>$eq $sol</m> radians</p>
+</solution>
+
+</problem>
+
+
+
+

@@ -1,0 +1,250 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: eRdhbuD6a4QVCxfpnyhfYz
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: be77ade17313cd97
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem requires the student to use right triangle trigonometry as well as Law of cosines to calculate the area of a trianble given SSS. Answers are fill&#x2D;in the blank with an approximate decimal value.
+*************************************************************--> 
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="6" to="14" />
+  <selectFromSequence name="b" from="7" to="13" />
+  <selectFromSequence name="c" from="8" to="12" />
+  <math name="A" simplify="true">arccos(($b^2 + $c^2 - $a^2)/(2 $b $c))(180/pi)</math>
+  <math name="B" simplify="true">arccos(($a^2 + $c^2 - $b^2)/(2 $a $c))(180/pi)</math>
+  <math name="C" simplify="true">180 - $A - $B</math>
+  <math name="h" simplify="true">$c sin($A pi/180)</math>
+  
+  <math name="area" simplify="true">$b $h / 2</math>
+  <math name="area2">sqrt(($a + $b + $c)($a + $b - $c)($a - $b + $c)(-$a + $b + $c))/4</math>
+  <number name="areaN">$area</number>
+  <number name="area2N">$area2</number>
+  <number name="An">$A</number>
+  <number name="Bn">$B</number>
+  <number name="Cn">$C</number>
+  <number name="an">$a</number>
+  <number name="bn">$b</number>
+  <number name="xmin">min(-3, $pB.x - 3)</number>
+  <number name="xmax">max($b + 3, $pB.x + 3)</number>
+</setup>
+  
+<!--testing-->
+<!-- <p>A = $A</p>
+<p>B = $B</p>
+<p>C = $C</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>An = $An</p>
+<p>Bn = $Bn</p>
+<p>Cn = $Cn</p>
+<p>h = $h</p>
+<p>area = $area</p>
+<p>areaN = $areaN</p>
+<p>area2N = $area2N</p> -->
+<!--testing-->
+
+<p>Find the area of the triangle below.  (Note: <m>b</m> is the length of the entire side connecting <m>A</m> to <m>C</m>.)  Round your answer to the nearest 0.01.</p>
+
+  <md>
+    <mrow>\text{side}\;a &= $a</mrow>
+    <mrow>\text{side}\;b &= $b</mrow>
+    <mrow>\text{side}\;c &= $c</mrow>
+  </md>
+  
+
+<figure>
+<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+      <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>A sketch of the given triangle.
+    The lower-left corner of the triangle is point A. Angle C is in the lower-right corner. The apex of the triangle contains angle B. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A and is $a units, side length "b" is the base of the triangle and $b units, and side length "c" occurs opposite angle C and is $c units. A straight, vertical $hSeg.styleDescriptionWithNoun labelled "h" is drawn from the elevation of the base to point B at the apex.</description>
+  <point name="pA" fixed="true" labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+  <point name="pB" fixed="true" styleNumber="5" labelPosition="left">($c cos($A pi/180), $c sin($A pi/180))
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed="true" styleNumber="5">($b,0)
+    <label><m>C</m></label>
+  </point>
+  <point name="pH" fixed="true" hide="true">($c cos($A pi/180), 0)</point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC">
+    <label><m>a = $a</m></label>
+  </lineSegment>
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" labelPosition="lowerright">
+    <label><m>b = $b</m></label>
+  </lineSegment>
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" labelPosition="lowerleft" />
+  <lineSegment name="hSeg" styleNumber="6" endpoints="$pB $pH" labelPosition="lowerleft">
+    <label><m>h</m></label>
+  </lineSegment>
+  
+  <triangle name="triABC" vertices="$pA $pC $pB" fixed="true" hide="true" />
+  
+  <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2" />
+  <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" emphasizeRightAngle="false" />
+  <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" emphasizeRightAngle="false" />
+
+  <label name="clabel" anchor="($pB.x/2 - 0.18$b, $pB.y/2)"><m>c = $c</m></label>
+</graph>
+<caption>Sketch of the given triangle</caption>
+</figure>
+  
+
+<p><alert>Answer: </alert> <m>\text{Area} = </m>
+ 
+    <answer name="ans1" disableAfterCorrect="true" forceFullCheckWorkButton="true">
+      <mathInput name="userArea" />
+      <award name="correct" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">   
+        <when>$userArea = $areaN</when>
+      </award>
+    </answer></p>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$rounding and $ans1.creditAchieved != 1">Try carrying more decimal places in your computation. It looks like you are close but you made a rounding error!</feedback>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>\text{Area} = $areaN</m></p>
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint><title>Worked Example</title>
+<p>Here is a similar worked example:</p> 
+
+
+<setup>
+  <math name="a">7</math>
+  <math name="b">13</math>
+  <math name="c">8</math>
+  <math name="A" simplify="true">arccos(($b^2 + $c^2 - $a^2)/(2 $b $c))(180/pi)</math>
+  <math name="B" simplify="true">arccos(($a^2 + $c^2 - $b^2)/(2 $a $c))(180/pi)</math>
+  <math name="C" simplify="true">180 - $A - $B</math>
+  <math name="h" simplify="true">$c sin($A pi/180)</math>
+  
+  <math name="area" simplify="true">$b $h / 2</math>
+  <math name="area2">sqrt(($a + $b + $c)($a + $b - $c)($a - $b + $c)(-$a + $b + $c))/4</math>
+  <number name="areaN" displayDecimals="2">$area</number>
+  <number name="area2N">$area2</number>
+  <number name="An" displayDecimals="5" padZeros="true">$A</number>
+  <number name="Bn">$B</number>
+  <number name="Cn">$C</number>
+  <number name="an">$a</number>
+  <number name="bn">$b</number>
+  <number name="hn" displayDecimals="5" padZeros="true">$h</number>
+  <number name="xmin">min(-3, $pB.x - 3)</number>
+  <number name="xmax">max($b + 3, $pB.x + 3)</number>
+</setup>
+  
+<p>Find the area of the triangle below.  (Note: <m>b</m> is the length of the entire side connecting <m>A</m> to <m>C</m>.)  Round your answer to the nearest 0.01.</p>
+
+  <md>
+    <mrow>\text{side}\;a &= $a</mrow>
+    <mrow>\text{side}\;b &= $b</mrow>
+    <mrow>\text{side}\;c &= $c</mrow>
+  </md>
+
+<figure>
+<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+        <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>A sketch of the given triangle.
+    The lower-left corner of the triangle is point A. Angle C is in the lower-right corner. The apex of the triangle contains angle B. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A and is $a units, side length "b" is the base of the triangle and $b units, and side length "c" occurs opposite angle C and is $c units. A straight, vertical $hSeg.styleDescriptionWithNoun labelled "h" is drawn from the elevation of the base to point B at the apex.</description>
+  <point name="pA" fixed="true" labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+  <point name="pB" fixed="true" styleNumber="5" labelPosition="left">($c cos($A pi/180), $c sin($A pi/180))
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed="true" styleNumber="5">($b,0)
+    <label><m>C</m></label>
+  </point>
+  <point name="pH" fixed="true" hide="true">($c cos($A pi/180), 0)</point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC">
+    <label><m>a = $a</m></label>
+  </lineSegment>
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" labelPosition="lowerright">
+    <label><m>b = $b</m></label>
+  </lineSegment>
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" labelPosition="lowerleft" />
+  <lineSegment name="hSeg" styleNumber="6" endpoints="$pB $pH" labelPosition="lowerleft">
+    <label><m>h</m></label>
+  </lineSegment>
+  
+  <triangle name="triABC" vertices="$pA $pC $pB" fixed="true" hide="true" />
+  
+  <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2" />
+  <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" emphasizeRightAngle="false" />
+  <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" emphasizeRightAngle="false" />
+
+  <label name="clabel" anchor="($pB.x/2 - 0.18$b, $pB.y/2)"><m>c = $c</m></label>
+</graph>
+<caption>Sketch of the given triangle</caption>
+</figure>
+
+
+<p><alert><em>Solution.</em></alert></p>
+<p>For the given triangle, we don't know the value of any angles yet, so we should start by applying the Law of Cosines to determine an angle. We can then use this angle to calculate the height of the triangle using right-triangle trigonometry.</p>
+
+<p>We'll determine angle <m>A</m>. We rearrange the Law of Cosines to get angle <m>A</m> by itself.</p>
+
+<md>
+  <mrow>a^2 &amp;= b^2 + c^2 - 2 b c \cos(A)</mrow>
+  <mrow>a^2 - b^2 - c^2 &amp;=- 2 b c \cos(A)</mrow>
+  <mrow>\frac{a^2 - b^2 - c^2}{-2 b c} &amp;= \cos(A)</mrow>
+  <mrow>\cos^{-1} \bigg(\frac{a^2 - b^2 - c^2}{-2 b c}\bigg) &amp;= A</mrow>
+</md>
+
+<p>Substituting in our known side lengths and solving for <m>A</m> gives</p>
+  <me>A \approx \cos^{-1} \bigg(\frac{$a^2 - $b^2 - $c^2}{-2 \cdot $b \cdot $c}\bigg) \approx $An</me>
+
+<p>We are keeping extra decimal places through our calculations to make the final answer more precise. Next, we use the fact that <m>\sin(A) = \frac{h}{a}</m> to solve for <m>h</m>.</p>
+
+<md>
+  <mrow>h &amp;= a \sin(A)</mrow>
+  <mrow>h &amp;= $a \sin($An)</mrow>
+  <mrow>h &amp;\approx $hn</mrow>
+</md>
+  
+<p>Calculating the area of the triangle,</p>
+  
+<md>
+  <mrow>A &amp;= \frac{1}{2} (\text{base})(\text{height})</mrow>
+  <mrow>A &amp;= \frac{1}{2} ($b)($hn)</mrow>
+  <mrow>A &amp;\approx $areaN</mrow>
+</md>
+
+</hint>
+

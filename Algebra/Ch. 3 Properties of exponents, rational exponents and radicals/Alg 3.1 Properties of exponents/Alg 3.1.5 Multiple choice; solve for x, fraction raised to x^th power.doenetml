@@ -1,0 +1,61 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: p8Vp32bBTgHVtVsJobmKBP
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 8
+Doenet-Sync-Hash: e8909fa6aef4c5f0
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Multiple choice format; solve for x, fraction raised to the x power. This problem does not have variants.
+
+
+(BA&#x2D;Basics #118 BA9004)
+
+*************************************************************-->
+<problem><title />
+
+<p>If <math name="expr" simplify="numberspreserveorder">(-1/2)^x = (1/4)</math>, then <m>x = </m></p>
+
+<!--*********************************************
+            User solution input
+**********************************************-->  
+<p><alert>Answer:</alert>
+<answer name="ans1" disableAfterCorrect maxNumAttempts="2">
+  <choice><math>-2</math></choice>
+  <choice><math>1/2</math></choice>
+  <choice><math>-1/2</math></choice>
+  <choice credit="1"><math>2</math></choice>
+  <choice>none of the above</choice>
+</answer></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+  <p><m>x = 2</m></p>
+</solution>
+</problem>

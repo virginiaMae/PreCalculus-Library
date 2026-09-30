@@ -1,0 +1,74 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 7Smm9ANJYaXUEMRTb9TCR8
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: a8fbe7f1ca060f84
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: A multiple choice question involving simplification of a rational expression by rationalizing the denominator. This problem is randomized to create multiple variants.
+*************************************************************-->
+
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="1" to="10" />
+  <selectFromSequence name="b" from="3" to="12" exclude="$c 0" />
+  <selectFromSequence name="c" from="-4" to="4" exclude="$a 0" />
+
+  <math name="term1" simplify="true">($a$c - $b)</math>
+  <math name="term2" simplify="true">($c - $a)</math>
+  <math name="term3" simplify="true">($c^2 - $b)</math>
+
+  
+  <math name="sol_term1">($a$c - $b)</math>
+  <math name="sol_term2">($c - $a)</math>
+  <math name="sol_term3">($c^2 - $b)</math>
+  
+  <gcd name="d">$term1 $term2 $term3</gcd>
+  <math name="numFactor">$a + sqrt($b)</math>
+  <math name="denFactor">$c + sqrt($b)</math>
+  <math name="denFactorConjugate">$c - sqrt($b)</math>
+  <math name="fullExpr">$numFactor/$denFactor</math>
+  <math name="choiceA">$a - $c</math>
+  <math name="choiceB_correct">($term1/$d + ($term2 sqrt($b))/$d)/($term3/$d)</math>
+  <math name="choiceC">$d + $d sqrt($b)</math>
+  <math name="choiceD">-($a$c + sqrt($b))/($term3)</math>
+  
+  <math name="choiceE" simplify="true">($term1/$d + $term2 sqrt($b)/$d)/(($c^2 - $b^2)/$d)</math>  
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p> -->
+<!--testing-->
+<p>Simplify.
+  
+  <me>$fullExpr =  </me></p>
+<p><alert>Answer:</alert>
+    <answer name="ans_BA2" maxNumAttempts="2" disableAfterCorrect>
+      <choice><m><math simplify="true" extend="$choiceA" /></m></choice>
+      <choice credit="1"><math simplify="true" extend="$choiceB_correct" /></choice>
+      <choice><m><math simplify="true" extend="$choiceC" /></m></choice>
+      <choice><m><math simplify="true" extend="$choiceD" /></m></choice>
+      <choice><m><math simplify="true" extend="$choiceE" /></m></choice>
+    </answer></p>
+
+<solution>
+  <p>First, rationalize the denominator by multiplying both the numerator and the denominator by the conjugate of <m>$denFactor</m>:
+    <me>$fullExpr = $fullExpr \cdot \frac{\left($denFactorConjugate \right)}{\left($denFactorConjugate \right)}</me>
+  Next, FOIL out the numerator and denominator:
+    <me><math>($a$c - $a sqrt($b) + $c sqrt($b) - (sqrt($b))^2)/($c^2 - $c sqrt($b) + $c sqrt($b) - (sqrt($b))^2)</math></me>
+  Combine like terms:
+    <me><math name="final_unsimp">($sol_term1 + $sol_term2 sqrt($b))/$sol_term3</math></me>
+    Simplifying leads to:
+    <me><math><math simplify="true" extend="$final_unsimp" /></math></me>
+  The greatest common divisor of the numerator and denominator is $d. Dividing all terms by the greatest common divisor and simplifying leads to:
+    <me><math simplify="true" extend="$choiceB_correct" />.</me></p>   
+</solution>
+</problem>

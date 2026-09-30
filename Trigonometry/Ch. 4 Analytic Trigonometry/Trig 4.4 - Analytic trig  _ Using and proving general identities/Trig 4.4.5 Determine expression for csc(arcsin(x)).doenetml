@@ -1,0 +1,78 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: v4Y7iCAuV4gDAWiwc4Qrj2
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 8
+Doenet-Sync-Hash: a80d797b88022850
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine an expression for csc(arcsin(x)). This problem has no variants.
+Optional graphing tool provided. 
+
+(TR&#x2D;Inv #36 TR1626)
+
+*************************************************************--> 
+
+<problem><title />
+<setup>
+<math name="expr">csc(arcsin(x))</math>
+<math name="sol">1/x</math>
+<math name="sol2">x^(-1)</math>
+</setup>
+
+<!--testing-->
+<!-- <p>sol = $sol</p>
+<p>sol2 = $sol2</p> -->
+<!--testing-->
+
+<p>If <m>y = \arcsin(x)</m>, express <me>$expr</me> in terms of <m>x</m>.</p>
+
+
+
+  
+<p><alert>Answer: </alert> <m>$expr = </m>
+  <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
+      <mathInput name="userAns" />
+      <award name="correct" symbolicEquality="true">   
+        <when>
+          $userAns = $sol or $userAns = $sol2
+        </when>
+      </award>
+    </answer></p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+<!--*********************************************
+            Graphing tool
+**********************************************-->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>$expr = $sol</p>
+</solution>
+
+</problem>
+
+

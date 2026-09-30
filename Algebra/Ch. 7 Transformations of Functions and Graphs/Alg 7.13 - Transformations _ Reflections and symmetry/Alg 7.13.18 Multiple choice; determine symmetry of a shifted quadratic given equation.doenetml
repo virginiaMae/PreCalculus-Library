@@ -1,0 +1,75 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: iwjBY92MSmhze9CUpF8Ewv
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f851414da200fcef
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine the type of symmetry (symmetric with respect to x&#x2D;axis, symmetric with respect to y&#x2D;axis, or symmetric with respect to origin...) given the equation of a shifted quadratic. 
+
+*************************************************************-->
+<problem><title />
+<setup>
+<selectFromSequence name="a" from="-10" to="10" exclude="0" />
+<math name="eq" simplify="numberspreserveorder">x^2 + $a x</math>
+</setup>
+
+<!--******************************************************
+            Begin testing
+*******************************************************-->
+<!-- <p>a = $a</p>
+<p>eq = $eq</p> -->
+<!--******************************************************
+            End testing
+*******************************************************-->
+
+  
+<p>What is the symmetry of the following function?</p>
+<me>f(x) = $eq</me>
+
+<!--*********************************************
+            User solution input
+**********************************************-->  
+<p><alert>Answer:</alert></p>
+  <answer name="ans1" disableAfterCorrect="true" maxNumAttempts="2">
+  <choice>Symmetric with respect to the <m>x</m>-axis</choice>
+  <choice>Symmetric with respect to the <m>y</m>-axis</choice>
+  <choice>Symmetric with respect to the origin</choice>
+  <choice>All of the above</choice>
+  <choice credit="1">None of the above</choice>
+</answer>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+  <p>None of the above</p>
+</solution>
+</problem>
+

@@ -1,0 +1,120 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: cPXTaaa6P2m42vqx8qpHxF
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 230b9a3f526f13fa
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given a recursive formula for a sequence and a specified initial term, determine the kth term of the sequence. This problem has two versions:
+Version 1: a simpler version where the sequence always has the form 2 a_(n-1) - 1. The value of the initial term and the required term vary
+Version 2: the sequence formula varies, negative values allowed
+
+Delete or comment out the <hint> to remove the Worked Example.
+
+*************************************************************--> 
+<problem><title/>
+<!-- <setup>
+  <number name="a">3</number>
+  <number name="p">4</number>
+  <math name="expr">2 a_(n-1) - 1</math>
+  <math name="a_p">($a - 1)2^($p - 1) + 1</math>-->
+  <!--discrete steps for solution section-->
+<!--  <math name="step1">2*$a - 1</math>
+  <math name="step1Simp" extend="$step1" simplify/>
+  <math name="step2">2 $step1Simp - 1</math>
+  <math name="step2Simp" extend="$step2" simplify/>
+  <math name="step3">2 $step2Simp - 1</math>
+  <math name="step3Simp" extend="$step3" simplify/>
+  <math name="step4">2 $step3Simp - 1</math>
+  <math name="step4Simp" extend="$step4" simplify/>
+  <math name="step5">2 $step4Simp - 1</math>
+  <math name="step5Simp" extend="$step5" simplify/> -->
+  
+  <!--maths for incorrect responses-->
+
+<!-- </setup> -->
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>p = $p</p>
+<p>expr = $expr</p>
+<p>a_p = $a_p</p>
+<p>a_p{simplify} = $a_p{simplify}</p> -->
+<!--testing-->
+  <!-- 
+<p>Given the recursive formula for a sequence <me>a_n = $expr</me> and <m>a_1 = $a</m>, find <m>a_$p</m>.</p>
+  
+<!-- <p><alert>Answer:</alert> <m>a_$p = </m>
+  <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>$a_p</answer>
+</p> -->
+
+<!--<p><alert>Answer:</alert> <m>a_$p = </m></p>
+<graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
+</graph> -->
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<section name="helpSection" boxed><title>Worked Example</title>
+<p>Here is a similar worked example:</p>
+
+<example>
+<p><em>If <m>a_1 = 6</m> and <m>a_n = $expr</m>, find <m>a_5</m>.</em></p>
+<p>In this example, we create a table since the requested <m>n</m> value is sufficiently small that a step-wise or recursive solution is not overly laborious.</p>
+
+  <p><em><alert>Solution.</alert></em></p>
+  <md>
+    <mrow>a_1 \amp= 6\;\;\;\amp\text{given information}</mrow>
+    <mrow>a_2 \amp= 2\cdot 6 - 1 = 11\;\;\;\amp\text{substitute}\;\; a_{n-1} = a_1 = 6</mrow>
+    <mrow>a_3 \amp= 2\cdot 11 - 1 = 21\;\;\;\amp\text{substitute}\;\;  a_{n-1} = a_2 = 11</mrow>
+    <mrow>a_4 \amp= 2\cdot 21 - 1 = 41\;\;\;\amp\text{substitute}\;\;  a_{n-1} = a_3 = 21</mrow>
+    <mrow>a_5 \amp= 2\cdot 41 - 1 = 81\;\;\;\amp\text{substitute}\;\;  a_{n-1} = a_4 = 41</mrow>
+  </md>
+</example>  
+
+  </section>
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<!-- <solution>
+<p>To solve for <m>a_$p</m> with the given recursive formula, we construct a table of values:</p>
+<conditionalContent>
+  <case condition="$p = 4">
+    <md>
+      <mrow>a_1 \amp= $a</mrow>
+      <mrow>a_2 \amp= $step1 = $step1Simp</mrow>
+      <mrow>a_3 \amp= $step2 = $step2Simp</mrow>
+      <mrow>a_4 \amp= $step3 = $step3Simp</mrow>
+    </md>
+  </case>
+  <case condition="$p = 5">
+    <md>
+      <mrow>a_1 \amp= $a</mrow>
+      <mrow>a_2 \amp= $step1 = $step1Simp</mrow>
+      <mrow>a_3 \amp= $step2 = $step2Simp</mrow>
+      <mrow>a_4 \amp= $step3 = $step3Simp</mrow>
+      <mrow>a_5 \amp= $step4 = $step4Simp</mrow>
+    </md>
+  </case>
+  <case condition="$p = 6">
+    <md>
+      <mrow>a_1 \amp= $a</mrow>
+      <mrow>a_2 \amp= $step1 = $step1Simp</mrow>
+      <mrow>a_3 \amp= $step2 = $step2Simp</mrow>
+      <mrow>a_4 \amp= $step3 = $step3Simp</mrow>
+      <mrow>a_5 \amp= $step4 = $step4Simp</mrow>
+      <mrow>a_6 \amp= $step5 = $step5Simp</mrow>
+    </md>
+  </case>
+</conditionalContent>
+<p>If the student prefers to try to discover an explicit solution based on the pattern, one such equivalent explicit solution is: <me>a_n = (a_1 - 1)\cdot2^{(n - 1)} + 1</me></p>
+</solution> -->
+</problem>
+
+

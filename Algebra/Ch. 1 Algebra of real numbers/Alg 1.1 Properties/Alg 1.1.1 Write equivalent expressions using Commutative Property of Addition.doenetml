@@ -1,0 +1,132 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: ft59DsfKKRz8ZwiAexnD3H
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: 931ecdee15181496
+-->
+<!--************************************************************
+Title: Alg_1.1.1_Write_equivalent_expressions_using_Commutative_Property_of_Addition
+
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Apply the commutative property of addition to generate two distinct equivalent expressions. 
+*************************************************************-->
+<variantControl numVariants="26"/>
+<problem>
+<setup>
+<select name="select" numToSelect="3">a b c d r s t v m n p q x y</select>
+<selectFromSequence name="sFS" from="2" to="10" numToSelect="3" withReplacement="true" />
+<math name="x1">$select[1]</math>
+<math name="x2">$select[2]</math>
+<math name="x3">$select[3]</math>
+<math name="a">$sFS[1]</math>
+<math name="b">$sFS[2]</math>
+<math name="c">$sFS[3]</math>
+
+
+<math name="sumExpr">$a $x1 + $b $x2 + $c $x3</math>
+<math name="sol1">$a $x1 + $c $x3 + $b $x2</math>
+<math name="sol2">$b $x2 + $a $x1 + $c $x3</math>
+<math name="sol3">$b $x2 + $c $x3 + $a $x1</math>
+<math name="sol4">$c $x3 + $a $x1 + $b $x2</math>
+<math name="sol5">$c $x3 + $b $x2 + $a $x1</math>
+<boolean name="firstCorrect" symbolicEquality="true">
+  $user1 = $sol1 or $user1 = $sol2 or
+  $user1 = $sol3 or $user1 = $sol4 or
+  $user1 = $sol5
+</boolean>
+<boolean name="firstCorrectAndUnique">$firstCorrect and $unique</boolean>
+<boolean name="secondCorrectAndUnique">$secondCorrect and $unique</boolean>
+<boolean name="secondCorrect" symbolicEquality="true">
+  $user2 = $sol1 or $user2 = $sol2 or
+  $user2 = $sol3 or $user2 = $sol4 or
+  $user2 = $sol5
+</boolean>
+<boolean name="unique" symbolicEquality="true">$user1 != $user2</boolean>
+<boolean name="repeatedOriginal" symbolicEquality>$user1 = $sumExpr or $user2 = $sumExpr</boolean>
+</setup>
+
+<!--testing-->
+<!-- <p>sol1 = $sol1</p>
+<p>sol2 = $sol2</p>
+<p>sol3 = $sol3</p>
+<p>sol4 = $sol4</p>
+<p>sol5 = $sol5</p>
+<p>firstCorrect = $firstCorrect</p>
+<p>secondCorrect = $secondCorrect</p>
+<p>unique = $sol1</p> -->
+<!--testing-->
+
+<!--*********************************************
+           Problem Statement
+**********************************************-->
+
+<p>Applying <em>only</em> the <term>Commutative Property of Addition</term> , write two distinct expressions that are equivalent to the expression shown below.</p>
+<me>$sumExpr</me>
+
+
+  
+<!--*********************************************
+            Solution input
+**********************************************-->
+<p><alert>Answer:</alert></p>
+<ol>
+<li>
+<p>First expression:</p>
+<p><mathInput name="user1" disabled="$ans1.creditAchieved" forAnswer="$ans1">
+<label><m>$sumExpr = </m></label>
+</mathInput>
+</p>
+</li>
+  
+<li>
+<p>Second expression:</p>
+<p><mathInput name="user2" disabled="$ans1.creditAchieved" forAnswer="$ans1">
+    <label><m>$sumExpr = </m></label>
+</mathInput>
+<answer name="ans1" disableAfterCorrect>
+ 
+  <award>
+    <when>$firstCorrectAndUnique and $secondCorrectAndUnique</when>
+  </award>
+</answer></p>
+</li>
+</ol>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$unique = false and $ans1.justSubmitted and $user1.immediateValueChanged and $user2.immediateValueChanged">For credit, you must answer with two unique responses.</feedback>
+  <feedback condition="$repeatedOriginal and $ans1.justSubmitted">At least one of your answers is not distinct from the original expression.</feedback>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>Using ONLY the Commutative Property of Addition to create an equivalent expression, there are a total of 5 options to choose from:</p>
+  <ul>
+    <li>$sol1</li>
+    <li>$sol2</li>
+    <li>$sol3</li>
+    <li>$sol4</li>
+    <li>$sol5</li>
+  </ul>
+</solution>
+
+</problem>

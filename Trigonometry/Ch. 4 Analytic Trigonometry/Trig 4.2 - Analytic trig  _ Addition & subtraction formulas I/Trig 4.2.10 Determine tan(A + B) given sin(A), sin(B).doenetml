@@ -1,0 +1,81 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 1oKrdSPEPUg4RKYnPNab9i
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: 3c775a91f9e54860
+-->
+<variantControl numVariants="26"/>
+<problem><title/>
+<setup>
+<select name="s1" numToSelect="2">
+  <option><numberList name="nL">3 4 5</numberList></option>
+  <option><numberList name="nL">5 12 13</numberList></option>
+  <option><numberList name="nL">8 15 17</numberList></option>
+  <option><numberList name="nL">7 24 25</numberList></option>
+  <option><numberList name="nL">20 21 29</numberList></option>
+  <option><numberList name="nL">12 35 37</numberList></option>
+</select>
+<select name="m" numToSelect="4" withReplacement>1 -1</select>
+<number name="a">$m[1] $s1[1].nL[1]</number>
+<number name="b">$m[2] $s1[1].nL[2]</number>
+<number name="c" extend="$s1[1].nL[3]"/>
+<number name="d">$m[3] $s1[2].nL[2]</number>
+<number name="f">$m[4] $s1[2].nL[1]</number>
+<number name="g" extend="$s1[2].nL[3]"/>
+<math name="sinOfA" simplify>$a/$c</math>
+<math name="sinOfB" simplify>$d/$g</math>
+<math name="tanOfA" simplify>$a/$b</math>
+<math name="tanOfB" simplify>$d/$f</math>
+<interval name="int1">
+  <conditionalContent>
+    <case condition="$a > 0 and $b > 0">0 < A < pi/2</case>
+    <case condition="$a > 0 and $b < 0">pi/2 < A < pi</case>
+    <case condition="$a < 0 and $b < 0">pi < A < 3pi/2</case>
+    <case condition="$a < 0 and $b > 0">3pi/2 < A < 2pi</case>
+  </conditionalContent>
+</interval>
+
+<interval name="int2">
+  <conditionalContent>
+    <case condition="$d > 0 and $f > 0">0 < B < pi/2</case>
+    <case condition="$d > 0 and $f < 0">pi/2 < B < pi</case>
+    <case condition="$d < 0 and $f < 0">pi < B < 3pi/2</case>
+    <case condition="$d < 0 and $f > 0">3pi/2 < B < 2pi</case>
+  </conditionalContent>
+</interval>
+<math name="solRaw">($tanOfA + $tanOfB)/(1 - $tanOfA $tanOfB)</math>
+<math name="sol" simplify="true">$solRaw</math>
+</setup>
+
+<!-- testing -->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>f = $f</p>
+<p>g = $g</p>
+<p>tanOfA = $tanOfA</p>
+<p>tanOfB = $tanOfB</p>
+<p>sol = $sol</p>
+<p>solRaw = $solRaw</p> -->
+<!-- /testing -->
+
+<p>If <m>\sin(A) = $sinOfA</m>, where $int1, and <m>\sin(B) = $sinOfB</m>, where $int2, find <m>\tan(A + B)</m>. Do not use a calculator to give a decimal approximation.</p>
+
+<p><alert>Answer: </alert>
+
+<answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+  <mathInput name="userInput">
+    <label><m>\tan(A + B) = </m></label>
+  </mathInput>
+  <award><when>$userInput = $sol</when></award>
+</answer>
+</p>
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>\tan(A + B) = $sol</m></p>
+</solution>
+</problem>

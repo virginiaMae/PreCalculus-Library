@@ -1,0 +1,133 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: bQvSowMT1PDYPB2EAPifMF
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 24
+Doenet-Sync-Hash: f3a76d4b253b53bd
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Apply properties of logarithms to simplify an expression with a logarithmic term that has a fractional coefficient. This problem has 3 versions:
+Version 1: log_b(81)
+Version 2: log_b(32)
+Version 3: log_b(64)
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <select name="a">1/4 1/2 3/4</select>
+  <math name="sol">81^($a)</math>
+  <math name="solSimp" simplify="true">$sol</math>
+  <math name="exprLHS" format="latex" simplify="numberspreserveorder">$a \log_b 81</math>
+  <math name="exprRHS" format="latex">\log_b n</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c{simplify}</p>
+<p>d = $d{simplify}</p>
+<p>exprLHS = $exprLHS</p>
+<p>exprRHS = $exprRHS</p> -->
+<!--testing-->
+
+
+<p>If $exprLHS = $exprRHS, find <m>n</m>.</p> 
+
+<p><alert>Answer: </alert> <m>n = </m> 
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correct" symbolicEquality="true" simplifyOnCompare="true">
+      <when>$userAns = $sol</when>
+    </award>
+
+    <award name="correctSimplified" symbolicEquality="true">
+      <when>$userAns = <math simplify="true" extend="$sol" /></when>
+    </award>
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct or $correctSimplified">$correctFeedback</feedback>
+
+   <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+     <p>In order to solve this problem we need to use the properties of logarithms to simplify the expression on the right-hand side into one whose format resembles that of the expression on the left-hand side, and then equate corresponding terms.</p>
+   </feedback>
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Simplify the left-hand side,
+    <md>
+      <mrow>$exprLHS &amp;=  \log_b 81^{$a}</mrow>
+      <mrow> &amp;=  \log_b $solSimp</mrow>
+    </md>
+    </li>
+  <li>Compare simplified expression to the right-hand side and equate corresponding terms,
+    <md>
+      <mrow>\log_b $solSimp \amp= $exprRHS</mrow>
+      <mrow>$solSimp\amp= n.</mrow>
+    </md></li>
+</ul>
+    
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+  
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>If <m><math name="exprLHS" format="latex" simplify="numberspreserveorder">\frac{1}{3} \log_b 27</math> = \log_b n</m>, find <m>n</m>.</em></p> 
+  
+<p><em><alert>Solution.</alert></em></p>
+
+<ul>
+  <li>We apply the property of logarithms that
+    <me>\log_b x^n = n\log_b x</me>
+    and begin simplifying the left-hand side as follows:
+    <md>
+      <mrow>$exprLHS \amp= \log_b 27^{(\frac{1}{3})}</mrow>
+      <mrow>\amp= \log_b 3</mrow>
+    </md>
+  </li>
+  <li>Compare simplified expression to the right-hand side and equate corresponding terms,
+    <md>
+      <mrow>\log_b 3 \amp= \log_b n</mrow>
+      <mrow>3 \amp= n.</mrow>
+    </md></li>
+</ul>
+
+</example>
+</hint>
+  
+

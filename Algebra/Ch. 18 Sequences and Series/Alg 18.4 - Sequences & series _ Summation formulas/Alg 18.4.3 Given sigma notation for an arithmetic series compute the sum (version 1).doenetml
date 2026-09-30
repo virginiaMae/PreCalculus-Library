@@ -1,0 +1,86 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: qad5s5rvDSMdmLVnF3jNE6
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 114da5e0e35fa320
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="2" to="5" />
+  <selectFromSequence name="b" from="-2" to="3" exclude="0" />
+  <select name="n">10 12 15 20</select>
+  <math name="eq" simplify="numberspreserveorder">$a k + $b</math>
+  <number name="sol">$n($a + 2$b + $a $n)/2</number>
+  <me name="expr">\displaystyle \sum_{k = 1}^{$n} $eq</me>
+
+  <repeatForSequence from="1" to="$n" name="indSums" valueName="i">
+      <p><math format="latex">$a \cdot $i + $b = 
+        <number>$a $i + $b</number>
+      </math></p>
+    </repeatForSequence>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>n = $n</p>
+<p>sol = $sol</p>
+indSums = $indSums -->
+<!--testing-->
+  
+<p>Find $expr</p>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+
+
+
+<!--*********************************************
+           User Input of solution
+**********************************************-->
+  
+  <p><alert>Answer: </alert><m>$expr = </m>
+      
+    <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+      <mathInput name="userInput" /> 
+      <award name="correct" credit="1">    
+        <when>$userInput=$sol</when>
+      </award>
+    </answer>
+  </p>
+
+ 
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>$expr = $sol</m></p>
+<p>The individual values to sum are: $indSums</p>
+<p>Adding all of these values together gives <m>$sol</m>.</p>
+</solution>
+</problem>
+
+

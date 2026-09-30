@@ -1,0 +1,230 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: kYMxGWbHmyYCoQvmwJ8gLv
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f5892c43670014ac
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Find the y&#x2D;intercept of a parabola given roots, a = 1. Graphing tool provided for visualization of the geometry of the problem.
+The Worked Example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="s1" numToSelect="2" from="-10" to="10" />
+  <math name="r" extend="$s1[1]"/>
+  <math name="s" extend="$s1[2]"/>
+  <math name="expr" simplify="numbersPreserveOrder">(x - $r)(x - $s)</math>
+  <math name="yIntercept" simplify="numbers">$r$s</math>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>r = $r</p>
+<p>s = $s</p>
+<p>yIntercept = $yIntercept{simplify}</p> -->
+<!--testing-->
+
+
+  
+
+<p>A quadratic polynomial of the form <m>y = x^2 + bx +c</m> has <m>x</m>-intercepts at <m>x = $r</m> and <m>x = $s</m>. What is the <m>y</m>-intercept of this parabola?</p>
+
+
+<p><alert>Answer: </alert> <m>y\text{-intercept} = </m> 
+  <answer name="ans11" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correct">
+      <when>$userAns = $yIntercept</when>
+    </award>
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  
+  <feedback condition="$ans11.numSubmissions > 2 and $ans11.creditAchieved != 1">
+    <div name="helpText">
+      <p>Recall that the <m>y</m>-intercept of a quadratic function, or a parabola, refers to the point where the graph of the function intersects the <m>y</m>-axis. Therefore, to determine the <m>y</m>-coordinate of the parabola we need an equation for <m>y</m> in terms of <m>x</m>, and then we can substitute <m>x = 0</m> into this equation.</p>
+      <p>In this problem, we are given the <m>x</m>-intercepts, or roots, of the parabola. We are not told the equation directly, but we can infer that the polynomial can be restated in <ref to="https://open.lib.umn.edu/algebra/chapter/topic-5-5-root-form-of-a-parabola/"><term>root form</term></ref> from the given information. This means we can write the equation as
+        <me>y = (x - r)(x - s).</me></p>
+
+      <p>Note that, we can not <em>always</em> assume the equation can be factored this way given only the roots, because other factorings are possible in general. (For example, the function could have a stretch factor, <m>a</m>.) However, in this special case, we are told indirectly that the <m>a</m> coefficient on the <m>x^2</m> term is equal to <m>1</m>, since we are given that the equation takes the form <m>y = x^2 + bx + c</m>. Therefore, the proposed factoring is valid.</p>
+      <p>We can use the equation in root form, substituting in the given information for <m>r</m> and <m>s</m>, and also that <m>x = 0</m>, to solve for the <m>y</m>-intercept.</p>
+    </div>
+  </feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+<setup>
+  <number name="ymin">min($yIntercept - 10, -10)</number>
+  <number name="xmin">min($r - 10, $s - 10, -10)</number>
+  <number name="ymax">max($yIntercept + 10, 10)</number>
+  <number name="xmax">max($r + 10, $s + 10, 10)</number>
+  <number name="zeroFixed" fixed="true">0</number>
+  <boolean name="info">$r1.rawRendererValue != <text></text> and $r2.rawRendererValue != <text></text> and $yInt.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A parabola and several points are shown. The $givenParabola.styleDescription parabola has equation <m>y = $eq1</m>. There is a $r1Pt.styleDescriptionWithNoun at $r1Pt and another $r2.stleDescriptionWithNoun at $r2Pt. These points occur at the roots, or x-intercepts of the parabola. Finally, there is a $userIntercept.styleDescriptionWithNoun that occurs at $userIntercept. This point $result occur at the y-intercept of the parabola.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$yInt = $$givenParabola(0)">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+  <number copy="$ymin" name="ref1" />
+  <number copy="$ymax" name="ref2" />
+  <number copy="$xmin" name="ref3" />
+  <number copy="$xmax" name="ref4" />
+</setup>
+  
+
+<p>The roots of the parabola are: <mathInput name="r1" />, <mathInput name="r2" /></p>
+
+<p>Since we know that the equation takes the form
+   <m>y = x^2 +bx + c</m>, we also
+  know that <m>a = </m>
+  <answer inline="true" weight="0">
+    <choice credit="1">1</choice>
+    <choice>0</choice>
+    <choice>100</choice>
+  </answer>
+    .</p>  
+  <p>Therefore, the equation of the
+  parabola in <term>root form</term> is:
+  <m>y = </m> <math name="eq1" simplify>(x - $r1)(x - $r2)</math>
+  </p>
+
+  <p>Graph point at the proposed <m>y</m>-intercept:</p> 
+  <p><m>(0, y) = </m>
+  <m>\bigg( 0, </m> <mathInput name="yInt" bindValueTo="$userAns">
+    <description>Enter y-coordinate, or y-intercept</description>
+  </mathInput>
+    <m>\bigg)</m></p>
+
+<figure>
+<graph name="g1" ymin="$ref1" ymax="$ref2" xmin="$ref3" xmax="$ref4">
+  
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola" styleNumber="2">$eq1</function>
+  <point name="r1Pt" styleNumber="2">($r1, $zeroFixed)</point>
+  <point name="r2Pt" styleNumber="2">($r2, $zeroFixed)</point>
+  <point name="userIntercept" fixed="true" styleNumber="5">(0, $yInt)
+    <label>$userIntercept.coords</label>
+  </point>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+
+<me>\text{General Form:} y = ax^2 + bx + c</me>
+
+  
+<p>If your solution is correct the graphed point will occur at the intersection of the graphed function with the <m>y</m>-axis.</p>
+
+</aside>  
+ 
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Since we are told that the parabola has an equation of the form <m>y = x^2 + bx + c</m>, we know that <m>a = 1</m> and therefore the equation can be expressed in root form as 
+  <me>y = $expr</me></li>
+  <li>Substitute <m>x = 0</m> into this equation to solve for the <m>y</m>-intercept,
+    <conditionalContent>
+      <case condition="$r > 0 and $s > 0">
+        <md>
+          <mrow>y = ((0) - $r)((0) - $s)</mrow>
+          <mrow>y = $yIntercept</mrow>
+        </md>
+      </case>
+      <case condition="$r > 0 and $s &lt; 0">
+        <md>
+          <mrow>y = ((0) - $r)((0) + <abs>$s</abs>)</mrow>
+          <mrow>y = $yIntercept</mrow>
+        </md>
+      </case>
+      <case condition="$r &lt; 0 and $s > 0">
+        <md>
+          <mrow>y = ((0) + <abs>$r</abs>)((0) - $s)</mrow>
+          <mrow>y = $yIntercept</mrow>
+        </md>
+      </case>
+      <case condition="$r &lt; 0 and $s &lt; 0">
+        <md>
+          <mrow>y = ((0) + <abs>$r</abs>)((0) + <abs>$s</abs>)</mrow>
+          <mrow>y = $yIntercept</mrow>
+        </md>
+      </case>
+      <case condition="$r = 0 or $s = 0">
+        <md>
+          <mrow>y = $yIntercept</mrow>
+        </md>
+      </case>
+    </conditionalContent> 
+  </li>
+</ul>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<section><title />
+<setup>
+  <math name="r">14</math>
+  <math name="s">-3</math>
+  <math name="yIntercept" simplify="true">$r$s</math>
+  <math name="expr" simplify="numbersPreserveOrder">(x - $r)(x - $s)</math>
+</setup>
+  
+<p>Here is a similar worked example:</p>  
+<p><em>A quadratic polynomial of the form <m>y = x^2 + bx +c</m> has intercepts at <m>x = $r</m> and <m>x = $s</m>. What is the <m>y</m>-intercept of this parabola?</em></p>
+  
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li>Since we are told that the parabola has an equation of the form <m>y = x^2 + bx + c</m>, we know that <m>a = 1</m> and therefore the equation can be expressed in root form as 
+  <me>y = $expr</me></li>
+  <li>Substitute <m>x = 0</m> into this equation to solve for the <m>y</m>-intercept,
+    <md>
+      <mrow>y = ((0) - $r)((0) + <abs>$s</abs>)</mrow>
+      <mrow>y = $yIntercept</mrow>
+    </md></li>
+</ul>
+</section>
+
+
+ </hint>

@@ -1,0 +1,170 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: wLFdcrdsFye72MLQQncXHt
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f50b53cbf00a584b
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem requires the student to use the Law of Sines to calculate the missing geometry in a triangle. Angle&#x2D;side&#x2D;angle given. Answers are fill&#x2D;in the blank with an approximate decimal value.
+*************************************************************--> 
+
+
+<problem><title />
+<setup>
+  <selectFromSequence name="A" from="20" to="59" />
+  <selectFromSequence name="B" from="40" to="95" />
+  <selectFromSequence name="b" from="4" to="15" />
+  <math name="C" simplify="true">180 - $A - $B</math>
+  <math name="a" simplify="true">$b sin(($A)pi/180)/(sin(($B) pi/180))</math>
+  <math name="c" simplify="true">$b sin($C pi/180)/(sin(($B) pi/180))</math>
+  <number name="An">$A</number>
+  <number name="Bn">$B</number>
+  <number name="Cn">$C</number>
+  <number name="an" displayDecimals="2" padZeros="true">$a</number>
+  <number name="bn">$b</number>
+  <number name="cn" displayDecimals="2" padZeros="true">$c</number>
+</setup>
+  
+<!--testing-->
+<!-- <p>A = $A</p>
+<p>B = $B</p>
+<p>C = $C</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>An = $An</p>
+<p>Bn = $Bn</p>
+<p>Cn = $Cn</p>
+<p>an = $an</p>a
+<p>bn = $bn</p>
+<p>cn = $cn</p> -->
+<!--testing-->
+
+<p>Find the missing parts of the triangle.  Round lengths to the nearest <m>0.01</m>. </p>
+
+<p>In the triangle below:</p>
+  <md>
+    <mrow>\angle \;A &amp;= $A^{\circ}</mrow>
+    <mrow>\angle \;B &amp;= $B^{\circ}</mrow>
+    <mrow>\text{side} \; b &amp;= $bn</mrow>
+  </md>
+
+<!-- testing -->
+<!-- <p>aSeg.length = $aSeg.length</p>
+<p>bSeg.length = $bSeg.length</p>
+<p>cSeg.length = $cSeg.length</p>
+<p>angleA.degrees = $angleA.degrees</p>
+<p>angleB.degrees = $angleB.degrees</p>
+<p>angleC.degrees = $angleC.degrees</p> -->
+<!-- /testing -->
+
+<figure>
+<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="$b + 3" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+    <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>A sketch of the given triangle.
+    The lower-left corner of the triangle is point A which contains angle <m>A = $angleA.degrees</m> degrees. Angle C is in the lower-right corner and is unknown. The apex of the triangle contains angle B which is labeled $angleB.degrees degrees. Side length "a" occurs opposite angle A, side length "b" occurs opposite angle B and is labelled <m>b = $bn</m> and side length "c" occurs opposite angle C.</description>
+  <point name="pA" fixed="true" labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+  <point name="pB" fixed="true" styleNumber="5">($c cos($A pi/180), $c sin($A pi/180))
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed="true" styleNumber="5">($b,0)
+    <label><m>C</m></label>
+  </point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC" />
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" />
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" />
+  
+  <triangle name="triABC" vertices="$pA $pC $pB" fixed="true" hide="true" />
+  
+  <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2" emphasizeRightAngle="false">
+    <label><m>$angleA.degrees</m></label>
+  </angle>
+  <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" emphasizeRightAngle="false">
+    <label><m>$angleB.degrees</m></label>
+  </angle>
+
+  <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" emphasizeRightAngle="false" />
+
+  <!-- <textInput name="Cinput" anchor="($pC.x + 0.5, $pC.y - 0.75)" width="25px">
+    <label><m>C = </m></label>
+  </textInput> -->
+  <label name="bLabel" anchor="($b/2, -0.5)"><m>b = $b</m></label>
+  <!-- <textInput name="ainput" anchor="(($pB.x + $pC.x)/2 + 0.15$b, $pB.y/2)" width="30px">
+    <label><m>a = </m></label>
+  </textInput> -->  
+  <!-- <textInput name="cinput" anchor="($pB.x/2 - 0.18$b, $pB.y/2)" width="30px">
+    <label><m>c = </m></label>
+  </textInput> -->
+</graph>
+<caption>Sketch of the given triangle</caption>
+</figure>
+
+
+
+<p><alert>Answer (3 parts):</alert></p>
+  <p>
+    <m>\angle \; C = </m><mathInput name="userC" disabled="$ans1.creditAchieved" /><m>^{\circ}</m>
+  </p>
+  <p>
+    <m>\text{side} \; a = </m><mathInput name="usera" disabled="$ans1.creditAchieved" />
+  </p>
+  <p><m>\text{side} \; c = </m><mathInput name="userc" disabled="$ans1.creditAchieved" />
+
+  
+    <answer name="ans1">
+      <award name="correct" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" matchByExactPositions="true">   
+        <when>
+          ($userC, $usera, $userc) = ($C, $a, $c)
+        </when>
+      </award>
+    </answer></p>
+
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+    <boolean name="aIncorrect" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$usera != $a</boolean>
+    <boolean name="cIncorrect" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userc != $c</boolean>
+    <boolean name="CIncorrect" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userC != $C</boolean>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$CIncorrect and $ans1.justSubmitted">Your value for angle <m>C</m> is incorrect.</feedback>
+  
+  <feedback condition="$aIncorrect and $ans1.justSubmitted">Your value for length <m>a</m> is incorrect (or contains a rounding error).</feedback>
+  
+  <feedback condition="$cIncorrect and $ans1.justSubmitted">Your value for length <m>c</m> is incorrect (or contains a rounding error).</feedback>
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>\angle \; C = $C^{\circ}</m></p>
+<p><m>\text{side} \;a = $an</m></p>
+<p><m>\text{side} \;c = $cn</m></p>
+</solution>
+</problem>
+
+
+

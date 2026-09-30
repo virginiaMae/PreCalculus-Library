@@ -1,0 +1,50 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 9KApPtPN6hDG2PQW4rjofD
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: a4c0f4f80931bd52
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Number of ways to choose; unsimplified responses accepted.
+
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <!-- <selectFromSequence name="a" from="7" to="12" />
+  <selectFromSequence name="b" from="3" to="5" />
+  <selectFromSequence name="c" from="5" to="10" /> -->
+
+  <number name="a">8</number>
+  <number name="b">3</number>
+  <number name="c">10</number>
+  <math name="sol" simplify="true">$a $b $c</math>
+</setup>
+
+
+<!--testing--> 
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+<p>When making a choice to order a T-shirt online, how many choices do you have if you can pick from <m>$a</m> different colors, <m>$b</m> different shirt materials, and <m>$c</m> different art designs?</p>  
+ <!-- <p><alert>Answer:</alert> <m>\;\text{Number of choices} = </m></p>
+
+ <graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false"></graph>    -->
+    <!-- <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>$sol
+    </answer>
+  </p> -->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>There are <m>$a \cdot $b \cdot $c = $sol</m> ways to choose a t-shirt.</p>
+</solution>
+</problem>

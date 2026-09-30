@@ -1,0 +1,198 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 7zHPcATLbZJiERUgGoyW7n
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f0c34e343b23a6b0
+-->
+<setup><math copy="$xmin" name="ref1" /><math copy="$xmax" name="ref2" /><math copy="$ymin" name="ref3" /><math copy="$ymax" name="ref4" /><math copy="$xmin" name="ref5" /><math copy="$xmax" name="ref6" /><math copy="$ymin" name="ref7" /><math copy="$ymax" name="ref8" /></setup>
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given two endpoints of the diameter of a circle, compute its center and radius. 
+Optional graphing tool provided. To hide the graphing tool, comment out the <aside> portion of the document.
+
+(BA&#x2D;Basics #100 BA1602)
+
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <selectFromSequence name="s1" numToSelect="2" from="-5" to="5" />
+  <math name="h" extend="$s1[1]"/>
+  <math name="k" extend="$s1[2]"/>
+  <selectFromSequence name="a" from="1" to="5" />
+  <selectFromSequence name="b" from="-5" to="5" exclude="0" />
+  <selectFromSequence name="styleNumber" from="1" to="4" />
+  <point name="A" fixed="true" styleNumber="$styleNumber" labelPosition="$labelPosition">($h - $a, $k - $b)
+    <label><m>$A.coords</m></label>
+  </point>
+  <point name="B" fixed="true" styleNumber="$styleNumber" labelPosition="$labelPosition">($h + $a, $k + $b)
+    <label><m>$B.coords</m></label>
+  </point>
+  <point name="O" fixed="true" styleNumber="$styleNumber" labelPosition="$labelPosition">($h, $k)
+    <label><m>$O.coords</m></label>
+  </point>
+  <math name="r" simplify="true">sqrt($a^2 + $b^2)</math>
+  <number name="numericalAns">$r</number>
+  <math name="xmin">min($A.x - 3,$B.x - 3, $O.x - $r - 1, -2)</math>
+  <math name="xmax">max($A.x + 3,$B.x + 3, $O.x + $r + 1, 2)</math>
+  <math name="ymin">min($A.y - 3,$B.y - 3, $O.y - $r - 1, -2)</math>
+  <math name="ymax">max($A.y + 3,$B.y + 3, $O.y + $r + 1, 2)</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>h = $h</p>
+<p>k = $k</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>r = $r</p>
+<p>O = $O</p>
+<p>numericalAns = $numericalAns</p> -->
+<!--testing-->
+
+
+<p>The points $A and $B lie at opposite ends of a diameter of a circle. Find:</p>
+  <ul>
+    <li>the center of the circle <m>(h,k)</m></li>
+    <li>the radius <m>r</m></li>
+  </ul>
+  
+<p>Enter the precise value of the radius, using a square root if necessary.</p>
+
+
+<p><alert>Answer (2 parts):</alert></p>
+  <p><m>\text{Center} = </m> <mathInput name="userO" disabled="$ans1.creditAchieved = 1"/></p>
+  <p><m>r = </m> <mathInput name="userRadius" disabled="$ans1.creditAchieved = 1">
+    <description>If you need to enter a square root symbol, type "sqrt"</description>
+    </mathInput>
+          
+    <answer name="ans1" disableAfterCorrect>
+      <award name="correct">     
+        <when>
+          $userRadius = $r and $userO = $O.coords
+        </when>
+      </award>
+      <award name="numerical" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" credit="0.5">
+        <when>$userRadius = $numericalAns and $O = $O.coords</when>
+      </award>
+    <award name="oIncorrect" credit="0.5">
+        <when>$userRadius = $r and $userO != $O.coords</when>
+      </award>
+    </answer>
+  </p>
+
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+ <feedback condition="$numerical"><p>For full credit, express your answer precisely, with a square root or as an integer. There should be no decimal in your response.</p>
+    <p>If you accidentally deleted the square root symbol, you can type "<c>sqrt</c>" or you can use the square root symbol by expanding the math keyboard at the bottom of the page.</p></feedback>
+
+  <feedback condition="$oIncorrect"><p>The coordinates for circle's center are incorrect.</p></feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+<p>Drag the two points shown to the given locations to graph the given circle.</p>
+ <p>Alternatively, you can enter the points here: <m>A = </m><mathInput name="graphA" bindValueTo="$dp1.coords">
+    <description>To enter a new value, delete the starting coordinate values</description>
+  </mathInput>, <m>B = </m>
+    <mathInput name="graphB" bindValueTo="$dp2.coords">
+      <description>To enter a new value, delete the starting coordinate values</description></mathInput></p>
+
+<p>Check center: <m>\text{Center} = </m> <mathInput name="userOGraph" bindValueTo="$userO" /></p>
+
+<p>Check radius: <m>r = </m> <mathInput name="userRGraph" bindValueTo="$userRadius" /></p>
+  
+<setup>
+  <point name="centerGraph" coords="1/2($dp1 + $dp2)" />
+  <boolean name="matchingPts" unorderedCompare="true">
+    <mathList>$dp1 $dp2</mathList> = <mathList>$A $B</mathList>
+  </boolean>
+  <boolean name="info">$matchingPts and $userOGraph.rawRendererValue != <text></text> and $userRGraph.rawRendererValue != <text></text>
+  </boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two $dp1.styleDescription points are shown at the given locations $dp1 and $dp2. A circle is graphed whose circumference passes through both of the points. There is also a $userOGraphPt.styleDescriptionWithNoun, representing the proposed center of the circle, at $userOGraphPt. This graphed point $result1 occur at the center of the circle. A radius is shown on the sketch of length $userRGraph . This radius $result2 the correct radius of the circle.</case>
+    </conditionalContent>
+  </span>
+  <span name="result1">
+    <conditionalContent>
+      <case condition="$userOGraphPt = $O">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+  <span name="result2">
+    <conditionalContent>
+      <case condition="$userRGraph = $r">is</case>
+      <else>is not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+<figure>
+<graph name="g1" grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <point name="dp1" styleNumber="$styleNumber">(0,0)
+    <constrainToGrid />
+  </point>
+  <point name="dp2" styleNumber="$styleNumber">(1,0)
+    <constrainToGrid />
+  </point>
+  <point name="userOGraphPt" coords="$userOGraph" styleNumber="5" fixLocation="true" />
+  <circle name="userCircle" through="$dp1" center="$centerGraph" hide="!$matchingPts" styleNumber="$styleNumber"/>
+  <lineSegment name="userLineSegRadius" endpoints="$userCircle.center ($userCircle.center.x + $userRGraph, $userCircle.center.y)" styleNumber="5" fixLocation="true">
+    <label><m>$userRGraph</m></label>
+  </lineSegment>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>  
+
+  
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>\text{Center} = $O</m></p>
+<p><m>r = $r</m></p> 
+
+<graph grid="1 1" xmin="$ref5" xmax="$ref6" ymin="$ref7" ymax="$ref8" identicalAxisScales="true">
+  $A $B $O 
+  <circle center="$O" through="$A" styleNumber="$styleNumber" />
+  <lineSegment endpoints="$O $B" styleNumber="5">
+    <label><m>$r</m></label>
+  </lineSegment>
+</graph>
+</solution>
+</problem>
+

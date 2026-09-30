@@ -1,0 +1,89 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 74vuGkqLk51sg28KsXagvB
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: cf9b0b6116329de2
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Simplify log base a of a raised to a rational exponent.
+
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="3" to="9" />
+  <select name="b">2/3 5/6 3/4 2/5 3/5 4/5</select>
+  <math name="sol">$b</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p> -->
+<!--testing-->
+
+
+<p>Simplify. <me>y = \log_{$a}{$a^{$b}}</me></p> 
+
+<p><alert>Answer: </alert>
+  <answer name="ans1">
+    <mathInput name="userAns">
+      <label><m>y = </m> </label>
+    </mathInput>
+    <award name="correct" symbolicEquality="true">
+      <when>$userAns = $sol</when>
+    </award>
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+ 
+    <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+      <p>The definition of the logarithm function is:
+  <me>\log_a x = y \;\;\text{implies}\;\;a^y = x</me>
+where <m>a >0, a \neq 1</m> and <m> x > 0</m>. The first step when computing the logarithm without a calculator is to rewrite the equation in exponential form. Then, ask yourself, "what exponent must <m>a</m> be <em>raised to</em> to result in <m>x</m>?" The answer to this question is the exponent <m>y</m>.</p>
+    </feedback>
+  
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>Rewrite the logarithmic expression as an exponential:
+  <md>
+      <mrow>\log_a x \amp= y \;\;\text{implies}\;\;a^y = x \amp\text{general definition}</mrow>
+      <mrow>\log_{$a}{$a^{$b}} \amp= y \;\;\text{implies}\;\;$a^y = {$a^{$b}} \amp\text{rewrite given logarithm as an exponential}</mrow>
+      <mrow>\log_{$a}{$a^{$b}}  \amp= $sol \;\;\amp y \;\text{must be equal to}\;\;$sol\;\;\text{for the equation to be true}</mrow>
+    </md>
+</p>
+    
+</solution>
+</problem>
+

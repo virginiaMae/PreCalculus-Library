@@ -1,0 +1,170 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: eWqZnWqXLxzpVR1yVmwkkx
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 8170712cc168f5c9
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="h" from="-4" to="4" exclude="0" />
+  <selectFromSequence name="k" from="-4" to="4" exclude="0" />
+  <selectFromSequence name="a" from="1" to="5" />
+  <selectFromSequence name="b" from="1" to="5" exclude="$a" />
+
+  <math name="exprRHS" simplify="numbersPreserveOrder">1</math>
+  <math name="exprLHS" simplify="numbersPreserveOrder">(x- $h)^2/$a^2 + (y - $k)^2/$b^2</math>
+  <math name="form">(x - h)^2/a^2 + (y - k)^2/b^2</math>
+  <math name="expr">$exprLHS = $exprRHS</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>h = $h</p>
+<p>k = $k</p>
+<p>a = $a</p>
+<p>b = $b</p>
+<p>exprLHS = $exprLHS</p> -->
+<!--testing-->
+
+<p>For the graph of the ellipse below whose equation is of the form <m>$form = $exprRHS</m>, enter the values of <m>h</m>, <m>k</m>, <m>a</m>, and <m>b</m>.</p>
+
+
+<setup>
+  <span name="xDist">
+    <conditionalContent>
+      <case condition="$h < 0 ">at <abs>$h</abs> units to the left of the</case>
+      <case condition="$h > 0 ">at <abs>$h</abs> units to the right of the</case>
+      <case condition="$h = 0 ">is on the </case>
+    </conditionalContent>
+  </span>
+  <span name="yDist">
+    <conditionalContent>
+      <case condition="$k < 0 ">at <abs>$k</abs> units below the</case>
+      <case condition="$k > 0 ">at <abs>$k</abs> units above the</case>
+      <case condition="$k = 0 ">is on the </case>
+    </conditionalContent>
+  </span>
+</setup>
+
+<figure>
+<graph name="g1" grid="1 1">
+  <shortDescription name="shortD">Graph of the given ellipse. See disclosure triangle below the graph for more details</shortDescription>
+  <description name="description">An ellipse centered  the $xDist the y-axis and $yDist the x-axis. The ellipse is <number>2$b</number> units in height at it's tallest point, and <number>2$a</number> units across horizontally at it's widest point.</description>
+  <point name="center">($h, $k)</point>
+  <curve name="ellipse" variable="t">($h + $a cos(t), $k + $b sin(t))</curve>
+  <point name="userCenter" styleNumber="8">($userH, $userK)</point>
+  <curve name="userCurve" variable="t" styleNumber="8">($userH + $user_a cos(t), $userK + $user_b sin(t))</curve>
+</graph>
+<caption>Graph of the Given Ellipse</caption>
+</figure>
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+
+<p><alert>Answer (4 parts)</alert></p>
+<p><m>\text{Center} = \bigg(</m> <mathInput name="userH" disabled="$ans1.creditAchieved = 1">
+  <shortDescription>Enter x-coordinate of the center</shortDescription></mathInput>, <mathInput name="userK" disabled="$ans1.creditAchieved = 1"><shortDescription>Enter y-coordinate of the center</shortDescription></mathInput> <m>\bigg)</m></p>
+
+<p><mathInput name="user_a">
+<label><m>a = </m> </label>
+</mathInput>
+</p>
+<p> <mathInput name="user_b">
+  <label><m>b = </m></label>
+</mathInput>
+
+
+
+<answer name="ans1">
+    <award name="allCorrect">
+      <when>$h = $userH and $k = $userK and $a = $user_a and $b = $user_b</when>
+    </award>
+    <award name="symbolic" credit="0">
+      <when>a = <mathInput isResponse="true" extend="$user_a" /> and b = <mathInput isResponse="true" extend="$user_b" /> and h = <mathInput isResponse="true" extend="$userH" /> and k = <mathInput isResponse="true" extend="$userK" /></when>
+    </award>    
+</answer></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$symbolic">Please enter numerical values for <m>h, k, a, b</m> that correspond to the given ellipse.</feedback>
+  <feedback condition="$user_a != $a and $ans1.responseHasBeenSubmitted">Your <m>a</m> value is incorrect.</feedback>
+  <feedback condition="$user_b != $b and $ans1.responseHasBeenSubmitted">Your <m>b</m> value is incorrect.</feedback>
+  <feedback condition="$userH != $h and $ans1.responseHasBeenSubmitted">Your <m>h</m> value is incorrect.</feedback>
+  <feedback condition="$userK != $k and $ans1.responseHasBeenSubmitted">Your <m>k</m> value is incorrect.</feedback>
+  <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+    <div name="helpText">
+      <p>This question involves applying the standard equation for an ellipse:
+    <me>$form = $exprRHS</me> to determine key parameters of the ellipse when you are given the equation.</p>
+    </div>
+  </feedback>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+<li>From the given graph, we locate the center <m>(h, k)</m> at <m>($h, $k)</m>
+
+<figure>
+  <graph name="g2" grid="1 1">
+    $shortD
+    $description
+    $center
+    $ellipse
+    <label anchor="$center" positionFromAnchor="lowerleft">$center</label>
+  </graph>
+<caption>Graph of the Given Ellipse</caption>
+</figure>
+</li>
+<li>We count the distance along the horizontal axis from the center of the ellipse to the perimeter. This is our <m>a</m> value. Here, <m>a = $a</m>.
+
+<figure>
+   <graph extend="$g2" name="g3">
+     $shortD
+     <description>$description There is also a line drawn horizontally through the center of the ellipse, showing that the distance from the center to the perimeter of the ellipse at its widest point is $a units.</description>
+     <lineSegment name="hor" endpoints="$center ($h + $a, $k)" styleNumber="11" layer="2">
+       <label><m>a = $a</m></label>
+     </lineSegment>
+     <point styleNumber="11" layer="2">$hor.endpoints[2]</point>
+     <line through="$center $hor.endpoints[2]" styleNumber="9" />
+   </graph> 
+<caption>Graph of the Given Ellipse</caption>
+</figure>
+</li>
+<li>We count the distance along the vertical axis from the center of the ellipse to the perimeter. This is our <m>b</m> value. Here, <m>b = $b</m>.
+
+<figure>
+   <graph extend="$g3" name="g4">
+     $shortD
+     <description>$description There is also a line drawn vertically through the center of the ellipse, showing that the distance from the center to the perimeter of the ellipse at its tallest point is $b units.</description>
+     <lineSegment name="ver" endpoints="$center ($h, $k + $b)" styleNumber="11" layer="2">
+       <label><m>b = $b</m></label>
+     </lineSegment>
+     <point styleNumber="11" layer="2">$ver.endpoints[2]</point>
+     <line through="$center $ver.endpoints[2]" styleNumber="9" />
+   </graph> 
+<caption>Graph of the Given Ellipse</caption>
+</figure>
+</li>
+</ul>   
+
+</solution>
+</problem>
+

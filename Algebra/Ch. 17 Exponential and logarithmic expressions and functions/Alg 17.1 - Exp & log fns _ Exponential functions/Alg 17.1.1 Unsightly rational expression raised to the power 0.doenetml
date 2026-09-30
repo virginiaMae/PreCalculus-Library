@@ -1,0 +1,74 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: eXWZxne8JkWiyAtJtFSGui
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 8741a6910ddb504f
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Simplify a complicated algebraic fraction raised to the zeroth power.
+
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="2" to="8" />
+  <selectFromSequence name="s1" from="3" to="8" numToSelect="2" />
+  <math name="b" extend="$s1[1]"/>
+  <math name="c" extend="$s1[2]"/>
+  <math name="expr">($a x^$b / y^$c)^0</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>expr = $expr</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+
+<p>Simplify. <me>$expr</me></p> 
+
+<p><alert>Answer: </alert> <m> \displaystyle $expr = </m> 
+  <answer name="ans1" symbolicEquality="true" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correct">
+      <when>$userAns = 1</when>
+    </award>
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+
+  <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+      <p>Try reviewing the Laws of Exponents.</p>
+    </feedback>
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>\displaystyle $expr = 1</m></p>
+</solution>
+</problem>
+

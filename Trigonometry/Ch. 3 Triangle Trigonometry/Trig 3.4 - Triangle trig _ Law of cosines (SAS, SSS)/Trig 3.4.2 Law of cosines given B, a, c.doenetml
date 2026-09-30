@@ -1,0 +1,263 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: emyccB43QPYdz7JbV7RQmZ
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: c6efbdaf441cb2ae
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem requires the student to use the Law of Cosines to calculate the missing geometry in a triangle. Side&#x2D;angle&#x2D;side given. Answers are fill&#x2D;in the blank with an approximate decimal value. 
+*************************************************************--> 
+
+<problem><title />
+<setup>
+  <selectFromSequence name="B" from="40" to="125" />
+  <selectFromSequence name="a" from="4" to="15" />
+  <selectFromSequence name="c" from="4" to="15" />
+  <math name="b" simplify="true">
+    sqrt($a^2 + $c^2 - 2$a $c cos($B pi/180))</math>
+  <math name="A" simplify="true">
+    arccos(($c^2 + $b^2 - $a^2)/(2 $b $c))(180/pi)</math>
+  <math name="C" simplify="true">180 - $A - $B</math>
+  <number name="bn" displayDecimals="2" padZeros="true">$b</number>
+  <number name="An" displayDecimals="1" padZeros="true">$A</number>
+  <number name="Cn" displayDecimals="1" padZeros="true">$C</number>
+  <number name="xmin">min(-3, $pB.x - 3)</number>
+  <number name="xmax">max($b + 3, $pB.x + 3)</number>
+</setup>
+  
+<!--testing-->
+<!-- <p>A = $A</p>
+<p>B = $B</p>
+<p>C = $C</p>
+<p>a = $a</p>
+<p>aSeg.length = $aSeg.length</p>
+<p>b = $b</p>
+<p>bSeg.length = $bSeg.length</p>
+<p>c = $c</p>
+<p>cSeg.length = $cSeg.length</p>
+<p>bn = $bn</p>
+<p>An = $An</p>
+<p>angleA.degrees = $angleA.degrees</p>
+<p>Cn = $Cn</p>
+<p>angleC.degrees = $angleC.degrees</p>
+ -->
+<!--testing-->
+
+<p>Find the missing parts of the triangle.  Round lengths to the nearest <m>0.01</m>, and angles to the nearest <m>0.1</m> degrees.</p>
+
+<p>In the triangle below:</p>
+  <md>
+    <mrow>\angle \; B &amp;= $B^{\circ}</mrow>
+    <mrow>\text{side} \; a &amp;= $a</mrow>
+    <mrow>\text{side} \; c &amp;= $c</mrow>
+  </md>
+
+
+<figure>
+<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+  <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>A sketch of the given triangle.
+    The lower-left corner of the triangle is point A which contains the unknown angle A. The unknown Angle C is in the lower-right corner. The apex of the triangle contains angle B which is labeled $angleB.degrees degrees. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A and is $a units, side length "b" is the base of the triangle and has unknown length, and side length "c" occurs opposite angle C and is $c units.</description>
+  <point name="pA" fixed="true" labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+   <point name="pB" fixed="true" styleNumber="5" labelPosition="left">($c cos($An pi/180), $c sin($An pi/180))
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed="true" styleNumber="5">($b,0)
+    <label><m>C</m></label>
+  </point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC" />
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" />
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" />
+  
+  <triangle name="triABC" vertices="$pA $pC $pB" fixed="true" hide="true" />
+  
+  <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2" />
+  <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" emphasizeRightAngle="false">
+    <label><m>$angleB.degrees</m></label>
+  </angle>
+  <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" emphasizeRightAngle="false" />
+
+  <label name="alabel" anchor="(($pB.x + $pC.x)/2 + 0.25$b, $pB.y/2)"><m>a = $a</m></label>
+  <label name="blabel" anchor="($pB.x, -1.5)"><m>b</m></label>
+  <label name="clabel" anchor="($pB.x/2 - 0.18$b, $pB.y/2)"><m>c = $c</m></label>
+</graph>
+<caption>Sketch of the given triangle</caption>
+</figure>
+
+<setup>  
+  <boolean name="angleACorrect" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">$userA = $A</boolean>
+  <boolean name="angleCCorrect" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">$userC = $C</boolean>
+  <boolean name="sideCorrect" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userb = $b</boolean>
+</setup>
+
+
+  
+<p><alert>Answer (3 parts):</alert></p>
+  <p>
+    <m>\text{side} \; b = </m><mathInput name="userb" disabled="$ans1.creditAchieved" />
+  </p>
+  <p>
+    <m>\angle \; A = </m><mathInput name="userA" disabled="$ans1.creditAchieved" /><m>^{\circ}</m>
+  </p>
+  <p><m>\angle \; C = </m><mathInput name="userC" disabled="$ans1.creditAchieved" /><m>^{\circ}</m>
+
+<!--*********************************************
+            User Input
+**********************************************-->
+  
+<answer name="ans1">
+  <award name="correct">   
+    <when>$angleACorrect and $angleCCorrect and $sideCorrect</when>
+  </award>
+</answer></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$angleACorrect = false and $ans1.justSubmitted">Angle <m>A</m> is incorrect.</feedback>
+
+  <feedback condition="$angleCCorrect = false and $ans1.justSubmitted">Angle <m>C</m> is incorrect.</feedback>
+
+  <feedback condition="$sideCorrect = false and $ans1.justSubmitted">Side length <m>b</m> is incorrect.</feedback>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>\text{side} \; b = $bn</m></p>
+<p><m>\angle \; A = $An ^{\circ}</m></p>
+<p><m>\angle \; C = $Cn ^{\circ}</m></p>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+<example>  
+<p>Find the missing parts of the triangle.  Round lengths to the nearest <m>0.01</m>, and angles to the nearest <m>0.1</m> degrees.</p>
+<setup>
+  <math name="B">65</math>
+  <math name="a">24</math>
+  <math name="c">16</math>
+  <math name="b" simplify="true">
+    sqrt($a^2 + $c^2 - 2$a $c cos($B pi/180))</math>
+  <math name="A" simplify="true">
+    arccos(($c^2 + $b^2 - $a^2)/(2 $b $c))(180/pi)</math>
+  <math name="C" simplify="true">180 - $A - $B</math>
+  <number name="bn" displayDecimals="5" padZeros="true">$b</number>
+  <number name="An" displayDecimals="5" padZeros="true">$A</number>
+  <number name="Cn" displayDecimals="5" padZeros="true">$C</number>
+  <number name="xmin">min(-3, $pB.x - 3)</number>
+  <number name="xmax">max($b + 3, $pB.x + 3)</number>
+</setup>
+
+
+  
+<p>In the triangle below:</p>
+  <md>
+    <mrow>\angle \; B &amp;= $B^{\circ}</mrow>
+    <mrow>\text{side} \; a &amp;= $a</mrow>
+    <mrow>\text{side} \; c &amp;= $c</mrow>
+  </md>
+
+
+<figure>
+<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3.5" ymax="$pB.y + 3" identicalAxisScales="true">
+  <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
+  <description>A sketch of the given triangle.
+    The lower-left corner of the triangle is point A which contains the unknown angle A. The unknown Angle C is in the lower-right corner. The apex of the triangle contains angle B which is labeled $angleB.degrees degrees. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A and is $a units, side length "b" is the base of the triangle and has unknown length, and side length "c" occurs opposite angle C and is $c units.</description>
+  <point name="pA" fixed="true" labelPosition="left" styleNumber="5">(0,0)
+    <label><m>A</m></label>
+  </point>
+   <point name="pB" fixed="true" styleNumber="5" labelPosition="left">($c cos($An pi/180), $c sin($An pi/180))
+    <label><m>B</m></label>
+  </point>
+  <point name="pC" fixed="true" styleNumber="5">($b,0)
+    <label><m>C</m></label>
+  </point>
+  <lineSegment name="aSeg" styleNumber="2" endpoints="$pB $pC" />
+  <lineSegment name="bSeg" styleNumber="3" endpoints="$pA $pC" />
+  <lineSegment name="cSeg" styleNumber="4" endpoints="$pA $pB" />
+  
+  <triangle name="triABC" vertices="$pA $pC $pB" fixed="true" hide="true" />
+  
+  <angle name="angleA" through="$pB $pA $pC" radius="0.1 $b" styleNumber="2" />
+  <angle name="angleB" through="$pA $pB $pC" radius="0.1 $b" styleNumber="3" emphasizeRightAngle="false">
+    <label><m>$angleB.degrees</m></label>
+  </angle>
+  <angle name="angleC" through="$pA $pC $pB" radius="0.1 $b" styleNumber="4" emphasizeRightAngle="false" />
+
+  <label name="alabel" anchor="(($pB.x + $pC.x)/2 + 0.25$b, $pB.y/2)"><m>a = $a</m></label>
+
+  <label name="clabel" anchor="($pB.x/2 - 0.09$b, $pB.y/2)"><m>c = $c</m></label>
+</graph>
+<caption>Sketch of the given triangle</caption>
+</figure>
+
+  
+<p><alert><em>Solution.</em></alert></p>
+<p><alert>Step 1:</alert><nbsp /><nbsp />Since the given information does not provide us with a matching angle-side pair for using the <alert>Law of Sines</alert>, we need to start with the <alert>Law of Cosines</alert>. We do know angle <m>B</m>, as well as side lengths <m>a</m> and <m>c</m>, so that means we can solve for the missing side length <m>b</m> using the <alert>Law of Cosines</alert>.
+  <me>b^2 = a^2 + c^2 - 2ac\cos(B)</me></p>
+
+<p><alert>Step 2:</alert><nbsp /><nbsp /> Substitute the known values of <m>a</m>, <m>c</m>, and <m>B</m> and then take the square root of the right-hand side to solve for side length <m>b</m>:
+  <md>
+    <mrow>b^2 &amp;= $a^2 + $c^2 - 2 ($a)($c) \cos($B ^{\circ})</mrow>
+    <mrow>b &amp;= \sqrt{$a^2 + $c^2 - 2 ($a)($c) \cos($B ^{\circ})}</mrow>
+    <mrow>b &amp;\approx $bn</mrow>
+  </md>
+
+Notice how we kept <m>5</m> decimal places in the answer, which is more than what has been requested in the problem. We can always round when giving the final answer, but it's important to carry extra decimal places in our subsequent calculations so that we don't lose accuracy!</p>
+
+
+<p><alert>Step 3:</alert><nbsp /><nbsp /> We now have a known angle-side pair (angle <m>B</m> and side length <m>b</m>) so at this point we have two options. We can either continue using the <alert>Law of Cosines</alert>, or use the <alert>Law of Sines</alert>.</p>
+<p>In this example, we'll use the <alert>Law of Sines</alert> next to determine angle <m>A</m>.
+    <me>\frac{\sin(A)}{a} = \frac{\sin(B)}{b}</me>
+  Rearrange to solve for <m>\sin(A)</m>, then substitute known values and take the inverse sine of the right-hand side to solve for angle <m>A</m>. Use at least <m>5</m> decimal places from our numerical approximation for <m>b</m> in order to achieve required accuracy:</p>
+  <md>
+    <mrow>\sin(A) &amp;= a \cdot \frac{\sin(B)}{b}</mrow>
+    <mrow>A &amp;= \sin^{-1} \left( a \cdot \frac{\sin(B)}{b} \right)</mrow>
+    <mrow>A &amp;= \sin^{-1} \left($a \cdot \frac{\sin($B^{\circ})}{$bn} \right)\;\;\;\text{use extra decimal digits}</mrow>
+    <mrow>A &amp;\approx $An</mrow>
+  </md>
+
+<p><alert>Step 4:</alert><nbsp /><nbsp />The last step is easy - all that's missing is the final angle in our triangle, so we can use the fact that the sum of the angles in a triangle is <m>180^{\circ}</m>:
+  <md>
+    <mrow>C &amp;= 180 - A - B</mrow>
+    <mrow>C &amp;\approx 180 - $An - $B \;\;\;\text{use extra decimal digits}</mrow>
+    <mrow>C &amp;\approx $Cn</mrow>
+  </md></p>
+
+<p>Now, when entering our final answers, we can now round the lengths to the nearest <m>0.01</m>, and the angles to the neareset <m>0.1</m> degree.</p>
+
+<p><m>\text{side} \; b = <math displayDecimals="2" extend="$bn" /></m></p>
+<p><m>\angle \; A = <math displayDecimals="1" extend="$An" />^{\circ}</m></p>
+<p><m>\angle \; C = <math displayDecimals="1" extend="$Cn" />^{\circ}</m></p> 
+</example>
+
+  </hint>  
+

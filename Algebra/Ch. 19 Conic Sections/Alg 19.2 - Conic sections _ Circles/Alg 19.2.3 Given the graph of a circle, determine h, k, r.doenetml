@@ -1,0 +1,195 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: uJz5jo2bAX3uMNtCfgjvLv
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: c25858fdda762f07
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="h" from="-4" to="4" />
+  <selectFromSequence name="k" from="-4" to="4" />
+  <selectFromSequence name="r" from="2" to="5" />
+  <selectFromSequence name="styleNumber" from="7" to="12" />
+
+  <math name="exprRHS" simplify="numbersPreserveOrder">$r^2</math>
+  <math name="exprLHS" simplify="numbersPreserveOrder">(x- $h)^2 + (y - $k)^2</math> 
+  <text name="quadLocation">
+    <conditionalContent>
+      <case condition="$h > 0 and $k > 0">in the first quadrant</case>
+      <case condition="$h > 0 and $k < 0">in the fourth quadrant</case>
+      <case condition="$h < 0 and $k > 0">in the second quadrant</case>
+      <case condition="$h < 0 and $k < 0">in the third quadrant</case>
+      <case condition="$h = 0 and $k > 0">on the positive y-axis</case>
+      <case condition="$h = 0 and $k < 0">on the negative y-axis</case>
+      <case condition="$h > 0 and $k = 0">on the positive x-axis</case>
+      <case condition="$h < 0 and $k = 0">on the negative x-axis</case>
+      <case condition="$h = 0 and $k = 0">at the origin</case>
+    </conditionalContent>
+  </text>
+  <span name="centerLocation">
+    <conditionalContent>
+      <case condition="$h > 0 and $k > 0">
+        $h units to the right of the y-axis and $k units above the x-axis
+      </case>
+      <case condition="$h > 0 and $k < 0">
+        $h units to the right of the y-axis and <abs>$k</abs> units below the x-axis
+      </case>
+      <case condition="$h < 0 and $k > 0">
+        <abs>$h</abs> units to the left of the y-axis and $k units above the x-axis
+      </case>
+      <case condition="$h < 0 and $k < 0">
+        <abs>$h</abs> units to the left of the y-axis and <abs>$k</abs> units 
+        below the x-axis
+      </case>
+      <case condition="$h = 0 and $k > 0">
+        on the y-axis and $k units above the x-axis
+      </case>
+      <case condition="$h = 0 and $k < 0">
+        on the y-axis and <abs>$k</abs> units below the x-axis
+      </case>
+      <case condition="$h > 0 and $k = 0">
+        on the x-axis and $h units to the right of the y-axis
+      </case>
+      <case condition="$h < 0 and $k = 0">
+        on the x-axis and <abs>$h</abs> units to the left of the y-axis
+      </case>
+      <case condition="$h = 0 and $k = 0">at the point <m>(0,0)</m></case>
+    </conditionalContent>
+  </span>
+  <math name="diameter" simplify>2 $r</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>h = $h</p>
+<p>r = $r</p>
+<p>k = $k</p>
+<p>quadLocation = $quadLocation</p>
+<p>centerLocation = $centerLocation</p> -->
+<!--testing-->
+
+<p>For the graph of the circle below whose equation is of the form <m>(x - h)^2 + (y - k)^2 = r^2</m>, find the center <m>(h,k)</m> and radius, <m>r</m>.</p>
+
+  <figure>
+  <graph grid="1 1" name="g1">
+    <shortDescription>A circle on a coordinate grid. The center of the circle is $quadLocation and the size of the circle is $diameter units across. See disclosure triangle below the graph for more detailed information.</shortDescription>
+    <description>The center of the circle is $centerLocation. Tracing outward from this center, the edge or perimeter of the circle is $r units in every direction.</description>
+    <circle name="circle" center="($h, $k)" radius="$r" styleNumber="$styleNumber" />
+    <point name="center" styleNumber="$styleNumber" coords="$circle.center" /> 
+
+    <circle name="circleGraph" radius="$userR" center="($userH, $userK)" />
+    <point name="userCenter" coords="$circleGraph.center" />
+    <lineSegment endpoints="$userCenter ($circleGraph.center.x + $userR, $circleGraph.center.y)" />
+  </graph>
+    <caption>Graph of a circle</caption>
+  </figure>
+
+
+
+  
+<p><alert>Answer (3 parts)</alert></p>
+<p><m>\text{Center} = \bigg(</m> <mathInput name="userH" disabled="$ans2.creditAchieved = 1">
+  <description>Enter x-coordinate of the center</description></mathInput>, <mathInput name="userK" disabled="$ans2.creditAchieved = 1"><description>Enter y-coordinate of the center</description></mathInput> <m>\bigg)</m></p>
+
+<p><m>\text{radius} = </m> <mathInput name="userR" disabled="$ans2.creditAchieved = 1"/>
+
+  <answer name="ans2" disableAfterCorrect forceFullCheckworkButton>
+    <award name="allCorrect">
+      <when>$h = <mathInput isResponse="true" extend="$userH" /> and $k = <mathInput isResponse="true" extend="$userK" /> and $r = <mathInput isResponse="true" extend="$userR" /></when>
+    </award>
+    <award name="symbolic" credit="0">
+      <when>r = <mathInput isResponse="true" extend="$userR" /> and h = <mathInput isResponse="true" extend="$userH" /> and k = <mathInput isResponse="true" extend="$userK" /></when>
+    </award>
+</answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans2.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$symbolic">Please enter numerical values for <m>h, k, r</m> that correspond to the given circle.</feedback>
+  <feedback condition="$userR != $r and $ans2.justSubmitted">Your <m>r</m> value is incorrect.</feedback>
+  <feedback condition="$userH != $h and $ans2.justSubmitted">Your <m>h</m> value is incorrect.</feedback>
+  <feedback condition="$userK != $k and $ans2.justSubmitted">Your <m>k</m> value is incorrect.</feedback>
+  <feedback condition="$ans2.numSubmissions > 2 and $ans2.creditAchieved != 1">
+    <div name="helpText">
+      <p>This question involves applying the standard equation for a circle:
+    <me>(x - h)^2 + (y - k)^2 = r^2</me> to determine key parameters of the circle when you are given the graph of the circle. </p>
+    </div>
+  </feedback>
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>The standard form for the equation of a circle is 
+  <me>(x - h)^2 + (y - k)^2 = r^2</me>
+From the given graph,
+  <graph extend="$g1">
+    <lineSegment name="radius" endpoints="$circle.center ($circle.center[1] + $r, $circle.center[2])" styleNumber="11">
+      <label><m>r = $r</m></label>
+    </lineSegment>
+    <point extend="$center" styleNumber="11" labelPosition="upperLeft">
+      <label><m>O = $circle.center</m></label>
+    </point>
+  </graph>
+we locate the center, which is at the point <m>$circle.center</m>. We count from the center the number of gridlines to reach the circumference in order to determine that the radius <m>r = $r</m></p>  
+
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p>    
+<example>
+<p><em>For the graph of the circle below whose equation is of the form <m>(x - h)^2 + (y - k)^2 = r^2</m>, find the center <m>(h,k)</m> and radius, <m>r</m>.</em></p>
+
+
+<setup>
+  <math name="h">-3</math>
+  <math name="k">7</math>
+  <math name="r">2</math>   
+</setup>
+
+<figure>
+  <graph grid="1 1">
+    <shortDescription>A circle on a coordinate grid. The center of the circle is in the second quadrant and the size of the circle is 4 units across. See disclosure triangle below the graph for more detailed information.</shortDescription>
+    <description>The center of the circle is 3 units to the left of the y-axis and 7 units above the x-axis. Tracing outward from this center, the edge or perimeter of the circle is $r units in every direction.</description>
+    <lineSegment name="radius" endpoints="$circle.center ($circle.center[1] + $r, $circle.center[2])" styleNumber="11">
+      <label><m>r = $r</m></label>
+    </lineSegment>
+    <circle name="circle" center="($h, $k)" radius="$r" styleNumber="9" fixed="true" />
+    <point name="center" styleNumber="9" coords="$circle.center" fixed="true" /> 
+    <point extend="$center" styleNumber="11" labelPosition="upperLeft">
+      <label><m>O = $circle.center</m></label>
+    </point>
+  </graph>
+  <caption>Graph of a circle</caption>
+</figure>
+
+<p>From the given graph, we locate the center, which is at the point <m>$circle.center</m>. We count from the center the number of gridlines to reach the circumference in order to determine that the radius <m>r = $r</m></p>  
+
+
+</example>
+
+ </hint>
+  

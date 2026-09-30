@@ -1,0 +1,58 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 1g2VS9p32bWq1d8YZFUH48
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 9
+Doenet-Sync-Hash: d9bafa1220faaf9a
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Simplify the product of two square roots.
+
+*************************************************************-->
+<problem><title></title>
+<setup>
+<select name="a">2 3 6</select>
+<select name="b">5 7 11</select>
+<math name="expr">sqrt($a) sqrt($b)</math>
+<math name="sol" simplify>sqrt($a $b)</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>expr = $expr</p>
+<p>sol = $sol</p> -->
+
+<!--testing-->  
+
+  
+<p>Simplify.
+  <me>$expr</me></p>
+
+  <p><alert>Answer: </alert> <m>\displaystyle $expr = </m>
+      
+    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userAns"/> 
+      <award name="correct" symbolicEquality>
+        <when>$userAns = $sol
+        </when>
+      </award>
+    </answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<feedback condition="$correct or $numeratorNegative or $denominatorNegative">Nice work!</feedback>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>$sol</p>
+</solution>
+</problem>

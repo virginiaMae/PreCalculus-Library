@@ -1,0 +1,232 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: scEgNmseU59bNvVjxnx2uD
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 7cd0f4624f1468e2
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine tan(arctan(A)&#x2D; arctan(B)). Graphing tool provided for visualization of the geometry of the problem. Answers are required to be exact, but full simplification is not enforced.
+
+*************************************************************-->
+<problem><title />
+<setup>
+<select name="s1" numToSelect="2" withReplacement="true">1/3 2/3 1/4 3/4 1/5 2/5 3/5 4/5 1/6 5/6 1/7 2/7 3/7 4/7 5/7 6/7 1/8 3/8 5/8 7/8 1/9 2/9 4/9 5/9 7/9 8/9 1/10 3/10 7/10 9/10</select>
+  <math name="a" extend="$s1[1]" />
+  <math name="b" extend="$s1[2]" />
+<select name="s2" numToSelect="2" withReplacement="true">-1 1</select>  
+  <math name="c" extend="$s2[1]" />
+  <math name="d" extend="$s2[2]" />
+<math name="tanA" simplify="true">$a $c</math>
+<math name="tanB" simplify="true">$b $d</math>
+<me name="exprDisplay">\tan\bigg(\tan^{-1}\left($tanA\right) - \tan^{-1}\left($tanB\right)\bigg)</me>
+
+<math name="expr" simplify="true">tan(arctan($tanA) - arctan($tanB))</math>
+<number name="exprN">$expr</number>
+<number name="n_l1">3 - $c</number>
+<number name="n_r1">5 - $c</number>
+<number name="n_l2">3 - $d</number>
+<number name="n_r2">5 - $d</number>
+<number name="gl1"><gcd>$n_l1 4</gcd></number>
+<number name="gr1"><gcd>$n_r1 4</gcd></number>
+<number name="gl2"><gcd>$n_l2 4</gcd></number>
+<number name="gr2"><gcd>$n_r2 4</gcd></number>
+  
+<math name="leftInt1" simplify="true">(pi $n_l1/$gl1)/(4/$gl1)</math>
+<math name="rightInt1" simplify="true">(pi $n_r1/$gr1)/(4/$gr1)</math>
+<math name="leftInt2" simplify="true">(pi $n_l2/$gl2)/(4/$gl2)</math>
+<math name="rightInt2" simplify="true">(pi $n_r2/$gr2)/(4/$gr2)</math>
+<math name="int1" simplify="true">$leftInt1 &lt; A &lt; $rightInt1</math>
+<math name="int2" simplify="true">$leftInt2 &lt; B &lt; $rightInt2</math>  
+
+<math name="sol" simplify="true">($tanA - $tanB)/(1 + $tanA $tanB)</math>
+<number name="solN">$sol</number> 
+<boolean name="notSimplified">
+  <matchesPattern pattern="tan()">$userInput</matchesPattern>
+</boolean>
+<number name="zeroFixed" fixed="true">0</number>
+</setup>
+  
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>c = $c</p>
+<p>b = $b</p>
+<p>a = $a</p>
+<p>tanA = $tanA</p>
+<p>tanB = $tanB</p>
+<p>exprDisplay = $exprDisplay</p>
+<p>expr = $expr</p>
+<p>exprN = $exprN</p>
+<p>sol = $sol</p>
+<p>solN = $solN</p>
+<p>notSimplified = $notSimplified</p>
+<p>test: <boolean>$solN = $exprN</boolean></p> -->
+<!--testing-->
+
+<p>Find $exprDisplay</p>
+
+
+
+<!--*********************************************
+          Solution Input
+**********************************************-->
+  
+<p><alert>Answer: </alert>
+<answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+    <mathInput name="userInput" />
+    <award name="correct">
+      <when>$userInput = $sol and $notSimplified = false</when>
+    </award>
+    <award name="unsimplified" credit="0">
+      <when>$userInput = $sol and $notSimplified = true</when>
+    </award>
+  </answer></p>
+  
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$notSimplified">Simplify to receive credit. Your answer should not include any trigonometric functions.</feedback>
+
+
+
+<!--*********************************************
+          Graphing Tool
+**********************************************-->
+<!-- <aside><title>Graphing Tool</title>
+
+<div>
+<p><alert>Triangle 1</alert>: Angle <m>A</m>. Adjust the triangle below to match the given problem.</p>
+
+<setup>
+<number name="zeroFixed" fixed="true">0</number>
+</setup>
+
+  
+<sideBySide widths="30% 70%">
+<div>
+<p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
+<p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
+<p><m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)</p>
+<p hide="$actualLine3.length = $C">Triangle does not close.</p>
+</div>
+
+  <graph>
+    <point name="p1" styleNumber="2" coords="($zeroFixed,$zeroFixed)" />
+    <point name="p2" styleNumber="5" coords="($A,$zeroFixed)" />
+    <point name="p3" coords="($A, $B)" layer="2" />
+
+    <point name="p3UserC">($C cos($theta), $C sin($theta))</point>
+    <triangle name="userTri" vertices="$p1 $p2 $p3" styleNumber="6" />
+    <lineSegment name="line1" endpoints="$p1 $p2" styleNumber="2" applyStyleToLabel="true">
+      <label><m>s_1 = <math displayDecimals="2" extend="$A" /></m></label>
+    </lineSegment>
+    <lineSegment name="line2" endpoints="$p2 $p3" styleNumber="3" labelPosition="upperright" applyStyleToLabel="true">
+      <label><m>s_2 = <math displayDecimals="2" extend="$B" /></m></label>
+    </lineSegment>
+    <lineSegment name="line3" endpoints="$p3UserC $p1" styleNumber="4" labelPosition="upperleft" applyStyleToLabel="true">
+      <label><m>s_3 = <math displayDecimals="2" extend="$C" /></m></label>
+    </lineSegment>
+    <lineSegment name="actualLine3" endpoints="$p3 $p1" hide="true" />
+    <angle name="thetaShow" styleNumber="2" through="$p2 $p1 $p3" radius="0.2 $line1.length">
+      <label><m>A</m></label>
+    </angle>
+    <angle name="theta" through="(5,0) $p1 $p3" chooseReflexAngle="allowed" hide="true" />
+  </graph>
+
+</sideBySide>
+</div>
+
+
+<div>
+<p><alert>Triangle 2</alert>: Angle <m>B</m>. Adjust the triangle below to match the given problem.</p>
+
+<setup>
+<number name="zeroFixed" fixed="true">0</number>
+</setup>
+
+  
+<sideBySide widths="30% 70%">
+<div>
+<p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
+<p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
+<p><m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)</p>
+<p hide="$actualLine3.length = $C">Triangle does not close.</p>
+
+</div>
+
+  <graph>
+    <point name="p1" styleNumber="2" coords="($zeroFixed,$zeroFixed)" />
+    <point name="p2" styleNumber="5" coords="($A,$zeroFixed)" />
+    <point name="p3" coords="($A, $B)" layer="2" />
+
+    <point name="p3UserC">($C cos($theta), $C sin($theta))</point>
+    <triangle name="userTri" vertices="$p1 $p2 $p3" styleNumber="6" />
+    <lineSegment name="line1" endpoints="$p1 $p2" styleNumber="2" applyStyleToLabel="true">
+      <label><m>s_1 = <math displayDecimals="2" extend="$A" /></m></label>
+    </lineSegment>
+    <lineSegment name="line2" endpoints="$p2 $p3" styleNumber="3" labelPosition="upperright" applyStyleToLabel="true">
+      <label><m>s_2 = <math displayDecimals="2" extend="$B" /></m></label>
+    </lineSegment>
+    <lineSegment name="line3" endpoints="$p3UserC $p1" styleNumber="4" labelPosition="upperleft" applyStyleToLabel="true">
+      <label><m>s_3 = <math displayDecimals="2" extend="$C" /></m></label>
+    </lineSegment>
+    <lineSegment name="actualLine3" endpoints="$p3 $p1" hide="true" />
+    <angle name="thetaShow" styleNumber="2" through="$p2 $p1 $p3" radius="0.2 $line1.length">
+      <label><m>A</m></label>
+    </angle>
+    <angle name="theta" through="(5,0) $p1 $p3" chooseReflexAngle="allowed" hide="true" />
+  </graph>
+</sideBySide>
+</div>
+</aside> -->
+
+
+  
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>$exprDisplay = $sol</m></p>
+</solution>
+</problem>
+
+
+
+
+<!--******************************************************
+        Style Definitions
+*******************************************************-->  
+<setup>
+
+<!--blue, styleNumber 1 corrolary-->
+<styleDefinition styleNumber="7" fillColor="#648FFF" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#648FFF" />
+<!--red, styleNumber 2 corrolary-->
+<styleDefinition styleNumber="8" fillColor="#D4042D" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#D4042D" lineColor="#D4042D" lineOpacity="0.7" lineWidth="4" />
+<!--orange, styleNumber 3 corrolary-->
+<styleDefinition styleNumber="9" fillColor="#F19143" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#F19143" lineColor="#F19143" lineOpacity="0.7" lineWidth="4" />
+<!--purple, styleNumber 4 corrolary-->
+<styleDefinition styleNumber="10" fillColor="#644CD6" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#644CD6" lineColor="#644CD6" lineOpacity="0.7" lineWidth="4" />
+<!--black, styleNumber 5 corrolary-->
+<styleDefinition styleNumber="11" fillColor="black" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="black" lineColor="black" lineOpacity="0.7" lineWidth="4" />
+<!--green, styleNumber 1 but green corrolary-->
+<styleDefinition styleNumber="12" fillColor="#469152" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#469152" lineColor="#469152" lineOpacity="0.7" lineWidth="4" />
+
+</setup>

@@ -1,0 +1,155 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: r7uyE5MgMShT1MhEcBDPtp
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f23a0857895f944c
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine the midpoint between two given endpoints. Points are randomized; midpoint will always have integer coordinates. Optional graphing tool provided, which can be hidden by commenting out the <aside> portion of the document.
+
+(BA&#x2D;Basics #86 BA1411)
+
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="s1" numToSelect="5" from="-5" to="5" withReplacement="true" />
+  <math name="a" extend="$s1[1]"/>
+  <math name="b" extend="$s1[2]"/>
+  <math name="c" extend="$s1[3]"/>
+  <math name="d" extend="$s1[4]"/>
+  <selectFromSequence name="styleNumber" from="1" to="6" exclude="5"/>
+  <point name="C" fixed="true" styleNumber="$styleNumber">($a + $c, $b + $d)
+    <label><m>C</m></label>
+  </point>
+  <point name="A" fixed="true" styleNumber="$styleNumber">(2 $a, 2 $b)
+    <label><m>A</m></label>
+  </point>
+  <point name="B" fixed="true" styleNumber="$styleNumber">(2 $c, 2 $d)
+    <label><m>B</m></label>
+  </point>
+  <math name="xmin">min($A.x - 3,$B.x - 3, $C.x - 3, -6)</math>
+  <math name="xmax">max($A.x + 3,$B.x + 3, $C.x + 3, 6)</math>
+  <math name="ymin">min($A.y - 3,$B.y - 3, $C.y - 3, -6)</math>
+  <math name="ymax">max($A.y + 3,$B.y + 3, $C.y + 3, 6)</math>
+  <!--maths for incorrect responses-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>A = $A</p>
+<p>B = $B</p>
+<p>C = $C</p> -->
+<!--testing-->
+
+
+<!--*********************************************
+            Main problem
+**********************************************-->
+<p>Find the midpoint, <m>C</m>, between the points <m>A = $A</m> and <m>B = $B</m> .</p>
+
+<p><alert>Answer:</alert> <m>C = </m> 
+    <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
+      <mathInput name="userC" />
+      <award name="correct">     
+        <when>$userC = $C.coords</when>
+      </award>
+    </answer></p>
+
+
+
+ 
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+  <p>Drag each point to the given points to construct the line.</p>
+  <p>Alternatively, you can enter the points here: <m>A = </m><mathInput name="graphA" bindValueTo="$dragPoint1.coords">
+    <description>To enter a new value, delete the starting coordinate values</description>
+  </mathInput>, <m>B = </m>
+    <mathInput name="graphB" bindValueTo="$dragPoint2.coords">
+      <description>To enter a new value, delete the starting coordinate values</description></mathInput></p>
+  <p>Check a midpoint: <m>C = </m> <mathInput name="graphCmi" bindValueTo="$userC" /></p>
+
+  <setup>
+      <boolean name="info">$graphCmi.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A line is graphed passing through two $dragPoint1.styleDescription points. One point is at $dragPoint1.coords and the second point is located at $dragPoint2.coords. The points you have graphed $result2 match the coordinates given in the problem statement. There is also a $graphC.styleDescriptionWithNoun, representing the midpoint, at $graphC. This midpoint you have graphed $result the other two points that you have graphed.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$graphMP = $graphC">does occur midway between</case>
+      <else>does not occur midway between</else>
+    </conditionalContent>
+  </span>
+  <span name="result2">
+    <conditionalContent>
+      <case condition="$dragPoint1 = $A and $dragPoint2 = $B">do</case>
+      <else>do not</else>
+    </conditionalContent>
+  </span>
+  <point name="graphMP">(($dragPoint1.x + $dragPoint2.x)/2 , ($dragPoint1.y + $dragPoint2.y)/2)</point>
+  </setup>
+
+
+<figure>
+<graph name="g1" grid="1 1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <point name="graphC" styleNumber="5" coords="$graphCmi">
+    <label><m>C</m></label>
+  </point>
+  <point name="dragPoint1" styleNumber="$styleNumber"> (0,0)
+      <constrainToGrid />   
+    <label><m>A</m></label>
+  </point>
+  <point name="dragPoint2" styleNumber="$styleNumber">(4,0)
+      <constrainToGrid />
+    <label><m>B</m></label>
+  </point>
+  <line name="line2" through="$dragPoint1 $dragPoint2" styleNumber="$styleNumber" />
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>   
+
+  
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>C = $C</m></p>
+</solution>
+</problem>
+

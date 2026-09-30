@@ -1,0 +1,117 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: i43BMXBp6Xunq7orAE1WPc
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: e2645c793d4a1a2f
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Use substitution to evaluate a set of 4 expressions.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="s1" numToSelect="5" from="-4" to="9" exclude="0 -1" />
+  <math name="a">$s1[1]</math>
+  <math name="b">$s1[2]</math>
+  <math name="c">$s1[3]</math>
+  <math name="d">$s1[4]</math>
+  <math name="e">$s1[5]</math>
+  <selectFromSequence name="s2" numToSelect="3" from="-3" to="6" />
+  <math name="x">$s2[1]</math>
+  <math name="y">$s2[2]</math>
+  <math name="z">$s2[3]</math>
+  <math name="expr1" simplify="numberspreserveorder">$a x + $b y - z</math>
+  <math name="sol1" simplify="true">$a $x + $b $y - $z</math>
+  <math name="expr2" simplify="numberspreserveorder">$c z + $d x^2 </math>
+  <math name="sol2" simplify="true">$c $z + $d $x^2 </math>
+  <math name="expr3" simplify="numberspreserveorder">$e x z + $d($b $e - $a y) </math>
+  <math name="sol3" simplify="true">$e $x $z + $d($b $e - $a $y)</math>
+  <math name="expr4" simplify="numberspreserveorder">$e $a x (y + 1) + $d z^2 </math>
+  <math name="sol4" simplify="true">$e $a $x ($y + 1) +  $d $z^2</math>  
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>x = $x</p>
+<p>y = $y</p>
+<p>z = $z</p>
+<p>expr1 = $expr1</p>
+<p>sol1 = $sol1</p>
+<p>expr2 = $expr2</p>
+<p>sol2 = $sol2</p>
+<p>expr3 = $expr3</p>
+<p>sol3 = $sol3</p>
+<p>expr4 = $expr4</p>
+<p>sol4 = $sol4</p> -->
+<!--testing-->
+
+
+<p>Evaluate each of the following expressions if <m>x = $x, y = $y</m> and <m>z = $z</m></p>
+
+
+<problems sectionWideCheckWork="true"><title>Answer:</title>
+<problem><p><m>$expr1 = </m> 
+  <answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+    <mathInput name="user1" />
+    <award>$sol1</award>
+  </answer>
+</p>
+</problem>  
+<problem><p><m>$expr2 = </m> 
+  <answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+    <mathInput name="user2" />
+    <award>$sol2</award>
+  </answer>
+</p>
+</problem> 
+<problem><p><m>$expr3 = </m> 
+  <answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+    <mathInput name="user3" />
+    <award>$sol3</award>
+  </answer>
+</p>
+</problem> 
+<problem><p><m>$expr4 = </m> 
+  <answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+    <mathInput name="user4" />
+    <award>$sol4</award>
+  </answer>
+</p>
+</problem> 
+</problems>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  
+<solution>
+<ol>
+  <li><m>$sol1</m></li>
+  <li><m>$sol2</m></li>
+  <li><m>$sol3</m></li>
+  <li><m>$sol4</m></li>
+</ol>
+</solution>
+</problem>

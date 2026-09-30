@@ -1,0 +1,163 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 6Sw7NvQbXgpJM5hbEDae72
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 8
+Doenet-Sync-Hash: 7b996c49b73ef3a6
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine an expression for cos(arcsin(x)). This problem has no variants.
+Optional graphing tool provided.
+
+(TR-Inv #31 TR1622)
+
+*************************************************************--> 
+
+<problem><title></title>
+<setup>
+<math name="expr">cos(arcsin(x))</math>
+<math name="sol">sqrt(1 - x^2)</math>
+<math name="sol2">sqrt(- x^2 + 1)</math>
+<math name="sol3">(1 - x^2)^(1/2)</math>
+</setup>
+
+<!--testing-->
+<!-- <p>sol = $sol</p>
+<p>sol2 = $sol2</p>
+<p>sol3 = $sol3</p> -->
+<!--testing-->
+
+<p>If <m>y = \arcsin(x)</m>, express <me>$expr</me> in terms of <m>x</m>.</p>
+
+
+
+  
+<p><m>$expr = </m><answer name="ans1">
+      <mathInput name="userAns"/>
+      <award name="correct" symbolicEquality>   
+        <when>
+          $userAns = $sol or $userAns = $sol2 or $userAns = $sol3
+        </when>
+      </award>
+    </answer></p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+
+
+<!--*********************************************
+            Graphing tool
+**********************************************-->
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <boolean name="info1">$miAngle.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info1">This sketch is currently blank or not all information has been supplied.</case>
+      <case condition="$info1">A right triangle in the first quadrant. The angle is sketched from the base of the triangle, which is along the horizontal axis, up to the hypotenuse. The angle is labeled $miAngle.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$eq1 = $eq2">do</case>
+      <else>do not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+  
+<p>Consider the unit circle.</p>
+<p>Given <m>y = \arcsin(x)</m>, what does <m>y</m> represent? 
+  <choiceInput name="ci">
+    <choice credit="1">an angle</choice>
+    <choice>a ratio of sides of a triangle</choice>
+  </choiceInput>
+</p>
+
+<conditionalContent>
+<case condition="$ci.selectedIndex = 1">
+<p>Based on your response above, let's sketch a general triangle in the first quadrant using the given information. What is the value for the given angle? <m>y = </m> <mathInput name="miAngle"/></p>
+<figure>
+  <graph name="step1Graph" xmin="-1" xmax="5" ymin="-1.5" ymax="5.5" identicalAxisScales size="small" displayXAxisTickLabels="false" displayYAxisTickLabels="false" dis>
+    <shortDescription>This interactive sketch starts blank until information is supplied. Complete input fields and then view disclosure triangle below the sketch to see results</shortDescription>
+  <description>$description</description>
+  <angle name="y" radius="0.75" styleNumber="8" through="(3,0) (0,0) (3,4)"/>
+  <lineSegment name="b" styleNumber="8" fixed endpoints="(0,0) (3,0)"/>
+  <lineSegment name="a" styleNumber="10" fixed endpoints="(3,0) (3,4)"/>
+  <lineSegment name="c" styleNumber="7" fixed endpoints="(0,0) (3,4)"/>
+  <!-- <rectangle name="bRect" styleNumber="6" fixed center="(1.5, -0.7)" width="1.5" height="0.7"/>
+  <rectangle name="cRect" styleNumber="6" fixed center="(1, 2.75)" width="1.5" height="0.7"/>
+  <rectangle name="yRect" styleNumber="6" fixed center="(1.7, 0.7)" width="1.5" height="0.7"/>
+  <rectangle name="aRect" styleNumber="6" fixed center="(4, 2)" width="1.5" height="0.7"/> -->
+  <!-- <line fixed styleNumber="5">x = 5</line> -->
+  <label anchor="(0.75, 1)"><m>$miAngle</m></label>
+  <!-- <label anchor="(6, 5)"><m>\huge\text{Labels}</m></label>
+  <m anchor="(6, 4)" styleNumber="7">\huge{y}</m>
+  <m anchor="(6, 3)">\huge{x}</m>
+  <m anchor="(6, 2)">\huge{1}</m>
+  <m anchor="(6, 1)">\huge{$bInput}</m> -->
+</graph>
+  <caption>Sketch, Step 1</caption>
+</figure>
+
+  
+</case>
+<case condition="$ci.selectedIndex = 2">
+  <p>Recall that the output values for the arcsine function are angles on the unit circle...</p>
+</case>
+</conditionalContent>
+
+</aside>
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>$expr = $sol</p>
+</solution>
+
+</problem>
+
+<!-- 
+<p>Using the given information, drag the labels to the correct sides and angle of the triangle representing a general first-quadrant value for <m>y</m>.</p>
+
+<p>Use the Pythagorean Theorem to enter the value for the missing side length (in terms of the other 2 sides): <mathInput name="bInput"/></p>
+  
+<graph xmin="-1" xmax="7" ymin="-1.5" ymax="5.5" identicalAxisScales size="large">
+  <angle name="y" radius="0.75" styleNumber="8" through="(3,0) (0,0) (3,4)"/>
+  <lineSegment name="b" styleNumber="8" fixed endpoints="(0,0) (3,0)"/>
+  <lineSegment name="a" styleNumber="10" fixed endpoints="(3,0) (3,4)"/>
+  <lineSegment name="c" styleNumber="7" fixed endpoints="(0,0) (3,4)"/>
+  <rectangle name="bRect" styleNumber="6" fixed center="(1.5, -0.7)" width="1.5" height="0.7"/>
+  <rectangle name="cRect" styleNumber="6" fixed center="(1, 2.75)" width="1.5" height="0.7"/>
+  <rectangle name="yRect" styleNumber="6" fixed center="(1.7, 0.7)" width="1.5" height="0.7"/>
+  <rectangle name="aRect" styleNumber="6" fixed center="(4, 2)" width="1.5" height="0.7"/>
+  <line fixed styleNumber="5">x = 5</line>
+  <label anchor="(6, 5)"><m>\huge\text{Labels}</m></label>
+  <m anchor="(6, 4)" styleNumber="7">\huge{y}</m>
+  <m anchor="(6, 3)">\huge{x}</m>
+  <m anchor="(6, 2)">\huge{1}</m>
+  <m anchor="(6, 1)">\huge{$bInput}</m>
+</graph>
+
+
+<p>Use this picture to guide your answer for an expression for $expr in terms of <m>x</m>.</p> -->

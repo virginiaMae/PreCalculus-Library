@@ -1,0 +1,167 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: tJDLu19XZeTpRoVzJ5drSR
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: b90dcab9adfbe552
+-->
+<!--************************************************************ 
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine the equation parameters A, B, and D given the graph of Asin(Bx) + D. Variants involve amplitudes ranging from 2 to 8 and vertical shifts ranging from &#x2D;4 to 4. The coeficient on the angle also varies between 1/4 to 4.
+
+*************************************************************-->
+<problem>
+    <title />
+    <setup>
+         <selectFromSequence name="a" from="2" to="8" /> 
+      <selectFromSequence name="d" from="-4" to="4" exclude="0" /> 
+      <select name="b">1/3 1/2 2/3 3/2 2 3 4 4/3 1/4</select> 
+      <function name="f">$a sin($b x) + $d</function> 
+      <function name="g" styleNumber="4">
+             $userA sin($userB x) + $userD
+        </function> 
+      <math name="peak" simplify>$d + $a</math>
+      <math name="valley" simplify>$d - $a</math>
+      <number name="ymin">min(-$a - 4, $d - $a - 4)</number> 
+      <number name="ymax">max($a + 4, $d + $a + 4)</number> 
+      <number name="xmin">
+             -$twoLambda - 0.5
+        </number> 
+      <number name="xmax">$twoLambda + 0.5</number> 
+      <number name="n">0</number> 
+      <number name="zeroFixed" fixed="true">0</number> 
+      <math name="lambda" simplify="true">2pi / $b</math> 
+      <math name="halfLambda" simplify="true">pi/$b</math> 
+      <math name="threeHalfLambda" simplify="true">3pi/$b</math> 
+      <math name="twoLambda" simplify="true">4pi/$b</math> 
+      <repeatForSequence from="1" to="10" step="2" name="posLabels" valueName="i">
+        <math simplify="true">($i/(2$b))pi</math>
+      </repeatForSequence> 
+      <repeatForSequence from="-1" to="-10" step="-2" name="negLabels" valueName="i">
+        <math simplify="true">($i/(2$b))pi</math>
+      </repeatForSequence>
+    </setup>
+
+    <!--testing--> <!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>d = $d</p>
+<p>ymin = $ymin</p>
+<p>ymax = $ymax</p>
+<p>f = $f.formula</p>
+<p>g = $g.formula</p>
+<p>n = $n</p>
+<p>lambda = $lambda</p> -->
+    <!--testing-->
+
+    <p>
+        For the graph below, when the equation is of the form
+
+        <me name="format">y = A\sin(Bx) + D,</me>
+
+        Find the values of <m>A</m>, <m>B</m> and <m>D</m>.
+    </p>
+
+    <figure>
+    <graph xmin="$xmin" xmax="$xmax" xTickScaleFactor="pi" ymin="$ymin" ymax="$ymax" aspectRatio="3/2" size="large">
+      <shortDescription>Please see the disclosure triangle below the graph for additional details</shortDescription>
+      <description>A sinusoidal wave function with repeating maxima at <m>y = $peak</m> and repeating minima at <m>y = $valley</m>. A $midline.styleDescriptionWithNoun representing the midline of the wave is described at <m>y = $d</m>. Several highlighted extrema on the function are labelled as follows: There is a valley at <m>x = $negLabels[3]</m>, a peak at <m>x = $negLabels[2]</m>, and a valley at <m>x = $negLabels[1]</m>.
+        To the right of the y-axis, there is a peak at <m>x = $posLabels[1]</m>, a valley at <m>x = $posLabels[2]</m>, and a peak at <m>x = $posLabels[3]</m>. 
+      </description>
+        $f
+        $g
+        <line name="midline" styleNumber="6" fixed="true">y = $d</line>
+        <repeatForSequence from="0.25" to="4.25" step="0.5" name="rightMap" valueName="i">
+          <point name="wvPt" styleNumber="5">($lambda $i, $$f($lambda $i)) </point>
+        </repeatForSequence>
+      <repeatForSequence from="-0.25" to="-4.25" step="-0.5" name="leftMap" valueName="i">
+          <point name="wvPt" styleNumber="5">($lambda $i, $$f($lambda $i)) </point>
+        </repeatForSequence>
+      <repeatForSequence from="1" to="4" name="posLabelsDisp" valueName="i">
+            <label anchor="($posLabels[$i], $$f($posLabels[$i])) + (0.15,0.15)" positionFromAnchor="upperright" styleNumber="10"><m>x = $posLabels[$i]</m> 
+            </label>
+        </repeatForSequence>
+        <repeatForSequence from="1" to="4" name="negLabelsDisp" valueName="i">
+          <label anchor="($negLabels[$i], $$f($negLabels[$i])) + (0.15,0.15)" positionFromAnchor="upperright"> 
+            <m>x = $negLabels[$i]</m>
+          </label>
+        </repeatForSequence>
+    </graph>
+      <caption>Graph of a Sinusoidal Function</caption>
+    </figure>
+    <p>$format</p>
+
+    <p><alert>Answer (3 parts):</alert></p>
+    <p>
+        <m>y = </m>
+      <mathInput name="userA" disabled="$ans1.creditAchieved">
+        <description>Enter value for A</description>
+      </mathInput>
+          <m>\sin \bigg(</m>
+      <mathInput name="userB" disabled="$ans1.creditAchieved">
+          <description>Enter value for B</description>
+      </mathInput>
+          <m>x\bigg) + </m> 
+      <mathInput name="userD" disabled="$ans1.creditAchieved">
+        <description>Enter value for D</description>
+      </mathInput>
+        <answer name="ans1">
+            <award name="correct">
+                 <when> $userA = $a and $userB = $b and $userD = $d </when>
+            </award> </answer>
+    </p>
+
+    <p>
+        The wave equation you have entered (<em>
+            shown in $g.styleDescription
+        </em>) is:
+    </p>
+    <p><m>y = <math simplify="numbersPreserveOrder" extend="$g.formula" /></m></p>
+
+    <!--*********************************************
+            Feedbacks
+**********************************************-->
+    <setup>
+         <select name="correctFeedback" type="text">
+             <option>Awesome!</option> <option>Great job!</option> <option>
+                 Fantastic!
+            </option> <option>Nice work!</option> <option>Amazing!</option> <option>
+                 Excellent!
+            </option> <option>Right on!</option> <option>Perfect!</option>
+        </select>
+    </setup>
+    <feedback condition="$correct and $ans1.creditAchieved = 1">
+         $correctFeedback
+    </feedback>
+
+    <feedback condition="$a != $userA and $ans1.justSubmitted">
+         The amplitude is incorrect.
+    </feedback>
+
+    <feedback condition="$b != $userB and $ans1.justSubmitted">
+         The <m>B</m> parameter is incorrect.
+    </feedback>
+
+    <feedback condition="$d != $userD and $ans1.justSubmitted">
+         The <m>D</m> parameter is incorrect.
+    </feedback>
+
+    <!--*********************************************
+            Solution
+**********************************************-->
+    <solution>
+        <p><m>\text{A} = $a</m></p>
+        <p><m>\text{B} = $b</m></p>
+        <p><m>\text{D} = $d</m></p>
+        <p><m>y = $f.formula </m></p>
+    </solution>
+</problem>
+
+<!--******************************************************
+        Style Definitions
+*******************************************************-->
+<setup>
+     
+         <!--blue, styleNumber 1 corrolary--> <styleDefinition styleNumber="7" fillColor="#648FFF" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#648FFF" /> <!--red, styleNumber 2 corrolary--> <styleDefinition styleNumber="8" fillColor="#D4042D" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#D4042D" lineColor="#D4042D" lineOpacity="0.7" lineWidth="4" /> <!--orange, styleNumber 3 corrolary--> <styleDefinition styleNumber="9" fillColor="#F19143" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#F19143" lineColor="#F19143" lineOpacity="0.7" lineWidth="4" /> <!--purple, styleNumber 4 corrolary--> <styleDefinition styleNumber="10" fillColor="#644CD6" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#644CD6" lineColor="#644CD6" lineOpacity="0.7" lineWidth="4" /> <!--black, styleNumber 5 corrolary--> <styleDefinition styleNumber="11" fillColor="black" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="black" lineColor="black" lineOpacity="0.7" lineWidth="4" /> <!--green, styleNumber 1 but green corrolary--> <styleDefinition styleNumber="12" fillColor="#469152" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#469152" lineColor="#469152" lineOpacity="0.7" lineWidth="4" />
+    
+</setup>

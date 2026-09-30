@@ -1,0 +1,77 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: w561RcbiFFkw47iD6T95fv
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 72afd1073229fdb2
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine cos(2arccos(A)). Graphing tool provided for visualization of the geometry of the problem. Answers are required to be exact, but full simplification is not enforced.
+
+*************************************************************-->
+<problem><title />
+<setup>
+<select name="a">1/3 2/3 1/4 3/4 1/5 2/5 3/5 4/5 1/6 5/6 1/7 2/7 3/7 4/7 5/7 6/7 1/8 3/8 5/8 7/8 1/9 2/9 4/9 5/9 7/9 8/9 1/10 3/10 7/10 9/10</select>
+<select name="c">-1 1</select>
+<math name="cosA" simplify="true">$a $c</math>
+
+<math name="sol" simplify="true">2 $a^2 - 1</math>
+<number name="zeroFixed" fixed="true">0</number>
+</setup>
+  
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>c = $c</p>
+<p>cosA = $cosA</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+<p>Find <m name="expr">\cos\left(2 \cos^{-1}\left($cosA\right)\right)</m>.</p>
+
+
+
+
+<setup>
+<boolean name="unSimplified">
+  <matchesPattern pattern="cos()">$userInput</matchesPattern> 
+</boolean>
+</setup>
+  
+<p><alert>Answer: </alert>
+  <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+    <mathInput name="userInput" />
+    <award name="correct1">
+      <when>$userInput = $sol and !$unSimplified</when>
+    </award>
+  </answer></p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct1 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$unSimplified and $ans1.justSubmitted">Apply the appropriate formula and simplify. Your answer should not contain any trigonometric functions.</feedback>
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>$expr = $sol</m></p>
+</solution>
+</problem>
+

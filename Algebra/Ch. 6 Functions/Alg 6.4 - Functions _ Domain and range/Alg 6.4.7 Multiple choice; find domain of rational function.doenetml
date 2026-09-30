@@ -1,0 +1,127 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 3F4hFfWc3mCd9EDjGPf9ig
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: e3c7c23912762ee9
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Multiple choice format; select the domain of a rational function. Function parameters are randomized and the order of choices is shuffled.
+Optional graphing tool provided; this tool can be hidden by commenting out the <aside> portion of the document.
+
+(BA&#x2D;Fns #11 BA1752)
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-9" to="9" exclude="0 1 -1" />
+  <selectFromSequence name="b" from="-9" to="9" exclude="$a 0" />
+  <math name="expr" simplify="numberspreserveorder">f(x) = (x + $a)/(x + $b)</math>
+  <math name="choice1" simplify="numberspreserveorder">x != -$b</math>
+  <math name="choice_a" simplify="numberspreserveorder">x >= -$b</math>
+  <math name="choice_b" simplify="numberspreserveorder">x >= -$a</math>
+  <math name="choice_c" simplify="numberspreserveorder">x &lt; -$b</math>
+  <math name="choice_d" simplify="numberspreserveorder">x != $b</math>
+  <math name="choice_e" simplify="numberspreserveorder">x != (-$b/(-$a))</math>
+  <math name="choice_f" simplify="numberspreserveorder">x >= (-$b)/$a</math>
+  <select name="s1" numToSelect="4">
+    $choice_a $choice_b $choice_c $choice_d $choice_e $choice_f
+  </select>
+  <math name="choice2" extend="$s1[1]"/>
+  <math name="choice3" extend="$s1[2]"/>
+  <math name="choice4" extend="$s1[3]"/>
+  <math name="choice5" extend="$s1[4]"/>
+</setup>
+
+
+
+<!--******************************************************
+            Begin testing
+*******************************************************-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>expr = $expr</p>
+<p>choice1 = $choice1</p>
+<p>choice_a = $choice_a</p>
+<p>choice_b = $choice_b</p>
+<p>choice_c = $choice_c</p>
+<p>choice_d = $choice_d</p>
+<p>choice_e = $choice_e</p>
+<p>choice_f = $choice_f</p>
+<p>choice2 = $choice2</p>
+<p>choice3 = $choice3</p>
+<p>choice4 = $choice4</p>
+<p>choice5 = $choice5</p> -->
+<!--******************************************************
+            End testing
+*******************************************************-->
+
+<p>Find the domain of the function</p>
+  <me>$expr</me>
+
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->  
+
+
+<p><alert>Answer: </alert>
+  <answer name="ans1" disableAfterCorrect shuffleOrder>
+    <choice credit="1"><m>$choice1</m></choice>
+    <choice><m>$choice2</m></choice>
+    <choice><m>$choice3</m></choice>
+    <choice><m>$choice4</m></choice>
+    <choice><m>$choice5</m></choice>
+  </answer></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+<!--*********************************************
+           Graphing Tool
+**********************************************-->
+
+<!-- <aside><title>Graphing tool</title>
+<sideBySide margins="5%" widths="30% 70%">
+<div><p>Graph function: </p>
+  <p><m>\;f(x) = </m><mathInput name="mi" /></p>
+  <setup>
+  <function name="miFunction">$mi</function>
+  </setup></div>
+  
+<graph>
+  $miFunction
+</graph>
+</sideBySide>
+</aside>   -->
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+  <p><m>$choice1</m></p>
+</solution>
+</problem>
+
+
+
+
+
+
+

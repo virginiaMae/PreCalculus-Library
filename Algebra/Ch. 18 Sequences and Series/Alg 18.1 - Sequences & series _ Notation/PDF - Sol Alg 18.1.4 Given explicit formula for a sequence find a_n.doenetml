@@ -1,0 +1,85 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: qXiTTzjuzDYWSfpUtJeH72
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 9fb9a2089d680d6f
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given an explicit formula for a 
+sequence, determine the nth term of the sequence.
+
+Delete or comment out the <hint> to remove the Worked Example.
+
+*************************************************************--> 
+<problem><title/>
+<setup>
+  <number name="a">3</number>
+  <number name="b">7</number>
+  <number name="p">2</number>
+  <number name="k">4</number>
+  <!-- <selectFromSequence name="a" from="2" to="4" />
+  <selectFromSequence name="b" from="3" to="10" />
+  <selectFromSequence name="p" from="2" to="3" />
+  <selectFromSequence name="k" from="3" to="6" /> -->
+  
+  <math name="expr" format="latex">$a n^$p - $b n</math>
+  <math name="a_k">$a($k^$p) - $b $k</math>
+  <math name="sol" extend="$a_k" simplify/>
+  <!--maths for incorrect responses-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>k = $k</p>
+<p>p = $p</p>
+<p>expr = $expr</p>
+<p>a_k = $a_k</p>
+<p>a_k{simplify} = $a_k{simplify}</p> -->
+<!--testing-->
+  
+<!-- <p>If the explicit formula for a sequence is given by <m>a_n = $expr</m> find <m>a_$k</m>.</p>
+
+
+<p><alert>Answer:</alert> <m>a_$k = </m>
+</p>
+<graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
+</graph>
+  -->
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<!-- <hint name="helpSection"><title>Worked Example</title>
+<p> Here is a similar worked example:</p>
+
+<example>
+  <p><em>If <m>a_n = 5n^2 - 2n</m>, find <m>a_7</m>.</em></p>
+  <p><em><alert>Solution.</alert></em></p>
+  <md>
+    <mrow>a_7 \amp= 5(7)^2 - 2(7)\;\;\;\amp\text{substitute n = 7}</mrow>
+    <mrow>\amp= 231.\;\;\;\amp\text{simplify}</mrow>
+  </md>
+</example>  
+
+  </hint> -->
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>To solve for <m>a_$k</m>, we substitute <m>n = $k</m> into the given explicit formula:
+  <md>
+    <mrow>a_$k \amp= $a_k\;\;\;\amp\text{substitute n = $k}</mrow>
+    <mrow>\amp= <math simplify="true" extend="$a_k" />.\;\;\;\amp\text{simplify}</mrow>
+  </md>
+</p>
+</solution>
+</problem>
+

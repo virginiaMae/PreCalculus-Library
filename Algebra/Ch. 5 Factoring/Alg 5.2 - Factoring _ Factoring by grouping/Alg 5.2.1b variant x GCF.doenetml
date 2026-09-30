@@ -1,0 +1,98 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: vmVYCQrjNZt3Mti2Jfruur
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f2f813b0379f53ed
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Factor a cubic polynomial by grouping.  
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-9" to="9" exclude="0 -4 -9 -1" />
+  <selectFromSequence name="b" from="-9" to="9" exclude="0 $a" />
+  <math name="factor1" simplify="numberspreserveorder">(x^2 + $a)</math>
+  <math name="factor2" simplify="numberspreserveorder">(x + $b)</math>
+  <math name="factoredExpr">x $factor1 $factor2</math>
+  <math name="expr" expand="true">$factoredExpr</math>
+  <!--maths for feedbacks-->
+  <math name="groupedNotFactoredAns">x^2(x + $b) + $a(x + $b)</math>
+</setup>
+
+
+
+<!--testing-->
+<!-- <p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>bd = <math simplify>$b*$d</math></p>
+<p>ce = <math simplify>$c*$e</math></p>
+<p>factoredExpr = $factoredExpr{simplify}</p>
+<p>factoredExpr = $factoredExpr{expand}</p> -->
+<!--testing-->
+
+
+
+
+  
+<p>Factor 
+  <me>$expr</me></p>
+
+  
+<p><alert>Answer: </alert> <m>$expr = </m>
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userExpr" />
+    <award>
+      <when>
+        <hasSameFactoring>$userExpr $factoredExpr</hasSameFactoring>
+      </when>
+    </award>
+    <award name="noFactoring" symbolicEquality="true" simplifyOnCompare="true" credit="0">
+      <when>$userExpr = $expr</when>
+    </award>
+  </answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+    <setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+
+  <feedback condition="$noFactoring">
+  <p>Start by looking for a GCF. Then, once you have factored out the GCF, factor the remaining polynomial as usual.</p>
+  </feedback>
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>$expr = $factoredExpr</m></p>
+</solution>
+</problem>

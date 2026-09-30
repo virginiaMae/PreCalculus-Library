@@ -1,0 +1,90 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: vCTsFVvJBKh1P2U2CYD9wV
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: afdcc2ada854d5fb
+-->
+<problem>
+    <title />
+    <setup>
+         <function name="f" simplify="numbersPreserveOrder" styleNumber="5">
+            arcsin(x) <label><m>f(x)</m></label>
+        </function> <math name="interval">[-pi/2, pi/2] </math>
+    </setup>
+
+    <!--testing--> <!-- <p>f = $f</p>
+<p>interval = $interval</p> --> <!--testing-->
+
+    <p>
+        What is the <alert>range</alert> of the function
+        <me>y = $f.formula{simplify="numbersPreserveOrder"}</me>
+    </p>
+    <p><alert>Answer: </alert></p>
+  <answer name="ans1" shuffleOrder="true" maxNumAttempts="3" disableAfterCorrect="true">
+        <choice><m>\displaystyle -1 \leq y \leq 1</m></choice>
+        <choice><m>\displaystyle 0 \leq y \leq \pi</m></choice>
+        <choice credit="1">
+            <m>\displaystyle -\frac{\pi}{2} \leq y \leq \frac{\pi}{2}</m>
+        </choice>
+        <choice><m>\displaystyle -\frac{\pi}{2} < y < \frac{\pi}{2}</m></choice>
+        <choice><m>\displaystyle -\infty < y < \infty</m></choice>
+    </answer>
+
+
+<!--*********************************************
+        Graphing Tool
+**********************************************-->
+<aside><title>Optional Graphing tool</title>
+<p>Graph function: <m>\;f(x) = </m><mathInput name="mi" /></p>
+  <setup>
+  <function name="miFunction">$mi</function>
+  <boolean name="info">$mi.rawRendererValue != <text /></boolean>
+  <boolean name="match">$mi = $f</boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info and $match">A $miFunction.styleDescription arcsine function is shown. This function takes the shape of an inverted "s" curve which begins in the fourth quadrant at the point <m>(-1,-\frac{\pi}{2})</m>, rises diagonally up and to the right, passes through the origin, and ends in the first quadrant at the point <m>(1,\frac{\pi}{2})</m>.</case>
+      <else>The function you entered in the graphing tool does not match the given function, so no description is available.</else>
+    </conditionalContent>
+  </span>  
+  </setup>
+
+<figure>
+<graph ymin="-3pi/4" ymax="3pi/4" yTickScaleFactor="pi" xmin="-3" xmax="3">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  $miFunction
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>   
+  
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+    <setup>
+         <select name="correctFeedback" type="text">
+             <option>Awesome!</option> <option>Great job!</option> <option>
+                Fantastic!
+            </option> <option>Nice work!</option> <option>Amazing!</option> <option>
+                Excellent!
+            </option> <option>Right on!</option> <option>Perfect!</option>
+        </select>
+    </setup>
+    <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+
+    <!--*********************************************
+            Solution
+**********************************************-->
+    <solution><p><math>-pi/2 <= y <= pi/2</math></p></solution>
+</problem>
+
+
+
+
+
+
+

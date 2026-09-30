@@ -1,0 +1,108 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: bYwbUSaYfm34JZFdMxMHKg
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 6c783916935a8b87
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Evaluate a quadratic function at a given input. This problem has two versions.
+Version 1: terms are added
+Version 2: terms are subtracted; graphing tool provided.
+
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-8" to="-5" />
+  <selectFromSequence name="b" from="2" to="4" />
+  <selectFromSequence name="c" from="1" to="9" />
+  <math name="expr">f(x) = -$b - $c x^2</math>
+  <math name="sol" simplify="true">-$b - $c $a^2</math>
+  <function name="f">-$b - $c x^2</function>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>f(a) = $$f($a)</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+
+<p>Evaluate $expr if <m>x = $a</m>.</p>
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<!-- 
+<aside><title>Graphing tool</title>
+<setup>
+  <number name="xmin">min(-10, $a - 10)</number>
+  <number name="xmax">max(10, -$a + 10)</number>
+  <number name="ymin">min(-10, $sol + 0.2$sol)</number>
+  <number name="ymax">max(10, -0.2$sol)</number>
+</setup>
+  
+<sideBySide margins="5%" widths="30% 70%">
+  
+<div><p>Enter the given function:</p> 
+  <p><m>f(x) = </m><mathInput name="eq1" /></p>
+
+  <p>Enter the proposed solution :</p> 
+  <p><m>f($a) = </m> <mathInput name="graphSol" bindValueTo="$mi" /></p>
+</div>
+
+  
+<graph name="g1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
+  <function name="graphFunc">$eq1</function>
+  $graphPt
+</graph>  
+</sideBySide>
+  
+<p>The proposed solution gives the point:</p>
+  <p><m>(x, f(x)) = </m><point name="graphPt" fixed="true" styleNumber="5">($a, $graphSol)</point></p>
+</aside>   -->
+
+  
+<p><alert>Answer: </alert> <m>f($a) = </m> 
+  <answer name="ans1" symbolicEquality="true" forceFullCheckworkButton disableAfterCorrect>
+    <mathInput name="mi" />
+    <award name="allCorrect">
+      <when>$mi = $sol</when>
+    </award>
+  </answer>
+</p>
+
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>f($a) = $sol</m></p>
+</solution>
+</problem>

@@ -1,0 +1,212 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: e4LyoFU1hYfXhX5gTrP74t
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 25057de859717e5e
+-->
+<problem><title />
+<setup>
+  <select name="a1">-1 1</select>
+  <number name="a2">-$a1</number>
+  <select name="a3">-2 2</select>
+
+  <select name="b1">1 3</select>
+  <select name="b2">-1 2</select>
+  <number name="b3">-$b2</number>
+
+  <number name="c1">-$c3</number>
+  <select name="c2">2 3</select>
+  <select name="c3">1 4</select>
+  
+
+  <selectFromSequence name="x" from="-5" to="5" exclude="0"/>
+  <selectFromSequence name="y" from="-5" to="5" exclude="0"/>
+  <selectFromSequence name="z" from="-5" to="5" exclude="0"/>
+
+  <math name="LHS1" simplify="numberspreserveorder">$a1 x + $b1 y + $c1 z</math>
+  <math name="LHS2" simplify="numberspreserveorder">$a2 x + $b2 y + $c2 z</math>
+  <math name="LHS3" simplify="numberspreserveorder">$a3 x + $b3 y + $c3 z</math>
+  <math name="RHS1" simplify="full">$a1 $x + $b1 $y + $c1 $z</math>
+  <math name="RHS2" simplify="full">$a2 $x + $b2 $y + $c2 $z</math>
+  <math name="RHS3" simplify="full">$a3 $x + $b3 $y + $c3 $z</math>
+  <math name="eq1">$LHS1 = $RHS1</math>
+  <math name="eq2">$LHS2 = $RHS2</math>
+  <math name="eq3">$LHS3 = $RHS3</math>
+  <boolean name="independent">$eq1 != $eq2 and $eq1 != $eq3 and $eq2 != $eq3</boolean>
+</setup>
+
+<!-- testing -->
+<!-- <p>LHS1 = $LHS1</p>
+<p>LHS2 = $LHS2</p>
+<p>LHS3 = $LHS3</p>
+<p>RHS1 = $RHS1</p>
+<p>RHS2 = $RHS2</p>
+<p>RHS3 = $RHS3</p>
+<p>independent = $independent</p> -->
+<!-- testing -->
+
+
+<p>Find the solution to the system of equations:</p>
+  <md>
+    <mrow>$LHS1 \amp= $RHS1</mrow>
+    <mrow>$LHS2 \amp= $RHS2</mrow>
+    <mrow>$LHS3 \amp= $RHS3</mrow>
+  </md>
+
+<p><alert>Answer (3 parts):</alert></p>
+<p>
+  <mathInput name="userX" disabled="$ans1.creditAchieved">
+    <label><m>x = </m></label>
+  </mathInput>
+</p>
+<p>
+  <mathInput name="userY" disabled="$ans1.creditAchieved">
+    <label><m>y = </m></label>
+  </mathInput>
+</p>
+<p>
+  <mathInput name="userZ" disabled="$ans1.creditAchieved">
+    <label><m>z = </m></label>
+  </mathInput>
+
+  <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+    <award name="allCorrect">
+      <when>$userX = $x and $userY = $y and $userZ = $z</when>
+    </award>    
+</answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect and $ans1.responseHasBeenSubmitted">$correctFeedback</feedback>
+  <feedback condition="$x != $userX and $ans1.responseHasBeenSubmitted"><p>Your <m>x</m>-coordinate is incorrect.</p></feedback>
+  <feedback condition="$y != $userY and $ans1.responseHasBeenSubmitted"><p>Your <m>y</m>-coordinate is incorrect.</p></feedback>
+  <feedback condition="$z != $userZ and $ans1.responseHasBeenSubmitted"><p>Your <m>z</m>-coordinate is incorrect.</p></feedback>
+
+
+
+<solution>
+<p><m>x = $x, y = $y, z = $z</m></p>
+</solution>
+  
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+  
+<example>
+<setup>
+  <number name="a">2</number>
+  <number name="d">-2</number>
+  <number name="g">4</number>
+  <number name="b">1</number>
+  <number name="e">3</number>
+  <number name="h">-2</number>
+  <number name="c">-1</number>
+  <number name="f">4</number>
+  <number name="i">5</number>
+  <number name="x">4</number>
+  <number name="y">1</number>
+  <number name="z">-2</number>
+  <math name="RHS1" simplify>$a $x + $b $y + $c $z</math>
+  <math name="RHS2" simplify>$d $x + $e $y + $f $z</math>
+  <math name="RHS3" simplify>$g $x + $h $y + $i $z</math>
+  <math name="LHS1" simplify="numberspreserveorder">$a x + $b y + $c z</math>
+  <math name="LHS2" simplify="numberspreserveorder">$d x + $e y + $f z</math>
+  <math name="LHS3" simplify="numberspreserveorder">$g x + $h y + $i z</math>
+  <math name="eq1">$LHS1 = $RHS1</math>
+  <math name="eq2">$LHS2 = $RHS2</math>
+  <math name="eq3">$LHS3 = $RHS3</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>f = $f</p>
+<p>g = $g</p>
+<p>h = $h</p>
+<p>i = $i</p>
+<p>x = $x</p>
+<p>y = $y</p>
+<p>z = $z</p>-->
+<!--testing-->
+
+
+<p>Find the solution to the system of equations:</p>
+  <md>
+    <mrow>$LHS1 \amp= $RHS1 \quad &(1)</mrow>
+    <mrow>$LHS2 \amp= $RHS2 \quad &(2)</mrow>
+    <mrow>$LHS3 \amp= $RHS3 \quad &(3)</mrow>
+  </md>
+
+<p><em><alert>Solution.</alert></em></p>
+
+<p> We've labeled the equations <m>(1)</m> through <m>(3)</m> for convenience. We start by choosing one variable to eliminate in order to reduce our system to two equations in two unknowns. Let's choose <m>x</m> -- we'll first add equation <m>(1)</m> and equation <m>(2)</m>.</p>
+
+<p><me>\begin{matrix}
+   & 2x &+ y  &- z  &= 11 \\
+   + \;&(-2x &+ 3y &+ 4z &= -13 ) \\
+    \hline
+   & & 4y &+ 3z &= -2
+\end{matrix}</me></p>
+
+<p>Next, we'll take <m>2</m> times equation <m>(2)</m> and add it to equation <m>(3)</m>.</p>
+
+<p><me>\begin{matrix}
+    &-4x &+ 6y &+ 8z &= -26 \\
+  + &(4x &- 2y &+ 5z &= 4 ) \\
+    \hline
+   & & 4y &+ 13z &= -22
+\end{matrix}</me></p>
+
+<p>Combining these two new equations gives us a <m>2\times2</m> system in <m>y</m> and <m>z</m>. We label these equations <m>(4)</m> and <m>(5)</m>. We subtract equation <m>(5)</m> from equation <m>(4)</m>, and then solve for <m>z</m>.</p>
+  
+<p><me>\begin{matrix}
+    &4y &+ 3z &= -2 \quad &(4)\\
+  - &(4y &+ 13z &= -22) \quad &(5)\\
+    \hline
+   &  &-10z &= 20 \\
+   &   & z &= -2   
+\end{matrix}</me></p>  
+
+<p>Working backwards, we can now substitute <m>z = -2</m> into equation <m>(4)</m> and to solve for <m>y</m>.</p>
+
+<p><md>
+  <mrow>4y + 3(-2) &= -2</mrow>
+  <mrow>4y  &= 4</mrow>
+  <mrow>y  &= 1</mrow>
+</md></p>
+
+<p>Finally, we choose equation <m>(1)</m> to solve for <m>x</m>, substituting in our known values for <m>y</m> and <m>z</m>.</p>
+
+<p><md>
+  <mrow>2x + (1) - (-2) &= 11</mrow>
+  <mrow>2x &= 8</mrow>
+  <mrow>x &= 4</mrow>
+</md></p>
+
+<p>Our final solution is <m>x = $x, y = $y, z = $z</m>.</p>
+
+
+</example>
+</hint>

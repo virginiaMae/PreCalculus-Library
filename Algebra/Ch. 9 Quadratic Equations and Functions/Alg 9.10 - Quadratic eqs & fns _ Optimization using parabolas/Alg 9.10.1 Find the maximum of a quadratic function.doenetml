@@ -1,0 +1,250 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: eiyHtUihvAAFj2Q1rBzaFp
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 4e93d311c463f527
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Find the maximum of a function; parabola expressed in general form. Graphing tool provided for visualization of the geometry of the problem.
+The Worked Example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="h" from="1" to="5" />
+  <selectFromSequence name="k" from="-5" to="5" />
+  <selectFromSequence name="e" from="-1" to="1" exclude="0" />
+  <select name="a">
+    <option><math>-3</math></option>
+    <option><math>-2</math></option>
+    <option selectWeight="2"><math>-1</math></option>
+  </select>
+ 
+  <math name="factoredExpr" expand="true" simplify="numberspreserveorder">$a(x - $e $h)^2 + $k</math>
+  <math name="hAns">$e $h</math>
+  <math name="b">-2 $a $e $h</math>
+  <math name="c">$a($e$h)^2 + $k</math>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>h = $h</p>
+<p>k = $k</p>
+<p>e = $e</p>
+<p>factoredExpr = $factoredExpr</p>
+<p>factoredExpr{expand} = $factoredExpr{expand}</p>
+<p>hAns = $hAns</p> -->
+
+<!--testing-->
+
+<p>Find the maximum value of the function 
+  <me>f(x) = $factoredExpr.</me>  
+<em>Note that the maximum value is a number.</em></p> 
+
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+<p><alert>Answer:</alert>
+  <answer name="ans8" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userMax">
+      <label> <m>\text{max} = </m> </label>
+    </mathInput>
+    <award name="correct">
+      <when><mathInput isResponse="true" extend="$userMax" /> = $k</when>
+    </award>
+
+    <award name="usedH" credit="0">
+      <when><mathInput isResponse="true" extend="$userMax" /> = $hAns</when>
+    </award>
+  </answer>
+</p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+  
+  <feedback condition="$usedH"><p>It looks like you computed the location of the maximum, rather than the max itself.</p>
+  </feedback>
+  <feedback condition="$ans8.numSubmissions > 2 and $ans8.creditAchieved != 1"> 
+    <p>The maximum of a quadratic function is equal to the value of the function at the vertex,  when the parabola opens downwards (or, equivalently, when <m>a 
+  &lt; 0</m>). We can determine the vertex from the given quadratic function <me>f(x) = ax^2 + bx + c</me> several different ways:</p>
+  <ul>
+    <li><p>Use the formula for the <m>x</m>-coordinate of the vertex given by <me>x = -\frac{b}{2a}.</me> For more information, see the textbook link labeled "Parabolas" below.</p></li>
+    <li><p>Complete the square to obtain an equation in vertex form, i.e. transform the given equation into one that resembles <me>y = a(x - h)^2 + k.</me>.</p></li>
+  </ul>
+  </feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+<setup>
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $userX.rawRendererValue != <text></text> and $userMaxGraph.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A parabola and a point are shown on the graph. The $givenParabola.styleDescription parabola has equation <m>y = $eq1</m> and opens downward.  The proposed maximum point is shown as a $userVertex.styleDescriptionWithNoun and is located at $userVertex. The proposed maximum point $result occur at the maximum of the function.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$userVertex = $givenParabola.maxima">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+  
+<p>Graph parabola with given equation:</p> 
+  <p><mathInput name="eq1">
+    <label><m>f(x) = </m> </label>
+  </mathInput>
+  </p>
+
+  <p>Graph a point at the proposed maximum value. How to find the coordinates of the vertex of a parabola from general form? Recall, there is a simple formula for the <m>x</m> value of the vertex, <math>x = -b/(2a)</math></p> 
+  <p><m>(x, f(x)) = \bigg( </m><mathInput name="userX" >
+    <shortDescription>Enter x coordinate</shortDescription>
+  </mathInput>, <mathInput name="userMaxGraph" bindValueTo="$userMax" >
+    <shortDescription>Enter y coordinate or maximum value</shortDescription>
+  </mathInput> <m>\bigg)</m></p>
+
+
+<figure>
+<graph name="g1">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola">$eq1</function>
+  <point name="userVertex" fixed="true" styleNumber="5">($userX, $userMaxGraph)
+    <label>$userVertex.coords</label>
+  </point>
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>  
+
+
+<p>If your solution is correct the graphed point will occur at the maximum value of the graphed function.</p>
+
+</aside>  
+
+    
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+<li>Using the formula for the <m>x</m>-coordinate of the vertex,
+  <md>
+    <mrow>x \amp= -\frac{b}{2a}</mrow>
+    <mrow>\amp= -\frac{<math simplify="true" extend="$b" />}{2(<math simplify="true" extend="$a" />)}</mrow>
+    <mrow>\amp= <math simplify="true" extend="$hAns" /></mrow>
+  </md></li>
+<li>Evaluate the function <m>f</m> at the input value <m>x = <math simplify="true" extend="$hAns" /></m>
+  <md>
+    <mrow>f(x) \amp= <math expand="true" extend="$factoredExpr" /></mrow>
+    <mrow>f(<math simplify="true" extend="$hAns" />)\amp= <math><math simplify="true" extend="$a" />(<math simplify="true" extend="$hAns" />)^2 + <math simplify="true" extend="$b" />(<math simplify="true" extend="$hAns" />) + <math simplify="true" extend="$c" /></math></mrow>
+    <mrow>\amp= $k</mrow>
+  </md></li>
+  <li>The maximum value of the function is <m>$k.</m></li>
+</ul>
+    
+
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+  
+<p>Here is a similar worked example:</p> 
+
+<setup>
+  <function name="exH" variables="t" domain="[0,infinity]">
+    -(1/5)t^2+18t+200</function>
+  <math name="sol" simplify="true">$$exH(45)</math>
+</setup>
+
+  
+<p><em>The altitude (in meters) of a model rocket after engine burnout is described by the equation 
+
+<me>h(t) = $exH\;\;\text{meters}</me>
+</em></p>
+
+<p><em>Where <m>t</m> is the time elapsed since burnout. Find the maximum altitude obtained by the rocket. Enter your answer as a number without units. </em></p> 
+ 
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li><p>First, lets determine the coordinates of the vertex from the given function. Our independent variable is <m>t</m> here rather than <m>x</m>, so the standard equations look slightly different.
+    <md>
+      <mrow>t &amp;= - \frac{b}{2a}</mrow>
+      <mrow>&amp;= - \frac{18}{2(-\frac{1}{5})}</mrow>
+      <mrow>&amp;=  45</mrow>
+    </md></p>
+  </li>
+  <li><p>Knowing <m>t</m>, we can calculate the height directly from the function or, alternatively, use the vertex formula. We'll evaluate the function,
+    <md>
+      <mrow>h(45) &amp;= <math>(1/5)(45)^2+18(45)+200</math></mrow>
+      <mrow>&amp;= $sol</mrow>
+    </md>
+  </p>          
+  </li>
+  <li><p>We can now graph the altitude function as a check on our work. The following steps demonstrate the use of the Optional Graphing Tool.</p>
+<setup>
+  <number name="ymax">$sol + 20</number>
+  <number name="ymin">-0.1*$ymax</number>
+</setup>
+  
+
+  <p>Graph parabola with given equation:</p> 
+  <p><mathInput name="eq1" prefill="-(1/5)t^2+18t+200" disabled>
+  <label><m>h(t) = </m> </label></mathInput></p>
+
+  <p>Graph a point at the proposed maximum height:</p> 
+  <p><m>(t, h(t)) = \bigg( </m><mathInput name="tmax" prefill="45" disabled/> , <mathInput name="hmax" prefill="$sol" disabled/> <m>\bigg)</m></p>
+
+<figure>  
+
+<graph name="g1" xmin="-5" xmax="120" ymin="$ymin" ymax="$ymax">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>A parabola and a point are shown on the graph. The $givenParabola.styleDescription parabola has equation <m>y = $eq1</m> and opens downward.  The proposed maximum point is shown as a $userVertex.styleDescriptionWithNoun and is located at $userVertex. The proposed maximum point does occur at the maximum of the function.</description>
+  <function name="givenParabola" variables="t" domain="[0,infinity]">$eq1</function>
+  <point name="userVertex" fixed="true" styleNumber="5">($tmax, $hmax)
+    <label>$userVertex.coords</label>
+  </point>
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+    <p>Since our calculated maximum height does occur at the vertex of the parabola, we know that our work is correct!</p>
+    <p>The maximum height is <m>h_{max} = 605\;\;\text{meters}</m>.</p>
+
+  </li>
+
+</ul>
+
+
+</hint>

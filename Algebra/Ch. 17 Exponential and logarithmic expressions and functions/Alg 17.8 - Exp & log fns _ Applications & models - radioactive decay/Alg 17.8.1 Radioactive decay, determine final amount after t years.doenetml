@@ -1,0 +1,222 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: f16Z5LkUwvJrVbx5uHFVoi
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f87ff4d1adfa72a7
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Radioactive decay application &#x2D; determine the final amount N(t) given the original amount, half&#x2D;life and t.
+
+A graphing tool is provided to help with visualizing the geometry of the problem.
+
+Delete or comment out the <hint> to remove the Worked Example.
+
+*************************************************************--> 
+
+
+<problem><title />
+<setup>
+  <selectFromSequence name="g" from="1000" to="10000" step="1000" />
+  <selectFromSequence name="h" from="1" to="30" />
+  <selectFromSequence name="t" from="10" to="30" />
+  
+  <math name="k">-ln(1/2)/$h</math>
+  <number name="kNumerical">$k</number>
+  <math name="amountRemaining">$g e^(-$k $t)</math>
+  <number name="amountNumerical" padZeros="true">$amountRemaining</number>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>g = $g</p>
+<p>h = $h</p>
+<p>t = $t</p>
+<p>k = $k</p>
+<p>kNumerical = $kNumerical</p>
+<p>amountRemaining = $amountRemaining</p>
+<p>amountNumerical = $amountNumerical</p> -->
+<!--testing-->
+
+
+<p>A radioactive element has a half-life of <m>$h</m> years. If you begin with <m>$g</m> grams of the radioactive material, how many grams will remain after <m>$t</m> years?</p> 
+
+<p><em>Round your answer to the nearest <m>0.01 \;\text{grams}</m></em>.</p>
+
+
+
+
+<p><alert>Answer: </alert></p>  
+<p><m>\text{Amount} = </m> 
+  <answer name="ans47" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correctNumerical" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
+      <when>$userAns = $amountNumerical</when>
+    </award>
+
+    <award name="correctSymbolic" symbolicEquality="true" simplifyOnCompare="true">
+      <when>$userAns = $amountRemaining</when>
+    </award>
+
+    <award name="roundingError1" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true" credit="0">
+      <when>$userAns = $amountNumerical</when>
+    </award>
+
+    <award name="answeredWithK" credit="0" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">
+      <when>$userAns = $k or $userAns = $kNumerical</when>
+    </award>
+
+  </answer>  <m>\text{grams}</m>.
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correctNumerical or $correctSymbolic">$correctFeedback</feedback>
+  <feedback condition="$roundingError1">It looks like you may have rounded incorrectly. Try again but keep more decimal values in your intermediate computations, or keep your solution symbolic until the last step.</feedback>
+
+  <feedback condition="$answeredWithK">It looks like you've solved for the decay rate <m>\lambda</m>, but this is only the first step. What is the final answer the problem is asking for?</feedback>
+  
+  <feedback condition="$ans47.numSubmissions > 2 and $ans47.creditAchieved != 1">
+    <div name="helpText">
+      We need to use the formula for radioactive decay, 
+    <me>N(t) = N_0 e^{-\lambda t}</me>
+where <m>N(t)</m> is the amount of the substance remaining at time <m>t</m>, <m>N_0</m> is the initial amount, and <m>\lambda</m> is the decay rate.
+    </div>
+  </feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<!-- 
+<aside><title>Graphing tool</title>
+
+<setup>
+  <number name="xmin">-5</number>
+  <number name="xmax">$t+5</number>
+  <number name="ymin">-500</number>
+  <number name="ymax">$g + 1000</number>
+</setup>
+  
+<sideBySide margins="5%" widths="30% 70%">
+<div>
+  <p>Enter the exponential decay function:</p>
+  <p><m>N(t) = N_0 e^{-\lambda t}</m>:</p>
+  <p><m>N(t) = </m> <mathInput name="eq1" /></p>
+
+  <p>Data point at initial amount:</p> 
+  <p><m>(t_0, N_0) = </m></p>
+  <p><m>\bigg(</m> <mathInput name="t0_g" /><m>,</m>
+  <mathInput name="N0_g" /><m> \bigg)</m> </p>
+
+  <p>Data point at half-life:</p> 
+  <p><m>(t_{\text{half}}, N_{\text{half}}) = </m></p>
+  <p><m>\bigg(</m> <mathInput name="thalf_g" /><m>,</m>
+  <mathInput name="Nhalf_g" /><m> \bigg)</m> </p>
+
+  <p>Data point at final time:</p> 
+  <p><m>(t_f, N_f) = </m></p>
+  <p><m>\bigg(</m> <mathInput name="tf_g" /><m>,</m>
+  <mathInput name="Nf_g" bindValueTo="$userAns" /><m> \bigg)</m> </p>
+</div>
+
+  
+<graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax">
+  <function name="graphExpFunc" variables="t" styleNumber="5">$eq1</function>
+  <point name="p0" coords="($t0_g, $N0_g)" />
+  <point name="ph" coords="($thalf_g, $Nhalf_g)" />
+  <point name="pf" coords="($tf_g, $Nf_g)" />
+</graph>
+  
+</sideBySide>
+
+</aside>   -->
+
+  
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Use the given half-life to determine the decay rate, <m>\lambda</m>:
+  <md>
+      <mrow><math name="halfAmount" simplify="true">$g/2</math> \amp= $g e^{-\lambda ($h)} \amp\text{substitute known information}</mrow>
+      <mrow>\ln\bigg(\frac{$halfAmount}{$g}\bigg) \amp= \ln(e^{-\lambda ($h)})\;\;\amp\text{divide both sides by $g then take natural log of both sides}</mrow>
+      <mrow>\frac{\ln(\frac{$halfAmount}{$g})}{-$h} \amp= \lambda\;\;\amp\text{simplify}</mrow>
+    <mrow><math displayDecimals="8" extend="$kNumerical" /> \amp= \lambda\;\amp\text{keep 8 decimal places, or retain symbolic expression}</mrow>
+    </md></li>
+  <li>Use <m>\lambda = <math displayDecimals="8" extend="$kNumerical" /></m> to solve for <m>N($t)</m>:
+    <md>
+      <mrow>N(t) \amp= $g e^{-<math displayDecimals="8" extend="$kNumerical" /> ($t)} \amp\text{substitute known information}</mrow>
+      <mrow>N(t) \amp= <math displayDecimals="2" extend="$amountNumerical" /> \amp\text{evaluate, rounding to two decimal places}</mrow>
+    </md>
+  </li>
+</ul>
+    
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+  
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>A radioactive element has a half-life of $h years. If you begin with $g grams of the radioactive material, how many grams will remain after $t years?</em></p>
+
+<setup>
+  <math name="g">11000</math>
+  <math name="h">50</math>
+  <math name="t">30</math>
+  <math name="k">-ln(1/2)/$h</math>
+  <number name="kNumerical">$k</number>
+  <math name="amountRemaining">$g e^(-$k $t)</math>
+  <number name="amountNumerical">$amountRemaining</number>
+</setup>
+ 
+<p><em><alert>Solution.</alert></em></p>
+  <ul>
+  <li>Use the given half-life to determine the decay rate, <m>\lambda</m>. Note that we know the "final amount" when determining half-life from the definition of half-life, so we can substitute <m>N(t_{\text{half-life}})=\frac{$g}{2} = $halfAmount</m>:
+  <md>
+      <mrow><math name="halfAmount" simplify="true">$g/2</math> \amp= $g e^{-\lambda ($h)} \amp\text{substitute known information}</mrow>
+      <mrow>\ln\bigg(\frac{$halfAmount}{$g}\bigg) \amp= \ln(e^{-\lambda ($h)})\;\;\amp\text{divide both sides by $g then take natural log of both sides}</mrow>
+      <mrow>\frac{\ln(\frac{$halfAmount}{$g})}{-$h} \amp= \lambda\;\;\amp\text{simplify}</mrow>
+    <mrow><math displayDecimals="8" extend="$kNumerical" /> \amp= \lambda\;\amp\text{keep 8 decimal places, or retain symbolic expression}</mrow>
+    </md></li>
+  <li>Use <m>\lambda = <math displayDecimals="8" extend="$kNumerical" /></m> to solve for <m>N($t)</m>:
+    <md>
+      <mrow>N(t) \amp= $g e^{-<math displayDecimals="8" extend="$kNumerical" /> ($t)} \amp\text{substitute known information}</mrow>
+      <mrow>N(t) \amp= <math displayDecimals="2" extend="$amountNumerical" /> \amp\text{evaluate, rounding to two decimal places}</mrow>
+    </md>
+  </li>
+</ul>
+</example>
+</hint>
+  
+

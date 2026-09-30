@@ -1,0 +1,168 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: wUZUbziwmLN9WtPfa5p3ui
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 80
+Doenet-Sync-Hash: a183d3702a88416f
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="p" from="-5" to="5" exclude="0" />
+  <math name="c" simplify="true">$p^2</math>
+  <math name="b" simplify="true">2 $p</math>
+  <math name="genForm" simplify="numberspreserveorder">x^2 + $b x + c</math>
+  <math name="factForm" simplify="numberspreserveorder">(x + $p)^2</math>
+  <math name="exprFactForm">(x + p)^2</math> 
+</setup>
+
+
+<!--testing-->
+<!-- <p>p = $p</p>
+<p>a = $a</p>
+<p>c = $c</p>
+<p>genForm = $genForm</p>
+<p>factForm = $factForm</p>
+<p>exprFactForm = $exprFactForm</p> -->
+<!--testing-->
+
+<p> Find <m>c</m> and <m>p</m> so that 
+  <me>$genForm</me> is a perfect square which will factor to $exprFactForm.  Note: <m>c</m>, <m>p</m> may be negative.</p>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<!-- <aside><title>Graphing tool</title>
+  
+<sideBySide margins="5%" widths="30% 70%">
+<div><p>Graph parabola with given equation, substituting <m>c</m> in:</p> 
+  <p><m>y = </m> <mathInput name="eq1" /></p>
+
+  <p>Graph parabola in the form <m>y = (x + p)^2</m>:</p> 
+  <p><m>y = </m> <mathInput name="eq2" /></p>
+  <p><booleanInput name="showParabola">
+      <label>Click to show second parabola</label>
+    </booleanInput>
+  </p>
+</div>
+  
+<graph name="g1">
+  <function name="givenParabola" styleNumber="5">$eq1</function>
+  <function name="userParabola" hide="!$showParabola">$eq2</function>
+</graph>
+  
+</sideBySide>
+
+<p>If your solution is correct the two parabolas will overlay one another.</p>
+
+</aside>   -->
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+<!-- <p><m>c = </m><mathInput name="userC" /></p>
+<p><m>y = \bigg(x + </m> <mathInput name="userP" prefill="p" /><m>\bigg)^2</m>
+  <answer name="ans1">
+    <award name="allCorrect" credit="1">
+      <when>$userP = $p and $userC = $c</when> 
+    </award>    
+</answer></p> -->
+
+
+<p><alert>Answer (2 Parts): </alert></p>
+<p>
+  <mathInput name="userC" disabled="$ans1.creditAchieved = 1">
+      <label> <m>c = </m></label>
+    </mathInput>
+</p>
+<p>
+  <mathInput name="userP" disabled="$ans1.creditAchieved = 1">
+      <label> <m>p = </m></label>
+  </mathInput>
+  <answer name="ans1" disableAfterCorrect="true" forceFullCheckWorkButton="true">
+    
+    <award name="allCorrect">
+      <when>$userP = $p and $userC = $c</when> 
+    </award>
+    <award name="signError" credit="0">
+      <when>$userP = -$p</when>
+    </award>    
+</answer></p>
+
+<p>Your equation is: <math simplify="numberspreserveorder">y = (x + $userP)^2</math></p>  
+  
+  
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$userC != $c and $ans1.justSubmitted">Your <m>c</m> value is incorrect.</feedback>
+  <feedback condition="$userP != $p and $ans1.justSubmitted">Your <m>p</m> value is incorrect.</feedback>
+  <feedback condition="$ans1.numSubmissions > 1 and $ans1.creditAchieved != 1">Try graphing both forms to check your answer.</feedback>
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>c = $c</m></p>
+<p><m>y = $factForm</m></p>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+
+<example>
+<setup>
+  <number name="p">-6</number>
+  <math name="c" simplify="true">$p^2</math>
+  <math name="b" simplify="true">2 $p</math>
+  <math name="genForm" simplify="numberspreserveorder">x^2 + $b x + c</math>
+  <math name="factForm" simplify="numberspreserveorder">(x + $p)^2</math>
+  <math name="exprFactForm">(x + p)^2</math> 
+</setup>  
+
+
+<p> Find <m>c</m> and <m>p</m> so that 
+  <me>$genForm</me> is a perfect square which will factor to $exprFactForm.  Note: <m>c</m>, <m>p</m> may be negative.</p>
+
+
+<p><alert><em>Solution.</em></alert></p>
+
+<p>If you are familiar with the standard algorithm for completing the square, then you might recall that <m>c</m> can be found by taking the linear coefficient, in this case, <m>-12</m>, dividing by <m>2</m>, and squaring the result, which gives <m>c = 36</m>.</p>
+
+<p>However, if you tend to forget procedural steps here is another simple way to tackle this problem:</p>
+<p>Expand the right hand side
+  <me>(x + p)^2 = x^2 + 2p x + p^2</me></p>
+
+<p>Set the two sides equal
+  <me>x^2  \color{red}{-12} x + \color{blue}{c} = x^2 + \color{red}{2p} x + \color{blue}{p^2}</me></p>
+  
+<p>Now that each side has a quadratic, linear, and a constant term we can simply equate the coefficients for each term to solve for <m>c</m> and <m>p</m>. (The quadratic terms are equal and involve no unknowns.)</p>
+
+<p>Linear term: <m> -12 = 2p \implies p = -6</m></p>
+<p>Constant term: <m>c = p^2 = (-6)^2 = 36</m></p>
+
+<p>Our final equation is <m>y = $factForm</m>.</p>
+
+  
+</example>
+</hint>

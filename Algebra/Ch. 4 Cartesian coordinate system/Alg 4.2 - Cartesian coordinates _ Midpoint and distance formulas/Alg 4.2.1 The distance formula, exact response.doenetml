@@ -1,0 +1,176 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: f41BFxkokNZGMS71j3fCSV
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: a8d3636ab56847f0
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Use the distance formula to calculate the distance between two points. Provide an exact response.
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="s1" numToSelect="2" from="-6" to="6" withReplacement="true" />
+  <math name="a" extend="$s1[1]" />
+  <math name="b" extend="$s1[2]" />
+  <selectFromSequence name="s2" numToSelect="2" from="1" to="6" withReplacement="true" />
+  <math name="c" extend="$s2[1]" />
+  <math name="d" extend="$s2[2]" />
+  <selectFromSequence name="s3" numToSelect="2" from="-1" to="1" withReplacement="true" exclude="0" />
+  <math name="q" extend="$s3[1]" />
+  <math name="p" extend="$s3[2]" />
+  <selectFromSequence name="styleNumber" from="7" to="12" />
+  
+  <point name="p1" fixed="true" styleNumber="$styleNumber">($a,$b)</point>
+  <point name="p2" fixed="true" styleNumber="$styleNumber">($a + $p$c, $b + $q$d)</point>
+  <math name="distance">sqrt($c^2 + $d^2)</math>
+  <math name="xmin">min($p2.x - 3,$p1.x - 3, -6)</math>
+  <math name="xmax">max($p2.x + 3,$p1.x + 3, 6)</math>
+  <math name="ymin">min($p2.y - 3,$p1.y - 3, -6)</math>
+  <math name="ymax">max($p2.y + 3,$p1.y + 3, 6)</math>
+  <!--maths for incorrect responses-->
+  <number name="numericalAns">$distance</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>q = $q</p>
+<p>p = $p</p>
+<p>p1 = $p1</p>
+<p>p2 = $p2</p>
+<p>distance = $distance</p>
+<p>distance{simplify} = $distance{simplify}</p>
+<p>numericalAns = $numericalAns</p> -->
+<!--testing-->
+
+<p>Find the distance between the points $p1 and <math simplify="true" extend="$p2" />. Express your answer precisely, using a square root when necessary.</p>
+
+  
+<!--*********************************************
+            Graph
+**********************************************-->
+<figure>
+  <graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" grid="1 1">
+   <shortDescription>Please see disclosure triangle below the graph for more details.</shortDescription>
+    <description>A straight line on a coordinate grid. The line passes through two points; one point is located at $p1 and the second point is located at $p2</description>
+    $p1 $p2 
+    <line through="$p1 $p2" fixed="true" styleNumber="$styleNumber" />
+  </graph>
+  <caption>Graph of a line through two points</caption>
+</figure>
+
+
+
+  <p><alert>Answer: </alert> <m>\text{Distance} = </m>
+    <answer name="ans84" forceFullCheckworkButton="true" disableAfterCorrect="true">
+      <mathInput name="userDistance">
+        <description>To enter a square root symbol, type "sqrt"</description>
+      </mathInput>
+      <award name="correct" symbolicEquality="true" simplifyOnCompare="true"> 
+        <when>
+      $userDistance=<math simplify="true" extend="$distance" />
+        </when>
+      </award>
+      <award name="numerical" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" credit="0.5">$numericalAns</award>
+    </answer>
+  </p>
+
+
+
+ 
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+  <feedback condition="$correct">Fantastic!</feedback>
+  <feedback condition="$numerical"><p>For full credit, express your answer precisely, with a square root or as an integer. There should be no decimal in your response.</p></feedback>
+  <feedback condition="$ans84.numSubmissions > 2 and $ans84.creditAchieved != 1">
+    <div name="helpText">
+      <p>We need to recognize that the changes in the <m>x</m>-coordinates and the <m>y</m>-coordinates of the two points on the line form the two perpendicular legs of a right triangle. </p>
+  <p>The distance between the two points <em>along</em> the diagonal form the hypotenuse of this right triangle.</p>
+<p>The <term>distance formula</term> is a simplification of the <term>Pythagorean Theorem</term> that is obtained by taking the square root of both sides of the equation. 
+  </p>  
+  <md name="distanceFormula">
+    <mrow>\textbf{Distance Formula:}\amp</mrow>
+    <mrow>c =\amp \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}</mrow>
+  </md>
+<p><em>How to check</em>: Since the hypotenuse is the longest side, your distance should be at least greater than the difference in the <m>x</m>-coordinates and the difference in the <m>y</m>-coordinates of the two points; but not by too much.</p>
+    </div>
+  </feedback>
+
+
+
+
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>We apply the distance formula, $distanceFormula and obtain the following:
+  <md>
+    <mrow>c \amp= \sqrt{(<math simplify="true" extend="$p2.x" /> - $p1.x)^2 + (<math simplify="true" extend="$p2.y" /> - $p1.y)^2}</mrow>
+    <mrow>\amp= $distance</mrow>
+    <mrow>\amp=<math simplify="true" extend="$distance" /></mrow>
+  </md>
+</p>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint><title>Worked Example</title>
+<p>Here is a similar worked example:</p>
+  <example>
+    <p><em>Find the distance between the points $p1 and <math simplify="true" extend="$p2" />. Express your answer precisely, using a square root when necessary.</em></p>
+    
+    <setup>
+      <math name="a">8</math>
+      <math name="b">10</math>
+      <math name="c">7</math>
+      <math name="d">3</math>
+      <math name="q">-1</math>
+      <math name="p">1</math>
+      <point name="p1" fixed="true" styleNumber="$styleNumber">($a,$b)</point>
+      <point name="p2" fixed="true" styleNumber="$styleNumber">($a + $p$c, $b + $q$d)</point>
+      <math name="distance">sqrt($c^2 + $d^2)</math>
+      <math name="xmin">min($p2.x - 3,$p1.x - 3, -6)</math>
+      <math name="xmax">max($p2.x + 3,$p1.x + 3, 6)</math>
+      <math name="ymin">min($p2.y - 3,$p1.y - 3, -6)</math>
+      <math name="ymax">max($p2.y + 3,$p1.y + 3, 6)</math>
+</setup>
+
+<figure>
+  <graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" grid="1 1">
+       <shortDescription>Please see disclosure triangle below the graph for more details.</shortDescription>
+    <description>A straight line on a coordinate grid. The line passes through two points; one point is located at $p1 and the second point is located at $p2</description>
+    $p1 $p2 
+    <line through="$p1 $p2" fixed="true" styleNumber="$styleNumber" />
+  </graph>
+  <caption>Graph of a line through two points</caption>
+</figure>
+
+    <p><alert><em>Solution.</em></alert></p>
+    <p>We apply the distance formula, $distanceFormula and obtain the following:
+  <md>
+    <mrow>c \amp= \sqrt{(<math simplify="true" extend="$p2.x" /> - $p1.x)^2 + (<math simplify="true" extend="$p2.y" /> - $p1.y)^2}</mrow>
+    <mrow>\amp= $distance</mrow>
+    <mrow>\amp=<math simplify="true" extend="$distance" />.</mrow>
+  </md>
+</p>
+    
+  </example>
+
+
+  </hint>
+

@@ -1,0 +1,150 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 7ApDK6KKaPSr1hk9kTBdHF
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: fd080cf914ded6b5
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Factor a rational expression with quadratic trinomials in the numerator and denominator. Binomial terms in the numerator and denominator can be cancelled.
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+
+
+<problem><title/>
+
+<setup>
+  <selectFromSequence name="a" from="1" to="3" />
+  <selectFromSequence name="b" from="2" to="4" />
+  <selectFromSequence name="c" from="1" to="3" />
+  <math name="numerator">(x - $a)(x - $b)</math>
+  <math name="numeratorSimp">x - $b</math>
+  <math name="denominator">(x - $a)(x + $c)</math>
+  <math name="denominatorSimp">x + $c</math>
+  <math name="commonFactor">x - $a</math>
+  <math name="fullExprExp"><math expand="true" extend="$numerator" />/<math expand="true" extend="$denominator" /></math>
+  <math name="factoredExpr">$numerator/$denominator</math>
+  <math name="factoredExprSimp">(x - $b)/(x+$c)</math>
+  <math name="numeratorNegAns">- (-x + $b)/($denominatorSimp)</math>
+  <math name="denominatorNegAns">- ($numeratorSimp)/(-x-$c)</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>fullExprExp = $fullExprExp</p>
+<p>factoredExpr = $factoredExpr</p>
+<p>factoredExprSimp = $factoredExprSimp</p>
+<p>$numeratorNegAns = $numeratorNegAns{simplify}</p>
+<p>$denominatorNegAns = $denominatorNegAns{simplify}</p> -->
+<!--testing-->
+
+  
+<p>Factor the numerator and denominator and cancel any common factors to reduce the fraction to simplest terms. <me>\displaystyle $fullExprExp</me></p>
+      
+<p><alert>Answer:</alert></p> 
+  <p><answer name="ans74" disableAfterCorrect  forceFullCheckworkButton>
+      <mathInput name="userFraction">
+        <label><m>\displaystyle $fullExprExp = </m></label>
+      </mathInput>
+      <award name="correct" symbolicEquality="true" simplifyOnCompare="true">        
+        <when>
+      $userFraction=$factoredExprSimp
+        </when>
+      </award>
+
+      <award name="noCancelling" symbolicEquality="true" simplifyOnCompare="true" credit="0">           
+        <when>
+      $userFraction=$factoredExpr
+        </when>
+      </award>
+
+      <award name="numeratorNegative" symbolicEquality="true" simplifyOnCompare="true" credit="1">           
+        <when>
+      $userFraction=$numeratorNegAns
+        </when>
+      </award>
+
+      <award name="denominatorNegative" symbolicEquality="true" simplifyOnCompare="true" credit="1">           
+        <when>
+      $userFraction=$denominatorNegAns
+        </when>
+      </award>
+
+      <award name="noChanges" credit="0">
+    <when>$userFraction=$fullExprExp</when>
+      </award>
+  </answer></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>  
+  <feedback condition="$noCancelling">
+  <p>Do you see any common factors that can be cancelled?</p>
+<p><em>How to check</em>: Look for common binomial terms (terms that look like <m>(x + a)</m>). If you have binomial terms that are exactly the same in the numerator and the denominator, they will cancel out, because <me>\frac{(x+a)}{(x+a)} = 1.</me></p>
+  </feedback>
+
+  <feedback condition="$noChanges">
+    <p>No changes were made to factor the expression.</p>
+  </feedback>
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>The numerator, <m><math expand="true" extend="$numerator" /></m> can be factored into <m><math simplify="true" extend="$numerator" /></m>.</p>
+<p>The denominator, <m><math expand="true" extend="$denominator" /></m> can be factored into <m><math simplify="true" extend="$denominator" /></m>.</p>
+<p>Therefore, the fraction becomes
+  <me><math simplify="true" extend="$factoredExpr" /></me>
+which can be simplified by cancelling the common factor <m>(<math simplify="true" extend="$commonFactor" />)</m>. We then have
+  <me>$factoredExprSimp.</me></p>
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+<p>Factor the expression: <m>\displaystyle \frac{6x^2 - 24x + 24}{x^2-4}</m></p>
+      
+<ul>
+  <li><p>First, check to see if the terms in either the numerator or the denominator have a greatest common factor that can be factored out first. In this case, we have a common factor of <m>6</m>.</p>
+  <me>\frac{6x^2 - 24x + 24}{x^2-4} = \frac{6(x^2 - 4x + 4)}{x^2 - 4}</me>
+  </li>
+  <li><p>
+  Then, factor the numerator and the denominator separately.</p> 
+    <me>\frac{6(x - 2)(x - 2)}{(x-2)(x+2)}</me>
+  </li>
+  <li><p>
+      Finally, look for common factors in the numerator and the denominator that can be cancelled out. Here, we can cancel the binomial term <m>(x - 2)</m>.</p>
+      <me>\frac{6(x - 2)}{x+2}</me>
+  </li>
+</ul>
+
+
+  </hint>

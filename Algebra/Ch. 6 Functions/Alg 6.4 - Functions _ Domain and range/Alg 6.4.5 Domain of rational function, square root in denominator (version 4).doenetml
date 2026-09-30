@@ -1,0 +1,169 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 8Rp6DyqMxr45ijr2RQ6Bxg
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 074e3b276f96e9b5
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute the domain of a rational function with sqrt(x + b) in the denominator, where the entire expression is multiplied by &#x2D;1. Users can answer using a graphical numberline, enter the interval in the input box using inequalities, or interval notation.
+
+A graphing tool is provided to help visualize the geometry of the problem, and a worked example. To remove the graphing tool, comment out the <aside> portion of the document. To remove the worked example, comment out the <hint>.
+*************************************************************-->
+<problem><title />
+<setup>
+  <select name="a">2 3 4</select>
+  <selectFromSequence name="b" from="2" to="6" />
+  <function name="f" simplify="numbersPreserveOrder" styleNumber="5">-$a/sqrt(x + $b)
+    <label><m>f(x)</m></label>
+  </function>
+   <math name="dispFunction">$a/sqrt(x + $b)</math>
+   <math name="interval">(-$b, infinity)
+  </math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>f = $f</p>
+<p>interval = $interval</p> -->
+
+<!--testing-->
+
+ 
+<p>What is the <alert>domain</alert> of the function:</p>
+<m>\large{f(x) = - <math simplify="numbersPreserveOrder" extend="$dispFunction" />}</m>
+
+
+<p><alert>Answer: </alert> 
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <description>You can enter the domain as an interval, such as <m>[0,a)</m> or an inequality involving <m>x</m>, such as <m>0 \leq x < a</m></description>
+    <mathInput name="userDomain" />
+    <award name="allCorrect">
+      <when>$userDomain = $interval or $userDomain = <subsetOfReals name="ineq" displayMode="inequalities">$interval</subsetOfReals>
+      </when>
+    </award>
+  </answer>
+</p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+  
+<aside><title>Optional Graphing tool</title>
+<p>Graph function: <m>\;f(x) = </m><mathInput name="mi" /></p>
+  <setup>
+  <function name="miFunction">$mi</function>
+  <boolean name="info">$mi.rawRendererValue != <text></text></boolean>
+  <boolean name="match">$mi = $f</boolean>
+  <math name="yInt" simplify>$$miFunction(0)</math>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info and $match">A $miFunction.styleDescription rational function is shown. There is a $asymptote.styleDescriptionWithNoun at <m>x = -$b</m> that represents the vertical asymptote of the function. If one zooms out, near the vertical asymptote at <m>x = -$b</m>, the function appears to continue to extend downards indefinitely without ever crossing the asymptote. Back again to a normal view, the function proceeds vertically upward to the right of the vertical asymptote, crosses the y-axis at <m>y = $yInt</m>, and curves up and toward the x-axis in the positive x-direction. If one zooms out on the graph, in the positive x-direction the curve appears to continue indefinitely upward and to the right in this manner without ever crossing the x-axis or reaching the y-value of 0.</case>
+      <else>The function you entered in the graphing tool does not match the given function, so no description is available.</else>
+    </conditionalContent>
+  </span>  
+  </setup>
+
+<figure>
+<graph>
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  $miFunction
+  <line name="asymptote" styleNumber="6" hide="!$match">x = -$b</line>
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>    
+
+  
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>$interval or $ineq</p>
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+
+<example>
+<setup>
+  <math name="a">5</math>
+  <math name="b">7</math>
+  <function name="f" simplify="numbersPreserveOrder" >$a/sqrt(x+$b)
+    <label><m>f(x)</m></label>
+  </function>
+   <math name="interval">(-$b, infinity)
+  </math>
+  <math name="yInt" simplify>$$f(0)</math>
+</setup>
+
+<p><em>What is the <alert>domain</alert> of the function:</em></p>
+<m>\large{f(x) = <math simplify="numbersPreserveOrder" extend="$f.formula" />}</m>
+
+  
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li>First, although it's not required to solve the problem, it's always helpful to graph the function to get a sense of its behavior:
+<figure>
+  <graph>
+    <shortDescription>Graph of a decreasing rational function. See disclosure triangle below the graph for more details.</shortDescription>
+    <description>A $f.styleDescription rational function is shown. The function is decreasing from left to right throughout its domain. There is a $asymptote.styleDescriptionWithNoun at <m>x = -$b</m> that represents the vertical asymptote of the function. If one zooms out, near the vertical asymptote at <m>x = -$b</m>, the function appears to continue to extend upwards and to the left indefinitely without ever crossing the asymptote. Back again to a normal view, the function proceeds vertically downward to the right of the vertical asymptote, crosses the y-axis at <m>y = $yInt</m>, and curves down and toward the x-axis in the positive x-direction. If one zooms out on the graph, in the positive x-direction the curve appears to continue indefinitely downward and to the right in this manner without ever crossing the x-axis or reaching the y-value of 0.</description>
+    $f
+    <line name="asymptote" styleNumber="6" >x = -$b</line>
+</graph>
+  <caption>Graph of function <m>f</m></caption>
+</figure>
+  </li>
+  <li><p>The <term>domain</term> of a function consists of the interval of input values over which the function is defined. Notice that the given function involves a square root operation. Since our function is defined for real numbers only, we know that the expression under the square root cannot evaluate to a negative number. Since the square root is in the denominator, we also cannot have <m>\sqrt{0}</m> in the denominator. So, for what values of the input, <m>x</m>, is the expression under the square root a positive number?
+    <md>
+      <mrow>x + $b &amp;> 0</mrow>
+      <mrow>x &amp;> -$b</mrow>
+    </md></p></li>
+
+  <li><p>What about values that are much larger than <m>-$b</m>? There is no reason we cannot evaluate arbitrarily large values of <m>x</m>, and still compute a function output. Therefore, the upper value of our domain interval is infinity.</p></li>
+
+  <li><p>In interval notation, we can write this as <math>(-$b,infinity)</math>.</p>
+  </li>
+</ul>
+</example>
+
+
+</hint>
+  

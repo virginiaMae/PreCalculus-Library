@@ -1,0 +1,99 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 95K3E8GDgamiGh1cqaSYVF
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 60af72436ac883b5
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="p1" from="2" to="9" />
+  <selectFromSequence name="a1" from="-9" to="9" exclude="$p1 0 -$p1" />
+  <gcd name="gcdA1P1">$p1 <abs>$a1</abs></gcd>
+  <math name="a" simplify="true">$a1/$gcdA1P1</math>
+  <math name="p" simplify="true">$p1/$gcdA1P1</math>
+  
+  <selectFromSequence name="q1" from="2" to="9" />
+  <selectFromSequence name="b1" from="-9" to="9" exclude="$q1 0 -$q1" />
+  <gcd name="gcdB1Q1">$q1 <abs>$b1</abs></gcd>
+  <math name="b" simplify="true">$b1/$gcdB1Q1</math>
+  <math name="q" simplify="true">$q1/$gcdB1Q1</math>
+
+  <math name="factor1" simplify="numberspreserveorder">($p x + $a)</math>
+  <math name="factor2" simplify="numberspreserveorder">($q x + $b)</math>
+  <math name="factoredExpr">x $factor1 $factor2</math>
+  <math name="expr" expand="true">$factoredExpr</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a1 = $a1</p>
+<p>p1 = $p1</p>
+<p>gcdA1P1 = $gcdA1P1</p>
+<p>a = $a</p>
+<p>p = $p</p>
+
+<p>b1 = $b1</p>
+<p>q1 = $q1</p>
+<p>gcdB1Q1 = $gcdB1Q1</p>
+<p>b = $b</p>
+<p>q = $q</p>
+
+<p>factor1 = $factor1</p>
+<p>factor2 = $factor2</p>
+<p>factoredExpr = $factoredExpr</p>
+<p>expr = $expr</p>
+<p>signError = $signError</p> -->
+<!--testing-->
+
+
+<p>Factor the polynomial 
+  <me>$expr</me></p>
+  <p><alert>Answer: </alert> <m>$expr = </m>
+    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userExpr" />
+      <award>
+        <when>
+          <hasSameFactoring>$userExpr $factoredExpr</hasSameFactoring>
+        </when>
+      </award>
+      
+      <award name="noFactoring" credit="0" symbolicEquality="true" simplifyOnCompare="true">
+        $expr</award>
+    </answer></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+  <setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+
+<!--*********************************************
+            Hints
+**********************************************-->
+<!-- <hint name="helpSection"><title>Worked Example</title>
+
+</hint> -->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+  
+  
+<solution>
+<p><me>$expr = $factoredExpr</me></p>
+
+</solution>
+</problem>

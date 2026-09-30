@@ -1,0 +1,113 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: rypeiFuZGC8HtgZvPWS4Sr
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f6d169683ce4bda8
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute the domain of a rational function with sqrt(b &#x2D; x) in the denominator. Users can answer using a graphical numberline, enter the interval in the input box using inequalities, or interval notation.
+
+A graphing tool is provided to help visualize the geometry of the problem, and a worked example. To remove the graphing tool, comment out the <aside> portion of the document. To remove the worked example, comment out the <hint>.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <select name="a">2 3 4</select>
+  <selectFromSequence name="b" from="2" to="6" />
+  <function name="f" simplify="numbersPreserveOrder" styleNumber="5">$a/sqrt($b-x)
+    <label><m>f(x)</m></label>
+  </function>
+   <math name="interval">(-infinity, $b)
+  </math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>f = $f</p>
+<p>interval = $interval</p> -->
+<!--testing-->
+
+ 
+<p>What is the <alert>domain</alert> of the function:</p>
+<m>\large{f(x) = <math simplify="numbersPreserveOrder" extend="$f.formula" />}</m>
+
+<p><alert>Answer: </alert> 
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <description>You can enter the domain as an interval, such as <m>[0,a)</m> or an inequality involving <m>x</m>, such as <m>0 \leq x < a</m></description>
+    <mathInput name="userDomain" />
+    <award name="allCorrect">
+      <when>$userDomain = $interval or $userDomain = <subsetOfReals name="ineq" displayMode="inequalities">$interval</subsetOfReals>
+      </when>
+    </award>
+  </answer>
+</p>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+
+
+
+
+<!--*********************************************
+        Graphing Tool
+**********************************************-->
+  
+  
+<aside><title>Optional Graphing tool</title>
+<p>Graph function: <m>\;f(x) = </m><mathInput name="mi" /></p>
+  <setup>
+  <function name="miFunction">$mi</function>
+  <number name="yInt" displayDecimals="2">$$mi(0)</number>
+  <boolean name="info">$mi.rawRendererValue != <text /></boolean>
+  <boolean name="match">$mi = $f</boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info and $match">A $miFunction.styleDescription rational function is shown. From the left, the curve sweeps upward from an apparent horizontal asymptote at <m>y = 0</m> in the negative x-direction. As it approaches the y-axis, it rapidly sweeps upward, continuing to positive infinity in the y-direction. This occurs along an apparent asymptote at around <m>x = $b</m>. It never crosses the x-axis, but the curve does cross the y-axis at approximately <m>y = $yInt</m>. The entire curve is located within the first and second quadrants.</case>
+      <else>The function you entered in the graphing tool does not match the given function, so no description is available.</else>
+    </conditionalContent>
+  </span>  
+  </setup>
+
+<figure>
+<graph>
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  $miFunction
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>    
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>$interval or $ineq</p>
+</solution>
+</problem>

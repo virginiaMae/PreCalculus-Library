@@ -1,0 +1,125 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: di1we4H8C8RqyGug7nk7qr
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: b5e51b9764f5e03a
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem involves application of the properties of logarithms to solve an exponential expression for the unknown exponent, x. 
+
+Answers may be expressed in terms of a ratio of logs, or as a decimal approximation.
+Delete or comment out the <hint> to remove the Worked Example.
+
+*************************************************************--> 
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="5" to="23" />
+  <selectFromSequence name="b" from="6" to="19" />
+  <number name="rhs">$a $b</number>
+  <math name="c">log($a,10) + log($b,10)</math>
+  <math name="sol">log($rhs)/log(10)</math>
+  <number name="solN" displayDecimals="2" padZeros="true">$c</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>sol = $sol</p>
+<p>rhs = $rhs</p> -->
+<!--testing-->
+
+
+<p>Solve for <m>x</m>.</p>
+
+
+<p><m>10^x = $rhs</m> </p>
+<p><alert>Answer: </alert> <m>x = </m>
+  <answer name="ans1" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correct">
+      <when>$userAns = $sol</when>
+    </award>
+  </answer>
+</p>
+
+<p>If you compute a decimal approximation (not required), round you answer to the nearest <m>0.01</m>.</p> 
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+
+   <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+     <p>In order to solve this problem we need take the logarithm of both sides, and then use the properties of logarithms to simplify the resulting expression and solve for <m>x</m>.</p>
+   </feedback>
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>x = $sol \approx $solN</m></p>
+    
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+  
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>Solve for <m>x</m>. Express your answer precisely, <em>or</em>, round you answer to the nearest <m>0.01</m>.</em></p> 
+
+<p><m>2^x = 17</m></p> 
+  
+<p><em><alert>Solution.</alert></em></p>
+
+<ul>
+  <li><p>We need to isolate <m>x</m>. First, take the logarithm of both sides of the equation
+    <me>\log(2^x) = \log(17)</me></p>
+  </li>    
+  <li>
+    <p>Next, we can apply the property of logarithms that
+    <me>\log_b x^n = n\log_b x</me>
+    and begin simplifying the left-hand side as follows:
+    <me>x \log 2 = \log 17</me></p>
+  </li>
+  <li><p>Divide both sides by <m>\log 2</m>. Then we have
+    <me>x = \frac{\log(17)}{\log(2)}</me>
+  </p>
+    <p>Note that this answer is precise and is perfectly acceptable. Alternatively, you can use a calculator to obtain a decimal approximation.</p>
+  </li>
+</ul>
+
+</example>
+
+  
+</hint>
+  
+
+

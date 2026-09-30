@@ -1,0 +1,111 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: ppHfBdRA7qkHaHZPxhX6aT
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 40
+Doenet-Sync-Hash: e25c3b972169b65f
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Evaluate log_10 of 10^n, where n ranges from 2 to 6.
+
+Full simplification and symbolic equality is enforced for answer checking.
+Delete or comment out the <hint> to remove the Worked Example.
+
+*************************************************************--> 
+<problem><title />
+<setup>
+  <selectFromSequence name="b" from="2" to="6" />
+  <math name="c">10^$b</math>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>b = $b</p>
+<p>c = $c{simplify}</p> -->
+<!--testing-->
+
+
+<p>Simplify <m>y = \log_{10} <math simplify="true" extend="$c" /></m></p> 
+
+<p><alert>Answer: </alert> <m>y = </m> 
+  <answer name="ans24" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correct" symbolicEquality="true">
+      <when>$userAns = $b</when>
+    </award>
+
+    <award name="multiplied" credit="0">
+      <when>$userAns = 10$c</when>
+    </award>
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  <feedback condition="$multiplied">The logarithm function returns the exponent that the base must be <em>raised to</em> that results in the input argument, <m><math simplify="true" extend="$c" /></m>. It looks like you took the product of <m>10</m> and <m><math simplify="true" extend="$c" /></m>, which is not the correct operation.</feedback>
+  <feedback condition="$ans24.numSubmissions > 2 and $ans24.creditAchieved != 1">
+    <p>The definition of the logarithm function is:
+  <me>\log_a x = y \;\;\text{implies}\;\;a^y = x</me>
+where <m>a >0, a \neq 1</m> and <m> x > 0</m>. The first step when computing the logarithm without a calculator is to rewrite the equation in exponential form. Then, ask yourself, "what exponent must <m>a</m> be <em>raised to</em> to result in <m>x</m>?" The answer to this question is the exponent <m>y</m>.</p>
+  </feedback>
+
+
+
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Rewrite the logarithmic expression as an exponential:
+  <md>
+      <mrow>\log_a x \amp= y \;\;\text{implies}\;\;a^y = x \amp\text{general definition}</mrow>
+      <mrow>\log_{10} <math simplify="true" extend="$c" /> \amp= y \;\;\text{implies}\;\;10^y = <math simplify="true" extend="$c" /> \amp\text{rewrite given logarithm as an exponential}</mrow>
+      <mrow>\log_{10} <math simplify="true" extend="$c" /> \amp= $b \;\;\amp y \;\text{must be equal to}\;\;$b\;\;\text{for the equation to be true}</mrow>
+    </md></li>
+</ul>
+    
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+  
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>Find <m>\log_{12} 144</m></em></p> 
+
+<p><em><alert>Solution.</alert></em></p>
+    <md>
+      <mrow>\log_a x \amp= y \;\;\text{implies}\;\;a^y = x \amp\text{general definition}</mrow>
+      <mrow>\log_{12} {144} \amp= y \;\;\text{implies}\;\;12^y = 144 \amp\text{rewrite given logarithm as an exponential}</mrow>
+      <mrow>\log_{12} 144 \amp= 2 \;\;\amp y \;\text{must be equal to}\;\;2\;\;\text{for the equation to be true}</mrow>
+    </md>
+</example>
+
+
+ </hint>

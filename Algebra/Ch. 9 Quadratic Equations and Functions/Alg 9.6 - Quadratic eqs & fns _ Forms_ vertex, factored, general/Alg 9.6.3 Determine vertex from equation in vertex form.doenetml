@@ -1,0 +1,212 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: w8bM2ZcwmTc2RUwy9SuJ8K
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: a59850ef654bb2fd
+-->
+<setup><number copy="$ymax" name="ref1" /><number copy="$ymin" name="ref2" /></setup>
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Find the vertex of a parabola from equation in vertex form. Graphing tool provided for visualization of the geometry of the problem.
+The Worked Example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="h1" from="1" to="8" />
+  <selectFromSequence name="h2" from="-1" to="1" exclude="0" />
+  <selectFromSequence name="a" from="2" to="6" />
+  <selectFromSequence name="k1" from="1" to="9" />
+  <selectFromSequence name="k2" from="-1" to="1" exclude="0" />
+  <math name="h">$h1$h2</math>
+  <math name="k">$k1$k2</math>
+  <math name="xMinusH" simplify="true">x - $h</math>
+  <math name="factoredExpr">$a($xMinusH)^2 + <math simplify="true" extend="$k" /></math>
+  
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>h1 = $h1</p>
+<p>h2 = $h2</p>
+<p>a = $a</p>
+<p>k1 = $k1</p>
+<p>k2 = $k2</p>
+<p>h = $h</p>
+<p>k = $k</p>
+<p>p = $p</p>
+<p>factoredExpr = $factoredExpr</p> -->
+
+<!--testing-->
+
+
+<p>Find the vertex of the parabola</p>
+  <me>y = $factoredExpr</me>
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+<p><alert>Answer: </alert> <m>(h,k) = \bigg(</m> 
+  <mathInput name="userH" disabled="$ans7.creditAchieved">
+    <description>Enter x-coordinate of vertex</description>
+  </mathInput>
+    <m>,</m>
+  <mathInput name="userK" disabled="$ans7.creditAchieved" >
+    <description>Enter y-coordinate of vertex</description>
+  </mathInput>
+    <m> \bigg)</m> 
+  <answer name="ans7" disableAfterCorrect forceFullCheckworkButton>
+    <award name="allCorrect">
+      <when><mathInput isResponse="true" extend="$userH" /> = $h and <mathInput isResponse="true" extend="$userK" /> = $k</when>
+    </award>
+
+    <award name="hkReverse" credit="0">
+      <when><mathInput isResponse="true" extend="$userH" /> = $k and <mathInput isResponse="true" extend="$userK" /> = $h</when>
+    </award>
+</answer></p>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+  <feedback condition="$userK != $k and $ans7.justSubmitted"><p>Your <m>k</m> value is incorrect.</p></feedback>
+  <feedback condition="$userH != $h and $ans7.justSubmitted"><p>Your <m>h</m> value is incorrect.</p></feedback>
+  <feedback condition="$hkReverse"><p>Check the order of your coordinates, the point should have the format <m>(x,y)</m>.</p>
+  </feedback>
+  <feedback condition="$ans7.numSubmissions > 2 and $ans7.creditAchieved != 1"> 
+  <p>Recall that the vertex of a parabola is denoted by <m>(h,k)</m>.</p>
+  
+<p>We can find the vertex from the vertex form equation <me>y = a(x - h)^2 + k</me> by extracting the values for <m>h</m> and <m>k</m> directly from the equation.</p>
+  </feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+<setup>
+  <number name="ymax">max($k + 10, 10)</number>
+  <number name="ymin">min($k - 10, -10)</number>
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $graphH.rawRendererValue != <text></text> and $graphK.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A point and a parabola are shown on the graph. The $givenParabola.styleDescription parabola has equation <m>y = $eq1</m>. The $graphVertex.styleDescriptionWithNoun is located at $graphVertex. The point $result occur at the vertex of the parabola.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$graphVertex = $givenParabola.minima or $graphVertex = $givenParabola.maxima">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+ 
+<p>Graph parabola with given equation:</p> 
+  <p><m>y = </m> <mathInput name="eq1" /></p>
+
+  <p>Graph point at the proposed vertex:</p> 
+  <p><m>(h,k) = </m></p>
+  <p><m>\bigg(</m> <mathInput name="graphH" bindValueTo="$userH" /><m>,</m>
+  <mathInput name="graphK" bindValueTo="$userK" /><m> \bigg)</m> </p>
+
+<figure>  
+<graph name="g1" ymax="$ref1" ymin="$ref2">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola" styleNumber="1">$eq1</function>
+  <point name="graphVertex" coords="($graphH, $graphK)" styleNumber="5"/>
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>  
+
+<p>If your solution is correct the graphed point will appear at the vertex of the parabola.</p>
+
+</aside>  
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Given <m>y = $factoredExpr</m> we see that
+  <md>
+    <mrow>y \amp= a(x - h)^2 + k</mrow>
+    <mrow>h \amp= <math simplify="true" extend="$h" /></mrow>
+    <mrow>k \amp= <math simplify="true" extend="$k" /></mrow>
+  </md></li>
+  <li>The vertex is located at <m>(<math simplify="true" extend="$h" />, <math simplify="true" extend="$k" />).</m></li>
+</ul>
+    
+
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p>   
+  <p><em>Find the vertex of the parabola</em></p>
+  <me>y = 7(x - 12)^2 + 27</me> 
+<p><em><alert>Solution.</alert></em></p>
+  <ul>
+    <li><p>Vertex form is given by <me>y = a(x-h)^2 + k</me>
+    </p>
+    </li>
+    <li><p>Comparing the given equation with the standard form, notice that the <m>h</m> value from the equation is <m>12</m>, and the <m>k</m> value from the equation is <m>27</m>. Therefore, the vertex is located at <m>(12,27)</m>.</p></li>
+    <li><p>As a final check on our work, we can check by graphing the parabola and its vertex.</p>
+
+<example boxed><title>Use of Graphing Tool</title> 
+
+<div><p>Graph parabola with given equation:</p> 
+  <p><m>y = </m> <mathInput name="eq1" prefill="7(x-12)^2+27" disabled/></p>
+
+  <p>Graph point at the proposed vertex:</p> 
+  <p><m>(h,k) = </m></p>
+  <p><m>\bigg(</m> <mathInput name="graphH" prefill="12" disabled/><m>,</m>
+  <mathInput name="graphK" prefill="27" disabled/><m> \bigg)</m> </p>
+</div>
+
+<figure>
+<graph name="g1" ymax="20" ymin="50" xmin="7" xmax="17">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>A point and a parabola are shown on the graph. The $givenParabola.styleDescription parabola has equation <m>y = $eq1</m>. The $graphVertex.styleDescriptionWithNoun is located at $graphVertex. The point does occur at the vertex of the parabola.</description>
+  <function name="givenParabola" styleNumber="1">$eq1</function>
+  <point name="graphVertex" coords="($graphH, $graphK)" styleNumber="5"/>
+</graph>
+   <caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</example>
+    </li>
+  </ul>
+      
+
+
+ </hint>
+  
+

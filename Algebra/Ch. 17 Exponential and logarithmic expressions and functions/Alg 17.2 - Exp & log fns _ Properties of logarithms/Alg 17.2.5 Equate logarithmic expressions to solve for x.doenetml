@@ -1,0 +1,119 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 6ZFR5o9rVKH9LQnjfHGeEH
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 363380fd9483203a
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Use properties of logarithms to solve for x in a logarithmic equation. In this equation, the opposite of b log_a(c) is set equal to log_a (x).
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <selectFromSequence name="s1" from="2" to="10" numToSelect="2" />
+  <math name="a" extend="$s1[1]"/>
+  <math name="c" extend="$s1[2]"/>
+  <selectFromSequence name="b" from="-4" to="4" exclude="0 1" />
+  <math name="expr" simplify="numberspreserveorder" format="latex">$b \log_{$a} ($c) = \log_$a x</math>
+  <math name="sol" simplify="true">$c^$b</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>expr = $expr</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+
+<p>Given <me>$expr,</me> find <m>x</m>.</p> 
+
+<p><alert>Answer: </alert> <m>x = </m> 
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correct">
+      <when>$userAns = $sol</when>
+    </award>
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+
+  <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+      <p>Try first simplifying the left-hand side of this equation using the Properties of Logarithms.</p>
+    </feedback>
+  
+
+
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>x = <math simplify="true" extend="$sol" /></m></p>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+  
+<p>Here is a similar worked example:</p> 
+<example>
+<setup>
+  <number name="a">4</number>
+  <number name="c">12</number>
+  <number name="b">-2</number>
+  <math name="expr" simplify="numberspreserveorder" format="latex">$b \log_{$a} ($c) = \log_$a x</math>
+  <math name="sol">$c^$b</math>
+</setup>
+
+  
+<p><em>Given <me>$expr,</me> find <m>x</m>.</em></p> 
+ 
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li>First, we simplify the term on the left-hand side by applying the property of logarithms that
+    <me>\log_b x^n = n\log_b x</me>
+    This gives us,
+    <md>
+      <mrow>$b \log_{$a} ($c) \amp= \log_4 ($sol)</mrow>
+      <mrow>\amp= \log_4 \bigg(<math simplify="true" extend="$sol" />\bigg)</mrow>
+    </md></li>
+  <li>We can now compare our simplified expression to the right-hand side and equate corresponding terms to determine <m>x</m>,
+    <md>
+      <mrow>\log_4 \bigg(<math simplify="true" extend="$sol" />\bigg) \amp= \log_4 x</mrow>
+      <mrow><math simplify="true" extend="$sol" /> \amp= x</mrow>
+    </md></li>
+</ul>
+</example>
+
+ </hint>

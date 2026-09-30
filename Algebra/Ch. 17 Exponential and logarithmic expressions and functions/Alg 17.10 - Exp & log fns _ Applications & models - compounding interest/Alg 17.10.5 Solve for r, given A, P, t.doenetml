@@ -1,0 +1,213 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: vruF7rS2YnbkXBuZwPreuD
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f0b9f58d12f4cc38
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Continuously compounding interest application &#x2D; determine the interest rate given P, A, and t.
+
+A graphing tool is provided to help with visualizing the geometry of the problem.
+
+Delete or comment out the <hint> to remove the Worked Example.
+
+*************************************************************--> 
+
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="64000" to="72000" step="1000" />
+  <selectFromSequence name="p" from="10000" to="20000" step="1000" />
+  <selectFromSequence name="t" from="6" to="20" />
+  
+  <math name="percent">ln($a/$p)*100/$t</math>
+  <number name="percentNumerical">$percent</number>
+
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>p = $p</p>
+<p>t = $t</p>
+<p>percent = $percent</p>
+<p>percentNumerical = $percentNumerical</p> -->
+<!--testing-->
+
+
+<p>Assuming continuously compounding interest, at what rate should <m>\$ $p</m> be invested so that after <m>$t</m> years, the investment will have grown to <m>\$ $a</m>?</p> 
+
+<p><em>Input your reponse as a decimal percent, rounding to the nearest <m>0.01 \;\text{percent}</m></em>.</p>
+
+
+
+
+<!--*********************************************
+            User answer input
+**********************************************--> 
+
+  
+<p><alert>Answer:</alert></p>
+<p><m>\text{Rate} = </m> <mathInput name="userRate" disabled="$ans43.creditAchieved=1"/><m>\%</m>
+  <answer name="ans43" disableAfterCorrect>
+    <description>Input your reponse as a decimal percent, rounding to the nearest 0.01 percent</description>
+    <award name="correctNumerical" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
+      <when><mathInput isResponse="true" extend="$userRate" /> = $percentNumerical</when>
+    </award>
+
+    <award name="correctSymbolic" symbolicEquality="true" simplifyOnCompare="true">
+      <when><mathInput isResponse="true" extend="$userRate" /> = $percent</when>
+    </award>
+
+    <award name="roundingError1" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true" credit="0">
+      <when><mathInput isResponse="true" extend="$userRate" /> = $percentNumerical</when>
+    </award>
+  </answer>
+</p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correctNumerical or $correctSymbolic">$correctFeedback</feedback>
+  <feedback condition="$roundingError1">It looks like you may have rounded incorrectly. Try again but keep more decimal values in your intermediate computations, or keep your solution symbolic until the last step.</feedback>
+  
+  <feedback condition="$ans43.numSubmissions > 2 and $ans43.creditAchieved != 1">
+    <div name="helpText">We need to use the formula for continuously compounding interest, 
+    <me>A = P e^{r t}</me>
+where <m>A</m> is the accrual, or value at time <m>t</m>, <m>P</m> is the Principal, and <m>r</m> is the interest rate.
+    </div>
+  </feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+<setup>
+  <number name="xmin">-5</number>
+  <number name="xmax">$t+5</number>
+  <number name="ymin">-5000</number>
+  <number name="ymax">$a + 10000</number>
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $tFinal.rawRendererValue != <text></text> and $finalAmount.rawRendererValue != <text></text></boolean>
+  <boolean name="ptCheck" allowedErrorInNumbers="0.1">$finalAmount = $$graphExpFunc($tFinal)</boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">An increasing exponential function is shown. The $graphExpFunc.styleDescriptionWithNoun has equation <m>A(t) = $eq1</m> and the $pT.styleDescriptionWithNoun is located at $pT.coords. A vertical $align.styleDescriptionWithNoun passes through the $pT.styleDescriptionWithNoun to help visually locate the point's x-coordinate. The point $result occur at the graphed function at <m>t = $tFinal</m>.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$ptCheck = true">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+
+
+  <p>Enter the given exponential function <m>A(t) = Pe^{rt}</m>:</p>
+  <p><m>A(t) = </m> <mathInput name="eq1" /></p>
+
+  <p>Check data point at final time: <m>(t, A(t)) = \bigg(</m> <mathInput name="tFinal" bindValueTo="$userTime"/><m>,</m>
+  <mathInput name="finalAmount" displayDecimals="2" padZeros="true"/>
+    <m> \bigg)</m> </p>
+
+<figure>  
+<graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="graphExpFunc" variables="t" >$eq1</function>
+  <point name="pT" coords="($tFinal, $finalAmount)" />
+  <line name="align" styleNumber="6">x = $tFinal</line>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+</aside>  
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+
+    <md>
+      <mrow>A \amp= P e^{r t} \amp\text{formula for continously compounding interest}</mrow>
+      <mrow>$a \amp= $p e^{r $t} \amp\text{substitute known information}</mrow>
+      <mrow><math name="aOverP">$a/$p</math> \amp= e^{r $t} \amp\text{divide both sides by P}</mrow>
+      <mrow>\ln \bigg(<math simplify="true" extend="$aOverP" />\bigg) \amp= \ln(e^{r $t}) \amp\text{simplify fraction and take natural log of both sides}</mrow>
+      <mrow>\ln \bigg(<math simplify="true" extend="$aOverP" />\bigg) \amp= r $t \cdot \ln(e) \amp\text{apply properties of logarithms}</mrow>
+      <mrow>\ln \bigg(<math simplify="true" extend="$aOverP" />\bigg) \amp= r $t \cdot 1 \amp\text{apply definition of ln(e)}</mrow>
+      <mrow>\frac{\ln \left(<math simplify="true" extend="$aOverP" />\right)}{$t} \amp= r \amp\text{isolate r}</mrow>
+      <mrow><math displayDecimals="6" simplify="true">$percentNumerical/100</math> \amp= r \amp\text{evaluate}</mrow>
+      <mrow><math displayDecimals="2" padZeros="true" extend="$percentNumerical" /> \% \amp= r \amp\text{convert response to a percent and round}</mrow>
+    </md>    
+<p><em>Note, do not include the <m>\%</m> symbol in your response.</em></p>
+</solution>
+</problem>
+
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+<p>Here is a similar worked example:</p> 
+<example>
+
+<p><em>Assuming continuously compounding interest, at what rate should <m>\$ $p</m> be invested so that after <m>$t</m> years, the investiment will have grown to <m>\$ $a</m>?</em></p> 
+
+<p><em>Input your reponse as a decimal percent, rounding to the nearest <m>0.01 \;\text{percent}</m></em>.</p>
+
+<setup>
+  <math name="a">55000</math>
+  <math name="p">21000</math>
+  <math name="t">25</math>
+  
+  <math name="percent">ln($a/$p)*100/$t</math>
+  <number name="percentNumerical">$percent</number>
+</setup>
+
+  
+<p><em><alert>Solution.</alert></em></p>
+<p>For our solution, we will use the definition of the 
+natural log function, as well as the
+properties of logarithms.</p>
+
+<md>
+      <mrow>A \amp= P e^{r t} \amp\text{formula for continously compounding interest}</mrow>
+      <mrow>$a \amp= $p e^{r $t} \amp\text{substitute known information}</mrow>
+      <mrow><math name="aOverP">$a/$p</math> \amp= e^{r $t} \amp\text{divide both sides by P}</mrow>
+      <mrow>\ln \bigg(<math simplify="true" extend="$aOverP" />\bigg) \amp= \ln(e^{r $t}) \amp\text{simplify fraction and take natural log of both sides}</mrow>
+      <mrow>\ln \bigg(<math simplify="true" extend="$aOverP" />\bigg) \amp= r $t \cdot \ln(e) \amp\text{apply properties of logarithms}</mrow>
+      <mrow>\ln \bigg(<math simplify="true" extend="$aOverP" />\bigg) \amp= r $t \cdot 1 \amp\text{apply definition of ln(e)}</mrow>
+      <mrow>\frac{\ln \left(<math simplify="true" extend="$aOverP" />\right)}{$t} \amp= r \amp\text{isolate r}</mrow>
+      <mrow><math displayDecimals="6" simplify="true">$percentNumerical/100</math> \amp= r \amp\text{evaluate}</mrow>
+      <mrow><math displayDecimals="2" padZeros="true" extend="$percentNumerical" /> \% \amp= r \amp\text{convert response to a percent and round}</mrow>
+    </md> 
+
+<p><em>Note, do not include the <m>\%</m> symbol in your response.</em></p>
+</example>
+</hint>

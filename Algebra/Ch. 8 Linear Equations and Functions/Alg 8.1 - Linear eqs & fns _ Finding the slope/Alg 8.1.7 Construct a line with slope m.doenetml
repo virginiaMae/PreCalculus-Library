@@ -1,0 +1,177 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: cYPB19R6QsVaLx2XKVK5Dg
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: ed7cbf122647839b
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Construct a line with a given slope. The available slopes include m = 0, but are never undefined.
+
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-6" to="6" />
+  <selectFromSequence name="b" from="-6" to="6" />
+  <selectFromSequence name="c" from="1" to="6" />
+  <selectFromSequence name="d" from="-6" to="6" />
+  <selectFromSequence name="e" from="-1" to="1" exclude="0" />
+  <math name="m" simplify="true">($d - $b)/($c$e)</math>
+  <function name="f">$m x</function>
+</setup>
+
+
+<!--testing-->     <!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>m = $m</p> -->
+<!--testing-->
+
+
+<p>Construct a line with slope <m>$m</m>. You can either type in the coordinates of the two points below, or drag them on the graph.</p>
+
+
+<!--*********************************************
+            User&#x2D;input of answer
+**********************************************-->
+
+
+
+  <p><alert>Answer:</alert></p>  
+  <p><m>P_1 = </m> 
+    <mathInput name="userP1" bindValueTo="$dragPoint1" disabled="$ans1.creditAchieved">
+      <description>Point P1 is currently at $dragPoint1.coords. Delete these coordinates and enter new ones or drag the point on the graph to adjust.</description>
+    </mathInput>
+  </p>
+  <p><m>P_2 = </m> 
+    <mathInput name="userP2" bindValueTo="$dragPoint2" disabled="$ans1.creditAchieved">
+      <description>Point P2 is currently at $dragPoint2.coords. Delete these coordinates and enter new ones or drag the point on the graph to adjust.</description>
+    </mathInput></p>
+
+<setup>
+   <span name="result">
+    <conditionalContent>
+      <case condition="$dragPoint1.x = $dragPoint2.x">is vertical</case>
+      <case condition="$userLine.slope > 0">rises  from left to right</case>
+      <case condition="$userLine.slope = 0">is horizontal</case>
+      <else>falls  from left to right</else>
+    </conditionalContent>
+  </span>
+  <number name="deltaX">
+  <conditionalContent>
+    <case condition="$dragPoint1.x > $dragPoint2.x">$dragPoint1.x - $dragPoint2.x</case>
+    <case condition="$dragPoint1.x < $dragPoint2.x">$dragPoint2.x - $dragPoint1.x</case>
+      <case condition="$dragPoint1.x = $dragPoint2.x">0</case>
+  </conditionalContent>
+  </number>
+  <number name="deltaY">
+  <conditionalContent>
+    <case condition="$dragPoint1.x > $dragPoint2.x">$dragPoint1.y - $dragPoint2.y</case>
+    <case condition="$dragPoint1.x < $dragPoint2.x">$dragPoint2.y - $dragPoint1.y</case>
+    <case condition="$dragPoint1.x = $dragPoint2.x">$dragPoint2.y - $dragPoint1.y</case>
+  </conditionalContent>
+  </number>
+</setup>
+
+
+  
+
+  <figure>
+  <graph name="g1" grid="1 1">
+      <shortDescription>This interactive graph starts in a default position until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>A line is shown passing through two points. A $dragPoint1.styleDescriptionWithNoun labelled <m>P_1</m> is located at $dragPoint1 and a $dragPoint2.styleDescriptionWithNoun labelled <m>P_2</m> is located at $dragPoint2. The line $result. Counting off the indicated gridlines from left to right, the change in <m>y</m> between the two points is $deltaY and the change in <m>x</m> between the two points is $deltaX. </description>
+  <point name="dragPoint1" fixLocation="$ans1.creditAchieved">(0,0)
+      <constrainToGrid />
+    <label><m>P_1</m></label>
+  </point>
+  <point name="dragPoint2" styleNumber="2" fixLocation="$ans1.creditAchieved">(5,0)
+      <constrainToGrid />
+    <label><m>P_2</m></label>
+  </point>
+  <line name="userLine" through="$dragPoint1 $dragPoint2" styleNumber="2" />
+</graph>
+    <caption>Interactive Graph; enter information above to see more</caption>
+  </figure>
+
+  
+<p>When you are finished constructing the line, click the button below to check your work.</p>
+<answer name="ans1" disableAfterCorrect>
+  <award><when>$userLine.slope = $m</when></award>
+</answer>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1 and $ans1.justSubmitted">$correctFeedback</feedback>
+</problem>  
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>There are an infinite number of solutions corresponding to where you place your <m>y</m>-intercept. The boring example, where the <m>y</m>-intercept is <m>0</m>, is shown below. See if you can find more interesting ones!</p>
+
+<setup>
+   <span name="result">
+    <conditionalContent>
+      <case condition="$solLine.slope > 0">rises</case>
+      <case condition="$solLine.slope = 0">is horizontal</case>
+      <else>falls</else>
+    </conditionalContent>
+  </span>
+  <number name="deltaX">
+  <conditionalContent>
+    <case condition="$solPt1.x > $solPt2.x">$solPt1.x - $solPt2.x</case>
+    <case condition="$solPt1.x < $solPt2.x">$solPt2.x - $solPt1.x</case>
+  </conditionalContent>
+  </number>
+  <number name="deltaY">
+  <conditionalContent>
+    <case condition="$solPt1.x > $solPt2.x">$solPt1.y - $solPt2.y</case>
+    <case condition="$solPt1.x < $solPt2.x">$solPt2.y - $solPt1.y</case>
+  </conditionalContent>
+  </number>
+</setup>
+
+
+  
+  <figure>
+    <graph grid="1 1">
+      <shortDescription>Please view disclosure triangle below the graph to see results </shortDescription>
+    <description>A line is shown passing through two points. A $solPt1.styleDescriptionWithNoun labelled <m>P_1</m> is located at $solPt1 and a $solPt2.styleDescriptionWithNoun labelled <m>P_2</m> is located at $$solPt2. The line $result from left to right. Counting off the indicated gridlines from left to right, the change in <m>y</m> between the two points is $deltaY and the change in <m>x</m> between the two points is $deltaX. </description>
+      <line name="solLine" fixed="true">y = $m x</line>
+      <point name="solPt1" fixed="true">(0,0)
+        <label><m>P_1</m></label>
+      </point>
+      <point name="solPt2" fixed="true" styleNumber="2">($c$e, $$f($c$e))
+        <label><m>P_2</m></label>
+      </point>
+    </graph>
+      <caption>Graph showing one possible solution line</caption>
+  </figure>
+</solution>
+<!-- </problem> -->
+

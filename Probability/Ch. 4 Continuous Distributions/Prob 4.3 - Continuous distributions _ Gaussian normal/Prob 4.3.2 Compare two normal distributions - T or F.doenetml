@@ -1,0 +1,59 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 36r5jCp5i8LLpRGAwKG6RK
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: cf32f2736b7c283d
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: 
+*************************************************************-->
+
+<problem><title />
+<setup>
+<select name="p">1 -1</select>
+<number name="q">-$p</number>
+<selectFromSequence name="m0a" from="12" to="20" />
+<number name="m0">$p $m0a</number>
+<selectFromSequence name="m1a" from="12" to="20" exclude="$m0a" />
+<number name="m1">$q $m1a</number>
+<selectFromSequence name="s" from="2" to="9" />
+</setup>
+
+  
+<!--testing-->
+<!-- <p>m0 = $m0</p>
+<p>m1 = $m1</p>
+<p>s = $s</p> -->
+<!--testing-->
+
+<p>Consider two normal distributions, one with mean <m>$m0</m> and standard deviation <m>$s</m>,
+the other with mean <m>$m1</m> and standard deviation <m>$s</m>.</p>
+  
+<p>Determine whether the following statements are <em>true</em> or <em>false</em>.</p>
+
+
+<p>a)  <answer name="ans1" inline="true" maxNumAttempts="1">
+  <label>The two distributions have the same shape. </label>
+  <choice credit="true">true</choice>
+  <choice>false</choice>
+</answer>.</p>
+
+<p>b)  <answer name="ans2" inline="true" maxNumAttempts="1">
+  <label> The two distributions are centered at the same place.</label>
+  <choice>true</choice>
+  <choice credit="true">false</choice>
+</answer>.</p>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p>True, False.
+</p>
+</solution>
+</problem>
+

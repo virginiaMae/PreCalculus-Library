@@ -1,0 +1,117 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 8ZoG3BAxWEfShkGZ1PRNrP
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 11697b0f5e9b6cb2
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given two terms in an arithmetic sequence, find the explicit formula.
+
+*************************************************************-->
+<problem><title />
+<setup>
+  <!-- <selectFromSequence name="p" from="5" to="10" />
+  <selectFromSequence name="q" from="4" to="8" />
+  <selectFromSequence name="r" from="9" to="15" />
+  <selectFromSequence name="d" from="3" to="18" />
+  <selectFromSequence name="m" from="-13" to="7" /> -->
+
+  <number name="p">9</number>
+  <number name="q">4</number>
+  <number name="r">10</number>
+  <number name="d">13</number>
+  <number name="m">6</number>
+  
+  <math name="sub2" simplify="true">$p + $q + $r</math>
+  <math name="a_sub2" simplify="true">$m + $d($q + $r)</math>
+  <math name="sub1" simplify="true">$p + $q</math>
+  <math name="a_sub1">$m + $d$q</math>
+  <math name="a_sub0">$m - $d$p</math>
+  <math name="expr">$d n + ($m - $d $p)</math>
+  <boolean name="containsN"><matchesPattern pattern="()n+()" allowImplicitIdentities="true">$userInput</matchesPattern></boolean>
+  <!--maths for incorrect responses-->
+  <math name="noA_0Ans">$d n</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>p = $p</p>
+<p>q = $q</p>
+<p>r = $r</p>
+<p>d = $d</p>
+<p>m = $m</p>
+<p>sub2 = $sub2</p>
+<p>a_sub2 = $a_sub2</p>
+<p>sub1 = $sub1</p>
+<p>a_sub1 = $a_sub1</p>
+<p>a_sub1{simplify} = $a_sub1{simplify}</p>
+<p>a_sub0{simplify} = $a_sub0{simplify}</p>
+<p>expr = $expr</p>
+<p>containsN = $containsN</p>
+<p>$ans9.responseHasBeenSubmitted</p>
+<p>noA_0Ans = $noA_0Ans</p> -->
+<!--testing-->
+  
+<p>If <m>\{a_n\}</m> is an arithmetic sequence with <m>a_{$p} = $m</m> and <m>a_{$sub2} = $a_sub2</m>, find a general expression for <m>a_n</m>. The answer should be a function of <m>n</m>.</p>
+  <p><alert>Answer:</alert> <m>a_{n} = </m>
+   <graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
+</graph></p>  
+    <!-- <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput" />  
+      <award name="correct" symbolicEquality="true" simplifyOnCompare="true" credit="1">    
+        <when>
+      $userInput=$expr
+        </when>
+      </award>
+
+       <award name="notAnEquationInN" symbolicEquality="true" simplifyOnCompare="true" credit="0">  
+        <when>
+      $containsN = false
+        </when>
+      </award>
+
+      <award name="noA_0" symbolicEquality="true" simplifyOnCompare="true" credit="0">  
+        <when>
+      $userInput = $noA_0Ans
+        </when>
+      </award>
+    </answer>
+  </p> -->
+
+
+
+
+    
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<!-- <solution>
+<ul>
+    <li>First, solve for the common difference, <m>d</m>
+      <md>
+        <mrow>d \amp= \frac{<math simplify="true" extend="$a_sub2" /> - ($m)}{<math simplify="true" extend="$sub2" /> - $p}</mrow>
+        <mrow>\amp= $d</mrow>
+      </md></li>
+    <li>Next, substitute <m>a_{$p} = $m</m> and <m>d = $d</m> in the explicit formula to solve for <m>a_0</m>
+      <md>
+        <mrow>a_n \amp= d(n) + a_0</mrow>
+        <mrow>$m \amp=$d\cdot $p + a_0</mrow>
+        <mrow><math simplify="true" extend="$a_sub0" /> \amp= a_0.</mrow>
+      </md></li>
+    <li>Since we now have <m>d</m> and <m>a_0</m>, we can write the general expression:
+      <md>
+        <mrow>a_n =\amp <math>$d n + <math simplify="true" extend="$a_sub0" /></math></mrow>
+      </md></li>
+  </ul>
+</solution> -->
+</problem>
+

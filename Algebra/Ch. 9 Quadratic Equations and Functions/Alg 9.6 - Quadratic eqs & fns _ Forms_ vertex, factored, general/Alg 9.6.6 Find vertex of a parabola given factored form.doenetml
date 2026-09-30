@@ -1,0 +1,277 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 86AUik7QSrz5chsnkVnqex
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 68d4500c1ae6e9c6
+-->
+
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Find the vertex of a parabola given factored form. Graphing tool provided for visualization of the geometry of the problem.
+The Worked Example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-8" to="8" exclude="-1 0 1" />
+  <selectFromSequence name="h" from="-6" to="6" exclude="0" />
+  <selectFromSequence name="d" from="1" to="4" exclude="$h -$h" />
+  <math name="p1" simplify="numbersPreserveOrder">x - ($h - $d)</math>
+  <math name="r" simplify="true">$h - $d</math>
+  <math name="s" simplify="true">$h + $d</math>
+  <math name="p2" simplify="numbersPreserveOrder">x - ($h + $d)</math>
+  <math name="expr" simplify="numbersPreserveOrder">$a($p1)($p2)</math>
+  <math name="k" simplify="true">-$a $d^2</math>
+  <point name="vertex">($h, $k)</point>
+  <math name="solExpr">$a($h - $r)($h - $s)</math>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>h = $h</p>
+<p>d = $d</p>
+<p>k = $k</p>
+<p>r = $r</p>
+<p>s = $s</p>
+<p>vertex = $vertex</p>
+<p>expr = $expr</p>
+<p>generalForm = $generalForm</p>
+<p>factoredGeneralForm = $factoredGeneralForm</p> -->
+<!--testing-->
+
+<p>Find the vertex of the parabola <m>y = $expr.</m></p>
+
+  
+
+  
+<p><alert>Answer: </alert> <m>V = \bigg(</m> <mathInput name="userH" disabled="$ans14.creditAchieved = 1">
+  <shortDescription>Enter x-coordinate of vertex</shortDescription>
+</mathInput>, <mathInput name="userK" disabled="$ans14.creditAchieved = 1">
+  <shortDescription>Enter y-coordinate of vertex</shortDescription>
+</mathInput>
+  <m>\bigg).</m>
+
+  <answer name="ans14" disableAfterCorrect forceFullCheckworkButton>
+    <award name="allCorrect">
+      <when>$userH = $h and $userK = $k
+      </when>
+    </award>
+
+    <award name="hIncorrect" credit="0">
+      <when>$userH != $h and $userK = $k
+      </when>
+    </award>
+
+    <award name="kIncorrect" credit="0">
+      <when>$userH = $h and $userK != $k
+      </when>
+    </award>
+
+    <award name="noChange" credit="0">
+      <when>$userH = h and $userK = k</when>
+    </award>    
+  </answer>
+</p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+  <feedback condition="$hIncorrect">Your <m>h</m> value is incorrect</feedback>
+  
+  <feedback condition="$kIncorrect">Your <m>k</m> value is incorrect</feedback>
+
+  <feedback condition="$noChange">Determine numerical values for <m>h</m> and <m>k</m>.</feedback>
+  
+  <feedback condition="$ans14.numSubmissions > 2 and $ans14.creditAchieved != 1">
+    <div name="helpText">
+      <p>We are given the equation of a parabola in <term>root form</term>
+        <me>y = a(x - r)(x - s) \;\;\;\text{root form}.</me>
+    Since quadratic equations are symmetric, we can determine the <m>x</m>-coordinate of the vertex, <m>h</m>, from the equation
+        <me>\frac{r + s}{2}.</me>
+    Once we know the <m>x</m>-coordinate of the vertex, we can simply substitute this value for <m>x</m> into the original equation to solve for the corresponding <m>y</m>-coordinate of the vertex.</p>
+    </div>
+  </feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Graphing tool</title>
+
+<setup>
+  <number name="ymax">max($k + 10, 10)</number>
+  <number name="ymin">min($k - 10, -10)</number>
+  <number name="zeroFixed" fixed="true">0</number>
+  <number copy="$ymax" name="ref1" /><number copy="$ymin" name="ref2" />
+  <parabola name="parab" through="$r1Pt $r2Pt $graphVertex"/>
+  <boolean name="info">$r1.rawRendererValue != <text></text> and $r2.rawRendererValue != <text></text> and $eq1.rawRendererValue != <text></text> and $graphH.rawRendererValue != <text></text> and $graphK.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A parabola and three points are shown on the graph. The $givenParabola.styleDescription parabola has equation <m>y = $eq1</m> and $upDown. The roots of the parabola are located at $r1Pt and $r2Pt.  The proposed vertex point is shown as a $graphVertex.styleDescriptionWithNoun and is located at $graphVertex. The proposed vertex point $result occur at the vertex of the parabola.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$graphVertex = $givenParabola.minima or $graphVertex = $givenParabola.maxima">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+  <span name="upDown">
+    <conditionalContent>
+      <case condition="$parab.a < 0">opens downward</case>
+      <else>opens upward</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+  
+<p>Graph parabola with given equation:</p> 
+  <p><m>y = </m> <mathInput name="eq1" /></p>
+
+  <p>The roots of the parabola are: <mathInput name="r1" />, <mathInput name="r2" /></p>
+
+  <p>Graph point at the proposed vertex: <m>(h,k) = \bigg(</m> <mathInput name="graphH" bindValueTo="$userH" /><m>,</m>
+  <mathInput name="graphK" bindValueTo="$userK" /><m> \bigg)</m> </p>
+
+
+<figure>
+<graph name="g1" ymax="$ref1" ymin="$ref2">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola" styleNumber="1">$eq1</function>
+  <point name="graphVertex" coords="($graphH, $graphK)" styleNumber="5"/>
+  <point name="r1Pt" styleNumber="2">($r1, $zeroFixed)</point>
+  <point name="r2Pt" styleNumber="2">($r2, $zeroFixed)</point>
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>  
+
+<p>If your solution is correct the graphed point will appear at the vertex of the parabola.</p>
+
+</aside>  
+
+  
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Solve for <m>h</m> by taking the average of the two roots, $r and $s:
+    <md>
+      <mrow>h \amp= \frac{r + s}{2}</mrow>
+      <mrow>\amp= \frac{<math>$r + $s</math>}{2}</mrow>
+      <mrow>\amp= $vertex.x</mrow>
+    </md></li>
+
+  <li>Substitute <m>x = h</m> into the original equation, and solve for <m>y</m> to determine <m>k</m>:
+    <conditionalContent>
+      <case condition="$r > 0 and $s > 0">
+        <md>
+          <mrow>y\amp= $expr</mrow>
+          <mrow>y \amp= $a($h - $r)($h - $s)</mrow>
+          <mrow>\amp= $k</mrow>
+        </md>
+      </case>
+      
+      <case condition="$r > 0 and $s &lt; 0">
+        <md>
+          <mrow>y\amp= $expr</mrow>
+          <mrow>y \amp= $a($h - $r)($h + <abs>$s</abs>)</mrow>
+          <mrow>\amp= $k</mrow>
+        </md>
+      </case>
+      
+      <case condition="$r &lt; 0 and $s > 0">
+        <md>
+          <mrow>y\amp= $expr</mrow>
+          <mrow>y \amp= $a($h + <abs>$r</abs>)($h - $s)</mrow>
+          <mrow>\amp= $k</mrow>
+        </md>
+      </case>
+      
+      <case condition="$r &lt; 0 and $s &lt; 0">
+        <md>
+          <mrow>y\amp= $expr</mrow>
+          <mrow>y \amp= $a($h + <abs>$r</abs>)($h + <abs>$s</abs>)</mrow>
+          <mrow>\amp= $k</mrow>
+        </md>
+      </case>
+    </conditionalContent> 
+  </li>
+  <li>The vertex is <m>V = $vertex.</m></li>
+</ul>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+
+<example>
+<p><em>Find the vertex of the parabola <m>y = $expr.</m></em></p>
+
+<setup>
+  <math name="a">8</math>
+  <math name="h">-3</math>
+  <math name="d">5</math>
+  <math name="p1" simplify="numbersPreserveOrder">x - ($h - $d)</math>
+  <math name="r" simplify="true">$h - $d</math>
+  <math name="s" simplify="true">$h + $d</math>
+  <math name="p2" simplify="numbersPreserveOrder">x - ($h + $d)</math>
+  <math name="expr" simplify="numbersPreserveOrder">$a($p1)($p2)</math>
+  <math name="k" simplify="true">-$a $d^2</math>
+  <point name="vertex">($h, $k)</point>
+  <math name="solExpr">$a($h - $r)($h - $s)</math>
+</setup>
+  
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li>Solve for <m>h</m> by taking the average of the two roots, $r and $s:
+    <md>
+      <mrow>h \amp= \frac{r + s}{2}</mrow>
+      <mrow>\amp= \frac{<math>$r + $s</math>}{2}</mrow>
+      <mrow>\amp= $vertex.x</mrow>
+    </md></li>
+
+  <li>Substitute <m>x = h</m> into the original equation, and solve for <m>y</m> to determine <m>k</m>:
+        <md>
+          <mrow>y\amp= $expr</mrow>
+          <mrow>y \amp= $a($h + <abs>$r</abs>)($h - $s)</mrow>
+          <mrow>\amp= $k</mrow>
+        </md>
+  </li>
+  <li>The vertex is <m>V = $vertex.</m></li>
+</ul>
+</example>
+
+  
+<p><em><alert>How to check your answer</alert></em>: Graph the parabola and verify its vertex.</p>
+
+</hint>

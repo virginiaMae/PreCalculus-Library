@@ -1,0 +1,222 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: q844Pcioo8oNmZwRdAgjbD
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: a778d8591e3c6952
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="h" from="-4" to="4" exclude="0" />
+  <selectFromSequence name="k" from="-4" to="4" exclude="0" />
+  <selectFromSequence name="r" from="2" to="5" />
+
+  <math name="exprRHS" simplify="numbersPreserveOrder">$r^2 - $h^2 - $k^2</math>
+    <math name="exprLHS" simplify="numbersPreserveOrder">x^2 + $h2 x + y^2 + $k2 y</math> 
+  <math name="expr">$exprLHS =$exprRHS</math>
+  <math name="h2" simplify="true">-2$h</math>
+  <math name="k2" simplify="true">-2$k</math>
+  <math name="step1LHSTerm1x" simplify="numbersPreserveOrder">x^2 + $h2 x</math>
+  <math name="step1LHSTerm2x">($h2/2)^2</math>
+   <math name="step1LHSTerm1y" simplify="numbersPreserveOrder">y^2 + $k2 y</math>
+  <math name="step1LHSTerm2y">($k2/2)^2</math>
+  <math name="step1LHSx">$step1LHSTerm1x + $step1LHSTerm2x</math>
+  <math name="step1LHSy">$step1LHSTerm1y + $step1LHSTerm2y</math>
+  <math name="step1RHS">$exprRHS + $step1LHSTerm2x + $step1LHSTerm2y</math>
+
+  <math name="step2LHSx" simplify="numbersPreserveOrder">(x + ($h2/2))^2</math>
+  <math name="step2LHSy" simplify="numbersPreserveOrder">(y + ($k2/2))^2</math>
+  <!--maths for incorrect answers-->
+</setup>
+
+<p>Complete the square to find the center <m>(h,k)</m> and radius <m>r</m> of the circle 
+  <me>$exprLHS = $exprRHS.</me></p>
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+<p><alert>Answer 3 parts)</alert></p>
+<p><m>\text{Center} = \bigg(</m> <mathInput name="userH" disabled="$ans21.creditAchieved = 1">
+  <shortDescription>Enter x-coordinate of the center</shortDescription></mathInput>, <mathInput name="userK" disabled="$ans21.creditAchieved = 1"><shortDescription>Enter x-coordinate of the center</shortDescription></mathInput> <m>\bigg)</m></p>
+
+<p><m>\text{radius} = </m> <mathInput name="userR" disabled="$ans21.creditAchieved = 1"/>
+
+  <answer name="ans21" disableAfterCorrect forceFullCheckworkButton>
+    <award name="allCorrect">
+      <when>$h = <mathInput isResponse="true" extend="$userH" /> and $k = <mathInput isResponse="true" extend="$userK" /> and $r = <mathInput isResponse="true" extend="$userR" /></when>
+    </award>
+    <award name="symbolic" credit="0">
+      <when>r = <mathInput isResponse="true" extend="$userR" /> and h = <mathInput isResponse="true" extend="$userH" /> and k = <mathInput isResponse="true" extend="$userK" /></when>
+    </award>
+    
+</answer></p>
+
+  
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans21.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$symbolic">Please enter numerical values for <m>h, k, r</m> that correspond to the given circle.</feedback>
+  <feedback condition="$userR != $r and $ans21.justSubmitted">Your <m>r</m> value is incorrect.</feedback>
+  <feedback condition="$userH != $h and $ans21.justSubmitted">Your <m>h</m> value is incorrect.</feedback>
+  <feedback condition="$userK != $k and $ans21.justSubmitted">Your <m>k</m> value is incorrect.</feedback>
+  <feedback condition="$ans21.numSubmissions > 2 and $ans21.creditAchieved != 1">
+    <div name="helpText">
+    <p>Using the given equation in <m>x</m> and <m>y</m>, we can rewrite the equation in standard form <me>(x - h)^2 + (y - k)^2 = r^2</me> by completing the square.</p>
+    </div>
+  </feedback>
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <math name="eq2" simplify="numberspreserveorder">(x - $userHGraph)^2 + (y - $userKGraph)^2 = $userRGraph^2</math>
+  <boolean name="info">$userHGraph.rawRendererValue != <text></text> and $userKGraph.rawRendererValue != <text></text> and $userRGraph.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two circles are shown. The thin black circle has the given equation $eq1 and the $circleGraph.styleDescriptionWithNoun has equation $eq2. The two circles $result overlay one another.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$eq1 = $eq2">do</case>
+      <else>do not</else>
+    </conditionalContent>
+  </span>
+</setup>
+  
+<p>Graph circle with given equation: <mathInput name="eq1" /></p>
+
+  
+<p>Graph circle with center and radius:</p> 
+<p><m>\text{Center} = \bigg(</m> <mathInput name="userHGraph" bindValueTo="$userH" /> , <mathInput name="userKGraph" bindValueTo="$userK" /> <m>\bigg)</m></p>
+
+<p><m>\text{radius} = </m> <mathInput name="userRGraph" bindValueTo="$userR" /></p>
+
+
+
+<figure>  
+<graph name="g1">
+<shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <conditionalContent condition="$eq1 = $expr">
+    <circle name="solGraph" radius="$r" center="($h, $k)" styleNumber="5" />
+  </conditionalContent>
+  <circle name="circleGraph" radius="$userRGraph" center="($userHGraph, $userKGraph)" />
+  <point name="userCenter" coords="$circleGraph.center"/>
+  <lineSegment endpoints="$userCenter ($circleGraph.center.x + $userRGraph, $circleGraph.center.y)"/>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+
+<p>If your solution is correct the two circles will overlay one another.</p>
+
+</aside>  
+
+ 
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+<li>Complete the square to transform the given equation into the standard form for the equation of a circle <m>(x - h)^2 + (y - k)^2 = r^2</m>:
+  <p>
+  First, add constants to each side to form perfect square trinomials in x and y</p>
+  <md>
+    <mrow>$exprLHS \amp= $exprRHS</mrow>
+    <mrow>\bigg($step1LHSx \bigg) + \bigg($step1LHSy \bigg) \amp= $step1RHS</mrow> 
+    <mrow>\bigg( $step2LHSx \bigg) + \bigg($step2LHSy \bigg) \amp= <math name="rSquared" simplify="true">$r^2</math>\;\;\text{rewrite as the squares of binomials}</mrow>
+    <mrow>$step2LHSx + $step2LHSy \amp= $r^2\;\;\text{simplify}</mrow>
+  </md></li>
+  <li>Now that we have the equation for the circle in standard form, we can read from the equation, 
+    <ul>
+      <li><m>\text{Center} = ($h,$k)</m></li>
+      <li><m>\text{radius} = $r.</m></li>
+    </ul></li>
+    
+</ul>
+    
+
+</solution>
+</problem>
+
+
+ 
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+
+<p>Here is a similar worked example:</p>    
+  <example>
+<p><em>Complete the square to find the center <m>(h,k)</m> and radius <m>r</m> of the circle </em>
+  <me>$exprLHS = $exprRHS.</me></p>
+
+<p><em><alert>Solution.</alert></em></p>
+<setup>
+  <math name="h">5</math>
+  <math name="k">7</math>
+  <math name="r">1</math>
+
+  <math name="exprRHS" simplify="numbersPreserveOrder">$r^2 - $h^2 - $k^2</math>
+  <math name="exprLHS" simplify="numbersPreserveOrder">x^2 - 2$h x + y^2 - 2 $k y</math> 
+  <math name="h2" simplify="true">-2$h</math>
+  <math name="k2" simplify="true">-2$k</math>
+  <math name="step1LHSTerm1x" simplify="numbersPreserveOrder">x^2 - 2$h x</math>
+  <math name="step1LHSTerm2x">($h2/2)^2</math>
+  <math name="step1LHSTerm1y" simplify="numbersPreserveOrder">y^2 - 2$k y</math>
+  <math name="step1LHSTerm2y">($k2/2)^2</math>
+  <math name="step1LHSx">$step1LHSTerm1x + $step1LHSTerm2x</math>
+  <math name="step1LHSy">$step1LHSTerm1y + $step1LHSTerm2y</math>
+  <math name="step1RHS">$exprRHS + $step1LHSTerm2x + $step1LHSTerm2y</math>
+
+  <math name="step2LHSx" simplify="numbersPreserveOrder">(x + ($h2/2))^2</math>
+  <math name="step2LHSy" simplify="numbersPreserveOrder">(y + ($k2/2))^2</math>
+</setup>
+
+<ul>
+<li>Complete the square to transform the given equation into the standard form for the equation of a circle <m>(x - h)^2 + (y - k)^2 = r^2</m>:
+  <p>
+  First, add constants to each side to form perfect square trinomials in x and y</p>
+  <md>
+    <mrow>$exprLHS \amp= $exprRHS</mrow>
+    <mrow>\bigg($step1LHSx \bigg) + \bigg($step1LHSy \bigg) \amp= $step1RHS</mrow> 
+    <mrow>\bigg( $step2LHSx \bigg) + \bigg($step2LHSy \bigg) \amp= <math name="rSquared" simplify="true">$r^2</math>\;\;\text{rewrite as the squares of binomials}</mrow>
+    <mrow>$step2LHSx + $step2LHSy \amp= $r^2\;\;\text{simplify}</mrow>
+  </md></li>
+  <li>Now that we have the equation for the circle in standard form, we can read from the equation, 
+    <ul>
+      <li><m>\text{Center} = ($h,$k)</m></li>
+      <li><m>\text{radius} = $r.</m></li>
+    </ul></li>
+    
+</ul>
+
+</example>
+
+</hint>
+
+
+

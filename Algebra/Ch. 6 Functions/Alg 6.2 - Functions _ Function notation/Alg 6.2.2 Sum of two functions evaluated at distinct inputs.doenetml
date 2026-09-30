@@ -1,0 +1,143 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: oB2H2F5xFEeCrmFRriwu1r
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 40aee64d79e5427c
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute the sum of two different functions evaluated at different inputs.
+
+To remove the worked example, comment out the <hint>.
+*************************************************************-->
+  <problem><title />
+  <setup>
+    <select name="s" numToSelect="2">
+      <option><function>x^2</function></option>
+      <option><function>x + $c</function></option>
+      <option><function>$d x</function></option>
+      <option><function>x/$e</function></option>
+      <option><function>x/2</function></option>
+      <option><function>$e - x</function></option>
+    </select>
+    <function name="f" extend="$s[1]"/>
+    <function name="g" extend="$s[2]"/>
+    
+    <selectFromSequence name="s2" from="1" to="8" numToSelect="2" withReplacement="true" />
+    <math name="a" extend="$s2[1]"/>
+    <math name="b" extend="$s2[2]"/>
+    <selectFromSequence name="s3" numToSelect="3" from="-10" to="10" exclude="0" />
+    <math name="c" extend="$s3[1]"/>
+    <math name="d" extend="$s3[2]"/>
+    <math name="e" extend="$s3[3]"/>
+    
+    <math name="sol" simplify="true">$$f($a) + $$g($b)</math>
+  </setup>
+  
+  
+  <!--testing-->
+  <!-- <p>a = $a</p>
+  <p>b = $b</p>
+  <p>c = $c</p>
+  <p>d = $d</p>
+  <p>f = $f</p>
+  <p>g = $g</p>
+  <p>sol = $sol</p> -->
+  <!--testing-->
+  
+  
+  <p>Given the functions,
+    <md>
+      <mrow>f(x) \amp= <math simplify="numbersPreserveOrder" extend="$f.formula" /></mrow> 
+    <mrow>g(x) \amp= <math simplify="numbersPreserveOrder" extend="$g.formula" /></mrow>
+    </md>
+    evaluate <m name="expr">f($a) + g($b)</m>.</p>
+  
+  <p><alert>Answer: </alert> <m>f($a) + g($b) = </m> 
+    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="mi" />
+      <award name="allCorrect">
+        <when>$mi = $sol</when>
+      </award>
+    </answer>
+  </p>
+  
+  
+  
+  
+  
+  <!--*********************************************
+              Feedbacks
+  **********************************************-->
+  <setup>
+    <select name="correctFeedback" type="text">
+      <option>Awesome!</option>
+      <option>Great job!</option>
+      <option>Fantastic!</option>
+      <option>Nice work!</option>
+      <option>Amazing!</option>
+      <option>Excellent!</option>
+      <option>Right on!</option>
+      <option>Perfect!</option>
+    </select>
+  </setup>
+    <feedback condition="$allCorrect">$correctFeedback</feedback>
+  
+ 
+  
+  <!--*********************************************
+              Solution
+  **********************************************-->
+  <solution>
+  <p><m>$expr = $sol</m></p>
+  </solution>
+  </problem>
+  
+ 
+ 
+  <!--*********************************************
+              Hint
+  **********************************************-->
+  <hint name="helpSection"><title>Worked Example</title>
+  
+  <p>Here is a similar worked example:</p> 
+  
+  <example>
+  <setup>
+    <function name="f">x^3</function>
+    <function name="g">3x - 1</function>
+    <math name="a">-1</math>
+    <math name="b">7</math>
+    <math name="sol" simplify="true">$$f($a) + $$g($b)</math>
+  </setup>
+  
+  
+  <p><em>Given the functions,
+    <md>
+      <mrow>f(x) \amp= <math simplify="numbersPreserveOrder" extend="$f.formula" /></mrow> 
+    <mrow>g(x) \amp= <math simplify="numbersPreserveOrder" extend="$g.formula" /></mrow>
+    </md>
+    evaluate <m name="expr">f($a) + g($b).</m></em></p>
+  
+    
+  <p><em><alert>Solution.</alert></em></p>
+  <ul>
+    <li><p>We are asked to evaluate the function <m>f</m> at the input value <m>$a</m>, and also evaluate the function <m>g</m> at the input value <m>$b</m>. Our final step will be to add those two function output values to obtain our result, <m>f($a) + g($b)</m>.</p>
+    </li>
+    <li><p>To evaluate <m>f($a)</m>, we substitute <m>$a</m> in for the independent variable, <m>x</m>
+      <me>f($a) = ($a)^3 = <math name="fOfa" simplify="true">$a^3</math></me></p>
+    </li>
+    <li><p>To evaluate <m>g($b)</m>, we substitute <m>$b</m> in for the independent variable, <m>x</m>
+      <me>g($b) = 3($b) - 1 = <math name="gOfb" simplify="true">3$b - 1</math></me></p>
+    </li>
+    <li><p>Our final result is
+      <me>f($a) + g($b) = $fOfa + $gOfb = $sol.</me></p>
+    </li>
+  </ul>
+  </example>
+  
+
+  </hint>
+ 

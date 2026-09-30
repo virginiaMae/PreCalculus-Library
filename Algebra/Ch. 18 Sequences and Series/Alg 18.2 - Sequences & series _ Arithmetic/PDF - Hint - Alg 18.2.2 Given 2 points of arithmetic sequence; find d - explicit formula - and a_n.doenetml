@@ -1,0 +1,211 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 3mbWytyuNhi5ezspVgmtpX
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: b9805d772e257a07
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given two points of an arithmetic sequence, find the common difference, the explicit formula, and a specific given term in the sequence. Graphing tool provided for visualizing the geometry of the problem.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="2" to="4" />
+  <selectFromSequence name="b" from="5" to="8" />
+  <selectFromSequence name="d" from="-4" to="4" exclude="0 1 -1" />
+  <selectFromSequence name="a0" from="-3" to="5" />
+  <selectFromSequence name="n" from="3" to="15" exclude="$b $a" />
+  <function name="f" styleNumber="6">$d x + $a0</function>
+  <math name="x_a" simplify="true">$a $d + $a0</math>
+  <math name="x_b" simplify="true">$b $d + $a0</math>
+  <math name="x_n" simplify="true">$n $d + $a0</math>
+
+  
+  <number name="xmax1">max($n + 6, 6)</number>
+  <number name="ymin1">$a0 - 6</number>
+  <number name="ymax1">max($x_n + 2 $d, $x_b + 2 $d)</number>
+
+  <number name="xmax2">max($n + 6, 6)</number>
+  <number name="ymax2">max($a0 + 6, 6)</number>
+  <number name="ymin2">min($x_n + 2$d, $x_b + 2$d)</number>
+  <math name="expr" simplify="numberspreserveorder">$d n + $a0</math>
+  <boolean name="containsN"><matchesPattern pattern="()n+()" allowImplicitIdentities="true">$user_expr</matchesPattern></boolean>
+  <!--maths for incorrect responses-->
+  <math name="noA_0Ans">$d n</math>
+</setup>
+
+<!--******************************************************
+            Begin testing
+*******************************************************-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>d = $d</p>
+<p>a0 = $a0</p>
+<p>n = $n</p>
+<p>x_a = $x_a</p>
+<p>x_b = $x_b</p>
+<p>x_n = $x_n</p>
+<p>f.formula = $f.formula</p>
+<p>f(n) = $$f($n)</p>
+
+
+<p>expr = $expr</p>
+<p>containsN = $containsN</p>
+<p>$ans1.responseHasBeenSubmitted</p>
+<p>noA_0Ans = $noA_0Ans</p> -->
+<!--******************************************************
+            End testing
+*******************************************************-->
+
+
+<!-- 
+<p>In an arithmetic sequence, <m>a_{$a} = $x_a</m> and <m>a_{$b} = $x_b</m>. Find:</p>
+<ol>
+  <li>the common difference, <m>d</m></li>
+  <li>a general expression for <m>a_n</m></li>
+  <li><m>a_{$n}</m></li>
+</ol> -->
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->  
+
+<!-- <p><alert>Answer (circle all 3 responses):</alert></p> -->
+
+    <!-- <answer name="ans1" disableAfterCorrect="true">
+      <award name="correct">    
+        <when>
+      $user_d = $d and $user_expr = $expr and $user_a_n = $x_n
+        </when>
+      </award>
+    </answer></p> -->
+
+<!-- <graph displayXAxis="false" displayYAxis="false" aspectRatio="2" size="full" showNavigation="false">
+</graph>
+ -->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<!-- <solution>
+<ol>
+  <li><nbsp /><nbsp /><m>d = $d</m></li>
+  <li><nbsp /><nbsp /><m>a_n = $expr</m></li>
+  <li><nbsp /><nbsp /><m>a_{$n} = $x_n</m></li>
+</ol>
+</solution>-->
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<!-- <section boxed name="helpSection"><title>Worked Example</title>
+ -->
+<section><title/>
+<example name="ex"><title>Worked Example, cont.</title>
+<setup>
+  <number name="a">5</number>
+  <number name="b">8</number>
+  <number name="d">5</number>
+  <number name="a0">6</number>
+  <number name="n">12</number>
+  <function name="f" styleNumber="6">$d x + $a0</function>
+  <math name="x_a" simplify="true">$a $d + $a0</math>
+  <math name="x_b" simplify="true">$b $d + $a0</math>
+  <math name="x_n" simplify="true">$n $d + $a0</math>
+
+  
+  <number name="xmax1">max($n + 6, 6)</number>
+  <number name="ymin1">$a0 - 6</number>
+  <number name="ymax1">max($x_n + 2 $d, $x_b + 2 $d)</number>
+
+  <math name="expr" simplify="numberspreserveorder">$d n + $a0</math>
+</setup>
+
+  
+<!-- <p><em>In an arithmetic sequence, <m>a_{$a} = $x_a</m> and <m>a_{$b} = $x_b</m>. Find:</em></p>
+<ol level="2">
+  <li>the common difference, <m>d</m></li>
+  <li>a general expression for <m>a_n</m></li>
+  <li><m>a_{$n}</m></li>
+</ol> -->
+
+  <ul>
+    <li hide><alert><em>Solution.</em></alert>First, compute the common difference <m>d</m>
+      <md>
+        <mrow>d \amp= \frac{a_{$b} - a_{$a}}{$b - $a}</mrow>
+        <mrow>\amp= \frac{$x_b - $x_a}{$b - $a}</mrow>
+        <mrow>\amp= $d</mrow>
+      </md></li>
+    <li hide><p>When we write the explicit formula, substituting the value we've just computed for <m>d</m>, we see that we still need to compute <m>a_0</m> to obtain a complete formula.
+      <m>a_n = $d n + a_0</m>
+      To do this, we can substitute the information given in the problem for either sequence term. We'll use the term for <m>a_{$a}</m>
+      <md>
+        <mrow>$x_a \amp= $d ($a) + a_0</mrow>
+        <mrow><math simplify="true">$x_a - $d $a </math>\amp= a_0</mrow>
+      </md>
+      So, our general formula is now <m>a_n = $expr.</m></p>
+    </li>
+    <!-- <li><p>Its a good moment to stop and graph our sequence using the graphing tool:</p>
+
+<setup>
+  <function name="graphFunc" variables="n" styleNumber="6">$graphExpr</function>
+   <point name="sample" styleNumber="2"/>
+</setup>
+
+  <p>Plot known points of the sequence:</p>
+  <p>1. Term number $a of the sequence has value: <mathInput name="userValue1" prefill="$x_a"  disabled/></p>
+  <p>2. Term number $b of the sequence has value: <mathInput name="userValue2" prefill="$x_b" disabled/></p>
+  <p>Plot general expression for <m>a_n</m></p>
+  <p><m>a_n = </m><mathInput name="graphExpr" prefill="$expr"  disabled/></p>
+  <p>Check <m>a_{$n} = </m><mathInput name="graph_x_n" prefill="$x_n" disabled/></p>
+
+
+<graph xmin="-5" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">
+    <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>Two given sequence points are each graphed as a $sample.styleDescriptionWithNoun. Furthermore, a sequence of points are shown that trace out a straight line as defined by the general expression you provided. This line passes through the two given sequence points. The value you provided for sequence number 12 does lie on this straight line.</description>
+  <point layer="2" styleNumber="2" labelPosition="lowerright">($a, $userValue1)
+    <label><m>a_{$a}</m></label>
+  </point>
+  <point layer="2" styleNumber="2" labelPosition="lowerright">($b, $userValue2)
+    <label><m>a_{$b}</m></label>
+  </point>
+  <point layer="2" styleNumber="2" labelPosition="lowerright">(0, $$graphFunc(0))
+    <label><m>a_0</m></label>
+  </point>
+  $graphFunc
+  <point layer="2" coords="($n, $graph_x_n)" labelPosition="lowerright">
+    <label><m>a_{$n}</m></label>
+  </point>
+
+  <repeatForSequence from="0" to="max($n, $b+1)" valueName="i">
+    <point styleNumber="6">($i, $$graphFunc($i))</point>
+  </repeatForSequence>
+</graph>
+
+      
+  We are on the right track, because the given sequence terms match the pattern generated by our formula.
+    </li> -->
+    <li><p>Finally, compute <m>a_{$n}</m>
+      <md>
+        <mrow>a_{$n} \amp= $d ($n) + $a0</mrow>
+        <mrow>\amp= $x_n</mrow>
+      </md></p>
+    </li>
+     
+  </ul>
+</example> 
+</section>
+<!-- </section> -->
+

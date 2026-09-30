@@ -1,0 +1,50 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: dZqiSusrAtm2iJ7ienCVMT
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 579d9ef0c08dc857
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Riddle about the ages of children in a family; application of an arithmetic sequence.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title></title>
+<setup>
+  <!-- <selectFromSequence name="x" from="3" to="5"/>
+  <selectFromSequence name="n" from="2" to="4"/>
+  <selectFromSequence name="y" from="2" to="11"/> -->
+  <number name="x">4</number>
+  <number name="n">2</number>
+  <number name="y">6</number>
+  <math name="A" simplify>$x($y + ($x - 1)$n / 2)</math>
+  <math name="youngest" simplify>$y</math>
+  <math name="oldest" simplify>$y + ($x - 1) $n</math>
+</setup>
+
+
+<p>There are <m>$x</m> children in a family. They were all born <m>$n</m> years apart from one another, and the sum of their ages is $A.</p>
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->  
+
+  
+<p><alert>Answer (1 of 2):</alert> What is the age of the youngest? </p>
+<p><alert>Answer (2 of 2):</alert> What is the age of the oldest? </p>
+
+<graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
+</graph>
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<!-- <solution>
+  <p>Youngest: $youngest</p>
+  <p>Oldest: $oldest</p>
+</solution> -->
+</problem>

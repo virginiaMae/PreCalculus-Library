@@ -1,0 +1,148 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: dCVKvW154YAonSYoSYj3rF
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: f980ae7390231be8
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Convert from polar to Cartesian coordinates. Graphing tool provided for visualization of the geometry of the problem. Approximate answers to 2 decimal places.
+
+*************************************************************-->
+<problem><title />
+<setup>
+<selectFromSequence name="r" from="5" to="25" />
+<selectFromSequence name="a" from="0" to="23" />
+<selectFromSequence name="b" from="1" to="14" />
+<math name="Theta" simplify="true">15$a + $b</math>
+<math name="x" simplify="true">$r cos($Theta pi/180)</math>
+<math name="y" simplify="true">$r sin($Theta pi/180)</math>
+<math name="usedDegX">$r cos($Theta)</math>
+<math name="usedDegY">$r sin($Theta)</math>
+<number name="xn" displayDecimals="2" padZeros="true">$x</number>
+<number name="yn" displayDecimals="2" padZeros="true">$y</number>
+<number name="zeroFixed" fixed="true">0</number>
+</setup>
+  
+<!--testing-->
+
+
+<!--testing-->
+
+<p>Convert from polar coordinates to Cartesian coordinates.  Round answers to the nearest <m>0.01</m>.</p>
+<md>
+  <mrow>r &amp;= $r</mrow>
+  <mrow>\theta &amp;= $Theta^{\circ}</mrow>
+</md>
+
+
+  
+<p><alert>Answer (1 of 2): </alert>
+  <mathInput name="userX" disabled="$ans1.creditAchieved">
+    <label><m>x = </m></label>
+  </mathInput>
+</p>
+<p><alert>Answer (2 of 2): </alert> <mathInput name="userY" disabled="$ans1.creditAchieved">
+  <label><m>y = </m></label>
+</mathInput>
+  
+  <answer name="ans1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" disableAfterCorrect>
+     <award name="correct1">
+      <when>$userX = $x and $userY = $y</when>
+    </award>
+  </answer></p>
+  
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+  <boolean name="xIncorrect" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userX != $x</boolean>
+  <boolean name="yIncorrect" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">$userY != $y</boolean>
+</setup>
+  <feedback condition="$correct1 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$xIncorrect and $ans1.justSubmitted">Your response for <m>x</m> is incorrect.</feedback>
+  <feedback condition="$yIncorrect and $ans1.justSubmitted">Your response for <m>y</m> is incorrect.</feedback>
+  <feedback condition="($userX = $usedDegX and $ans1.responseHasBeenSubmitted) or ($userY = $usedDegY and $ans1.responseHasBeenSubmitted)">If entering your response as a mathematical expression, you need to express the angle in radians. Alternatively, you can provide a numerical answer.</feedback>
+  
+
+
+
+<!--*********************************************
+          Graphing Tool
+**********************************************-->
+<aside><title>Optional Graphing Tool</title>
+<setup>
+  <boolean name="info">$userTheta.rawRendererValue != <text></text> and $userR.rawRendererValue != <text></text>  and $userXGraph.rawRendererValue != <text></text>  and $userYGraph.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A $userV.styleDescriptionWithNoun is shown on a polar grid. This vector has its tail at the origin, and its head is pointing at an angle of $userTheta degrees. The magnitude of the vector is $userR. Two line segments are also drawn to illustrate the x and y-coordinates provided. A horizontal $userXSeg.styleDescriptionWithNoun is drawn from the origin to the point <m>($userXGraph, 0)</m>. From the end of this horizontal segment, a vertical $userYSeg.styleDescriptionWithNoun is drawn to the point <m>($userXGraph, $userYGraph)</m>. This endpoint of the vertical line segment $result line up with the head of the vector.</case>
+    </conditionalContent>
+  </span>
+  <boolean name="headMatch" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute>($userXGraph, $userYGraph) = $userV.head</boolean>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$headMatch">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+<p><mathInput name="userR"><label><m>r = </m></label></mathInput>, <mathInput name="userTheta"><label><m>\theta = </m></label></mathInput><m>^{\circ}</m> <em>enter in degrees</em></p>
+<p><mathInput name="userXGraph" bindValueTo="$userX">
+  <label>Check <m>x</m>-coord: </label></mathInput>,  <mathInput name="userYGraph" bindValueTo="$userY"><label>Check <m>y</m>-coord:</label></mathInput></p>
+<p><em>Note: Symbolic expressions are accepted for the <m>x</m> and <m>y</m>-coordinates, however, you must enter the angles in these expressions in radians.</em></p>
+
+<figure>
+  <graph xmin="-26" xmax="26" ymin="-26" ymax="26">
+    <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+    <point name="pT" hide="true" coords="($zeroFixed, $zeroFixed)" />
+    <point name="pH" styleNumber="5" coords="($userR cos($userTheta pi/180), $userR sin($userTheta pi/180))" hide/>
+
+    <vector name="userV" head="$pH" tail="$pT" />
+    <angle name="userThetaG" degrees="$userTheta" radius="0.2 $userR">
+      <label><m>\theta</m></label>
+    </angle>
+    <circle name="userRCirc" styleNumber="6" center="$pT" fixed="true" radius="$userR" />
+    <repeatForSequence from="2" to="40" step="2" name="radii" valueName="i"><circle center="$pT" radius="$i" styleNumber="6" /></repeatForSequence>
+    <repeatForSequence from="1" to="5" name="diagonalsQ1" valueName="i"><line slope="tan($i pi/12)" through="$pT" styleNumber="6" /></repeatForSequence>
+    <repeatForSequence from="1" to="5" name="diagonalsQ2" valueName="i"><line slope="-tan($i pi/12)" through="$pT" styleNumber="6" /></repeatForSequence>
+    <lineSegment name="userXSeg" endpoints="$pT ($userXGraph, 0)" fixLocation="true" styleNumber="3" />
+    <lineSegment name="userYSeg" endpoints="($userXGraph,0) ($userXGraph, $userYGraph)" fixLocation="true" styleNumber="2" />
+  </graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+
+</aside>
+
+  
+
+
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>  
+<p><m>x = $xn</m></p>
+<p><m>y = $yn</m></p>
+</solution>
+</problem>
+
+

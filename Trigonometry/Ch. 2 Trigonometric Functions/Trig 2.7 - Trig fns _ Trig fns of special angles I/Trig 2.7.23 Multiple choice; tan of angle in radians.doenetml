@@ -1,0 +1,216 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: mWUaUKM4BU3fqu4nDAN7BT
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 98197f059d0286eb
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Multiple choice, determine the cosine of a standard unit circle
+angle ranging from &#x2D;360 to 360 degrees. Unit circle widget provided.
+*************************************************************-->
+
+<problem><title />
+<setup>  
+ <select name="s1">
+<!--  Q1   -->
+    <option>
+      <math>0</math>
+      <math>0</math>
+    </option>
+     <option>
+      <math>pi/6</math>
+      <math>sqrt(3)/3</math>
+    </option>
+    <option>
+      <math>pi/4</math>
+      <math>1</math>
+    </option>
+     <option>
+      <math>pi/3</math>
+      <math>sqrt(3)</math>
+    </option>
+     <option>
+      <math>pi/2</math>
+      <math>undefined</math>
+    </option>
+<!--  Q2   variants-->
+    <option>
+      <math>2pi/3</math>
+      <math>-sqrt(3)</math>
+    </option>
+    <option>
+      <math>3pi/4</math>
+      <math>-1</math>
+    </option>
+    <option>
+      <math>5pi/6</math>
+      <math>-sqrt(3)/3</math>
+    </option>
+<!--  Q3+ -->
+    <option>
+      <math>pi</math>
+      <math>0</math>
+    </option>
+    <option>
+      <math>7pi/6</math>
+      <math>sqrt(3)/3</math>
+    </option>
+    <option>
+      <math>5pi/4</math>
+      <math>1</math>
+    </option>
+    <option>
+      <math>4pi/3</math>
+      <math>sqrt(3)</math>
+    </option>
+    <option>
+      <math>3pi/2</math>
+      <math>undefined</math>
+    </option>
+<!--  &#x2D;Q2 / &#x2D;Q3  -->
+    <option>
+      <math>-pi</math>
+      <math>0</math>
+    </option>
+    <option>
+      <math>-7pi/6</math>
+      <math>-sqrt(3)/3</math>
+    </option>
+    <option>
+      <math>-3pi/4</math>
+      <math>1</math>
+    </option>
+    <option>
+      <math>-2pi/3</math>
+      <math>sqrt(3)</math>
+    </option>
+    <option>
+      <math>-pi/2</math>
+      <math>undefined</math>
+    </option>
+<!--  Q4+   variants -->
+    <option>
+      <math>5pi/3</math>
+      <math>-sqrt(3)</math>
+    </option>
+    <option>
+      <math>7pi/4</math>
+      <math>-1</math>
+    </option>
+    <option>
+      <math>11pi/6</math>
+      <math>-sqrt(3)/3</math>
+    </option>
+    <option>
+      <math>2pi</math>
+      <math>0</math>
+    </option>
+<!--  Q4&#x2D;   variants  -->
+  <option>
+      <math>-pi/3</math>
+      <math>-sqrt(3)</math>
+    </option>
+    <option>
+      <math>-pi/4</math>
+      <math>-1</math>
+    </option>
+    <option>
+      <math>-pi/6</math>
+      <math>-sqrt(3)/3</math>
+    </option>
+    <option>
+      <math>-2pi</math>
+      <math>0</math>
+    </option>
+  </select>
+<vector name="choices">
+  (-sqrt(3), -1, -sqrt(3)/3, 0, sqrt(3)/3, 1, sqrt(3))
+</vector>      
+<math name="theta" extend="$s1[1][1]"/>
+<math name="sol" extend="$s1[1][2]"/>
+</setup>
+  
+<!--testing-->
+<!-- <p>theta = $theta</p>
+<p>sol = $sol</p>
+<p>choices.displacement[1] = $choices.displacement[1]</p> 
+<p>Answer check: <boolean>tan($theta) = $sol</boolean></p>
+<p>correctSelected = $correctSelected{hide='false'}</p> -->
+<!--testing-->
+
+
+<setup>
+<boolean name="correct1" allowedErrorInNumbers="0.001">$sol = $choices.displacement[1]</boolean>
+<boolean name="correct2" allowedErrorInNumbers="0.001">$sol = $choices.displacement[2]</boolean>
+<boolean name="correct3" allowedErrorInNumbers="0.001">$sol = $choices.displacement[3]</boolean>
+<boolean name="correct4" allowedErrorInNumbers="0.001">$sol = $choices.displacement[4]</boolean>
+<boolean name="correct5" allowedErrorInNumbers="0.001">$sol = $choices.displacement[5]</boolean>
+<boolean name="correct6" allowedErrorInNumbers="0.001">$sol = $choices.displacement[6]</boolean>
+<boolean name="correct7" allowedErrorInNumbers="0.001">$sol = $choices.displacement[7]</boolean>
+<boolean name="correct8" allowedErrorInNumbers="0.001">$sol = undefined</boolean>
+</setup>
+
+
+  
+<p><m><math>tan($theta)</math> = </m></p>
+<answer name="ans1" disableAfterCorrect maxNumAttempts="3">
+<choice credit="$correct1"><m>\displaystyle{$choices.displacement[1]}</m></choice>
+<choice credit="$correct2"><m>\displaystyle{$choices.displacement[2]}</m></choice>
+<choice credit="$correct3"><m>\displaystyle{$choices.displacement[3]}</m></choice>
+<choice credit="$correct4"><m>\displaystyle{$choices.displacement[4]}</m></choice>
+<choice credit="$correct5"><m>\displaystyle{$choices.displacement[5]}</m></choice>
+<choice credit="$correct6"><m>\displaystyle{$choices.displacement[6]}</m></choice>
+<choice credit="$correct7"><m>\displaystyle{$choices.displacement[7]}</m></choice>
+<choice credit="$correct8"><m>\text{undefined}</m></choice>
+</answer>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<m><math>tan($theta)</math> = </m>
+  <conditionalContent>
+    <case condition="$correct8"><m>\text{undefined}</m></case>
+    <else><m>$sol</m></else>
+  </conditionalContent>
+</solution>
+</problem>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

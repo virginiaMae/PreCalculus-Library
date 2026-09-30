@@ -1,0 +1,228 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: az8b3fJitUNgJ5oS5dW7eP
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 8dc485f226bc0b7f
+-->
+
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given x&#x2D;intercepts/roots of a parabola, determine the coefficients b, c of the equation in general form, a = 1. Graphing tool provided for visualization of the geometry of the problem.
+The Worked Example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <selectFromSequence name="s1" numToSelect="2" from="-10" to="10" />
+  <math name="r" extend="$s1[1]"/>
+  <math name="s" extend="$s1[2]"/>
+  <math name="expr" simplify="numbersPreserveOrder">(x - $r)(x - $s)</math>
+  <function name="f">$expr</function>
+  <math name="b" simplify="true">-$r + -$s</math>
+  <math name="c" simplify="true">$r$s</math>
+  <math name="vx">-$b/2</math>
+  <math name="fy">$$f($vx)</math>
+  <math name="combinedUserAns">x^2 + $userB x + $userC</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>r = $r</p>
+<p>s = $s</p>
+<p>yIntercept = $yIntercept{simplify}</p>
+<p>b = $b</p>
+<p>c = $c</p> -->
+<!--testing-->
+
+<p>A quadratic polynomial of the form <me>y = x^2 + bx +c</me> has <m>x</m>-intercepts at <m>x = $r</m> and <m>x = $s</m>. Find the coefficients <m>b</m> and <m>c</m>.</p>
+
+
+  
+<p><alert>Answer: </alert> <m>y = x^2 + </m> <mathInput name="userB" disabled="$ans12.creditAchieved = 1">
+  <description>Enter <m>b</m> value, or coefficient for <m>x</m> term</description>
+</mathInput>
+  <m>x + </m> <mathInput name="userC" disabled="$ans12.creditAchieved = 1">
+    <description>Enter <m>c</m> value, or constant term</description>
+  </mathInput>
+  <answer name="ans12" forceFullCheckworkButton disableAfterCorrect>
+    <award name="allCorrect">
+      <when><mathInput isResponse="true" extend="$userB" /> = $b and <mathInput isResponse="true" extend="$userC" /> = $c</when>
+    </award>
+
+    <award name="bCorrect" credit="0">
+      <when><mathInput isResponse="true" extend="$userB" /> = $b and <mathInput isResponse="true" extend="$userC" /> != $c</when>
+    </award>
+
+    <award name="cCorrect" credit="0">
+      <when><mathInput isResponse="true" extend="$userB" /> != $b and <mathInput isResponse="true" extend="$userC" /> = $c</when>
+    </award>
+
+    <award name="noChange" credit="0">
+      <when><mathInput isReponse="true" extend="$userB" /> = b and <mathInput isResponse="true" extend="$userC" /> = c</when>
+    </award>
+    
+  </answer>
+</p>
+
+<p>Your equation is: <m>y = <math simplify="numbersPreserveOrder" extend="$combinedUserAns" /></m></p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+
+  <feedback condition="$bCorrect">Your <m>c</m> value is incorrect</feedback>
+  <feedback condition="$cCorrect">Your <m>b</m> value is incorrect</feedback>
+  <feedback condition="$noChange">Substitute numerical values in for the parameters <m>b</m> and <m>c</m>.</feedback>
+  <feedback condition="$ans12.numSubmissions > 2 and $ans12.creditAchieved != 1">
+    <div name="helpText">
+      <p>Since we are given that <m>a = 1</m>, we can write the given equation in root form (recall that an <m>x</m>-intercept is the same thing as a root). Expand the root form equation to obtain a quadratic equation in general form.</p>
+    </div>
+  </feedback>
+
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+<setup>
+  <number name="ymin">min($fy - 10, -10)</number>
+  <number name="xmin">min($r - 10, $s - 10, -10)</number>
+  <number name="ymax">max($fy + 10, 10)</number>
+  <number name="xmax">max($r + 10, $s + 10, 10)</number>
+  <number name="zeroFixed" fixed="true">0</number>
+  <boolean name="info">$r1.rawRendererValue != <text></text> and $r2.rawRendererValue != <text></text> and $eq2.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two parabolas and several points are shown. The given parabola is shown as a $givenParabola.styleDescription function and has equation <m>y = $eq1</m>. There is a $r1Pt.styleDescriptionWithNoun at $r1Pt and another $r2.stleDescriptionWithNoun at $r2Pt. These points occur at the roots, or x-intercepts of the given parabola. The $overlayParabola.styleDescription parabola has equation <m>y = $eq2</m>. The two parabolas $result overlay each other.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$givenParabola = $overlayParabola">do</case>
+      <else>do not</else>
+    </conditionalContent>
+  </span>
+</setup>
+<setup><number copy="$ymin" name="ref1" /><number copy="$ymax" name="ref2" /><number copy="$xmin" name="ref3" /><number copy="$xmax" name="ref4" /></setup>
+  
+
+<p>The roots of the parabola are: <mathInput name="r1" />, <mathInput name="r2" /></p>
+
+<p>Since we know that the equation takes the form
+   <m>y = x^2 +bx + c</m>, we also
+  know that <m>a = </m>
+  <answer inline="true" weight="0">
+    <choice credit="1">1</choice>
+    <choice>0</choice>
+    <choice>100</choice>
+  </answer>
+    .</p>  
+    <p>Therefore, the equation of the
+  parabola in <term>root form</term> is:
+  <m>y = </m> <math name="eq1" simplify>(x - $r1)(x - $r2)</math>
+  </p>
+
+  <p>Graph parabola with proposed equation in general form:
+    <m>y = </m> <mathInput name="eq2" /></p>
+
+<figure>
+<graph name="g1" ymin="$ref1" ymax="$ref2" xmin="$ref3" xmax="$ref4">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola">$eq1</function>
+  <point name="r1Pt" styleNumber="2">($r1, $zeroFixed)</point>
+  <point name="r2Pt" styleNumber="2">($r2, $zeroFixed)</point>
+  <function name="overlayParabola" styleNumber="2">$eq2</function>
+</graph>
+  <caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+
+<me>\text{General Form:} y = ax^2 + bx + c</me>
+
+
+<p>If your solution is correct the two parabolas will overlay each other.</p>
+
+</aside>  
+
+  
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li><p>Since we are told that the parabola has an equation of the form <m>y = x^2 + bx + c</m>, we know that <m>a = 1</m> and therefore the equation can be expressed in root form as 
+  <me>y = $expr</me></p></li>
+
+  <li><p>The final equation in general form is then
+    <me>y = <math simplify="true">x^2 + $b x + $c</math>.</me>
+  </p>
+  </li>
+</ul>
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+
+<section><title />
+
+<p>Here is a similar worked example:</p>  
+<p><em>A quadratic polynomial of the form <m>y = x^2 + bx +c</m> has <m>x</m>-intercepts at <m>x = 12</m> and <m>x = -2</m>. Find the coefficients <m>b</m> and <m>c</m>.</em></p>
+
+
+<setup>
+  <math name="r">12</math>
+  <math name="s">-2</math>
+  <math name="expr" simplify="numbersPreserveOrder">(x - $r)(x - $s)</math>
+  <math name="b" simplify="true">-$r + -$s</math>
+  <math name="c" simplify="true">$r$s</math>
+  <math name="yIntercept" simplify="true">$r$s</math>
+</setup>
+
+  
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li><p>Since we are told that the parabola has an equation of the form <m>y = x^2 + bx + c</m>, we know that <m>a = 1</m> and therefore the equation can be expressed in root form as 
+  <me>y = $expr</me></p></li>
+  <li><p>Expand the expression to obtain the quadratic equation in general form:</p>
+    <md>
+      <mrow>y \amp= $expr</mrow>
+      <mrow> \amp=<math expand="true" extend="$expr" /></mrow>
+    </md></li>
+</ul>
+ 
+</section>
+
+  
+<p><em><alert>How to check your answer</alert></em>: Graph two parabolas. Express the first parabola using the root form equation. Graph the second parabola using your final, general form equation. The two parabolas should overlay.</p>
+ </hint>
+  
+
+

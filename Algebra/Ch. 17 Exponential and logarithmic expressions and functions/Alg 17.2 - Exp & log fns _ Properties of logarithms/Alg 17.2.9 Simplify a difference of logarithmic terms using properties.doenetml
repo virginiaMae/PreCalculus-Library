@@ -1,0 +1,140 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: pDVUkyFKFzhbeUqERJg8G6
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 54db92a7f6dcdd44
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem involves application of properties of logarithms to simplify the difference of 2 logarithms and, equating sides, determine the unknown argument on the right&#x2D;hand&#x2D;side.
+
+
+Full simplification and symbolic equality is enforced for answer checking.
+Delete or comment out the <hint> to remove the Worked Example.
+
+*************************************************************--> 
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="1" to="3" exclude="$b" />
+  <selectFromSequence name="b" from="1" to="4" />
+  <select name="c">1 2</select>
+  <math name="sol">4^($a) / (2^($b) 5^($c))</math>
+  <math name="solSimp" simplify="true">4^($a) / (2^($b) 5^($c))</math>
+  <math name="exprLHS" format="latex" simplify="numberspreserveorder">$a \log_b 4 - $b \log_b 2 - $c \log_b 5</math>
+  <math name="exprRHS" format="latex">\log_b n</math>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c{simplify}</p>
+<p>d = $d{simplify}</p>
+<p>exprLHS = $exprLHS</p>
+<p>exprRHS = $exprRHS</p> -->
+<!--testing-->
+
+
+<p>If <m>\;$exprLHS= $exprRHS</m>, find <m>n</m>.</p> 
+
+<p><alert>Answer: </alert> <m>n = </m> 
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
+    <award name="correct" symbolicEquality="true" simplifyOnCompare="true">
+      <when>$userAns = $sol</when>
+    </award>
+
+    <award name="correctSimplified" symbolicEquality="true">
+      <when>$userAns = <math simplify="true" extend="$sol" /></when>
+    </award>
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct or $correctSimplified">$correctFeedback</feedback>
+
+   <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+     <p>In order to solve this problem we need to use the properties of logarithms to simplify the expression on the left-hand side into one whose format resembles that of the expression on the right-hand side, and then equate corresponding terms.</p>
+   </feedback>
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+  <li>Simplify the left-hand side,
+    <md>
+      <mrow>$exprLHS \amp=  \log_b 4^{$a} - \log_b 2^{$b} - \log_b 5^{$c}</mrow>
+      <mrow>\amp=\log_b \bigg(\frac{4^{$a}}{2^{$b} \cdot 5^{$c}}\bigg)</mrow>
+      <mrow>\amp=\log_b \bigg($solSimp\bigg)</mrow>
+    </md></li>
+  <li>Compare simplified expression to the right-hand side and equate corresponding terms,
+    <md>
+      <mrow>\log_b \bigg($solSimp\bigg)\amp= $exprRHS</mrow>
+      <mrow>$solSimp\amp= n.</mrow>
+    </md></li>
+</ul>
+    
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+  
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>If <m>2\log_b 6 - 3\log_b 3 = \log_b n</m>, find <m>n</m>.</em></p> 
+  
+<p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li>We apply the property of logarithms that
+    <me>\log_b x^n = n\log_b x</me>
+    and begin simplifying the left-hand side as follows:
+    <md>
+      <mrow>2\log_b 6 - 3\log_b 3 \amp= \log_b 6^2 - \log_b 3^3</mrow>
+    </md></li>
+  <li>Next, we combine the two terms on the left-hand side into a single term by applying the property of logarithms that
+    <me>\log_b \frac{x}{y} = \log_b x - \log_b y.</me>
+    This will simplify the expression to a single term as follows:
+    <md>
+      <mrow>\log_b 6^2 - \log_b 3^3 \amp= \log_b \bigg(\frac{6^2}{3^3}\bigg)</mrow>
+      <mrow>\amp= \log_b \bigg(\frac{36}{27}\bigg)</mrow>
+      <mrow>\amp= \log_b \bigg(\frac{4}{3}\bigg)</mrow>
+    </md></li>
+  <li>We can now compare our simplified expression to the right-hand side and equate corresponding terms to determine <m>n</m>,
+    <md>
+      <mrow>\log_b \bigg(\frac{4}{3}\bigg) \amp= \log_b n</mrow>
+      <mrow>\frac{4}{3} \amp= n</mrow>
+    </md></li>
+</ul>
+</example>
+  
+</hint>
+  
+
+

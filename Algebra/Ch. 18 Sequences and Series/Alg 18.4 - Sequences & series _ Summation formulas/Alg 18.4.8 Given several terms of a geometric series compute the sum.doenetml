@@ -1,0 +1,81 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: oGTM3To2c7buuWtpyzhv6B
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 7bb24534dba4f432
+-->
+<problem><title />
+<setup>
+  <select name="r" type="math">1/2 1/3 1/4 1/5 1/10 2/3 3/4 2/5 9/10</select>
+  <selectFromSequence name="g" from="1" to="4" />
+  <math name="sol" simplify="true">$g/(1 - $r)</math>
+  <math name="term1" simplify="true">$g</math>
+  <math name="term2" simplify="true">$g $r</math>
+  <math name="term3" simplify="true">$g $r^2</math>
+  <math name="term4" simplify="true">$g $r^3</math>
+  <me name="expr">S = $term1 + $term2 + $term3 + $term4 + \dots</me>
+</setup>
+
+
+<!--testing-->
+<!-- <p>r = $r</p>
+<p>g = $g</p>
+<p>term1 = $term1</p>
+<p>term2 = $term2</p>
+<p>term3 = $term3</p>
+<p>term4 = $term4</p>
+<p>expr = $expr</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+  
+<p>Find the sum <me>$expr</me></p>
+
+
+
+<!--*********************************************
+            User&#x2D;input
+**********************************************-->
+  
+  <p><alert>Answer:</alert></p>
+    <answer name="ans1" forceFullCheckWorkButton disableAfterCorrect>
+      <label><m>S = </m></label>
+      <award name="correct">$sol</award>
+      <award name="rounded" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" credit="0">$sol</award>
+    </answer>
+
+
+ 
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  <feedback condition="$rounded">For credit, do not round your answer. Provide an exact, fractional response.</feedback>
+ 
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>S = $sol</m></p>  
+</solution>
+</problem>
+
+
+

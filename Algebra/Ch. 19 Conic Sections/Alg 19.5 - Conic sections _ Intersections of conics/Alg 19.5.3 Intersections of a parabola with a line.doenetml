@@ -1,0 +1,164 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: pNmAmihkge8HSuSeZBqXcx
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: e993be672e4fa5f8
+-->
+<setup><math copy="$ymin" name="ref1" /><math copy="$ymax" name="ref2" /></setup><problem><title />
+<setup>
+  <selectFromSequence name="a" from="-5" to="5" exclude="0" />
+  <selectFromSequence name="b" from="-5" to="5" exclude="0 -$a" />
+  <function name="f">x^2</function>
+  <math name="linear" simplify="true">($b - $a)x + $a $b</math>
+  <function name="g" styleNumber="2">$linear</function>
+  <math name="sol1" simplify="true">(-$a, $$f(-$a))</math>
+  <math name="sol2" simplify="true">($b, $$f($b))</math>
+  <mathList name="solList" unordered="true">$sol1 $sol2</mathList>
+  <mathList name="userSols" unordered="true">$user_P1 $user_P2</mathList>
+  <math name="ymin" simplify="true">min(-3, $$f(-$a)-3, $$f($b)-3)</math>
+  <math name="ymax" simplify="true">max(3, $$f(-$a)+3, $$f($b)+3)</math>
+  <boolean name="P1incorrect">$user_P1 != $sol1 and $user_P1 != $sol2</boolean>
+  <boolean name="P2incorrect">$user_P2 != $sol1 and $user_P2 != $sol2</boolean>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>f = $f</p>
+<p>linear = $linear</p>
+<p>g = $g</p>
+<p>sol1 = $sol1</p>
+<p>sol2 = $sol2</p>
+<p>P1incorrect = $P1incorrect</p>
+<p>P2incorrect = $P2incorrect</p>
+<p>ymin = $ymin</p>
+<p>ymax = $ymax</p> -->
+  
+<!--testing-->
+
+<p>Find the points of intersection of the parabola <m>y = x^2</m> with the line <m>y = $linear</m>.</p>
+
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+
+<p><alert>Answer (1 of 2): </alert><m>P_1 = </m> 
+  <mathInput name="user_P1" disabled="$ans1.creditAchieved = 1">
+    <description>Enter in the format of a coordinate pair, (a,b)</description>
+  </mathInput>
+</p>
+<p><alert>Answer (2 of 2): </alert><m>P_2 = </m> 
+  <mathInput name="user_P2" disabled="$ans1.creditAchieved = 1">
+    <description>Enter in the format of a coordinate pair, (a,b)</description>
+  </mathInput>
+
+
+  <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+    <award name="correct">
+      <when>$userSols = $solList</when>
+    </award>        
+  </answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$P1incorrect and $ans1.justSubmitted">There is an error in intersection point <m>P_1</m>.</feedback>
+  <feedback condition="$P2incorrect and $ans1.justSubmitted">There is an error in intersection point <m>P_2</m>.</feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $eq2.rawRendererValue != <text></text> and $graphP1.rawRendererValue != <text></text> and $graphP2.rawRendererValue != <text></text></boolean>
+  <boolean name="correctData">$eq1 = $f.formula and $eq2 = $g.formula</boolean>
+  <!-- <boolean name="notSamePoint">$graphP1 != $graphP2</boolean> -->
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info and !$correctData">One or both of the equations you provided do not match the given problem, so no description is available. </case>
+      <case condition="$info and $correctData">A $givenParabola.styleDescription parabola with equation <m>y = $eq1</m> and a $givenLine.styleDescription line with equation <m>y = $eq2</m> are shown. Two points are also shown, a $$graphP1Point.styleDescriptionWithNoun and a $$graphP2Point.styleDescriptionWithNoun. The $graphP1Point.styleDescriptionWithNoun, located at $graphP1Point , $result1 occur at an intersection of the line and the parabola. The  $graphP2Point.styleDescriptionWithNoun, located at $graphP2Point $result2 occur at an intersection of the line and the parabola. </case>
+    </conditionalContent>
+  </span>
+  <span name="result1">
+    <conditionalContent>
+      <case condition="$graphP1 = $sol1 or $graphP1 = $sol2">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+  <span name="result2">
+    <conditionalContent>
+      <case condition="$graphP2 = $sol1 or $graphP2 = $sol2">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+<p>Graph parabola with given equation: <m>y = </m> <mathInput name="eq1" /></p>
+
+  <p>Graph line: <m>y = </m> <mathInput name="eq2" /></p>
+
+  <p>Check points of intersection: <m>P_1 = </m><mathInput name="graphP1" bindValueTo="$user_P1" /> , <m>P_2 = </m><mathInput name="graphP2" bindValueTo="$user_P2" /></p>
+
+<figure>
+<graph name="g1" ymin="$ref1" ymax="$ref2">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola">$eq1</function>
+  <function name="givenLine" styleNumber="2">$eq2</function>
+  <point name="graphP1Point" coords="$graphP1" styleNumber="5" />
+  <point name="graphP2Point" coords="$graphP2" styleNumber="2" />
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+  
+
+</aside>  
+
+
+
+
+  
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>P_1 = $sol1</m>, <m>P_2 = $sol2</m>. Note that points can be entered in either order.</p>
+
+<figure>
+<graph name="gsol" ymin="$ymin" ymax="$ymax">
+  <shortDescription>Please see the disclosure triangle below the graph for details of the graph</shortDescription>
+  <description>A $f.styleDescription parabola with equation <m>y = x^2</m> and a $g.styleDescription line with equation <m>y = $linear</m> are shown. Two points are also shown, a $solPt1.styleDescriptionWithNoun at $solPt1 and a $solPt2.styleDescriptionWithNoun at $solPt2. These points occur at the intersections of the line with the parabola.</description>
+  $f $g
+  <point name="solPt1" coords="$sol1" styleNumber="2">
+    <label><m>P_1</m></label>
+  </point>
+  <point name="solPt2" coords="$sol2" styleNumber="5">
+    <label><m>P_2</m></label>
+  </point>
+</graph>
+  <caption>Graph of the Given Functions and their Intersection Points</caption>
+</figure>
+</solution>
+</problem>
+

@@ -1,0 +1,159 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: pCdKWx6BzGsAGZBSbyBkYn
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: a12971413c2c7b42
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-3" to="6" exclude="0" />
+  <selectFromSequence name="b" from="-3" to="6" exclude="0" />
+  <selectFromSequence name="c" from="-3" to="5" exclude="-1 0 1" />
+
+  <selectFromSequence name="d" from="4" to="12" />
+  <selectFromSequence name="e" from="-3" to="6" exclude="0" />
+
+  <math name="RHS1" simplify="true">$d $e</math>
+  <math name="LHS1" simplify="true">$a x + $b y</math>
+  <math name="RHS2" simplify="true">$c $d</math>
+  <math name="LHS2" simplify="true">$c $a x + ($c $b + $e) y</math>
+    <line name="eq1">$LHS1 = $RHS1</line>
+  <line name="eq2">$LHS2 = $RHS2</line>
+  <boolean name="sameSlope">$eq1.slope = $eq2.slope</boolean>
+  <boolean name="sameLine">$eq1 = $eq2</boolean>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>sameSlope = $sameSlope</p>
+<p>sameLine = $sameLine</p>   -->
+<!--testing-->
+
+<p>Find the number of solutions to the system of equations below.</p>
+  <md>
+    <mrow>$LHS1 \amp= $RHS1</mrow>
+    <mrow>$LHS2 \amp= $RHS2</mrow>
+  </md>
+
+
+<!--*********************************************
+            User&#x2D;input of answers
+**********************************************-->
+<p><alert>Answer:</alert>
+<answer name="ans1" disableAfterCorrect maxNumAttempts="1">
+  <label>Number of solutions</label>
+  <choice>No solutions</choice>
+  <choice credit="1">One solution</choice>
+  <choice>Infinitely many solutions</choice>
+</answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1 credit Achieved=1">$correctFeedback</feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <boolean name="blank1">$graphEq1.rawRendererValue = <text></text></boolean>
+  <boolean name="blank2">$graphEq2.rawRendererValue = <text></text></boolean>
+  <boolean name="blank3">$graphX.rawRendererValue = <text></text> or $graphY.rawRendererValue= <text></text>
+  </boolean>
+  <boolean name="sameLines">$line1 = $line2</boolean>
+  <span name="lineDescription">
+  <conditionalContent>
+    <case condition="$line1.slope = $line2.slope and ! $sameLines">The two lines are parallel</case>
+    <case condition="$sameLines">One line is directly on top of the other line.</case>
+    <case condition="$line1.slope != $line2.slope and !$blank1 and !$blank2">The two lines intersect at a point. $pointDescription</case>
+  </conditionalContent>
+  </span>
+  <span name="pointDescription">
+    <conditionalContent>
+      <case condition="$blank3">The location of the point is unspecified.</case>
+      <case condition="!$blank3 and $ip.coords = $ipTrue.coords">The point you have graphed is $ip.coords, which is the same as the point at the intersection of the two lines.</case>
+      <else>The location of the point you have graphed is $ip.coords, which is not the same as the point at the intersection of the two lines.</else>
+    </conditionalContent>
+  </span>
+  <span name="description">
+    <conditionalContent>
+      <case condition="$blank1 or $blank2">This graph is currently blank. Please enter information into the input fields above the graph to obtain graphical results.</case>
+      <else>Two lines are shown on a graph. $lineDescription</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+ 
+<!--testing-->
+<!-- <p>lineDescription = $lineDescription</p>
+<p>description = $description</p>   -->
+<!--testing-->
+  
+<div>
+  <p>
+    <mathInput name="graphEq1">
+      <label>Enter the given equation of the first line: </label>
+    </mathInput>
+  </p>
+
+  <p> 
+    <mathInput name="graphEq2">
+      <label>Enter the given equation of the second line:</label>
+    </mathInput>
+  </p>
+
+  <p>Check an intersection point:
+  <m>P = \bigg(</m> <mathInput name="graphX">
+    <shortDescription>Enter x-coordinate</shortDescription></mathInput>, <mathInput name="graphY"><shortDescription>Enter y-coordinate</shortDescription></mathInput><m> \bigg)</m></p>
+</div>
+
+<figure>
+<graph name="g1" grid="1 1">
+  <description>$description</description>
+  <shortDescription>This graph is interactive. Once new information is entered in the inputs above, the information contained in the disclosure triangle below the graph will update. See disclosure triangle for graphical content.</shortDescription>
+  <point name="ip" coords="($graphX, $graphY)" styleNumber="5" fixed="true" layer="2">
+    <label>$ip.coords</label>
+  </point>
+  <intersection name="ipTrue">$line1 $line2</intersection>
+  <line name="line1" equation="$graphEq1" fixed="true" />
+  <line name="line2" equation="$graphEq2" fixed="true" styleNumber="2" />
+</graph>
+<caption>Interactive Graph</caption>
+</figure>
+
+</aside>  
+  
+  
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>One solution.</p>
+</solution>
+</problem>

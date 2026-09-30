@@ -1,0 +1,257 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: frXUJm4gHYtUNmJKgpjgcP
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: a5aa6dee715a8e9c
+-->
+<setup><number copy="$ymax" name="ref1" /><number copy="$ymin" name="ref2" /></setup><!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Express an equation for a parabola given in general form in vertex form. Graphing tool provided for visualization of the geometry of the problem.
+The Worked Example can be hidden by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <select name="a">
+    <option><math>-3</math></option>
+    <option><math>-2</math></option>
+    <option><math>2</math></option>
+    <option><math>3</math></option>
+  </select>
+  <select name="h">
+    <option><math>-4</math></option>
+    <option><math>-3</math></option>
+    <option><math>-2</math></option>
+    <option><math>-1</math></option>
+    <option><math>1</math></option>
+    <option><math>2</math></option>
+    <option><math>3</math></option>
+    <option><math>4</math></option>
+  </select>
+  <selectFromSequence name="k" from="-6" to="6" />
+
+  <math name="xMinusH" simplify="true">x - $h</math>
+  <math name="vertexForm">$a ($xMinusH)^2 + $k</math>
+  <math name="standardForm">$a x^2 + $b x + $c</math>
+  <math name="b" simplify="true">-2 $a $h</math>
+  <math name="c" simplify="true">$a($h)^2 + $k</math>
+  <math name="combinedStep1" simplify="numberspreserveorder">x - $userH</math>
+  <math name="combinedUserAns">$userA($combinedStep1)^2 + $userK</math>
+  <!--maths for incorrect answers-->
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>h = $h</p>
+<p>k = $k</p>
+<p>b = $b</p>
+<p>c = $c</p>
+
+<p>vertexForm = $vertexForm</p>
+<p>standardForm = $standardForm</p> -->
+
+<!--testing-->
+
+
+<p>Rewrite the parabola <m>y = $standardForm</m> in the form <m>y = a(x - h)^2 + k</m>.</p>
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+<p><alert>Answer (3 parts): </alert>  </p>
+<p><m>a = </m><mathInput name="userA" disabled="$ans6.creditAchieved = 1">
+    <shortDescription>1 of 3; Enter value for <m>a</m></shortDescription>
+  </mathInput></p>
+  
+<p><m>h = </m><mathInput name="userH" disabled="$ans6.creditAchieved = 1">
+      <shortDescription>2 of 3; Enter value for <m>h</m></shortDescription>
+    </mathInput></p>
+  
+<p><m>k =</m><mathInput name="userK" disabled="$ans6.creditAchieved = 1">
+        <shortDescription>Enter value for <m>k</m></shortDescription>
+    </mathInput>
+
+  <answer name="ans6" disableAfterCorrect forceFullCheckworkButton>
+    <award name="allCorrect">
+      <when>$a = <mathInput isResponse="true" extend="$userA" /> and $h = <mathInput isResponse="true" extend="$userH" /> and $k = <mathInput isResponse="true" extend="$userK" /></when>
+    </award>
+    <award name="symbolic" credit="0">
+      <when>a = <mathInput isResponse="true" extend="$userA" /> and h = <mathInput isResponse="true" extend="$userH" /> and k = <mathInput isResponse="true" extend="$userK" /></when>
+    </award>
+  </answer></p>
+
+<p>Your equation is: <m>y = <math simplify="numbersPreserveOrder" extend="$combinedUserAns" /></m></p>
+  
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans6.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$symbolic">Please enter numerical values for <m>a, h, k</m> that correspond to the given parabola.</feedback>
+  <feedback condition="$userA != $a and $ans6.justSubmitted">Your <m>a</m> value is incorrect.</feedback>
+  <feedback condition="$userH != $h and $ans6.justSubmitted">Your <m>h</m> value is incorrect.</feedback>
+  <feedback condition="$userH = -$h and $a &lt; 0">...the incorrect <m>h</m> term could likely be the result of a sign error. Check to see if you factored out a negative <m>a</m>? If so, what should the sign on the <m>h</m> term inside the parentheses be?</feedback>
+  <feedback condition="$userK != $k and $ans6.justSubmitted">Your <m>k</m> value is incorrect.</feedback>
+  <feedback condition="$ans6.numSubmissions > 2 and $ans6.creditAchieved != 1"> 
+  <p>Given an equation in general form, 
+  <me>ax^2 +bx + c</me>
+  we can rewrite the equation in vertex form <me>a(x - h)^2 + k</me> by completing the square.</p>
+  </feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+<setup>
+  <number name="ymax">$k + 10</number>
+  <number name="ymin">$k - 10</number>
+</setup>
+  
+<p>Graph parabola with given equation:</p> 
+  <p><m>y = </m> <mathInput name="eq1" /></p>
+
+  <p>Graph parabola in vertex form:</p> 
+  <p><m>y = </m> <mathInput name="eq2" /></p>
+
+<setup>
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $eq2.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">Two parabolas are shown. The $givenParabola.styleDescription parabola has equation $eq1 and the $userParabola.styleDescription parabola has equation $eq2. The two parabolas $result overlay one another.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$eq1 = $eq2">do</case>
+      <else>do not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+<figure> 
+<graph name="g1" ymax="$ref1" ymin="$ref2">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola" styleNumber="1">$eq1</function>
+  <function name="userParabola" styleNumber="2">$eq2</function>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+  
+
+<p>If your solution is correct the two parabolas will overlay one another.</p>
+
+</aside>  
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+<li>Complete the square to transform the equation of the parabola in general form to vertex form:
+  <md>
+    <mrow>y \amp= $standardForm</mrow>
+    <mrow><math simplify="true" name="yMinusC">y - $c</math> \amp= $a x^2 + $b x \amp\text{move the constant term to opposite side}</mrow>
+    <mrow><math name="step2">$yMinusC + $a($step1)</math> \amp= $a \bigg(x^2 + <math name="bOverA" simplify="true">($b/$a) </math>x + <math name="step1">($bOverA/2)^2</math>\bigg) \amp\text{form a perfect square}</mrow>
+    <mrow><math simplify="true" extend="$step2" /> \amp= $a(<math simplify="true" extend="$xMinusH" />)^2 \amp\text{factor the perfect square}</mrow>
+    <mrow>y \amp= $vertexForm \amp\text{simplify and isolate }\;\;y</mrow>
+  </md></li>
+    <li><m>a = $a</m> , <m>h = $h</m>, <m>k = $k</m></li>
+</ul>
+    
+
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+
+<example>
+<setup>
+  <math name="expr">2x^2 + 12x + 11</math>
+  <math name="vertexForm">2(x+3)^2-7</math>
+</setup>
+
+
+<p><em>Rewrite the parabola <m>y = $expr</m> in the form <m name="vertexFormula">y = a(x - h)^2 + k</m>.</em></p>
+  
+<p><me>y = $expr</me></p>
+
+  
+<p><em><alert>Solution.</alert></em></p>
+
+<ul>
+  <li><p>The goal is to manipulate the given equation until we have a form that looks like $vertexFormula.</p> 
+    <p>We start by trying to rewrite the first two terms on the left-hand side as a sum or a difference of squares.</p>
+  </li>
+  <li><p>First notice that the two terms have a common factor of <m>2</m>.</p>
+    <md>
+      <mrow>y &amp;= $expr</mrow>
+      <mrow>&amp;= 2(x^2 + 6x) + 11</mrow>    
+    </md>
+  </li>
+  <li><p>Next, we "complete the square" for the first two terms <m>(x^2 + 6x)</m>. In order to make this binomial a perfect square, we need to add <m>3^2</m>, because <m>(x^2 +6x + 3^2) = (x +3)^2</m>.</p>
+    <p>We have to be careful here to keep our original expression unchanged. So, if we add a <m>3^2</m> inside the parentheses, we need to <em>subtract</em> a <m>2 \cdot 3^2</m> outside the parentheses.</p>
+    <md>
+      <mrow>y &amp;= 2(x^2 + 6x + 3^2) + 11  - 2(3^2)</mrow>
+      <mrow>&amp;= 2(x + 3)^2 - 7</mrow>
+    </md>
+  <p>The equation is now in vertex form.</p>
+  </li>
+  <li>Isolating the coefficients from the equation gives us: <m>a = 2</m> , <m>h = -3</m>, <m>k = -7</m></li>
+  <li><p>As a final check, we can graph the parabola in both forms to verify that the resulting graphs overlay one another</p>
+
+<example boxed><title>Use of Graphing Tool</title>
+<p>Graph parabola with given equation:</p> 
+  <p><m>y = </m> <mathInput name="eq1" prefill="$expr" disabled/></p>
+
+  <p>Graph parabola in vertex form:</p> 
+  <p><m>y = </m> <mathInput name="eq2" prefill="$vertexForm" disabled/></p>
+
+ 
+
+  <figure> 
+<graph name="g1" xmin="-12" xmax="4">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>Two parabolas are shown. The $givenParabola.styleDescription parabola has equation $eq1 and the $userParabola.styleDescription parabola has equation $eq2. The two parabolas do overlay one another.</description>
+  <function name="givenParabola" styleNumber="1">$eq1</function>
+  <function name="userParabola" styleNumber="2">$eq2</function>
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+
+</example>
+  </li>  
+</ul>
+      
+</example>
+
+</hint>
+
+

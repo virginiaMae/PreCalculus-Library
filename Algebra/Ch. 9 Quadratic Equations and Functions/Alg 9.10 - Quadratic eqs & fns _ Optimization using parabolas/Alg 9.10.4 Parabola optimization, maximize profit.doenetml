@@ -1,0 +1,139 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: uFLuUmCoiEAV2XpWkYJVTX
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: ee4985a3c6b5def6
+-->
+
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Find the quantity sold to maximize profit given the equation for profit in general form. Graphing tool provided for visualization of the geometry of the problem.
+
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="4" to="10" />
+  <selectFromSequence name="c" from="8" to="20" />
+  <selectFromSequence name="b" from="8" to="20" />
+  <math name="p1" simplify="numberspreserveorder">-$a x^2 + 20 $a $b x - 1000 $c</math>
+  <math name="sol_x" simplify="true">10 $b</math>
+  <math name="sol_P" simplify="true">100 $a $b^2 - 1000 $c</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>p1 = $p1</p>
+<p>sol_x = $sol_x</p>
+<p>sol_P = $sol_P</p> -->
+<!--testing-->
+
+
+<p>A company's profit <m>P</m>, is given by the function
+
+<me>P(x) = $p1</me>
+</p>
+
+<p>where <m>x</m> is the number sold. Find the quantity sold <m>x</m> that maximizes the profit and find the maximum profit <m>P</m>.</p> 
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+<p><alert>Answer (2 parts): </alert></p>
+<p>Quantity sold, <m>x = </m><mathInput name="user_x" disabled="$ans1.creditAchieved = 1"/></p>  
+<p><m>P_{max} = </m> <mathInput name="user_P" disabled="$ans1.creditAchieved = 1"/>
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>    
+    <award name="correct">
+      <when>$user_x = $sol_x and $user_P = $sol_P</when>
+    </award>
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
+      <p>First, try computing the number sold at maximum profit using the formula for the <m>x</m>-coordinate of the vertex of a parabola. If you are still stuck, review this lesson on <ref to="https://open.lib.umn.edu/algebra/chapter/topic-5-6-optimization-using-parabolas/">Optimization Using Parabolas</ref>.</p>
+    </feedback>
+  
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Graphing tool</title>
+
+<setup>
+  <number name="ymax">$sol_P + 10000</number>
+  <number name="ymin">-0.1*$ymax</number>
+  <number name="xmax">2 $sol_x + 10</number>
+  <number copy="$xmax" name="ref1" />
+  <number copy="$ymin" name="ref2" />
+  <number copy="$ymax" name="ref3" />
+  <boolean name="info">$eq1.rawRendererValue != <text></text> and $graphX.rawRendererValue != <text></text> and $Pmax.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A parabola and a point are shown on the graph. The $givenParabola.styleDescription parabola has equation <m>y = $eq1</m> and opens downward.  The proposed maximum point is shown as a $userVertex.styleDescriptionWithNoun and is located at $userVertex. The proposed maximum point $result occur at the maximum of the function.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$userVertex = $givenParabola.maxima">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+<p>Graph parabola with given equation:</p> 
+  <p><m>P(x) = </m> <mathInput name="eq1" /></p>
+
+  <p>Graph a point at the proposed maximum value. How to find the coordinates of the vertex of a parabola from general form? Recall, there is a simple formula for the <m>x</m> value of the vertex, <math>x = -b/(2a)</math></p> 
+  <p><m>(x, P(x)) = \bigg( </m><mathInput name="graphX" bindValueTo="$user_x" /> , <mathInput name="Pmax" bindValueTo="$user_P" /> <m>\bigg)</m></p>
+
+<figure>  
+<graph name="g1" xmin="-10" xmax="$ref1" ymin="$ref2" ymax="$ref3">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <function name="givenParabola" domain="[0,infinity]">$eq1</function>
+  <point name="userVertex" fixed="true" styleNumber="5">($graphX, $Pmax)
+    <label>$userVertex.coords</label>
+  </point>
+</graph>
+    <caption>Interactive Graph; enter information above to see more</caption>
+</figure>  
+
+<p>If your solution is correct the graphed point will occur at the maximum value of the graphed function.</p>
+
+</aside>  
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>Quantity sold, <m>x = $sol_x</m></p>  
+<p><m>P_{max} = $sol_P</m></p>
+</solution>
+</problem>
+

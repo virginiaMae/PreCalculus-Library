@@ -1,0 +1,225 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: ha3yt4LUBhz4VSBUNooHk8
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 7273dadfb0657ca9
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-3" to="6" exclude="0" />
+  <selectFromSequence name="b" from="-3" to="6" exclude="0" />
+  <selectFromSequence name="c" from="-3" to="6" exclude="0" />
+  <selectFromSequence name="d" from="-3" to="6" exclude="0" />
+  <selectFromSequence name="m" from="-12" to="20" />
+  <selectFromSequence name="n" from="-12" to="20" />
+  <math name="lhs1" simplify="numberspreserveorder">$a x + $b y</math>
+  <math name="lhs2" simplify="numberspreserveorder">$c x + $d y</math>
+  <math name="eq1">$lhs1 = $m</math>
+  <math name="eq2">$lhs2 = $n</math>
+  <math name="x" simplify="true">($m $d - $n $b) / ($a $d - $c $b)</math>
+  <math name="y" simplify="true">($a $n - $c $m) / ($a $d - $c $b)</math>
+  <boolean name="infSol">$lineEq1 = $lineEq2</boolean>
+  <line name="lineEq1">$eq1</line>
+  <line name="lineEq2">$eq2</line>
+  <boolean name="noSol">$lineEq1.slope = $lineEq2.slope and $infSol = false</boolean>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>m = $m</p>
+<p>n = $n</p>
+<p>lhs1 = $lhs1</p>
+<p>lhs2 = $lhs2</p>
+<p>eq1 = $eq1</p>
+<p>eq2 = $eq2</p>
+<p>x = $x</p>
+<p>y = $y</p>
+<p>infSol = $infSol</p>
+<p>noSol = $noSol</p> -->
+<!--testing-->
+
+
+<p>Find the solution to the system of equations:</p>
+  <md>
+    <mrow>$lhs1 \amp= $m</mrow>
+    <mrow>$lhs2 \amp= $n</mrow>
+  </md>
+
+
+<!--*********************************************
+            User&#x2D;input of answers
+**********************************************-->
+
+
+<p><alert>Answer (1 of 2):</alert> First, how many solutions are there for this system?</p>
+  <choiceInput name="otherSolutions" disabled="$ans3.creditAchieved">
+    <choice>There is one solution</choice>
+    <choice>There are infinitely many solutions</choice>
+    <choice>There are no solutions</choice>
+  </choiceInput>
+
+
+<p><alert>Answer (2 of 2):</alert> <em>Part 2 will appear when Part 1 is answered</em></p>
+  <conditionalContent name="cc">
+    <case condition="$otherSolutions.selectedIndices = 1">
+      <p>Intersection point: <m>(x,y) = \bigg( </m>
+        <mathInput name="userX" disabled="$ans3.creditAchieved = 1">
+          <description>Enter x coordinate as an exact fraction or integer (not a decimal approximation)</description>
+        </mathInput>
+        , <mathInput name="userY" disabled="$ans3.creditAchieved = 1">
+          <description>Enter y coordinate as an exact fraction or integer (not a decimal approximation)</description>
+        </mathInput>
+    <m> \bigg)</m></p>
+    </case>
+    <case condition="$otherSolutions.selectedIndices = 2 or $otherSolutions.selectedIndices = 3">
+      <p>What does the graph of this system look like?</p>
+      <choiceInput name="systemGraph">
+        <choice>There are two lines that coincide or lie on top of each other.</choice>
+        <choice>There are two lines that are separate but parallel and do not intersect.</choice>
+      </choiceInput>
+    </case>
+  </conditionalContent>
+
+<!--testing-->
+<!-- <p>cc.userX = $cc.userX</p>
+<p>cc.userY = $cc.userY</p>  
+<boolean name="check">$cc.userX = $x and $cc.userY = $y</boolean>  -->
+<!--testing-->
+  
+  <answer name="ans3" disableAfterCorrect forceFullCheckworkButton>
+    <award name="allCorrect">
+      <when>$cc.userX = $x and $cc.userY = $y</when>
+    </award>
+    <award name="infAward">
+      <when>$otherSolutions.selectedIndices = 2 and $infSol = true and $cc.systemGraph.selectedIndices = 1</when>
+    </award>
+    <award name="noSolAward">
+      <when>$otherSolutions.selectedIndices = 3 and $noSol = true and $cc.systemGraph.selectedIndices = 2</when>
+    </award>
+    <award name="xIncorrect" credit="0.5">
+      <when>$cc.userX != $x and $cc.userY = $y</when>
+    </award>
+
+    <award name="yIncorrect" credit="0.5">
+      <when>$cc.userX = $x and $cc.userY != $y</when>
+    </award>
+    <award name="reverseXY" credit="0">
+      <when>$cc.userX = $y and $cc.userY = $x</when>
+    </award>
+  </answer>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$allCorrect">$correctFeedback</feedback>
+  <feedback condition="$xIncorrect"><p>Your <m>x</m>-coordinate is incorrect.</p></feedback>
+  <feedback condition="$yIncorrect"><p>Your <m>y</m>-coordinate is incorrect.</p></feedback>
+  <feedback condition="$reverseXY"><p>Your <m>x</m> and <m>y</m>-coordinates are in the wrong spot. The ordered pair should be written as <m>(x,y)</m>.</p></feedback>
+  <feedback condition="$ans3.numSubmissions > 2 and $ans3.creditAchieved != 1">
+  <p>In this problem, we are given a system of two linear equations and are asked to find the solution. Graphically, this can be represented by two lines. The solution, if it exists, is their point of intersection.</p>
+    <p>There are infinitely many solutions when the two equations represent the same line.</p>
+    <p>If the lines are parallel, there is no point of intersection, and hence no solution.</p>
+<p>To solve this problem algebraically, one can use several different techniques. Two of these methods are:</p>
+  <ul>
+    <li>Substitution</li>
+    <li>Elimination</li>
+  </ul>
+<p>You might find it easiest to use the method of elimination, if: when the two equations are added together, one variable immediately drops out.</p>
+  </feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+<setup>
+  <boolean name="blank1">$graphEq1.rawRendererValue = <text></text></boolean>
+  <boolean name="blank2">$graphEq2.rawRendererValue = <text></text></boolean>
+  <boolean name="blank3">$graphX.rawRendererValue = <text></text> or $graphY.rawRendererValue= <text></text>
+  </boolean>
+  <boolean name="sameLines">$line1 = $line2</boolean>
+  <span name="lineDescription">
+  <conditionalContent>
+    <case condition="$line1.slope = $line2.slope and ! $sameLines">The two lines are parallel</case>
+    <case condition="$sameLines">One line is directly on top of the other line.</case>
+    <case condition="$line1.slope != $line2.slope and !$blank1 and !$blank2">The two lines intersect at a point. $pointDescription</case>
+  </conditionalContent>
+  </span>
+  <span name="pointDescription">
+    <conditionalContent>
+      <case condition="$blank3">The location of the point is unspecified.</case>
+      <case condition="!$blank3 and $ip.coords = $ipTrue.coords">The point you have graphed is $ip.coords, which is the same as the point at the intersection of the two lines.</case>
+      <else>The location of the point you have graphed is $ip.coords, which is not the same as the point at the intersection of the two lines.</else>
+    </conditionalContent>
+  </span>
+  <span name="description">
+    <conditionalContent>
+      <case condition="$blank1 or $blank2">This graph is currently blank. Please enter information into the input fields above the graph to obtain graphical results.</case>
+      <else>Two lines are shown on a graph. $lineDescription</else>
+    </conditionalContent>
+  </span>
+</setup>
+
+  
+<!--testing-->
+<!-- <p>lineDescription = $lineDescription</p>
+<p>description = $description</p>   -->
+<!--testing-->
+  
+<div>
+  <p>Enter the given equation of the first line: <mathInput name="graphEq1" /></p>
+
+  <p>Enter the given equation of the second line: <mathInput name="graphEq2" /></p>
+
+  <p>Check an intersection point:
+  <m>P = \bigg(</m> <mathInput name="graphX" bindValueTo="$cc.userX"/> , <mathInput name="graphY" bindValueTo="$cc.userY"/><m> \bigg)</m></p>
+</div>
+
+<figure>
+<graph name="g1" grid="1 1">
+  <description>$description</description>
+  <shortDescription>This graph is interactive. Once new information is entered in the inputs above, the information contained in the disclosure triangle below the graph will update. See disclosure triangle for graphical content.</shortDescription>
+  <point name="ip" coords="($graphX, $graphY)" styleNumber="5" fixed="true" layer="2">
+    <label>$ip.coords</label>
+  </point>
+  <intersection name="ipTrue">$line1 $line2</intersection>
+  <line name="line1" equation="$graphEq1" fixed="true" />
+  <line name="line2" equation="$graphEq2" fixed="true" styleNumber="2" />
+</graph>
+<caption>Interactive Graph</caption>
+</figure>
+
+</aside>  
+  
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<conditionalContent>
+  <case condition="$infSol = true">There are infinitely many solutions.</case>
+  <case condition="$noSol = true">There are no solutions.</case>
+  <case condition="$infSol = false and $noSol = false">
+    Use the method of substitution or the method of elimination to obtain <m>(x,y) = ($x, $y)</m>
+  </case>
+</conditionalContent>
+</solution>
+</problem>

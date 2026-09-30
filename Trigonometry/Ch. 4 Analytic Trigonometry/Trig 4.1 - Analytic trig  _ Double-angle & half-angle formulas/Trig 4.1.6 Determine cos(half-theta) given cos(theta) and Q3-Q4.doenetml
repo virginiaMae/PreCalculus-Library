@@ -1,0 +1,175 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: xuBCkEqnQZowyZYyiUgXtp
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 28f827286dacd618
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine cos(half&#x2D;theta)) given cos(theta) and Q3&#x2D;Q4. Graphing tool provided for visualization of the geometry of the problem. Answers are required to be exact, but full simplification is not enforced.
+
+*************************************************************-->
+<problem><title />
+<setup>
+<select name="a">1/3 2/3 1/4 3/4 1/5 2/5 3/5 4/5 1/6 5/6 1/7 2/7 3/7 4/7 5/7 6/7 1/8 3/8 5/8 7/8 1/9 2/9 4/9 5/9 7/9 8/9 1/10 3/10 7/10 9/10</select>
+<select name="c">-1 1</select>
+<math name="cosA" simplify="true">$a $c</math>
+<number name="n_l1">5 + $c</number>
+<number name="n_r1">7 + $c</number>
+<number name="gl1"><gcd>$n_l1 4</gcd></number>
+<number name="gr1"><gcd>$n_r1 4</gcd></number>
+  
+<math name="leftInt1" simplify="true">(pi $n_l1/$gl1)/(4/$gl1)</math>
+<math name="rightInt1" simplify="true">(pi $n_r1/$gr1)/(4/$gr1)</math>
+<math name="int1" simplify="true">$leftInt1 &lt; theta &lt; $rightInt1</math>
+
+<math name="sol" simplify="true">-sqrt((1 + $cosA)/2)</math>
+<number name="zeroFixed" fixed="true">0</number>
+</setup>
+  
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>c = $c</p>
+<p>int1 = $int1</p>
+<p>cosA = $cosA</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+  
+<p>If <m>\cos(\theta) = $cosA</m> and $int1,
+	find <m>\cos\left(\frac{\theta}{2}\right)</m>.</p>
+  
+
+
+<p><alert>Answer:</alert> <m>\cos\left(\frac{\theta}{2}\right) = </m>
+  <answer name="ans1" forceFullCheckWorkButton disableAfterCorrect> 
+    <mathInput name="userInput" />
+    <award name="correct1">
+      <when>$userInput = $sol</when>
+    </award>
+  </answer></p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct1 or $correct2 or $correct3 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$unsimplified1 or $unsimplified2 or $unsimplified3">Simplify further for full credit.</feedback>
+
+
+
+<!--*********************************************
+          Graphing Tool
+**********************************************-->
+<aside><title>Optional Graphing Tool</title>
+<setup>
+  <boolean name="info">$A.rawRendererValue != 5 or $B.rawRendererValue != 5 or $C.rawRendererValue != 5 sqrt(2)</boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph shows the default triangle with a base equal to $A, a vertical leg of length $B, and a hypotenuse with length $C. The angle <m>\theta</m> describing this triangle is located in the first quadrant. The angle <m>\frac{\theta}{2}</m> is shown as a  purple angle when the selection box is checked and it defines an acute angle in the first quadrant.</case>
+      <case condition="$info">This graph shows a triangle with a base equal to $A, a vertical leg of length $B, and a hypotenuse with length $C. The angle <m>\theta</m> which defines this triangle terminates in the $quad quadrant. The angle <m>\frac{\theta}{2}</m> is shown as a  purple angle when the selection box is checked and it terminates in the $quad2 quadrant. The triangle $result close.</case>
+    </conditionalContent>
+  </span>
+  <span name="result">
+    <conditionalContent>
+      <case condition="$actualLine3.length = $C">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+  <span name="quad">
+    <conditionalContent>
+      <case condition="$theta.degrees <= 90">first</case>
+      <case condition="$theta.degrees <= 180 and $theta.degrees > 90">second</case>
+      <case condition="$theta.degrees <= 270 and $theta.degrees > 180">third</case>
+      <case condition="$theta.degrees <= 360 and $theta.degrees > 270">fourth</case>
+    </conditionalContent>
+  </span>
+  <span name="quad2">
+    <conditionalContent>
+      <case condition="$halfTheta.degrees <= 90">first</case>
+      <case condition="$halfTheta.degrees <= 180 and $halfTheta.degrees > 90">second</case>
+      <case condition="$halfTheta.degrees <= 270 and $halfTheta.degrees > 180">third</case>
+      <case condition="$halfTheta.degrees <= 360 and $halfTheta.degrees > 270">fourth</case>
+      <case condition="$halfTheta.degrees <= 450 and $halfTheta.degrees > 360">first</case>
+      <case condition="$halfTheta.degrees <= 540 and $halfTheta.degrees > 450">second</case>
+      <case condition="$halfTheta.degrees <= 630 and $halfTheta.degrees > 540">third</case>
+      <case condition="$halfTheta.degrees <= 720 and $halfTheta.degrees > 630">fourth</case>
+    </conditionalContent>
+  </span>
+</setup>
+
+<p>Adjust the triangle below to match the given problem. </p>
+<hint><p>Note, although lengths are never negative, this sketch tool uses the concept of a signed *length* to indicate the correct quadrant in which to draw the triangle. So, a base *length* of <m>-3</m> simply means that the base is to the left of the origin, and a vertical leg *length* of <m>-3</m> means that the vertical leg points downward.</p></hint>
+<number name="zeroFixed" fixed="true" hide="true">0</number>
+
+
+<p>Base of triangle, <m>s_1 = </m><mathInput name="A" prefill="5" /></p>
+<p>Vertical leg of triangle, <m>s_2 = </m><mathInput name="B" prefill="5" /></p>
+<p>Hypotenuse of triangle, <m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)</p>
+<p>Click here to visualize the angle <m>\frac{\theta}{2}</m> on the sketch: <booleanInput name="showHalfTheta" /></p>
+
+
+<figure> 
+<graph name="g1">
+  <shortDescription>This interactive sketch starts with a default triangle until specific information is supplied. Complete input fields and then view disclosure triangle below the sketch to see results </shortDescription>
+  <description>$description</description>
+    <point name="p1" styleNumber="2" coords="($zeroFixed,$zeroFixed)" />
+    <point name="p2" styleNumber="5" coords="($A,$zeroFixed)" />
+    <point name="p3" coords="($A, $B)" layer="2" />
+
+    <point name="p3UserC">($C cos($theta), $C sin($theta))</point>
+    <triangle name="userTri" vertices="$p1 $p2 $p3" styleNumber="6" />
+    <lineSegment name="line1" endpoints="$p1 $p2" styleNumber="2" applyStyleToLabel="true">
+      <label><m>s_1 = <math displayDecimals="2" extend="$A" /></m></label>
+    </lineSegment>
+    <lineSegment name="line2" endpoints="$p2 $p3" styleNumber="3" labelPosition="upperright" applyStyleToLabel="true">
+      <label><m>s_2 = <math displayDecimals="2" extend="$B" /></m></label>
+    </lineSegment>
+    <lineSegment name="line3" endpoints="$p3UserC $p1" styleNumber="4" labelPosition="upperleft" applyStyleToLabel="true">
+      <label><m>s_3 = <math displayDecimals="2" extend="$C" /></m></label>
+    </lineSegment>
+    <lineSegment name="actualLine3" endpoints="$p3 $p1" hide="true" />
+    <angle name="thetaShow" styleNumber="2" through="$p2 $p1 $p3" radius="0.3 $line1.length" applyStyleToLabel >
+    </angle>
+  <angle name="halfTheta" styleNumber="4" degrees="$theta.degrees/2" radius="0.5 $line1.length" applyStyleToLabel hide="!$showHalfTheta">
+      <label><m>\frac{\theta}{2}</m></label>
+    </angle>
+  <ray styleNumber="6" endpoint="(0,0)" through="(5cos($halfTheta.radians), 5 sin($halfTheta.radians))" fixLocation hide="!$showHalfTheta"/>
+    <angle name="theta" through="(5,0) $p1 $p3" chooseReflexAngle="allowed" hide="$theta.degrees <= 90">
+      <label><m>\theta</m></label>
+    </angle>
+  </graph>
+  <caption>Interactive Sketch; enter information above to see more</caption>
+</figure>
+<p>Note, you should check that the range for <m>\theta</m> in your sketch matches the range given in the problem statement, and also that the triangle closes. If these are correct, the sketched value for <m>\frac{\theta}{2}</m> will provide a check on the sign of your final answer.</p>
+</aside>
+
+
+
+  
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>\cos\left(\frac{\theta}{2}\right) = $sol</m></p>
+</solution>
+</problem>
+
+
+
+

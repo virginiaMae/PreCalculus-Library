@@ -1,0 +1,231 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: bqgMygzGRZQ1T7FW7P7TSa
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 0138e7b43c1844db
+-->
+<!-- <setup><number copy="$xmin1" name="ref1" /><number copy="$xmax1" name="ref2" /><number copy="$ymin1" name="ref3" /><number copy="$ymax1" name="ref4" /><number copy="$xmin1" name="ref5" /><number copy="$xmax1" name="ref6" /><number copy="$ymin1" name="ref7" /><number copy="$ymax1" name="ref8" /></setup> -->
+<problem><title />
+<setup>
+  <!-- <select name="r" type="math">1/2 1/3 1/4 2/3 3/4 2 3 4 5 1/5 2/5 3/2 4/3 3/5 -1/2 -1/3 -1/4 -2/3 -3/4 -2 -3 -4 -5 -1/5 -2/5 -3/2 -4/3 -3/5</select>
+
+  <selectFromSequence name="n1" from="2" to="3" />
+  <selectFromSequence name="n" from="2" to="3" />
+  <selectFromSequence name="a0" from="2" to="7" /> -->
+  <math name="r">-3</math>
+  <number name="n1">2</number>
+  <number name="n">2</number>
+  <number name="a0">3</number>
+  <math name="test">2$r + 1</math>
+  <math name="n2" simplify="true">$n1 + $n</math>
+  <math name="n3" simplify="true">$n2 + 1</math>
+  <math name="a1" simplify="true">$a0 $r^$n1</math>
+  <math name="a2" simplify="true">$a0 $r^$n2</math>
+  <math name="a3" simplify="true">$a0 $r^($n2 + 1)</math>
+  <math name="reciprocal_a1" simplify="true">$a1^(-1)</math>
+  <!--maths for incorrect answers-->
+  <number name="rNumerical">$r</number>
+
+  
+  <number name="xmin1">-2</number>
+  <number name="xmax1">$n2 + 2</number>
+  <number name="ymin1">-0.1*$ymax1</number>
+  <number name="ymax1">$a3+ 5</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>r = $r</p>
+<p>n1 = $n1</p>
+<p>n2 = $n2</p>
+<p>test = $test = $test{simplify}</p>
+<p>a0 = $a0</p>
+<p>a1 = $a1</p>
+<p>a2 = $a2</p>
+<p>reciprocal_a1 = $reciprocal_a1</p> -->
+<!--testing-->
+  
+<p>If <m>\{a_n\}</m> is a geometric sequence with <m>a_{$n1} = $a1</m> and <m>a_{$n2} = $a2</m>, what is the common ratio <m>r</m>?</p>
+
+
+
+
+  
+  <!-- <p><alert>Answer: </alert> <m>r = </m>
+    <graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
+</graph>   -->
+    <!-- <answer name="ans29" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput" /> 
+      <award name="correct" symbolicEquality="true" simplifyOnCompare="true" credit="1">    
+        <when>
+      $userInput=$r
+        </when>
+      </award>
+
+      <award name="decimalR" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" credit="0">    
+        <when>
+      $userInput=$rNumerical
+        </when>
+      </award>
+    </answer> -->
+  <!-- </p> -->
+
+ 
+
+
+
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<!-- <aside><title>Graphing Tool</title>
+<setup>
+  <function name="graphFunc" variables="n" styleNumber="6">$a0 * $user_graph_r^n</function>
+  <function name="graphFuncFull" variables="n">$graphExprFull</function>
+</setup>
+  
+<sideBySide margins="5%" widths="30% 70%">
+<stack>
+  <p>Plot known points of the sequence:</p>
+  <p>1. Term number <mathInput name="userIndex1" minWidth="30" /> of the sequence has value: <mathInput name="userValue1" /></p>
+  <p>2. Term number <mathInput name="userIndex2" minWidth="30" /> of the sequence has value: <mathInput name="userValue2" /></p>
+  <p>Test proposed common ratio <m>r</m></p>
+  <p><m>a_n = a_0 \bigg( </m><mathInput name="user_graph_r" bindValueTo="$userInput" /><m>\bigg)^n</m></p>
+
+</stack>
+
+
+<conditionalContent>
+  <case condition="$r > 0">
+<graph xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
+  <point layer="2" styleNumber="2" labelPosition="lowerright">($userIndex1, $userValue1)
+    <label><m>a_{$userIndex1}</m></label>
+  </point>
+  <point layer="2" styleNumber="2" labelPosition="lowerright">($userIndex2, $userValue2)
+    <label><m>a_{$userIndex2}</m></label>
+  </point>
+  <point layer="2" styleNumber="2" labelPosition="lowerright">(0, $$graphFunc(0))
+    <label><m>a_0</m></label>
+  </point>
+  $graphFunc
+  $graphFuncFull
+  <point layer="2" coords="($n, $graph_x_n)" labelPosition="lowerright">
+    <label><m>a_{$n}</m></label>
+  </point>
+  <repeatForSequence from="0" to="$n3 + 1" valueName="i">
+      <point styleNumber="6">($i, $$graphFunc($i))</point>
+    </repeatForSequence>
+</graph>
+  </case>
+
+  <case condition="$r &lt; 0">
+<graph xmin="$ref5" xmax="$ref6" ymin="$ref7" ymax="$ref8">
+  <point layer="2" styleNumber="2" labelPosition="lowerright">($userIndex1, $userValue1)
+    <label><m>a_{$userIndex1}</m></label>
+  </point>
+  <point layer="2" styleNumber="2" labelPosition="lowerright">($userIndex2, $userValue2)
+    <label><m>a_{$userIndex2}</m></label>
+  </point>
+  <point layer="2" styleNumber="2" labelPosition="lowerright">(0, $$graphFunc(0))
+    <label><m>a_0</m></label>
+  </point>
+  <point layer="2" coords="($n, $graph_x_n)" labelPosition="lowerright">
+    <label><m>a_{$n}</m></label>
+  </point>
+  <repeatForSequence from="0" to="$n3 + 1" valueName="i">
+      <point styleNumber="6">($i, $$graphFunc($i))</point>
+    </repeatForSequence>
+  <repeatForSequence from="0" to="$n3 + 1" valueName="i">
+      <point>($i, $$graphFuncFull($i))</point>
+    </repeatForSequence>
+</graph>
+  </case>
+</conditionalContent>
+</sideBySide>
+
+  <p><em>Note, in the above applet <m>a_0</m> is calculated behind-the-scenes to construct the graph. If you'd like to check your own <m>a_0</m>, you can enter the full equation below.</em></p>
+<p>Plot general expression for <m>a_n</m></p>
+  <p><m>a_n = </m><mathInput name="graphExprFull" /></p>
+</aside> -->
+
+
+  
+
+
+
+
+ 
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<setup>
+    <math name="n2Overn1" simplify="true">$a2 $reciprocal_a1</math>
+    <math name="stepBack" simplify="true">-$n_1</math>
+  </setup>
+
+<ul>
+    <li>The explicit formula has the form <me>a_n = a_0 \cdot r^n</me></li>
+    <li>First, use the given information to solve for <m>r</m>. There are <m>$n2 - $n1 = $n</m> steps between the <m>a_{$n1}</m> term and the <m>a_{$n2}</m> term. Each step correponds to multiplication by <m>r</m> one time. Therefore,
+      <md>
+        <mrow>a_{$n2} \amp= a_{$n1} \cdot r^{$n} \amp\text{general formula, starting from n = $n1}</mrow>
+        <mrow>$a2 \amp= $a1 \cdot r^{$n} \amp\text{substitute given values}</mrow>
+        <mrow>$a2 \cdot $reciprocal_a1 \amp= r^{$n} \amp\text{simplify; cancel common factors}</mrow>
+        <conditionalContent>
+          <case condition="$n = 2">
+            <mrow>\sqrt{$n2Overn1} \amp= \sqrt{r^2} \amp\text{solve for}\;r</mrow>
+          </case>
+          <case condition="$n != 2">
+            <mrow>\sqrt[$n]{$n2Overn1} \amp= \sqrt[$n]{r^$n} \amp\text{solve for}\;r</mrow>
+          </case>
+        </conditionalContent>
+        <mrow>$r \amp= r \amp\text{simplify}</mrow>
+      </md></li>
+</ul>
+</solution>
+</problem> 
+
+ 
+<!--*********************************************
+            Hint
+**********************************************-->
+<!-- <hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>If <m>\{a_n\}</m> is a geometric sequence with <m>a_{$n1} = $a1</m> and <m>a_{$n2} = $a2</m>, what is the common ratio <m>r</m>?</em></p>
+<setup>
+  <math name="r">2/3</math>
+  <math name="n1">5</math>
+  <math name="n">4</math>
+  <math name="a0">3</math>
+
+  <math name="test">2$r + 1</math>
+  <math name="n2" simplify="true">$n1 + $n</math>
+  <math name="a1" simplify="true">$a0 $r^$n1</math>
+  <math name="a2" simplify="true">$a0 $r^$n2</math>
+  <math name="reciprocal_a1" simplify="true">$a1^(-1)</math>
+  <math name="n2Overn1" simplify="true">$a2 $reciprocal_a1</math>
+  <math name="stepBack" simplify="true">-$n_1</math>
+</setup>
+
+
+<p><alert><em>Solution.</em></alert></p>
+<ul>
+    <li>First, use the given information to solve for <m>r</m>. There are <m>$n2 - $n1 = $n</m> steps between the <m>a_{$n1}</m> term and the <m>a_{$n2}</m> term. Each step correponds to multiplication by <m>r</m> one time. Therefore,
+      <md>
+        <mrow>a_{$n2} \amp= a_{$n1} \cdot r^{$n} \amp\text{general formula, starting from n = $n1}</mrow>
+        <mrow>$a2 \amp= $a1 \cdot r^{$n} \amp\text{substitute given values}</mrow>
+        <mrow>$a2 \cdot $reciprocal_a1 \amp= r^{$n} \amp\text{simplify; cancel common factors}</mrow>
+        <mrow>\sqrt[$n]{$n2Overn1} \amp= \sqrt[$n]{r^$n} \amp\text{solve for}\;r</mrow>
+        <mrow>$r \amp= r \amp\text{simplify}</mrow>
+      </md></li>
+</ul>
+</example>
+
+<p><em>How to check</em>: Use the explicit formula you derived to solve for one of the original given values. </p>
+
+</hint>
+
+ -->

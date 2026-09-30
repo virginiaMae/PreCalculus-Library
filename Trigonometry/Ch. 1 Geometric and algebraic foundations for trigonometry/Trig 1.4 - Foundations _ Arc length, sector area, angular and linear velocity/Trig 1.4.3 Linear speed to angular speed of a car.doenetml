@@ -1,0 +1,83 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: rwhH1M7GZ78TF1n36apT48
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 5ca5d94f127ac3c1
+-->
+<problem><title />
+<setup>
+  <selectFromSequence name="s" from="45" to="70" />
+  <selectFromSequence name="D" from="48" to="56" />
+  <number name="d" displayDigits="3">$D/2</number>
+
+  <number name="sol" displayDecimals="0">$s(1/60)(5280*12)(1/($d pi))</number>
+
+  <number name="xmin">-1.5 $r</number>
+  <number name="xmax">6 $r</number>
+  <number name="ymin">-0.5 $r</number>
+  <number name="ymax">3 $r</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>s = $s</p>
+<p>D = $D</p>
+<p>d = $d</p>
+<p>sol = $sol</p> -->
+
+<!--testing-->
+
+<p>A car is traveling at <m>$s</m> miles per hour. The car's tire has a diameter of <m>$d</m> inches. At what rate is the tire rotating, measured in revolutions per minute? Round your answer to the nearest <m>1\;\text{rpm}</m>. Do not include units in your answer.</p> 
+
+
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->
+
+<p><alert>Answer: </alert>
+<answer name="ans1" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true" disableAfterCorrect forceFullCheckWorkButton>
+  <mathInput name="user_s">
+    <label><m>\text{angular speed} = </m></label>
+  </mathInput>
+    <award name="allCorrect">
+      <when>$user_s = $sol</when>
+    </award>       
+</answer>   <m>\text{rpm}</m></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+ 
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>\text{angular speed} \approx $sol \; \text{rpm}</m></p>
+</solution>
+
+</problem>
+
+
+

@@ -1,0 +1,143 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: rnRjn7QFw21gP3Uzr6HAU2
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 9c370b1861b114b9
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Given the graph of a general sinusoidal function, determine the corresponding equation (may be answered with either sine or cosine). Parameters are randomized. 
+
+(TR&#x2D;Graphs #19 TR1201)
+*************************************************************-->
+
+<problem>
+<title />
+<setup>
+  <selectFromSequence name="a" from="2" to="4" /> 
+  <selectFromSequence name="d" from="-4" to="4" exclude="0"/>
+  <select name="b">3/2 2 3 4</select>
+  <select name="c">2 3 4 8 10</select>
+  <math name="peak" simplify>$d + $a</math>
+  <math name="valley" simplify>$d - $a</math>
+  <function name="f1">$a sin($b x + $c pi/24) + $d</function> 
+  <function name="f1AnsCheck" domain="[-4pi, 4pi]">$a sin($b x + $c pi/24) + $d</function> 
+  <math name="c2" simplify="numberspreserveorder">$c/24 - 1/2</math> 
+  <function name="f2">
+         $a cos($b x + $c2 pi) + $d
+    </function>
+
+    <function name="g" styleNumber="4">$userEq</function>
+    <function name="gAnsCheck" domain="[-4pi, 4pi]">$userEq</function>
+    <number name="ymin">min($a - 4, $d + $a - 4, $d - $a - 4)</number>
+    <number name="ymax">max($a + 4, $d + $a + 4, $d - $a + 4)</number>
+    <number name="xmin">-4pi/$b - 0.5</number>
+    <number name="xmax">4pi/$b + 0.5</number>
+    <number name="zeroFixed" fixed="true">0</number>
+    <math name="s" simplify="true">$c/(24 $b)</math>
+
+    <repeatForSequence from="1" to="10" step="2" name="posLabels" valueName="i">
+      <math simplify="true">($i/(2$b) - $s)pi</math>
+    </repeatForSequence> 
+  <repeatForSequence from="-1" to="-10" step="-2" name="negLabels" valueName="i">
+    <math simplify="true">($i/(2$b) - $s)pi</math>
+  </repeatForSequence>
+</setup>
+
+    <!--testing--> 
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>d = $d</p>
+<p>c = $c</p>
+<p>posLabels = $posLabels</p>
+<p>posLabels[1] = $posLabels[1]</p>
+<p>negLabels = $negLabels</p>
+<p>negLabels[1] = $negLabels[1]</p> -->
+<!-- <p>ymin = $ymin</p>
+<p>ymax = $ymax</p>
+<p>f1 = $f1.formula</p>
+<p>g = $g.formula</p>
+<p>extrema = $fForExtrema.extrema</p>
+<p>numExtrema = $fForExtrema.numExtrema</p>
+<p>s = $s</p>
+<p>f1AnsCheck.extrema = <asList>$f1AnsCheck.extrema</asList></p>
+<p>gAnsCheck.extrema = <asList>$gAnsCheck.extrema</asList></p>
+<p>f1AnsCheck(pi/25) = $$f1AnsCheck(pi/25)</p>
+<p>gAnsCheck(pi/25) = $$gAnsCheck(pi/25)</p> -->
+    <!--testing-->
+
+<p>Find the equation of the graph below. Your answer should be in the form
+    <me name="format">
+         y = A\cos(Bx + C) + D,\;\;\text{or}\;\;\;y = A\sin(Bx + C) + D
+    </me>
+    Note: <m>A</m>, <m>D</m> may be negative.
+</p>
+
+  
+  <figure>
+    <graph xmin="$xmin" xmax="$xmax" xTickScaleFactor="pi" ymin="$ymin" ymax="$ymax" aspectRatio="3/2" size="full" grid="pi/2 1" fixAxes>
+      <shortDescription>Please see the disclosure triangle below the graph for additional details</shortDescription>
+      <description>A sinusoidal wave function with repeating maxima at <m>y = $peak</m> and repeating minima at <m>y = $valley</m>. A $midline.styleDescriptionWithNoun representing the midline of the wave is described at <m>y = $d</m>. Several highlighted extrema on the function are labelled as follows: There is a valley at <m>x = $negLabels[3]</m>, a peak at <m>x = $negLabels[2]</m>, and a valley at <m>x = $negLabels[1]</m>. To the right of the y-axis, there is a peak at <m>x = $posLabels[1]</m>, a valley at <m>x = $posLabels[2]</m>, and a peak at <m>x = $posLabels[3]</m>. </description>
+        $f1
+        $g
+        <line name="midline" fixed="true" styleNumber="6">y = $d</line>
+        <function name="h" extend="$f1" styleNumber="5" hide/>
+        <group name="extrema" styleNumber="5">$h.extrema</group>
+        <repeatForSequence from="1" to="6" name="posLabelsDisp" valueName="i">
+            <label anchor="($posLabels[$i], $$f1($posLabels[$i])) + (0.15,0.15)" positionFromAnchor="upperright" styleNumber="10"><m>x = $posLabels[$i]</m> 
+            </label>
+        </repeatForSequence>
+        <repeatForSequence from="1" to="6" name="negLabelsDisp" valueName="i">
+          <label anchor="($negLabels[$i], $$f1($negLabels[$i])) + (0.15,0.15)" positionFromAnchor="upperright"> 
+            <m>x = $negLabels[$i]</m>
+          </label>
+        </repeatForSequence>
+    </graph>
+    <caption>Graph of a Sinusoidal Wave Function</caption>
+  </figure>
+  
+<p>$format</p>
+
+<setup>
+    <p>
+        <boolean name="checkExtrema" allowedErrorInNumbers="0.000001">
+             $gAnsCheck.extrema = $f1AnsCheck.extrema and $$f1AnsCheck(pi/25)
+            = $$gAnsCheck(pi/25)
+        </boolean>
+    </p>
+</setup>
+
+<p>
+    <m>y = </m>
+    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userEq" /> 
+      <award name="correct"> 
+        <when>$checkExtrema</when> 
+      </award> 
+    </answer>
+</p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+     <select name="correctFeedback" type="text">
+         <option>Awesome!</option> <option>Great job!</option> <option>
+             Fantastic!
+        </option> <option>Nice work!</option> <option>Amazing!</option> <option>
+             Excellent!
+        </option> <option>Right on!</option> <option>Perfect!</option>
+    </select>
+</setup>
+<feedback condition="$correct">$correctFeedback</feedback>
+
+<!--*********************************************
+            Solution
+**********************************************-->
+  <solution>
+      <p><m>y = $f1.formula </m> or <m>y = $f2.formula </m></p>
+      <p>Other answers that are mathematically equivalent are also valid.</p>
+  </solution>
+</problem>

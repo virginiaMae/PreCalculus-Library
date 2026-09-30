@@ -41,10 +41,18 @@ def build_local_index():
     return index
 
 
-def mirror_path(path_parts, name):
+def mirror_path(path_parts, name, content_id, claimed_paths):
+    """Build the mirrored path, disambiguating if another activity (a
+    different contentId) already claimed the same path this run or on disk
+    -- two different Doenet activities can share the exact same name."""
     parts = [dc.sanitize_path_component(p) for p in path_parts]
-    filename = dc.sanitize_path_component(name) + ".doenetml"
-    return os.path.join(REPO_ROOT, *parts, filename)
+    base_name = dc.sanitize_path_component(name)
+    candidate = os.path.join(REPO_ROOT, *parts, base_name + ".doenetml")
+    if candidate not in claimed_paths and not os.path.exists(candidate):
+        return candidate
+    suffix = content_id[:6]
+    disambiguated = os.path.join(REPO_ROOT, *parts, f"{base_name} - {suffix}.doenetml")
+    return disambiguated
 
 
 def main():
@@ -60,6 +68,7 @@ def main():
     local_index = build_local_index()
     print(f"  {len(local_index)} local files already tracked.\n")
 
+    claimed_paths = {entry[0] for entry in local_index.values()}
     created, updated, unchanged = 0, 0, 0
     skipped_local_edits = []
 
@@ -94,7 +103,8 @@ def main():
                     continue
                 is_new = False
             else:
-                target_path = mirror_path(path_parts, name)
+                target_path = mirror_path(path_parts, name, content_id, claimed_paths)
+                claimed_paths.add(target_path)
                 is_new = True
 
             new_text = dc.insert_or_update_sync_block(

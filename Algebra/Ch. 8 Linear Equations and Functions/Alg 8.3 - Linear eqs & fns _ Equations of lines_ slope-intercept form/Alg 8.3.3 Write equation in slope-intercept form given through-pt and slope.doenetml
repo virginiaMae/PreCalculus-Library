@@ -1,0 +1,258 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: e2WhJPpLQac6oyp6uPwqnF
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 680c7005381b7152
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Write equation in slope&#x2D;intercept form given through&#x2D;pt and slope.  Graphing tool provided for visualizing the geometry of the problem.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-6" to="6" />
+  <selectFromSequence name="b" from="-6" to="6" />
+  <selectFromSequence name="c" from="1" to="6" />
+  <selectFromSequence name="d" from="1" to="6" />
+  <selectFromSequence name="e" from="-1" to="1" exclude="0" />
+  <selectFromSequence name="f" from="-6" to="6" />
+  <point name="givenPt">($a, $b)</point>
+  <math name="m">$c $e/$d</math>
+  <math name="yInt">$b - $m $a</math>
+  <math name="correctEq">$m x + $yInt</math> 
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>f = $f</p>
+<p>m = $m</p>
+<p>yInt = $yInt</p>
+<p>yInt = $yInt{simplify}</p>
+<p>correctEq = $correctEq{simplify}</p> -->
+<!--testing-->
+
+
+<p>Find the equation of the line through the point $givenPt with a slope of <m><math simplify="true" extend="$m" /></m>. Express the equation of the line in <term>slope-intercept form</term>, <m>y = mx + b</m>.</p>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+  
+
+<p><alert>Answer: </alert> <m>y = </m>
+  <answer name="ans8" disableAfterCorrect forceFullCheckworkButton>
+  
+  <mathInput name="userEq"/>
+    <award name="basicCorrect">
+      <when>$userEq = $correctEq</when>
+    </award>
+    <award name="correctPattern1">
+    <when> $userEq = $correctEq and 
+      <matchesPattern pattern="()x + ()" allowImplicitIdentities="true">$userEq</matchesPattern> 
+    </when>
+    </award>
+    <award name="correctPattern2">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="()x - ()" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+    <award name="correctPattern3">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="() + ()x" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+    <award name="correctPattern4">
+      <when> $userEq = $correctEq and 
+      <matchesPattern pattern="() - ()x" allowImplicitIdentities="true">$userEq</matchesPattern> 
+      </when>
+    </award>
+ 
+  <award name="correctAndZeroIntercept">
+    <conditionalContent condition="$yInt = 0">
+      <when> $userEq = $correctEq and <matchesPattern pattern="()x">$userEq</matchesPattern></when>
+    </conditionalContent>
+  </award>
+  <award name="noIntercept" credit="0">
+    <conditionalContent condition="$yInt != 0">
+      <when>$userEq = $m x</when>
+    </conditionalContent>
+  </award>
+    
+  <award name="notAnEquationInX" symbolicEquality="true" simplifyOnCompare="true" credit="0">  
+        <when>$userEq = $m + $yInt
+        </when>
+      </award>
+</answer></p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$basicCorrect or $correctPattern1 or $correctPattern2 or $correctPattern3 or $correctPattern4 or $correctAndZeroIntercept">$correctFeedback</feedback>
+  <feedback condition="$notAnEquationInX"><p>It looks like this expression is missing an <m>x</m>.</p></feedback>
+  <feedback condition="$noIntercept"><p>It looks like this expression is missing the slope-intercept.</p></feedback>
+
+  <feedback condition="$ans8.numSubmissions > 2 and $ans8.creditAchieved != 1">
+    <p>In this problem, we are given the slope and a known point on the line. In order to write the equation of the line in <term>slope-intercept form</term>, we must first calculate the <m>y</m>-intercept. To accomplish this, we can substitute the coordinates of the known point in for <m>x</m> and <m>y</m> in the equation, and solve for the unknown, <m>b</m>.</p>
+  </feedback>
+    
+
+
+ 
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+
+<aside><title>Optional Graphing tool</title>
+
+  <!-- <p>Drag the $dragPoint1.styleDescriptionWithNoun to the location of the given point.</p>
+  <p>Drag the $dragPoint2.styleDescriptionWithNoun to a nearby point by counting off the slope's <m>\frac{\text{rise}}{\text{run}}</m></p>
+   -->
+  <setup>
+    <line name="sol">y = $m x + $yInt</line>
+  <boolean name="info">$userEq.rawRendererValue != <text></text> and $graphPt.rawRendererValue != <text></text></boolean>
+  <span name="description">
+    <conditionalContent>
+      <case condition="!$info">This graph is currently blank or not all information has been supplied.</case>
+      <case condition="$info">A $line1.styleDescriptionWithNoun and a $p1.styleDescription point are shown. The point is located at $p1.coords. The slope of the line $result1 the given slope and the line $result2 pass through the given point.</case>
+    </conditionalContent>
+  </span>
+  <span name="result1">
+    <conditionalContent>
+      <case condition="$line1.slope = $m">does match</case>
+      <else>does not match</else>
+    </conditionalContent>
+  </span>
+  <span name="result2">
+    <conditionalContent>
+      <case condition="$line1 = $sol and $graphPt = $givenPt">does</case>
+      <else>does not</else>
+    </conditionalContent>
+  </span>
+</setup>
+  <p>Enter the given point which the line should pass through: <mathInput name="graphPt"/></p>
+  <p>Enter proposed equation for the line in slope-intercept form:<m>y = </m><mathInput name="eq1" bindValueTo="$userEq" /></p>
+
+  
+<figure> 
+<graph name="g1" grid="1 1">
+  <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
+  <description>$description</description>
+  <!-- <point name="dragPoint1">(1,0) 
+      <constrainToGrid />    
+    <label><m>P_1</m></label>
+  </point>
+  <point name="dragPoint2" styleNumber="2">(5,0)   
+      <constrainToGrid />    
+    <label><m>P_2</m></label>
+  </point> -->
+  <point name="p1" styleNumber="5">$graphPt</point>
+  <line name="line1" equation="y=$eq1">
+    <label>y = $eq1</label>
+  </line>
+  <!-- <line name="line2" through="$dragPoint1 $dragPoint2" styleNumber="2" /> -->
+</graph>
+<caption>Interactive Graph; enter information above to see more</caption>
+</figure>
+  
+</aside>  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<md>
+  <mrow>$b \amp= <math simplify="true" extend="$m" /> ($a) + b \amp\text{substitute}\;x\;,y\;\text{values}</mrow>
+  <mrow>$b - <math simplify="true">$m $a</math>\amp= b \amp\text{solve for b}</mrow>
+  <mrow><math simplify="true" extend="$yInt" /> \amp= b \amp\text{simplify}</mrow>
+</md>
+<p>With known slope and <m>y</m>-intercept, we can now write the equation of the line:
+  <me>y = <math simplify="true" extend="$correctEq" />.</me></p>
+</solution>
+</problem>
+
+ 
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+  
+<p>Here is a similar worked example:</p>
+
+<example>
+<p><em>Find the equation of the line through the point <m>(8, 5)</m> with a slope of <m>\frac{1}{2}</m>. Express the equation of the line in <term>slope-intercept form</term>, <m>y = mx + b</m>.</em></p>
+
+<p><em><alert>Solution.</alert></em></p>
+<md>
+  <mrow>5 \amp= \frac{1}{2} (8) + b \amp\text{substitute}\;x\;,y\;\text{values}</mrow>
+  <mrow>5 - 4 \amp= b \amp\text{solve for b}</mrow>
+  <mrow>1 \amp= b \amp\text{simplify}</mrow>
+</md>
+<p>With known slope and <m>y</m>-intercept, we can now write the equation of the line:
+  <me>y = \frac{1}{2} x + 1.</me></p>
+
+<p>We can check by graphing:</p>
+  <graph grid="true" xmin="-4" ymin="-4" size="small">
+    <description>A graph of a line with positive slope passing through two points on a coordinate grid. The left-most point is the y-intercept which is shown in black at the coordinates (0,1). To the right, the second point is the given through-point which is shown in red at the coordinates (8,5). </description>
+    <line fixed="true">y =x/2 + 1</line>
+    <point name="knownPoint" fixed="true" styleNumber="8" labelPosition="left">(8,5)
+      <label><m>(8,5)</m></label>
+    </point>
+    <point name="yIntDemo" fixed="true" styleNumber="11">(0,1)
+      <label><m>y</m>-intercept</label>
+    </point>
+  </graph>
+</example>
+
+<p><em><alert>How to check your answer</alert></em>: Your final answer should be an equation that defines a line. If you 
+ graph this equation, you should be able to verify that it passes through the given point.</p>
+
+  </hint>
+  
+<!--******************************************************
+        Style Definitions
+*******************************************************-->  
+<setup>
+
+<!--blue, styleNumber 1 corrolary-->
+<styleDefinition styleNumber="7" fillColor="#648FFF" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#648FFF" />
+<!--red, styleNumber 2 corrolary-->
+<styleDefinition styleNumber="8" fillColor="#D4042D" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#D4042D" lineColor="#D4042D" lineOpacity="0.7" lineWidth="4" />
+<!--orange, styleNumber 3 corrolary-->
+<styleDefinition styleNumber="9" fillColor="#F19143" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#F19143" lineColor="#F19143" lineOpacity="0.7" lineWidth="4" />
+<!--purple, styleNumber 4 corrolary-->
+<styleDefinition styleNumber="10" fillColor="#644CD6" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#644CD6" lineColor="#644CD6" lineOpacity="0.7" lineWidth="4" />
+<!--black, styleNumber 5 corrolary-->
+<styleDefinition styleNumber="11" fillColor="black" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="black" lineColor="black" lineOpacity="0.7" lineWidth="4" />
+<!--green, styleNumber 1 but green corrolary-->
+<styleDefinition styleNumber="12" fillColor="#469152" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#469152" lineColor="#469152" lineOpacity="0.7" lineWidth="4" />
+
+</setup>

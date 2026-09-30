@@ -27,11 +27,18 @@ COURSES = {
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENV_PATH = os.path.join(REPO_ROOT, ".env")
 
+# A dedicated, self-contained comment block prepended to the file (not
+# merged into the activity's own Title/Author comment). Anchored at the
+# very start of the file and matched byte-for-byte, so stripping it always
+# restores the exact original content -- no whitespace-reconstruction
+# guesswork, so hashes computed before/after a round trip always agree.
 SYNC_BLOCK_RE = re.compile(
-    r"Doenet-Sync-ID:\s*(?P<id>\S+)\s*\n"
-    r"Doenet-Sync-Version:\s*(?P<version>\S+)\s*\n"
-    r"Doenet-Sync-NumVariants:\s*(?P<numvariants>\d+)\s*\n"
-    r"Doenet-Sync-Hash:\s*(?P<hash>\S+)\s*\n?"
+    r"\A<!-- Doenet-Sync\n"
+    r"Doenet-Sync-ID: (?P<id>\S+)\n"
+    r"Doenet-Sync-Version: (?P<version>\S+)\n"
+    r"Doenet-Sync-NumVariants: (?P<numvariants>\d+)\n"
+    r"Doenet-Sync-Hash: (?P<hash>\S+)\n"
+    r"-->\n"
 )
 
 
@@ -67,15 +74,20 @@ def _request(method, path, cookie, payload=None):
         data = json.dumps(payload).encode("utf-8")
         headers["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=data, method=method, headers=headers)
+
+    def _parse(text):
+        if not text:
+            return {}
+        try:
+            return json.loads(text)
+        except json.JSONDecodeError:
+            return {"raw": text}
+
     try:
         with urllib.request.urlopen(req) as resp:
-            return resp.status, json.loads(resp.read().decode("utf-8"))
+            return resp.status, _parse(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", errors="replace")
-        try:
-            return e.code, json.loads(body)
-        except json.JSONDecodeError:
-            return e.code, {"error": body}
+        return e.code, _parse(e.read().decode("utf-8", errors="replace"))
 
 
 def get(path, cookie):
@@ -156,31 +168,17 @@ def split_sync_header(doenetml_text):
 
 def render_sync_block(content_id, version, num_variants, hash_value):
     return (
+        f"<!-- Doenet-Sync\n"
         f"Doenet-Sync-ID: {content_id}\n"
         f"Doenet-Sync-Version: {version}\n"
         f"Doenet-Sync-NumVariants: {num_variants}\n"
         f"Doenet-Sync-Hash: {hash_value}\n"
+        f"-->\n"
     )
 
 
-HEADER_COMMENT_RE = re.compile(r"^(<!--.*?-->)", re.DOTALL)
-
-
 def insert_or_update_sync_block(doenetml_text, content_id, version, num_variants, hash_value):
-    """Insert/replace the Doenet-Sync-* lines inside the file's leading
-    comment block, creating a small dedicated comment if none exists."""
-    existing_fields, stripped_body = split_sync_header(doenetml_text)
-    new_block = render_sync_block(content_id, version, num_variants, hash_value)
-
-    header_match = HEADER_COMMENT_RE.match(stripped_body.lstrip("\n"))
-    leading_newlines = len(stripped_body) - len(stripped_body.lstrip("\n"))
-
-    if header_match:
-        comment = header_match.group(1)
-        # Insert just before the closing "-->"
-        inner = comment[: -len("-->")].rstrip()
-        new_comment = f"{inner}\n\n{new_block}-->"
-        rest = stripped_body.lstrip("\n")[header_match.end():]
-        return "\n" * leading_newlines + new_comment + rest
-    else:
-        return f"<!--\n{new_block}-->\n\n{stripped_body}"
+    """Prepend/replace the dedicated Doenet-Sync comment block. Stripping it
+    back off (split_sync_header) always restores doenetml_text exactly."""
+    _existing_fields, stripped_body = split_sync_header(doenetml_text)
+    return render_sync_block(content_id, version, num_variants, hash_value) + stripped_body

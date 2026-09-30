@@ -1,0 +1,228 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: oRdJEJwAQVnM4Zg3yBsxgF
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: 90ee8771ddda8767
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Apply Baye's rule to determine the probability of an accurate test result given: the percentage of positive results, the percentage of false negative results, and the percentage of infected individuals in a population.
+
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <!-- <selectFromSequence name="a" from="2" to="5" />
+  <selectFromSequence name="b" from="1" to="4" />
+  <selectFromSequence name="c" from="1" to="5" /> -->
+  <number name="a">3</number>
+  <number name="b">2</number>
+  <number name="c">5</number>
+  <math name="numerator">100$a - $a$b</math>
+  <math name="denominator">$numerator + (100$c - $c$a)</math>
+  <math name="probability">$numerator/$denominator</math>
+  <number name="probNumerical">$probability</number>
+  <math name="I" simplify="true">$a 100</math>
+  <math name="N" simplify="true">10000 - $I</math>
+  <number name="PosTrue">(1-$b/100)$I</number>
+  <number name="PosFalse">$c/100 $N</number>
+  <number name="NegTrue">(1 - $c/100)$N</number>
+  <number name="NegFalse">$b/100 $I</number>
+</setup>
+
+  
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>numerator = $numerator</p>
+<p>denominator = $denominator</p>
+<p>probability = $probability</p>
+<p>probNumerical = $probNumerical</p> -->
+<!--testing-->
+
+<p>A town with population <m>10000</m> has suffered an outbreak of dragon pox, with <m>$a \%</m> of the population being infected. There is a test to diagnose the disease. If you have dragon pox, the test will correctly register 'positive' <m><math simplify="true">(100-$b)</math>\%</m> of the time and will yield a 'false negative' <m>$b \%</m> of the time. If you do not have dragon pox, the test will register that correctly <m><math simplify="true">(100-$c)</math>\%</m> of the time and will yield a 'false positive' <m>$c \%</m>  of the time. Given that you tested positive for the disease, what is the probability that you actually have dragon pox?</p>
+  
+<p><em>Enter your answer as a decimal (between <m>0</m> and <m>1</m>). Do not enter a percent and do not use the percent symbol. Round your answer to five decimal places.</em></p>
+
+<p><alert>Answer:</alert> </p>
+<p><m>P(\text{you actually have dragon pox}) = </m>  </p>
+
+    <graph displayXAxis="false" displayYAxis="false" aspectRatio="5" size="full" showNavigation="false"></graph>
+  
+  <!-- <answer name="ans12" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userInput"/>
+      <award name="correct" allowedErrorInNumbers="0.0001" allowedErrorIsAbsolute="true" credit="1" matchPartial="true">    
+        <when>
+      <mathInput isResponse="true" extend="$userInput" />=$probNumerical
+        </when>
+      </award>
+
+      <award name="roundingError" allowedErrorInNumbers="0.001" allowedErrorIsAbsolute="true" credit="0.6" matchPartial="true">
+        <when><mathInput isResponse="true" extend="$userInput" />=$probNumerical
+        </when>
+      </award>
+      
+      <award name="correctSymbolic" symbolicEquality="true" simplifyOnCompare="true" credit="1">    
+        <when><mathInput isResponse="true" extend="$userInput" />=$probability
+        </when>
+      </award>
+
+    </answer></p> -->
+
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<!-- <solution>
+<p>Refer to the lesson on Bayes' rule for this solution method.</p>
+  <p>We construct a table:
+    <table>
+      <tabular top="minor" bottom="minor" left="minor" right="minor">
+        <row header="true"><cell>pop = 10000</cell><cell>Tested Positive</cell><cell>Tested Negative</cell><cell /></row>
+        <row>
+          <cell>infected</cell>
+          <cell><m><math simplify="true">100 - $b</math> \%</m></cell>
+          <cell><m>$b \%</m></cell>
+          <cell><m><math simplify="true">$a</math> \%</m></cell>
+        </row>
+        <row>
+          <cell>not infected</cell>
+          <cell><m>$c \%</m></cell>
+          <cell><m><math simplify="true">100 - $c</math> \%</m></cell>
+          <cell><m><math simplify="true">(100 - $a)</math> \%</m></cell>
+        </row>
+        <row>
+          <cell>Total</cell>
+          <cell />
+          <cell />
+          <cell><m>100 \%</m></cell>
+        </row>
+      </tabular>
+    </table>
+  </p>    
+
+  <p>Completing the table with numbers of the total population represented gives,
+    <table>
+      <tabular top="minor" bottom="minor" left="minor" right="minor">
+        <row header="true"><cell>pop = 10000</cell><cell>Tested Positive</cell><cell>Tested Negative</cell><cell /></row>
+        <row>
+          <cell>infected</cell>
+          <cell><m><math simplify="true">100 - $b</math> \%: $PosTrue</m></cell>
+          <cell><m>$b \%: $NegFalse</m></cell>
+          <cell><m><math simplify="true">$a</math> \%: $I</m></cell>
+        </row>
+        <row>
+          <cell>not infected</cell>
+          <cell><m>$c \%: $PosFalse</m></cell>
+          <cell><m><math simplify="true">100 - $c</math> \%: $NegTrue</m></cell>
+          <cell><m><math simplify="true">(100 - $a)</math> \%: $N</m></cell>
+        </row>
+        <row>
+          <cell>Total</cell>
+          <cell><math name="totPos" simplify="true">$PosTrue +$PosFalse</math></cell>
+          <cell><math simplify="true">$NegTrue +$NegFalse</math></cell>
+          <cell><m>100 \%: 10000</m></cell>
+        </row>
+      </tabular>
+    </table>
+  </p>
+  <p>Looking at the first column of those who tested positive, we can now compute the probability that our positive test was accurate:
+    <me>P(\text{you actually have dragon pox}) = \frac{$PosTrue}{$totPos} = <math displayDecimals="5" extend="$probNumerical" />.</me></p>
+</solution> -->
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<!-- <hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p> 
+<example>
+<p><em>A town with population 10000 has suffered an outbreak of dragon pox, with <m>$a \%</m> of the population being infected. There is a test to diagnose the disease. If you have dragon pox, the test will correctly register 'positive' <m><math simplify="true">(100-$b)</math>\%</m> of the time and will yield a 'false negative' <m>$b \%</m> of the time. If you do not have dragon pox, the test will register that correctly <m><math simplify="true">(100-$c)</math>\%</m> of the time and will yield a 'false positive' <m>$c \%</m>  of the time. Given that you tested positive for the disease, what is the probability that you actually have dragon pox?</em></p>
+
+<setup>
+  <math name="a">10</math>
+  <math name="b">4</math>
+  <math name="c">2</math>
+
+  <math name="numerator">100$a - $a$b</math>
+  <math name="denominator">$numerator + (100$c - $c$a)</math>
+  <math name="probability">$numerator/$denominator</math>
+  <number name="probNumerical">$probability</number> 
+  <math name="I" simplify="true">$a 100</math>
+  <math name="N" simplify="true">10000 - $I</math>
+  <number name="PosTrue">(1-$b/100)$I</number>
+  <number name="PosFalse">$c/100 $N</number>
+  <number name="NegTrue">(1 - $c/100)$N</number>
+  <number name="NegFalse">$b/100 $I</number>
+  <number name="altAns" displayDecimals="5">$PosTrue/$totPos</number>
+</setup>
+
+<p><alert><em>Solution.</em></alert></p>
+  <p>We construct a table:</p>
+    <table>
+      <tabular top="minor" bottom="minor" left="minor" right="minor">
+        <row header="true"><cell>pop = 10000</cell><cell>Tested Positive</cell><cell>Tested Negative</cell><cell /></row>
+        <row>
+          <cell>infected</cell>
+          <cell><m><math simplify="true">100 - $b</math> \%</m></cell>
+          <cell><m>$b \%</m></cell>
+          <cell><m><math simplify="true">$a</math> \%</m></cell>
+        </row>
+        <row>
+          <cell>not infected</cell>
+          <cell><m>$c \%</m></cell>
+          <cell><m><math simplify="true">100 - $c</math> \%</m></cell>
+          <cell><m><math simplify="true">(100 - $a)</math> \%</m></cell>
+        </row>
+        <row>
+          <cell>Total</cell>
+          <cell />
+          <cell />
+          <cell><m>100 \%</m></cell>
+        </row>
+      </tabular>
+    </table>
+    
+
+  <p>Completing the table with numbers of the total population represented gives,</p>
+    <table>
+      <tabular top="minor" bottom="minor" left="minor" right="minor">
+        <row header="true"><cell>pop = 10000</cell><cell>Tested Positive</cell><cell>Tested Negative</cell><cell /></row>
+        <row>
+          <cell>infected</cell>
+          <cell><m><math simplify="true">100 - $b</math> \%: $PosTrue</m></cell>
+          <cell><m>$b \%: $NegFalse</m></cell>
+          <cell><m><math simplify="true">$a</math> \%: $I</m></cell>
+        </row>
+        <row>
+          <cell>not infected</cell>
+          <cell><m>$c \%: $PosFalse</m></cell>
+          <cell><m><math simplify="true">100 - $c</math> \%: $NegTrue</m></cell>
+          <cell><m><math simplify="true">(100 - $a)</math> \%: $N</m></cell>
+        </row>
+        <row>
+          <cell>Total</cell>
+          <cell><math name="totPos" simplify="true">$PosTrue +$PosFalse</math></cell>
+          <cell><math simplify="true">$NegTrue +$NegFalse</math></cell>
+          <cell><m>100 \%: 10000</m></cell>
+        </row>
+      </tabular>
+    </table>
+  
+  <p>Looking at the first column of those who tested positive, we can now compute the probability that our positive test was accurate:
+    <me>P(\text{you actually have dragon pox}) = \frac{$PosTrue}{$totPos} = <math displayDecimals="5" extend="$probNumerical" />.</me></p>
+  
+</example>
+
+
+</hint> -->
+

@@ -1,0 +1,113 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: dfEqgL5sV944PMEQ9rPyrp
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 72
+Doenet-Sync-Hash: 7a1da704c90ae2bb
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Factor and simplify a difference of squares quadratic.
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="1" to="9" />
+  <math name="d">$a^2</math>
+  <math name="factoredExpr">(x + $a)(x - $a)</math>
+  <!--expressions for feedback for incorrect responses-->
+  <math name="signErrorAns">(x-$a)(x-$a)</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>factoredExpr = $factoredExpr</p> -->
+<!--testing-->
+
+
+
+  <p>Factor 
+    <me><math expand="true" extend="$factoredExpr" /></me></p>
+
+<p><alert>Answer:</alert> <m><math expand="true" extend="$factoredExpr" /> = </m>
+  <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
+  <mathInput name="userExpr" />
+    <award symbolicEquality="true" simplifyOnCompare="true">
+      <when>
+<!--         $userExpr = $factoredExpr -->
+        <hasSameFactoring>$userExpr $factoredExpr</hasSameFactoring>
+      </when>
+    </award>
+    <award name="signError" credit="0">
+      <when>$userExpr = $signErrorAns</when>
+    </award>
+    <award name="noFactoring" credit="0">
+        <when>$userExpr = <math expand="true" extend="$factoredExpr" /></when>
+    </award>
+  </answer></p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+    <setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+  <feedback condition="$noFactoring">
+  <p>Sometimes we can leave a difference of squares as it is, and sometimes we want to factor it, depending on the problem. In this case, the problem is asking you to factor it one step further into its two linear factors. Here is a simple example:
+    <md>
+      <mrow>x^2 - 100 \amp= x^2 - 10^2</mrow>
+      <mrow>\amp=(x - 10)(x+10)</mrow>
+    </md>
+    
+  </p>  
+<p><em>How to check</em>: Always FOIL it out to see if it matches your original expression.</p>
+  </feedback>
+  
+    <feedback condition="$signError">
+    <p>It looks like you have a sign error somewhere.</p>
+  <p><em>How to check</em>: FOIL out your factored answer to see if it matches your original, expanded quadratic expression.</p></feedback>
+  
+
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>  
+<p>Recognize that <math expand="true" extend="$factoredExpr" /> is a difference of squares. You can factor a difference of squares as follows: 
+  <me><math simplify="true" extend="$factoredExpr" />.</me> 
+</p>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+  <hint name="helpSection"><title>Worked Example</title>
+    <p>The key to this problem is to recognize that it is a difference of squares. Here is a similar worked example:
+    <md>
+      <mrow>x^2 - 100 \amp= x^2 - 10^2</mrow>
+      <mrow>\amp=(x - 10)(x+10)</mrow>
+    </md> 
+  </p>  
+<p><em>How to check</em>: Always FOIL it out to see if it matches your original expression.</p>
+    
+  </hint>

@@ -1,0 +1,84 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 1sceU4xo73wNUbyPWXDgbi
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 080278fdec1b125c
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Determine the amplitude and vertical shift of a sine wave from its graph. Variants involve amplitudes ranging from 2 to 8 and vertical shifts ranging from &#x2D;4 to 4.
+
+*************************************************************-->
+<problem>
+  <title />
+  <setup>
+    <selectFromSequence name="a" from="2" to="8" /> 
+    <selectFromSequence name="b" from="-4" to="4" exclude="0" /> 
+    <function name="f">$a sin(x) + $b</function> 
+    <number name="ymin">min(-$a - 2, $b - $a - 2)</number> 
+    <number name="ymax">max($a + 2, $b + $a + 2)</number>
+    <math name="max1" simplify="true">$b + $a</math>
+    <math name="min1" simplify="true">$b - $a</math>
+  </setup>
+
+    <!--testing--> <!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>ymin = $ymin</p>
+<p>ymax = $ymax</p> -->
+    <!--testing-->
+
+  <p>The equation of the graph below has the format <me>y = A \sin(x) + D.</me></p>
+  <p>Determine the parameters <m>A</m> and <m>D</m> in order to write the complete equation below.</p>
+  <figure>
+    <graph xmin="-8" xmax="8" xTickScaleFactor="pi" ymin="$ymin" ymax="$ymax" aspectRatio="3/2">
+      <shortDescription>Please see the disclosure triangle below the graph for additional details</shortDescription>
+      <description>A sine function with repeating maxima at <m>y = $max1</m> and repeating minima at <m>y = $min1</m>. A $midline.styleDescriptionWithNoun representing the midline of the wave is described at <m>y = $b</m>. Two representative points on the function are shown. The first is a trough or a function minima which is graphed as a $min1Pt.styleDescriptionWithNoun and is located at <m>(-\frac{\pi}{2}, $min1)</m>. To the right, the second is peak or a function maxima, which is graphed as a $min1Pt.styleDescriptionWithNoun and located at <m>(\frac{\pi}{2}, $max1)</m>.</description>
+        $f
+        <point name="max1Pt" coords="(pi/2, $max1)" fixed styleNumber="5">
+          <label><m>(\frac{\pi}{2}, $max1)</m></label>
+        </point>
+      <function name="g" styleNumber="2">$userEq</function>
+      <point name="min1Pt" coords="(-pi/2, $min1)" labelPosition="lowerleft" fixed styleNumber="5">
+          <label><m>(-\frac{\pi}{2}, $min1)</m></label>
+        </point>
+        <line name="midline"styleNumber="6" applyStyleToLabel="true">y = $b
+        </line>
+    </graph>
+    <caption>Graph of a Sine Function with Vertical Shift</caption>
+  </figure>
+
+
+    <p><alert>Answer: </alert>
+        <m>y = </m> 
+      <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+        <mathInput name="userEq" />
+        <award name="correct" allowedErrorInNumbers="0.25" allowedErrorIsAbsolute="true"> 
+          <when> $userEq = $f</when> 
+        </award>
+      </answer>
+    </p>
+
+
+    <!--*********************************************
+            Feedbacks
+**********************************************-->
+    <setup>
+         <select name="correctFeedback" type="text">
+             <option>Awesome!</option> <option>Great job!</option> <option>
+                 Fantastic!
+            </option> <option>Nice work!</option> <option>Amazing!</option> <option>
+                 Excellent!
+            </option> <option>Right on!</option> <option>Perfect!</option>
+        </select>
+    </setup>
+    <feedback condition="$correct">$correctFeedback</feedback>
+
+
+    <!--*********************************************
+            Solution
+**********************************************-->
+    <solution><p><m>y = $f.formula </m></p></solution>
+</problem>
+

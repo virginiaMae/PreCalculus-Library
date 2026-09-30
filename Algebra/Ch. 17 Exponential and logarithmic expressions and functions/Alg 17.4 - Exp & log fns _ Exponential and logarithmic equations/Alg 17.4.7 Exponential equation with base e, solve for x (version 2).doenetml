@@ -1,0 +1,130 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 2dtTzjw2rRP4b7oA7koASM
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 13f7863ca51d323e
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Solve an exponential equation for x. 
+
+Delete or comment out the <hint> to remove the Worked Example.
+Version 1: exponential term on left&#x2D;hand side only
+Version 2: exponential terms on both sides of the equation
+
+*************************************************************--> 
+
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="1" to="7" />
+  <selectFromSequence name="b" from="1" to="9" />
+  <math name="expr">e^(x + $a) = e^x + $b</math>
+  <math name="sol">ln($b/(e^($a) - 1))</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+<p>Find the solution of the exponential equation
+<me>$expr</me></p>
+
+<p><em>Write your answer in terms of logarithms, or correct to four decimal places.</em></p>
+
+<p><alert>Answer: </alert> 
+  <answer name="ans1">
+    <mathInput name="userAns">
+      <label><m>x = </m></label>
+    </mathInput>
+    <award name="correct">
+      <when>$userAns = $sol</when>
+    </award>
+    <award name="numerical" allowedErrorInNumbers="0.0001" allowedErrorIsAbsolute="true">
+      <when>$userAns = $sol</when>
+    </award>
+  </answer>
+</p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+
+
+  
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>x = $sol</m>, or <m>x \approx <number displayDecimals="4">$sol</number></m></p>
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+  
+<p>Here is a similar worked example:</p> 
+<example>
+
+<setup>
+  <math name="a">8</math>
+  <math name="b">3</math>
+  <math name="expr">e^(x + $a) = e^x + $b</math>
+  <math name="sol">ln($b/(e^($a) - 1))</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+<p>Find the solution of the exponential equation
+<me>$expr</me></p>
+
+<p><em><alert>Solution.</alert></em></p>
+<p>First, we need to simplify and combine terms, with the goal of having only a single exponential term on one side of the equation. Only then can we take the natural log of both sides to isolate the <m>x</m>.
+    <md>
+      <mrow>e^{x + $a} \amp= e^x + $b </mrow>
+      <mrow>e^{x + $a} - e^x \amp= $b  \quad\quad\text{get all terms involving}\; x \;\text{on the left}</mrow>
+      <mrow>e^{x}\cdot e^{$a} - e^x \amp= $b \quad\quad\text{use properties of exponents to separate the}\; (x + $a) \;\text{term}</mrow>
+      <mrow>e^{x} (e^{$a} - 1) \amp= $b \quad\quad\text{factor out an} \;e^x</mrow>
+      <mrow>e^{x} \amp= \frac{$b}{(e^{$a} - 1 )} \quad\quad\text{isolate}\;e^x</mrow>
+      <mrow>\ln (e^{x}) \amp= \ln \bigg(\frac{$b}{e^{$a} - 1 }\bigg) \quad\quad\text{take the natural log of both sides}</mrow>
+      <mrow>x \amp= \ln \bigg(\frac{$b}{e^{$a} - 1 }\bigg) \quad\quad\text{simplify}</mrow>
+    </md>
+You can leave your answer in this format: <m>x = $sol</m>, or use a calculator to get a decimal approximation for <m>x</m>:
+  <me>x \approx <number displayDecimals="4">$sol</number></me>
+  
+</p>
+</example>
+
+
+ </hint>

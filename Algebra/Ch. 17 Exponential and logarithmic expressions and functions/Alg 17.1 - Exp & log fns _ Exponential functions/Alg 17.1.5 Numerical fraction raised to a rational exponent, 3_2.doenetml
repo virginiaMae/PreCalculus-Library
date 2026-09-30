@@ -1,0 +1,171 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: ijvXF7oJv8dUG4TDD7H6PF
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 48
+Doenet-Sync-Hash: 4bd5c4375eafad55
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: This problem involves application of laws of exponents and properties of rational exponents to simplify a numerical fraction.
+
+Full simplification and symbolic equality is enforced for answer checking.
+Delete or comment out the <hint> to remove the Worked Example.
+
+*************************************************************--> 
+
+<problem><title />
+<setup>
+  <select name="a">
+    <option><math>4</math></option>
+    <option><math>16</math></option>
+    <option><math>64</math></option>
+  </select>
+  <select name="b">
+    <option><math>9</math></option>
+    <option><math>25</math></option>
+  </select>
+  <math name="c">3/2</math>
+  <math name="expr">($a/$b)^$c</math>
+  <!--maths for incorrect answers-->
+  <math name="multipliedAns">($a/$b)$c</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>expr = $expr</p>
+<p>expr{simplify} = $expr{simplify}</p>
+<p>multipliedAns = $multipliedAns</p> -->
+<!--testing-->
+
+
+<p>Simplify. <me>$expr</me> </p>
+
+<p><alert>Answer: </alert><m>$expr = </m> 
+  <answer name="ans17" disableAfterCorrect forceFullCheckworkButton>
+     <description>answer must be in the form of a fully reduced fraction or an integer value</description>
+    <mathInput name="userAns"/>
+    <award name="correct" symbolicEquality="true">
+      <when>$userAns = <math simplify="true" extend="$expr" /></when>
+    </award>
+    <award name="correctN" symbolicEquality>
+      <when>$userAns = <number>$expr</number></when>
+    </award>
+    <award name="multiplied" symbolicEquality="true" simplifyOnCompare="true" credit="0">
+      <when>$userAns = <math simplify="true" extend="$multipliedAns" /></when>
+    </award>
+
+  </answer>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  
+  <feedback condition="$multiplied">It looks like you took the product of <math>$a/$b</math> and $c. Note that <m>$c</m> is an exponent.</feedback>
+  
+  <feedback condition="$ans17.numSubmissions > 2 and $ans17.creditAchieved != 1">
+    <div name="helpText">To review the necessary steps for simplifying this problem, see the lesson on rational exponents.
+    </div>
+  </feedback>
+
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+  <setup>
+    <math name="aCubed" simplify="true">$a^3</math>
+    <math name="bCubed" simplify="true">$b^3</math>
+    <math name="aSqRoot" simplify="true">sqrt($a)</math>
+    <math name="bSqRoot" simplify="true">sqrt($b)</math>
+  </setup>
+<ul>
+  <li>There are two possible strategies, depending on whether the square root or the exponent is applied first. Below, the exponent is applied first,
+    <md>
+      <mrow>$expr \amp= <math>sqrt(($a/$b)^3)</math> \amp\text{apply definition of rational exponents}</mrow>
+      <mrow>\amp= <math>sqrt(($a)^3)/sqrt(($b)^3)</math> \amp\text{simplify}</mrow>
+      <mrow>\amp= <math>sqrt($aCubed)/sqrt($bCubed)</math> \amp\text{simplify}</mrow>
+      <mrow>\amp= <math simplify="true" extend="$expr" /></mrow>
+    </md>  </li>
+  <li>In this example, the square root is applied first,
+    <md>
+      <mrow>$expr \amp= <math>sqrt($a/$b)^3</math> \amp\text{apply definition of rational exponents}</mrow>
+      <mrow>\amp= <math>sqrt($a)^3/sqrt($b)^3</math> \amp\text{simplify}</mrow>
+      <mrow>\amp= <math>($aSqRoot)^3/($bSqRoot)^3</math> \amp\text{simplify}</mrow>
+      <mrow>\amp= <math simplify="true" extend="$expr" /></mrow>
+    </md></li>
+</ul>
+    
+</solution>
+</problem>
+
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<section><title />
+<setup>
+  <math name="a">25</math>
+  <math name="b">36</math>
+  <math name="c">3/2</math>
+  <math name="expr">($a/$b)^$c</math>
+</setup>
+
+
+<p>Here is a similar worked example:</p> 
+<p><em>Simplify.</em></p>
+  <me>$expr</me>
+
+<p><em><alert>Solution.</alert></em></p>
+ <setup>
+    <math name="aCubed" simplify="true">$a^3</math>
+    <math name="bCubed" simplify="true">$b^3</math>
+    <math name="aSqRoot" simplify="true">sqrt($a)</math>
+    <math name="bSqRoot" simplify="true">sqrt($b)</math>
+  </setup>
+<ul>
+  <li>There are two possible strategies, depending on whether the square root or the exponent is applied first. Below, the exponent is applied first,
+    <md>
+      <mrow>$expr \amp= <math>sqrt(($a/$b)^3)</math> \amp\text{apply definition of rational exponents}</mrow>
+      <mrow>\amp= <math>sqrt(($a)^3)/sqrt(($b)^3)</math> \amp\text{simplify}</mrow>
+      <mrow>\amp= <math>sqrt($aCubed)/sqrt($bCubed)</math> \amp\text{simplify}</mrow>
+      <mrow>\amp= <math simplify="true" extend="$expr" /></mrow>
+    </md>  </li>
+  <li>In this example, the square root is applied first,
+    <md>
+      <mrow>$expr \amp= <math>sqrt($a/$b)^3</math> \amp\text{apply definition of rational exponents}</mrow>
+      <mrow>\amp= <math>sqrt($a)^3/sqrt($b)^3</math> \amp\text{simplify}</mrow>
+      <mrow>\amp= <math>($aSqRoot)^3/($bSqRoot)^3</math> \amp\text{simplify}</mrow>
+      <mrow>\amp= <math simplify="true" extend="$expr" /></mrow>
+    </md></li>
+</ul> 
+</section>
+
+
+
+ </hint>
+  

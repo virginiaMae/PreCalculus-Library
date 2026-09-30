@@ -1,0 +1,86 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: jUAkhyGuNSqdk1HjYSQmJV
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 9084983aa910599b
+-->
+<setup><number copy="$xmin" name="ref1" /><number copy="$xmax" name="ref2" /><number copy="$ymin" name="ref3" /><number copy="$ymax" name="ref4" /></setup>
+<problem><title />
+<setup>
+  <selectFromSequence name="h" from="-4" to="4" />
+  <selectFromSequence name="k" from="-4" to="4" />
+  <selectFromSequence name="c" from="-1" to="1" exclude="0" />
+  <select name="aC">1/4 1/3 1/2 2/3 3/4 4/3 3/2 2</select>
+  <math name="a" simplify="true">$aC $c</math>
+  <math name="sol" simplify="numberspreserveorder">$a(y - $k)^2 +$h</math>
+  <number name="xmin">min(-4, $vertex.x - 4)</number>
+  <number name="xmax">max(4, $vertex.x + 4)</number>
+  <number name="ymax">max(4, $vertex.y + 4)</number>
+  <number name="ymin">min(-4, $vertex.y - 4)</number>
+</setup>
+
+
+<!--testing-->
+<!-- <p>h = $h</p>
+<p>k = $k</p>
+<p>c = $c</p>
+<p>a = $a</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+
+<p>Enter the equation of the parabola graphed below, using the vertex form <m>x = a(y - k)^2 + h</m>.</p>
+
+  <graph xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true">
+    <curve variable="t">($a t^2 + $h, t + $k)</curve>
+    <point name="p2" styleNumber="5">($h + $a, $k - $c)</point>
+    <label anchor="($p2.x + 0.5, $p2.y)" positionFromAnchor="right">$p2.coords</label>
+    <point styleNumber="5" name="vertex">($h,$k)</point>
+    <label anchor="($vertex.x - 0.5, $vertex.y)" positionFromAnchor="left">$vertex.coords</label>
+
+  <curve flipFunction="true" hide="!$showUserFunc" styleNumber="8">
+    <function variable="y">$userEq</function>
+  </curve>
+  </graph>
+
+<p><m>x = </m> <mathInput name="userEq" />
+  <answer name="ans1">
+    <award name="correct">
+      <when>$userEq = $sol</when>
+    </award>
+  </answer>
+<booleanInput name="showUserFunc">
+  <label>Show second curve</label>
+</booleanInput>
+</p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+
+  
+<!--*********************************************
+            Hint
+**********************************************-->
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p><m>x = $sol</m></p>
+</solution>
+</problem>
+

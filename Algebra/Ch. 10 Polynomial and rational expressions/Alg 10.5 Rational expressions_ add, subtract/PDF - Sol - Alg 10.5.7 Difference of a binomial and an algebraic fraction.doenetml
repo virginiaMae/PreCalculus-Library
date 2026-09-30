@@ -1,0 +1,152 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: vZbsSq8cLoyMT4nVrJqfgc
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: fe36ccc17eb2d0b7
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Simplify the difference of a binomial and an algebraic fraction to express as a single fraction.
+The "Worked Example" can be hidden from view by commenting out the <hint> portion of the document.
+*************************************************************-->
+<problem><title />
+<setup>
+  <!-- <selectFromSequence name="a" from="-1" to="1" exclude="0" />
+  <selectFromSequence name="b" from="2" to="5" />
+  <selectFromSequence name="c" from="1" to="3" />
+  <selectFromSequence name="d" from="3" to="6" />
+  <selectFromSequence name="e" from="-1" to="1" exclude="0" /> -->
+
+  <number name="a">-1</number>
+  <number name="b">5</number>
+  <number name="c">2</number>
+  <number name="d">4</number>
+  <number name="e">1</number>
+
+  <math name="p1" simplify="true">x + $a$c</math>
+  <math name="p2" simplify="true">x + $e$d</math>
+  <math name="expr">$p1 - $b/$p2</math>
+  <math name="finalExprNumerator">x^2+($a$c + $e$d)x + ($a$e$c$d - $b)</math>
+  <math name="finalExprDenominator">$p2</math>
+  <math name="exprSimple"><math simplify="true" extend="$finalExprNumerator" />/$finalExprDenominator</math>
+
+  <math name="numeratorNegAns">- (-$finalExprNumerator)/$finalExprDenominator</math>
+  <math name="denominatorNegAns1">-($finalExprNumerator/(-$finalExprDenominator))</math>
+  <math name="denominatorNegAns2">-($finalExprNumerator/(-<math expand="true" extend="$finalExprDenominator" />))</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>p1 = $p1</p>
+<p>p2 = $p2</p>
+<p>p3 = $p3</p>
+<p>expr = $expr</p>
+<p>exprSimple = $exprSimple</p>
+<p>exprSimple{simplify} = $exprSimple{simplify}</p>
+<p>numeratorNegAns = $numeratorNegAns</p>
+<p>denominatorNegAns1 = $denominatorNegAns1</p>
+<p>denominatorNegAns2 = $denominatorNegAns2</p> -->
+<!--testing-->  
+
+
+<p>Add or subtract the fractions and simplify to express the answer as a single reduced fraction.
+  <me>$expr</me></p>
+
+  <!-- <p><alert>Answer:</alert></p> -->
+
+<!--    <graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false"></graph> -->
+  
+      <!-- 
+    <answer name="ans96" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userFraction" /> 
+      <award name="correct" symbolicEquality="true" simplifyOnCompare="true">
+        <when>$userFraction = $exprSimple
+        </when>
+      </award>
+
+      <award name="numeratorNegative" symbolicEquality="true" simplifyOnCompare="true" expandOnCompare="true" credit="1">           
+        <when>
+      $userFraction=$numeratorNegAns
+        </when>
+      </award>
+
+      <award name="denominatorNegative" symbolicEquality="true" simplifyOnCompare="true" expandOnCompare="true" credit="1">           
+        <when>
+      $userFraction=$denominatorNegAns1 or $userFraction=$denominatorNegAns2
+        </when>
+      </award>
+   
+      <award name="noChanges" credit="0">
+    <when>$userFraction=$expr</when>
+      </award>
+  </answer></p> -->
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<ul>
+  <li>Find a common denominator. Of all three terms, only one is a rational expression, so use $finalExprDenominator.
+    <md>
+      <mrow>$expr \amp= x\cdot\frac{$p2}{$p2} + <math name="ac" simplify="true">$a$c</math>\cdot\frac{$p2}{$p2} - \frac{$b}{$p2}</mrow>
+      <mrow>\amp= \frac{<math simplify="numbersPreserveOrder">x($p2) + $ac($p2) - $b</math>}{$p2} </mrow>
+      <mrow>\amp= <math simplify="true" extend="$exprSimple" /></mrow>
+    </md></li>
+</ul>
+</solution>
+</problem>
+  
+
+
+  
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<!-- <section name="helpSection"><title>Worked Example</title>
+
+    <setup>
+  <math name="a">7</math>
+  <math name="b">5</math>
+  <math name="c">2</math>
+  <math name="d">8</math>
+  <math name="e">-1</math>
+
+  <math name="p1" simplify="true">x + $a$c</math>
+  <math name="p2" simplify="true">x + $e$d</math>
+  <math name="expr">$p1 - $b/$p2</math>
+  <math name="finalExprNumerator">x^2+($a$c + $e$d)x + ($a$e$c$d - $b)</math>
+  <math name="finalExprDenominator">$p2</math>
+  <math name="exprSimple"><math simplify="true" extend="$finalExprNumerator" />/$finalExprDenominator</math>
+
+  <math name="numeratorNegAns">- (-$finalExprNumerator)/$finalExprDenominator</math>
+  <math name="denominatorNegAns1">-($finalExprNumerator/(-$finalExprDenominator))</math>
+  <math name="denominatorNegAns2">-($finalExprNumerator/(-<math expand="true" extend="$finalExprDenominator" />))</math>
+
+</setup>
+
+
+    <p>Add or subtract the fractions and simplify to express the answer as a single reduced fraction.
+  <me>$expr</me></p>
+
+    <p><em><alert>Solution.</alert></em></p>
+<ul>
+  <li>Find a common denominator. Of all three terms, only one is a rational expression, so use $finalExprDenominator.
+    <md>
+      <mrow>$expr \amp= x\cdot\frac{$p2}{$p2} + <math name="ac" simplify="true">$a$c</math>\cdot\frac{$p2}{$p2} - \frac{$b}{$p2}</mrow>
+      <mrow>\amp= \frac{<math simplify="numbersPreserveOrder">x($p2) + $ac($p2) - $b</math>}{$p2} </mrow>
+      <mrow>\amp= <math simplify="true" extend="$exprSimple" /></mrow>
+    </md></li>
+</ul>
+
+  </section>
+  -->

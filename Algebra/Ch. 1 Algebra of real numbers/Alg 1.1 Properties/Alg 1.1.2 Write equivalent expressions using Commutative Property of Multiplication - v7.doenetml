@@ -1,0 +1,119 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: oDZALeFbok9onmBCEPqHkF
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: d5d0d4cbb8cfa23f
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+Title: Alg 1.1.2 Write equivalent expressions using Commutative Property of Multiplication - v7
+About the problem: Apply the commutative property of multiplication to generate two distinct equivalent expressions. 
+*************************************************************-->
+
+<problem>
+<setup>
+<select name="variable" numToSelect="3">a b c d r s t v m n p q x y</select>
+<math name="x" extend="$variable[1]"/>
+<math name="y" extend="$variable[2]"/>
+<math name="z" extend="$variable[3]"/>
+<selectFromSequence name="b" from="2" to="10" exclude="0" />
+<math name="productExpr">$x $y($b + $z)</math>
+<math name="sol1">$x($b + $z)$y</math>
+<math name="sol2">$y $x($b + $z)</math>
+<math name="sol3">$y($b + $z)$x</math>
+<math name="sol4">($b + $z)$x $y</math>
+<math name="sol5">($b + $z)$y $x</math>
+<boolean name="firstCorrect" symbolicEquality="true">
+  $user1 = $sol1 or $user1 = $sol2 or
+  $user1 = $sol3 or $user1 = $sol4 or
+  $user1 = $sol5
+</boolean>
+<boolean name="secondCorrect" symbolicEquality="true">
+  $user2 = $sol1 or $user2 = $sol2 or
+  $user2 = $sol3 or $user2 = $sol4 or
+  $user2 = $sol5
+</boolean>
+<boolean name="firstCorrectAndUnique">$firstCorrect and $unique</boolean>
+<boolean name="secondCorrectAndUnique">$secondCorrect and $unique</boolean>
+<boolean name="unique" symbolicEquality="true">$user1 != $user2</boolean>
+</setup>
+
+<!--testing-->
+<!-- <p>x = $x</p>
+<p>y = $y</p>
+<p>z = $z</p>
+<p>sol1 = $sol1</p>
+<p>sol2 = $sol2</p>
+<p>sol3 = $sol3</p>
+<p>sol4 = $sol4</p>
+<p>sol5 = $sol5</p>
+<p>firstCorrect = $firstCorrect</p>
+<p>secondCorrect = $secondCorrect</p>
+<p>unique = $sol1</p>-->
+<!--testing-->
+
+<!--*********************************************
+           Problem Statement
+**********************************************-->
+<p>Applying <em>only</em> the <term>Commutative Property of Multiplication</term>, write two distinct expressions that are equivalent to the expression shown below.</p>
+<me>$productExpr</me>
+
+  
+<!--*********************************************
+            Solution input
+**********************************************-->
+<p>First expression:</p>
+<p><mathInput name="user1" disabled="$ans1.creditAchieved = 1">
+<label><m>$productExpr = </m></label>
+</mathInput>
+</p>
+
+<p>Second expression:</p>
+<p><mathInput name="user2" disabled="$ans1.creditAchieved = 1">
+  <label><m>$productExpr = </m></label>
+</mathInput>
+
+<answer name="ans1" disableAfterCorrect>
+  <award>
+    <when>$firstCorrectAndUnique and $secondCorrectAndUnique</when>
+  </award>
+</answer></p>
+
+
+
+  
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$unique = false and $ans1.justSubmitted">For credit, you must enter two unique solutions</feedback>
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<p>There are a total of 5 options equivalent to the original expression:</p>
+  <ul>
+    <li>$sol1</li>
+    <li>$sol2</li>
+    <li>$sol3</li>
+    <li>$sol4</li>
+    <li>$sol5</li>
+  </ul>
+</solution>
+</problem>

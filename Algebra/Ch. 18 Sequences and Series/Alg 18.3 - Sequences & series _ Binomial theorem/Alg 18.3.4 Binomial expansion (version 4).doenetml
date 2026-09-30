@@ -1,0 +1,62 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 6cDis7YUqBcw1pufUUXVrT
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: f2589cc17f8e0359
+-->
+<problem><title />
+<setup>
+  <math name="expr">(x + 1)^6</math>
+  <math name="sol" expand="true" simplify="true">(x+1)^4(x+1)^2</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>expr = $expr</p>
+<p>sol = $sol</p> -->
+<!--testing-->
+  
+<p>Expand $expr.</p>
+<p><alert>Answer: </alert></p>
+<p>     
+    <answer name="ans1">
+      <mathInput name="userInput" >
+        <label><m>$expr = </m>  </label>
+      </mathInput>
+      <award name="correct" symbolicEquality="true" credit="1">    
+        <when>
+      $userInput=$sol
+        </when>
+      </award>
+
+       <award name="correctNotSimplified" credit="0">  
+        <when>
+      $userInput=$sol
+        </when>
+      </award>
+    </answer>
+  </p>
+
+ 
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+  <feedback condition="$correct">Fantastic!</feedback>
+  <feedback condition="$correctNotSimplified"><p>For full credit, simplify your expression further. Combine like terms and arrange terms in descending powers of <m>x</m> (i.e. an <m>x^2</m> term should appear before a term involving only <m>x</m>.)</p></feedback>
+   
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<solution>
+<p><m>$expr = $sol</m></p>
+</solution>
+</problem>
+
+

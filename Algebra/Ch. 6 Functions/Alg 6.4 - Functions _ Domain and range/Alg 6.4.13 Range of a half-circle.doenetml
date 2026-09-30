@@ -1,0 +1,94 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 3wtdZ9JWWEFP5yDaiL1zkp
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: c6e596b8ab314b01
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Compute the range of a half circle. Intervals may be entered using a graphical tool, or using inequalities or intervals in the input box.
+*************************************************************-->
+
+<problem><title />
+  <setup>
+    <selectFromSequence name="a" from="1" to="10" />
+    <math name="b" simplify="true">$a^2</math>
+    <select name="c">-1 1</select>
+    <function name="f" simplify="numbersPreserveOrder" styleNumber="5">$c sqrt($b - x^2)
+      <label><m>f(x)</m></label>
+    </function>
+    <math name="interval">
+      <conditionalContent>
+        <case condition="$c = -1">
+          [-$a,0]
+        </case>
+        <case condition="$c = 1">
+          [0,$a]
+        </case>
+      </conditionalContent>
+    </math>
+    <math simplify name="yInt">$c sqrt($b)</math>
+  </setup>
+  
+  
+  <!--testing-->
+  <!-- <p>a = $a</p>
+  <p>b = $b</p>
+  <p>f = $f</p>
+  <p>interval = $interval</p> -->
+  
+  <!--testing-->
+   
+  <p>What is the <alert>range</alert> of the function:</p>
+  <m>f(x) = <math simplify="numbersPreserveOrder" extend="$f.formula" /></m>
+
+  
+  <figure>
+    <graph  xmin="-$a-2" xmax="$a + 2" ymin="-$a - 2" ymax="$a + 2" showNavigation="false" showBorder="false">
+      <shortDescription>A semicircular function. See disclosure triangle below the graph for more details.</shortDescription>
+      <description>A semicircular function that intersects the x-axis at negative $a and $a, and intersects the y-axis at $yInt</description>
+      $f
+    </graph>
+    <caption>Graph of function <m>f</m></caption>
+  </figure>
+
+  
+  <p><alert>Answer: </alert> 
+    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+       <description>You can enter the range as an interval, such as <m>[0,a)</m> or an inequality involving <m>y</m>, such as <m>0 \leq y < a</m></description>
+      <mathInput name="userRange" />
+      <award name="allCorrect">
+        <when>$userRange = $interval or $userRange = <subsetOfReals name="ineq" displayMode="inequalities" variable="y">$interval</subsetOfReals>
+        </when>
+      </award>
+    </answer>
+  </p>
+
+  <!--*********************************************
+              Feedbacks
+  **********************************************-->
+  <setup>
+    <select name="correctFeedback" type="text">
+      <option>Awesome!</option>
+      <option>Great job!</option>
+      <option>Fantastic!</option>
+      <option>Nice work!</option>
+      <option>Amazing!</option>
+      <option>Excellent!</option>
+      <option>Right on!</option>
+      <option>Perfect!</option>
+    </select>
+  </setup>
+    <feedback condition="$allCorrect">$correctFeedback</feedback>
+  
+    
+  <!--*********************************************
+              Solution
+  **********************************************-->
+  <solution>
+  <p>$interval or $ineq</p>
+  </solution>
+  </problem>
+ 
