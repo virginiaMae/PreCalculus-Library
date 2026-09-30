@@ -47,10 +47,9 @@ Delete or comment out the <hint> to remove the Worked Example.
 
 <p>Simplify. <me>$expr</me> </p>
 
-<p><alert>Answer: </alert><m>$expr = </m> 
-  <answer name="ans18" disableAfterCorrect forceFullCheckworkButton>
+<p><answer name="ans18" disableAfterCorrect forceFullCheckworkButton>
     <description>answer must be in the form of a fully reduced fraction or an integer value</description>
-    <mathInput name="userAns" />
+    <mathInput name="userAns" ><label><alert>Answer: </alert><m>$expr = </m></label></mathInput>
     <award name="correct" symbolicEquality="true">
       <when>$userAns = <math simplify="true" extend="$expr" /></when>
     </award>

@@ -84,19 +84,17 @@ About the problem: This problem requires the student to use the Law of Cosines t
 <caption>Sketch of the given triangle</caption>
 </figure>
 
-<!-- <p><m>c = </m><mathInput name="userc" bindValueTo="$cinput" /></p>
-<p><m>A = </m><mathInput name="userA" bindValueTo="$Ainput" /><m>^{\circ}</m></p>
-<p><m>B = </m><mathInput name="userB" bindValueTo="$Binput" /><m>^{\circ}</m></p>   -->
+<!-- <p><mathInput name="userc" bindValueTo="$cinput" ><label><m>c = </m></label></mathInput></p>
+<p><mathInput name="userA" bindValueTo="$Ainput" ><label><m>A = </m></label></mathInput><m>^{\circ}</m></p>
+<p><mathInput name="userB" bindValueTo="$Binput" ><label><m>B = </m></label></mathInput><m>^{\circ}</m></p>   -->
 
   
 <p><alert>Answer (3 parts):</alert></p>
-  <p>
-    <m>\text{side} \; c = </m><mathInput name="userc" disabled="$ans1.creditAchieved = 1" />
+  <p><mathInput name="userc" disabled="$ans1.creditAchieved = 1" ><label><m>\text{side} \; c = </m></label></mathInput>
   </p>
-  <p>
-    <m>\angle \; A = </m><mathInput name="userA" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m>
+  <p><mathInput name="userA" disabled="$ans1.creditAchieved = 1" ><label><m>\angle \; A = </m></label></mathInput><m>^{\circ}</m>
   </p>
-  <p><m>\angle \; B = </m><mathInput name="userB" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m>
+  <p><mathInput name="userB" disabled="$ans1.creditAchieved = 1" ><label><m>\angle \; B = </m></label></mathInput><m>^{\circ}</m>
 
   
 <setup>  

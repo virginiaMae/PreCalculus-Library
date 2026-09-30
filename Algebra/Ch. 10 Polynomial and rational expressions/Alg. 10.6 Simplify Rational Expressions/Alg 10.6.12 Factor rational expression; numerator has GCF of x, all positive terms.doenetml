@@ -43,9 +43,8 @@ About the problem: Factor and simplify a rational expression. Numerator has GCF 
 <p>Factor the numerator and denominator and cancel any common factors to reduce the fraction to simplest terms. 
   <me>$fullExprExp</me>
 </p>
-  <p><alert>Answer:</alert>  
-    <answer name="ans83" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userFraction"/> 
+  <p><answer name="ans83" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userFraction"><label><alert>Answer:</alert></label></mathInput> 
       <award name="correct" symbolicEquality="true" simplifyOnCompare="true">     
         <when>
       $userFraction=$factoredExprSimp

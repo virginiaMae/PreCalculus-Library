@@ -70,12 +70,12 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <sideBySide margins="5%" widths="30% 70%">
 <div>
   <p>Enter the first data point:</p> 
-  <p><m>(x_1, y_1)</m> = <mathInput name="p1"/></p>
+  <p><mathInput name="p1"><label><m>(x_1, y_1)</m> =</label></mathInput></p>
   <p>Enter the second data point:</p> 
-  <p><m>(x_2, y_2)</m> = <mathInput name="p2"/></p>
+  <p><mathInput name="p2"><label><m>(x_2, y_2)</m> =</label></mathInput></p>
 
   <p>Check third data point:</p> 
-  <p><m>(x_3, y_3)</m> = <mathInput name="p3"/></p>
+  <p><mathInput name="p3"><label><m>(x_3, y_3)</m> =</label></mathInput></p>
 </div>
 
   
@@ -99,8 +99,8 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 
 
-<p><alert>Answer:</alert> Population = <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
-  <mathInput name="userPopulation" />
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+  <mathInput name="userPopulation" ><label><alert>Answer:</alert> Population =</label></mathInput>
   <award name="correct" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">
     <when> $userPopulation = $finalPop</when>
   </award>

@@ -49,9 +49,8 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
             User solution input
 **********************************************-->
 
-<p><alert>Answer: </alert> <m>x = </m> 
-  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userAxis" />
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAxis" ><label><alert>Answer: </alert> <m>x = </m></label></mathInput>
     <award name="correct">
       <when>$userAxis = $axisX</when>
     </award>
@@ -139,9 +138,9 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
   <number name="ymin">min($k - 10, -5)</number>
 </setup>
   
-<p>Graph parabola with given equation: <m>y = </m> <mathInput name="eq1" /></p>
+<p><mathInput name="eq1" ><label>Graph parabola with given equation: <m>y = </m></label></mathInput></p>
 
-<p>Graph proposed axis of symmetry: <m>x = </m> <mathInput name="axisOfSym" bindValueTo="$userAxis" /></p>
+<p><mathInput name="axisOfSym" bindValueTo="$userAxis" ><label>Graph proposed axis of symmetry: <m>x = </m></label></mathInput></p>
 
 
 <p>If your solution is correct the axis of symmetry will be a vertical line passing through the vertex of the parabola.</p>

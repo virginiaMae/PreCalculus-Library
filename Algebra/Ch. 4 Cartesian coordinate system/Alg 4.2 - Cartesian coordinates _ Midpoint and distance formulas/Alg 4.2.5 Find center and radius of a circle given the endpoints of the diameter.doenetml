@@ -63,8 +63,8 @@ Optional graphing tool provided. To hide the graphing tool, comment out the <asi
 
 
 <p><alert>Answer (2 parts):</alert></p>
-  <p><m>\text{Center} = </m> <mathInput name="userO" disabled="$ans1.creditAchieved = 1"/></p>
-  <p><m>r = </m> <mathInput name="userRadius" disabled="$ans1.creditAchieved = 1">
+  <p><mathInput name="userO" disabled="$ans1.creditAchieved = 1"><label><m>\text{Center} = </m></label></mathInput></p>
+  <p><mathInput name="userRadius" disabled="$ans1.creditAchieved = 1"><label><m>r = </m></label>
     <description>If you need to enter a square root symbol, type "sqrt"</description>
     </mathInput>
           
@@ -117,15 +117,14 @@ Optional graphing tool provided. To hide the graphing tool, comment out the <asi
 
 <aside><title>Optional Graphing tool</title>
 <p>Drag the two points shown to the given locations to graph the given circle.</p>
- <p>Alternatively, you can enter the points here: <m>A = </m><mathInput name="graphA" bindValueTo="$dp1.coords">
+ <p><mathInput name="graphA" bindValueTo="$dp1.coords"><label>Alternatively, you can enter the points here: <m>A = </m></label>
     <description>To enter a new value, delete the starting coordinate values</description>
-  </mathInput>, <m>B = </m>
-    <mathInput name="graphB" bindValueTo="$dp2.coords">
+  </mathInput><mathInput name="graphB" bindValueTo="$dp2.coords"><label>, <m>B = </m></label>
       <description>To enter a new value, delete the starting coordinate values</description></mathInput></p>
 
-<p>Check center: <m>\text{Center} = </m> <mathInput name="userOGraph" bindValueTo="$userO" /></p>
+<p><mathInput name="userOGraph" bindValueTo="$userO" ><label>Check center: <m>\text{Center} = </m></label></mathInput></p>
 
-<p>Check radius: <m>r = </m> <mathInput name="userRGraph" bindValueTo="$userRadius" /></p>
+<p><mathInput name="userRGraph" bindValueTo="$userRadius" ><label>Check radius: <m>r = </m></label></mathInput></p>
   
 <setup>
   <point name="centerGraph" coords="1/2($dp1 + $dp2)" />

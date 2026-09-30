@@ -78,12 +78,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
             User solution input
 **********************************************-->  
 
-<p><alert>Answer (1 of 3):</alert> <m>d = </m>
-  <mathInput name="user_d" disabled="$ans1.creditAchieved=1" /></p>
-<p><alert>Answer (2 of 3):</alert> <m>a_n = </m>
-  <mathInput name="user_expr" disabled="$ans1.creditAchieved=1" /></p>
-<p><alert>Answer (3 of 3):</alert> <m>a_{$n} = </m>
-  <mathInput name="user_a_n" disabled="$ans1.creditAchieved=1" />
+<p><mathInput name="user_d" disabled="$ans1.creditAchieved=1" ><label><alert>Answer (1 of 3):</alert> <m>d = </m></label></mathInput></p>
+<p><mathInput name="user_expr" disabled="$ans1.creditAchieved=1" ><label><alert>Answer (2 of 3):</alert> <m>a_n = </m></label></mathInput></p>
+<p><mathInput name="user_a_n" disabled="$ans1.creditAchieved=1" ><label><alert>Answer (3 of 3):</alert> <m>a_{$n} = </m></label></mathInput>
   <nbsp /><nbsp /><nbsp /><nbsp /><nbsp /><nbsp /><nbsp /><nbsp />
     <answer name="ans1" disableAfterCorrect="true">
       <award name="correct">    
@@ -155,15 +152,14 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 </setup>
 
   <p>Plot known points of the sequence:</p>
-  <p>1. Term number $a of the sequence has value: <mathInput name="userValue1" /></p>
-  <p>2. Term number $b of the sequence has value: <mathInput name="userValue2" /></p>
+  <p><mathInput name="userValue1" ><label>1. Term number $a of the sequence has value:</label></mathInput></p>
+  <p><mathInput name="userValue2" ><label>2. Term number $b of the sequence has value:</label></mathInput></p>
   <p>Plot general expression for <m>a_n</m></p>
-  <p><m>a_n = </m>
-    <mathInput name="graphExpr" bindValueTo="$user_expr">
+  <p><mathInput name="graphExpr" bindValueTo="$user_expr"><label><m>a_n = </m></label>
       <description>This expression should contain the variable <m>n</m>.</description>
     </mathInput>
   </p>
-  <p>Check <m>a_{$n} = </m><mathInput name="graph_x_n" bindValueTo="$user_a_n" /></p>
+  <p><mathInput name="graph_x_n" bindValueTo="$user_a_n" ><label>Check <m>a_{$n} = </m></label></mathInput></p>
 
 <conditionalContent>
   <case condition="$d > 0">
@@ -291,11 +287,11 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 </setup>
 
   <p>Plot known points of the sequence:</p>
-  <p>1. Term number $a of the sequence has value: <mathInput name="userValue1" prefill="$x_a"  disabled/></p>
-  <p>2. Term number $b of the sequence has value: <mathInput name="userValue2" prefill="$x_b" disabled/></p>
+  <p><mathInput name="userValue1" prefill="$x_a"  disabled><label>1. Term number $a of the sequence has value:</label></mathInput></p>
+  <p><mathInput name="userValue2" prefill="$x_b" disabled><label>2. Term number $b of the sequence has value:</label></mathInput></p>
   <p>Plot general expression for <m>a_n</m></p>
-  <p><m>a_n = </m><mathInput name="graphExpr" prefill="$expr"  disabled/></p>
-  <p>Check <m>a_{$n} = </m><mathInput name="graph_x_n" prefill="$x_n" disabled/></p>
+  <p><mathInput name="graphExpr" prefill="$expr"  disabled><label><m>a_n = </m></label></mathInput></p>
+  <p><mathInput name="graph_x_n" prefill="$x_n" disabled><label>Check <m>a_{$n} = </m></label></mathInput></p>
 
 
 <graph xmin="-5" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">

@@ -40,8 +40,7 @@ About the problem: Solve a rational inequality for x. This problem is not random
 
 
 
-<p><alert>Answer:</alert> Values of <m>x</m> which satisfy the inequality  
-  <answer name="ans1" disableAfterCorrect="true" maxNumAttempts="2">
+<p><answer name="ans1" disableAfterCorrect="true" maxNumAttempts="2"><label><alert>Answer:</alert> Values of <m>x</m> which satisfy the inequality</label>
       <choice>$choice1</choice>
       <choice>$choice2</choice>
       <choice>$choice3</choice>
@@ -88,10 +87,10 @@ About the problem: Solve a rational inequality for x. This problem is not random
 <aside><title>Optional Graphing tool</title>
 <sideBySide margins="5%" widths="30% 70%">
 <div>
-  <p><m>\;f_1(x) = </m><mathInput name="mi" /></p>
-  <p><m>\;f_2(x) = </m><mathInput name="mi2" /></p>
+  <p><mathInput name="mi" ><label><m>\;f_1(x) = </m></label></mathInput></p>
+  <p><mathInput name="mi2" ><label><m>\;f_2(x) = </m></label></mathInput></p>
   <p>Graph an asymptote(s):</p>
-  <p><m>x = </m> <mathInput name="asy1" /></p>
+  <p><mathInput name="asy1" ><label><m>x = </m></label></mathInput></p>
 
   <setup>
   <function name="miFunction">$mi</function>

@@ -120,15 +120,15 @@ About the problem: Applied vector addition problem; boat in current. Animated gr
 <sideBySide widths="30% 70%">
 
 <div>
-<p>Boat's speed: <m>||v_b|| = </m><mathInput name="f1MagG" /></p>
-<p><m>\theta _1 = </m><mathInput name="f1DirG" /> 
+<p><mathInput name="f1MagG" ><label>Boat's speed: <m>||v_b|| = </m></label></mathInput></p>
+<p><mathInput name="f1DirG" ><label><m>\theta _1 = </m></label></mathInput> 
   <updateValue target="$animate1.animationOn" newValue="true" type="boolean" disabled="$r1 = $f1MagG">
     <label>Show boat</label>
   </updateValue>
 </p>
 
-<p>Current speed: <m>||v_c|| = </m><mathInput name="f2MagG" /> </p>
-<p><m>\theta _1 = </m><mathInput name="f2DirG" />
+<p><mathInput name="f2MagG" ><label>Current speed: <m>||v_c|| = </m></label></mathInput> </p>
+<p><mathInput name="f2DirG" ><label><m>\theta _1 = </m></label></mathInput>
   <updateValue name="update2" target="$animate2.animationOn" newValue="true" type="boolean" disabled="$r2 = $f2MagG or $r1 != $f1MagG">
     <label>Show current</label>
   </updateValue>
@@ -137,9 +137,9 @@ About the problem: Applied vector addition problem; boat in current. Animated gr
 </p>
   
 <p>Check sum vector, <m>v_b + v_c</m>:</p>
-<p>True speed:<mathInput name="userMagG" bindValueTo="$userMag" /><m>\;\text{km / hr}</m>
+<p><mathInput name="userMagG" bindValueTo="$userMag" ><label>True speed:</label></mathInput><m>\;\text{km / hr}</m>
 </p>
-<p>Direction:<mathInput name="userDirG" bindValueTo="$userDir" /><m>^{\circ}</m>
+<p><mathInput name="userDirG" bindValueTo="$userDir" ><label>Direction:</label></mathInput><m>^{\circ}</m>
 
 </p>
 

@@ -38,9 +38,8 @@ The worked example can be hidden by commenting out the <hint> portion of the doc
 <p>Find the <alert>inverse</alert> of the function:</p>
 <m>f(x) = <math name="expr" simplify="numbersPreserveOrder" extend="$f.formula" /></m>
 
-<p><m>f^{-1}(x) = </m> 
-  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userInverse" bindValueTo="$mi" />
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userInverse" bindValueTo="$mi" ><label><m>f^{-1}(x) = </m></label></mathInput>
     <award name="allCorrect">
       <when>$userInverse = $sol</when>
     </award>
@@ -97,7 +96,7 @@ The worked example can be hidden by commenting out the <hint> portion of the doc
   </span>
 </setup>
   
-<p>Graph inverse function: <m>\;f^{-1}(x) = </m><mathInput name="mi" /></p>
+<p><mathInput name="mi" ><label>Graph inverse function: <m>\;f^{-1}(x) = </m></label></mathInput></p>
   <setup>
     <function name="miFunction" styleNumber="2" domain="($b,infinity)">$mi</function>
   </setup>

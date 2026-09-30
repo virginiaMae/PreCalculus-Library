@@ -50,8 +50,7 @@ About the problem: A multiple choice question involving simplification of a rati
 <p>Simplify.
   
   <me>$fullExpr =  </me></p>
-<p><alert>Answer:</alert>
-    <answer name="ans_BA2" maxNumAttempts="2" disableAfterCorrect>
+<p><answer name="ans_BA2" maxNumAttempts="2" disableAfterCorrect><label><alert>Answer:</alert></label>
       <choice><m><math simplify="true" extend="$choiceA" /></m></choice>
       <choice credit="1"><math simplify="true" extend="$choiceB_correct" /></choice>
       <choice><m><math simplify="true" extend="$choiceC" /></m></choice>

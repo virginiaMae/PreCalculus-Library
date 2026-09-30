@@ -68,8 +68,7 @@ Optional graphing tool provided; this tool can be hidden by commenting out the <
 **********************************************-->  
 
 
-<p><alert>Answer: </alert>
-  <answer name="ans1" disableAfterCorrect shuffleOrder>
+<p><answer name="ans1" disableAfterCorrect shuffleOrder><label><alert>Answer: </alert></label>
     <choice credit="1"><m>$choice1</m></choice>
     <choice><m>$choice2</m></choice>
     <choice><m>$choice3</m></choice>
@@ -101,7 +100,7 @@ Optional graphing tool provided; this tool can be hidden by commenting out the <
 <!-- <aside><title>Graphing tool</title>
 <sideBySide margins="5%" widths="30% 70%">
 <div><p>Graph function: </p>
-  <p><m>\;f(x) = </m><mathInput name="mi" /></p>
+  <p><mathInput name="mi" ><label><m>\;f(x) = </m></label></mathInput></p>
   <setup>
   <function name="miFunction">$mi</function>
   </setup></div>

@@ -85,13 +85,11 @@ About the problem: This problem requires the student to use the Law of Cosines t
 
   
 <p><alert>Answer (3 parts):</alert></p>
-  <p>
-    <m>\text{side} \; a = </m><mathInput name="usera" disabled="$ans1.creditAchieved = 1" />
+  <p><mathInput name="usera" disabled="$ans1.creditAchieved = 1" ><label><m>\text{side} \; a = </m></label></mathInput>
   </p>
-  <p>
-    <m>\angle \; B = </m><mathInput name="userB" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m>
+  <p><mathInput name="userB" disabled="$ans1.creditAchieved = 1" ><label><m>\angle \; B = </m></label></mathInput><m>^{\circ}</m>
   </p>
-  <p><m>\angle \; C = </m><mathInput name="userC" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m>
+  <p><mathInput name="userC" disabled="$ans1.creditAchieved = 1" ><label><m>\angle \; C = </m></label></mathInput><m>^{\circ}</m>
 
 <setup>  
   <boolean name="angleBCorrect" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">$userB = $B</boolean>

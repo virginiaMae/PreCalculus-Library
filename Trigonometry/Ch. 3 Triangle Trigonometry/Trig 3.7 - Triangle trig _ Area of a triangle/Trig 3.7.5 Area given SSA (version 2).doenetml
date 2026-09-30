@@ -95,7 +95,7 @@ Version 2: there are always 2 solutions; this is given in the problem statement
 </graph>
 <caption>SSA Triangle Case 1: altitude inside the base</caption>
 </figure>
-<p><alert>Answer 1:</alert> <m>A_1 = </m><mathInput name="userA1" disabled="$ans1.creditAchieved = 1"/>square units</p>
+<p><mathInput name="userA1" disabled="$ans1.creditAchieved = 1"><label><alert>Answer 1:</alert> <m>A_1 = </m></label></mathInput>square units</p>
 
 <figure>
 <graph name="g2" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="13" ymin="-2" ymax="9" identicalAxisScales="true">
@@ -133,7 +133,7 @@ Version 2: there are always 2 solutions; this is given in the problem statement
 <caption>SSA Triangle Case 2: altitude outside the base</caption>
 </figure>
 
-<p><alert>Answer 2:</alert> <m>A_2 = </m><mathInput name="userA2" disabled="$ans1.creditAchieved = 1"/>square units
+<p><mathInput name="userA2" disabled="$ans1.creditAchieved = 1"><label><alert>Answer 2:</alert> <m>A_2 = </m></label></mathInput>square units
 
       
 <setup>

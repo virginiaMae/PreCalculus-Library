@@ -20,7 +20,7 @@ About the problem: Apply trigonometric formulas (angle sum, half&#x2D;angle, dou
 <!--*********************************************
             User solution input
 **********************************************-->  
-<p><alert>Answer: </alert> <answer name="ans1" shuffleOrder="true" maxNumAttempts="2" disableAfterCorrect="true">
+<p><answer name="ans1" shuffleOrder="true" maxNumAttempts="2" disableAfterCorrect="true"><label><alert>Answer: </alert></label>
   <choice><math>sin(A + B) = sin(A) + sin(B)</math></choice>
   <choice><math>sin(2A) = 2sin(A)</math></choice>
   <choice><math>sin(A/2) = 1/2 sin(A)</math></choice>

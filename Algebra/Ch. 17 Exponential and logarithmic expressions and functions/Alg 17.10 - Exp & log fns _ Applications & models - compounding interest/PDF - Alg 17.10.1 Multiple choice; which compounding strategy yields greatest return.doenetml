@@ -28,9 +28,9 @@ About the problem: Multiple choice format; determine which of a series of differ
 <!--*********************************************
             User solution input
 **********************************************-->  
-<p><alert>Answer:</alert>
-  <!-- <answer name="ans1" disableAfterCorrect> -->
-  <choiceInput>
+<p><answer name="ans1" disableAfterCorrect> -->
+  <choiceInput><label><alert>Answer:</alert>
+  <!--</label>
   <choice name="choiceA">compounding annualy</choice>
   <choice name="choiceB">compounding monthly</choice>
   <choice name="choiceC">compounding daily</choice>

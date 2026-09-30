@@ -76,9 +76,9 @@ About the problem: Determine tan(A &#x2D; B) given tan(A) and tan(B). Graphing t
   
 <sideBySide widths="30% 70%">
 <div>
-<p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
-<p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
-<p><m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)</p>
+<p><mathInput name="A" prefill="5" ><label><m>s_1 = </m></label></mathInput></p>
+<p><mathInput name="B" prefill="5" ><label><m>s_2 = </m></label></mathInput></p>
+<p><mathInput name="C" prefill="5sqrt(2)" ><label><m>s_3 = </m></label></mathInput> (hypotenuse)</p>
 <p hide="$actualLine3.length = $C">Triangle does not close.</p>
 
 </div>
@@ -121,9 +121,9 @@ About the problem: Determine tan(A &#x2D; B) given tan(A) and tan(B). Graphing t
   
 <sideBySide widths="30% 70%">
 <div>
-<p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
-<p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
-<p><m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)</p>
+<p><mathInput name="A" prefill="5" ><label><m>s_1 = </m></label></mathInput></p>
+<p><mathInput name="B" prefill="5" ><label><m>s_2 = </m></label></mathInput></p>
+<p><mathInput name="C" prefill="5sqrt(2)" ><label><m>s_3 = </m></label></mathInput> (hypotenuse)</p>
 <p hide="$actualLine3.length = $C">Triangle does not close.</p>
 
 </div>
@@ -157,10 +157,9 @@ About the problem: Determine tan(A &#x2D; B) given tan(A) and tan(B). Graphing t
 </aside>-->
 
 
-<p><alert>Answer: </alert>
-<m>\tan(A - B) = </m>
-<answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
-    <mathInput name="userInput" />
+<p><answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+    <mathInput name="userInput" ><label><alert>Answer: </alert>
+<m>\tan(A - B) = </m></label></mathInput>
     <award name="correct">
       <when>$userInput = $sol</when>
     </award>

@@ -41,7 +41,7 @@ Doenet-Sync-Hash: a778d8591e3c6952
 <p><m>\text{Center} = \bigg(</m> <mathInput name="userH" disabled="$ans21.creditAchieved = 1">
   <shortDescription>Enter x-coordinate of the center</shortDescription></mathInput>, <mathInput name="userK" disabled="$ans21.creditAchieved = 1"><shortDescription>Enter x-coordinate of the center</shortDescription></mathInput> <m>\bigg)</m></p>
 
-<p><m>\text{radius} = </m> <mathInput name="userR" disabled="$ans21.creditAchieved = 1"/>
+<p><mathInput name="userR" disabled="$ans21.creditAchieved = 1"><label><m>\text{radius} = </m></label></mathInput>
 
   <answer name="ans21" disableAfterCorrect forceFullCheckworkButton>
     <award name="allCorrect">
@@ -104,13 +104,13 @@ Doenet-Sync-Hash: a778d8591e3c6952
   </span>
 </setup>
   
-<p>Graph circle with given equation: <mathInput name="eq1" /></p>
+<p><mathInput name="eq1" ><label>Graph circle with given equation:</label></mathInput></p>
 
   
 <p>Graph circle with center and radius:</p> 
-<p><m>\text{Center} = \bigg(</m> <mathInput name="userHGraph" bindValueTo="$userH" /> , <mathInput name="userKGraph" bindValueTo="$userK" /> <m>\bigg)</m></p>
+<p><mathInput name="userHGraph" bindValueTo="$userH" ><label><m>\text{Center} = \bigg(</m></label></mathInput><mathInput name="userKGraph" bindValueTo="$userK" ><label>,</label></mathInput> <m>\bigg)</m></p>
 
-<p><m>\text{radius} = </m> <mathInput name="userRGraph" bindValueTo="$userR" /></p>
+<p><mathInput name="userRGraph" bindValueTo="$userR" ><label><m>\text{radius} = </m></label></mathInput></p>
 
 
 

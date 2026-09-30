@@ -163,10 +163,10 @@ Version 2: there are always 2 solutions; this is given in the problem statement
      <case condition="$ci1.selectedIndices = 2 or $ci1.selectedIndices = 3">
 
     <div>
-      <p><alert>Answer 1:</alert> <m>A_1 = </m><mathInput name="userA1" disabled="$ans1.creditAchieved"/>square units</p>
+      <p><mathInput name="userA1" disabled="$ans1.creditAchieved"><label><alert>Answer 1:</alert> <m>A_1 = </m></label></mathInput>square units</p>
     </div>
     <div hide="$ci1.selectedIndices = 2">
-      <p><alert>Answer 2:</alert> <m>A_2 = </m><mathInput name="userA2" disabled="$ans1.creditAchieved"/>square units</p>
+      <p><mathInput name="userA2" disabled="$ans1.creditAchieved"><label><alert>Answer 2:</alert> <m>A_2 = </m></label></mathInput>square units</p>
     </div>
        
 <setup>

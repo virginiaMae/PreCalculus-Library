@@ -49,18 +49,15 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 **********************************************-->
 <p><alert>Answer:</alert></p>
 <ol>
-  <li><p><m>y = </m> 
-    <mathInput name="userRHS" disabled="$ans1.creditAchieved = 1">
+  <li><p><mathInput name="userRHS" disabled="$ans1.creditAchieved = 1"><label><m>y = </m></label>
       <description>Enter equation</description>
     </mathInput>
   </p></li>
-  <li><p><m>m = </m>
-    <mathInput name="userM" disabled="$ans1.creditAchieved = 1">
+  <li><p><mathInput name="userM" disabled="$ans1.creditAchieved = 1"><label><m>m = </m></label>
       <description>Enter slope</description>
     </mathInput>
   </p></li>
-  <li><p><m>b = </m>
-    <mathInput name="userB" disabled="$ans1.creditAchieved = 1">
+  <li><p><mathInput name="userB" disabled="$ans1.creditAchieved = 1"><label><m>b = </m></label>
       <description>Enter y-intercept</description>
     </mathInput>
   </p></li>
@@ -118,9 +115,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   </span>
   </setup>
   
-<p>Enter the given equation of the line (note, this is called standard form, Ax + By = C): <mathInput name="eq1" /></p>
+<p><mathInput name="eq1" ><label>Enter the given equation of the line (note, this is called standard form, Ax + By = C):</label></mathInput></p>
 
-   <p>Enter proposed equation for the line in slope-intercept form: <m>y = </m> <mathInput name="eq2" bindValueTo="$userRHS" /></p>
+   <p><mathInput name="eq2" bindValueTo="$userRHS" ><label>Enter proposed equation for the line in slope-intercept form: <m>y = </m></label></mathInput></p>
 
   <p>If your conversion is correct the second line will be on top of the first.</p>
 

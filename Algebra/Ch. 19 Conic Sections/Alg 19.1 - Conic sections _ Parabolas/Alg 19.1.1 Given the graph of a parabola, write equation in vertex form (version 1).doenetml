@@ -65,9 +65,8 @@ Doenet-Sync-Hash: 92ac3b850e778c9e
     <caption>Graph of the given parabola</caption>
     </figure>
 
-<p><alert>Answer: </alert> <m>y = </m> 
-  <answer name="ans14" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userEq" />
+<p><answer name="ans14" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userEq" ><label><alert>Answer: </alert> <m>y = </m></label></mathInput>
     <award name="correct">
       <when><mathInput isResponse="true" extend="$userEq" /> = $parabolaEq.formula</when>
     </award>

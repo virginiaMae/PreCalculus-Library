@@ -134,8 +134,7 @@ About the problem: Determine the equation parameters A, B, and D given the graph
   
 <p>$format</p>
 
-<p>
-    <m>y = </m><mathInput name="userEq" /> <answer name="ans1"> <award name="correct"> <when> $userEq = $f.formula </when> </award> </answer>
+<p><mathInput name="userEq" ><label><m>y = </m></label></mathInput> <answer name="ans1"> <award name="correct"> <when> $userEq = $f.formula </when> </award> </answer>
 </p>
 
 <!--*********************************************

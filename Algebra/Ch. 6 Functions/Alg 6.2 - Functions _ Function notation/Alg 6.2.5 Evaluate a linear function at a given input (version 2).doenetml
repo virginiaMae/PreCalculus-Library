@@ -27,9 +27,8 @@ Doenet-Sync-Hash: 6dbc7063d9954d19
 
 <p>Evaluate $expr at <m>x = $c</m>.</p>
 
-<p><alert>Answer: </alert> <m>f($c) = </m> 
-  <answer name="ans1" symbolicEquality="true" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="mi" />
+<p><answer name="ans1" symbolicEquality="true" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="mi" ><label><alert>Answer: </alert> <m>f($c) = </m></label></mathInput>
     <award name="allCorrect">
       <when>$mi = $sol</when>
     </award>

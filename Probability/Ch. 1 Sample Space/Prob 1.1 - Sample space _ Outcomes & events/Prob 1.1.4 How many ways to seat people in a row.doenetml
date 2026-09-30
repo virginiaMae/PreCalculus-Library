@@ -31,11 +31,9 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
   
 <p>From a group of <m>$n</m> people, in how many ways can <m>$k</m> people be seated in a row, from left to right?</p> 
   <p><alert>Answer:</alert></p>
-  <p><m>\text{Number of ways to arrange people} = </m>
-      
-    <answer name="ans8" disableAfterCorrect forceFullCheckworkButton>
+  <p><answer name="ans8" disableAfterCorrect forceFullCheckworkButton>
       <description>Do not include commas in your answer</description>
-      <mathInput name="userInput" /> 
+      <mathInput name="userInput" ><label><m>\text{Number of ways to arrange people} = </m></label></mathInput> 
       <award name="correct" symbolicEquality="true" simplifyOnCompare="true" credit="1">    
         <when>
       $userInput=$permutekOfN

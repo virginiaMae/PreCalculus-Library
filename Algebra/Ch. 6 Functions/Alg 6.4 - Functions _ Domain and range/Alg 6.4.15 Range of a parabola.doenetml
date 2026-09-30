@@ -84,10 +84,9 @@ About the problem: Compute the range of a parabola. Intervals may be entered usi
   </figure>
 
   
-  <p><alert>Answer: </alert> 
-    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+  <p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
     <description>You can enter the range as an interval, such as <m>[0,a)</m> or an inequality involving <m>y</m>, such as <m>0 \leq y < a</m></description>
-      <mathInput name="userDomain" />
+      <mathInput name="userDomain" ><label><alert>Answer: </alert></label></mathInput>
       <award name="allCorrect">
         <when>$userDomain = $interval or $userDomain = <subsetOfReals name="ineq" displayMode="inequalities" variable="y">$interval</subsetOfReals>
         </when>

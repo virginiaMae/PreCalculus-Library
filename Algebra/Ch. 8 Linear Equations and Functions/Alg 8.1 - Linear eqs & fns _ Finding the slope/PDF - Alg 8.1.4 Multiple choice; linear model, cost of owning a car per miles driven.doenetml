@@ -70,8 +70,7 @@ About the problem: Determine the slope of a line given a graph showing two data 
             User solution input
 **********************************************--> 
 <div >
-<p><alert>Answer:</alert> 
-  <choiceInput name="ci">
+<p><choiceInput name="ci"><label><alert>Answer:</alert></label>
   <choice><m>m = \$ $d1\; \text{per mile}</m></choice>
   <choice credit="1"><m>m = \$ $m\; \text{per mile}</m></choice>
   <choice><m>m = \$ $d2\; \text{per mile}</m></choice>

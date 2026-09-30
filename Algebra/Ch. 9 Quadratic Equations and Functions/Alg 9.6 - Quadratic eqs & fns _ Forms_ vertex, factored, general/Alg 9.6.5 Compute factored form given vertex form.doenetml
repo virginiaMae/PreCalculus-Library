@@ -146,11 +146,11 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 </setup>
   
 
-<p>The given equation is <m>y = </m> <mathInput name="eq1" /></p>
+<p><mathInput name="eq1" ><label>The given equation is <m>y = </m></label></mathInput></p>
  
-  <p>The equation of the
+  <p><mathInput name="eq2" ><label>The equation of the
   parabola in <term>factored form</term> is:
-  <m>y = </m> <mathInput name="eq2" /></p>
+  <m>y = </m></label></mathInput></p>
 
 <figure>
 <graph name="g1" ymin="$ref1" ymax="$ref2" xmin="$ref3" xmax="$ref4">

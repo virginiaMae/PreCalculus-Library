@@ -6,8 +6,7 @@ Doenet-Sync-Hash: bee3b208a861fbc0
 -->
 <!-- Suppose A is in [Quadrant] and [Trigonometric Function (A)] = x, and B is in [Quadrant] and [Trigonometric Function (B)] = y. Write an expression for [Trigonometric Expression] in terms of x and y. -->
 
-<p>Suppose <m>A</m> is in 
-  <choiceInput inline name="QuadA">
+<p><choiceInput inline name="QuadA"><label>Suppose <m>A</m> is in</label>
     <choice>Quad I</choice>
     <choice>Quad II</choice>
     <choice>Quad III</choice>

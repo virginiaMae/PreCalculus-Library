@@ -34,9 +34,8 @@ About the problem: Compute the difference of terms involving square roots.
 <p>Simplify.
   <me>$expr</me></p>
 
-  <p><alert>Answer: </alert> <m>\displaystyle $expr = </m>
-    <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
-      <mathInput name="userAns"/> 
+  <p><answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
+      <mathInput name="userAns"><label><alert>Answer: </alert> <m>\displaystyle $expr = </m></label></mathInput> 
       <award name="correct" symbolicEquality>
         <when>$userAns = $sol
         </when>

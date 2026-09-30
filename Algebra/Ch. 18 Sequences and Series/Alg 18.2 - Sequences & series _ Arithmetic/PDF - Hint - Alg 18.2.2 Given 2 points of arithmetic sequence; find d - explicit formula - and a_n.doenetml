@@ -165,11 +165,11 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 </setup>
 
   <p>Plot known points of the sequence:</p>
-  <p>1. Term number $a of the sequence has value: <mathInput name="userValue1" prefill="$x_a"  disabled/></p>
-  <p>2. Term number $b of the sequence has value: <mathInput name="userValue2" prefill="$x_b" disabled/></p>
+  <p><mathInput name="userValue1" prefill="$x_a"  disabled><label>1. Term number $a of the sequence has value:</label></mathInput></p>
+  <p><mathInput name="userValue2" prefill="$x_b" disabled><label>2. Term number $b of the sequence has value:</label></mathInput></p>
   <p>Plot general expression for <m>a_n</m></p>
-  <p><m>a_n = </m><mathInput name="graphExpr" prefill="$expr"  disabled/></p>
-  <p>Check <m>a_{$n} = </m><mathInput name="graph_x_n" prefill="$x_n" disabled/></p>
+  <p><mathInput name="graphExpr" prefill="$expr"  disabled><label><m>a_n = </m></label></mathInput></p>
+  <p><mathInput name="graph_x_n" prefill="$x_n" disabled><label>Check <m>a_{$n} = </m></label></mathInput></p>
 
 
 <graph xmin="-5" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">

@@ -51,11 +51,11 @@ Doenet-Sync-Hash: f27dbc88ee2a63ee
 
 
   
-  <p><alert>Answer: </alert> <m>r = </m>
+  <p><answer name="ans29" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput" ><label><alert>Answer: </alert> <m>r = </m>
     <graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
 </graph>  
-    <!-- <answer name="ans29" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userInput" /> 
+    <!--</label></mathInput> 
       <award name="correct" symbolicEquality="true" simplifyOnCompare="true" credit="1">    
         <when>
       $userInput=$r
@@ -88,10 +88,10 @@ Doenet-Sync-Hash: f27dbc88ee2a63ee
 <sideBySide margins="5%" widths="30% 70%">
 <stack>
   <p>Plot known points of the sequence:</p>
-  <p>1. Term number <mathInput name="userIndex1" minWidth="30" /> of the sequence has value: <mathInput name="userValue1" /></p>
-  <p>2. Term number <mathInput name="userIndex2" minWidth="30" /> of the sequence has value: <mathInput name="userValue2" /></p>
+  <p><mathInput name="userIndex1" minWidth="30" ><label>1. Term number</label></mathInput><mathInput name="userValue1" ><label>of the sequence has value:</label></mathInput></p>
+  <p><mathInput name="userIndex2" minWidth="30" ><label>2. Term number</label></mathInput><mathInput name="userValue2" ><label>of the sequence has value:</label></mathInput></p>
   <p>Test proposed common ratio <m>r</m></p>
-  <p><m>a_n = a_0 \bigg( </m><mathInput name="user_graph_r" bindValueTo="$userInput" /><m>\bigg)^n</m></p>
+  <p><mathInput name="user_graph_r" bindValueTo="$userInput" ><label><m>a_n = a_0 \bigg( </m></label></mathInput><m>\bigg)^n</m></p>
 
 </stack>
 
@@ -146,7 +146,7 @@ Doenet-Sync-Hash: f27dbc88ee2a63ee
 
   <p><em>Note, in the above applet <m>a_0</m> is calculated behind-the-scenes to construct the graph. If you'd like to check your own <m>a_0</m>, you can enter the full equation below.</em></p>
 <p>Plot general expression for <m>a_n</m></p>
-  <p><m>a_n = </m><mathInput name="graphExprFull" /></p>
+  <p><mathInput name="graphExprFull" ><label><m>a_n = </m></label></mathInput></p>
 </aside> -->
 
 

@@ -51,10 +51,10 @@ Doenet-Sync-Hash: c65d35fe844e72b0
   
   <p>Graph ellipse with standard form:</p> 
 <p><m>\text{Center} = </m></p>
-<p><m>\bigg(</m> <mathInput name="userHGraph" bindValueTo="$userH" /> , <mathInput name="userKGraph" bindValueTo="$userK" /> <m>\bigg)</m></p>
+<p><mathInput name="userHGraph" bindValueTo="$userH" ><label><m>\bigg(</m></label></mathInput><mathInput name="userKGraph" bindValueTo="$userK" ><label>,</label></mathInput> <m>\bigg)</m></p>
 
-<p><m>a = </m> <mathInput name="userAGraph" bindValueTo="$userA" /></p>
-<p><m>b = </m> <mathInput name="userBGraph" bindValueTo="$userB" /></p>
+<p><mathInput name="userAGraph" bindValueTo="$userA" ><label><m>a = </m></label></mathInput></p>
+<p><mathInput name="userBGraph" bindValueTo="$userB" ><label><m>b = </m></label></mathInput></p>
 </div>
 
   
@@ -75,10 +75,9 @@ Doenet-Sync-Hash: c65d35fe844e72b0
 **********************************************-->
 
 
-<p><m>\text{Center} = \bigg(</m> <mathInput name="userH" prefill="h" /> , <mathInput name="userK" prefill="k" /> <m>\bigg)</m></p>
+<p><mathInput name="userH" prefill="h" ><label><m>\text{Center} = \bigg(</m></label></mathInput><mathInput name="userK" prefill="k" ><label>,</label></mathInput> <m>\bigg)</m></p>
 
-<p><m>a = </m> <mathInput name="userA" /> 
- <nbsp /><nbsp /><nbsp /><m>b = </m> <mathInput name="userB" /></p>
+<p><mathInput name="userA" ><label><m>a = </m></label></mathInput><mathInput name="userB" ><label><nbsp /><nbsp /><nbsp /><m>b = </m></label></mathInput></p>
 
 <answer name="ans1">
     <award name="allCorrect" matchPartial="true">

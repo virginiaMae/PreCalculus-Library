@@ -46,8 +46,8 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 
 
-<p><alert>Answer:</alert>
-  <m>x = </m><mathInput name="userSol1" /> or <m>x = </m><mathInput name="userSol2" />
+<p><mathInput name="userSol1" ><label><alert>Answer:</alert>
+  <m>x = </m></label></mathInput><mathInput name="userSol2" ><label>or <m>x = </m></label></mathInput>
 
 
   <answer name="ans1" disableAfterCorrect="true">
@@ -96,18 +96,18 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <sideBySide margins="5%" widths="30% 70%">
 <div>
   <p>Enter the given expression to the left of the equals sign:</p> 
-  <p><m>y = </m><mathInput name="graphEq1" /></p>
+  <p><mathInput name="graphEq1" ><label><m>y = </m></label></mathInput></p>
 
   
   <p>Enter the given number to the right of the equals sign:</p> 
-  <p><m>y = </m><mathInput name="graphEq2" /></p>
+  <p><mathInput name="graphEq2" ><label><m>y = </m></label></mathInput></p>
   
   <p>First intersection point (drag or type):</p>
   <p><m>(x_1,y_1) =  </m></p>
-  <p><m>\bigg(</m> <mathInput name="graphX1" bindValueTo="$p1.x" /> , <mathInput name="graphY1" bindValueTo="$graphEq2" /><m> \bigg)</m></p>
+  <p><mathInput name="graphX1" bindValueTo="$p1.x" ><label><m>\bigg(</m></label></mathInput><mathInput name="graphY1" bindValueTo="$graphEq2" ><label>,</label></mathInput><m> \bigg)</m></p>
   <p>Second intersection point (drag or type):</p>
   <p><m>(x_2,y_2) =  </m></p>
-  <p><m>\bigg(</m> <mathInput name="graphX2" bindValueTo="$p2.x" /> , <mathInput name="graphY2" bindValueTo="$graphEq2" /><m> \bigg)</m></p>
+  <p><mathInput name="graphX2" bindValueTo="$p2.x" ><label><m>\bigg(</m></label></mathInput><mathInput name="graphY2" bindValueTo="$graphEq2" ><label>,</label></mathInput><m> \bigg)</m></p>
 </div>
 
   
@@ -185,17 +185,17 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
     <sideBySide margins="5%" widths="30% 70%">
 <div>
   <p>Enter the given expression to the left of the equals sign:</p> 
-  <p><m>y = </m><mathInput name="graphEq1" prefill="|x+7|" /></p>
+  <p><mathInput name="graphEq1" prefill="|x+7|" ><label><m>y = </m></label></mathInput></p>
 
   <p>Enter the given number to the right of the equals sign:</p> 
-  <p><m>y = </m><mathInput name="graphEq2" prefill="1" /></p>
+  <p><mathInput name="graphEq2" prefill="1" ><label><m>y = </m></label></mathInput></p>
   
   <p>First intersection point (drag or type):</p>
   <p><m>(x_1,y_1) =  </m></p>
-  <p><m>\bigg(</m> <mathInput name="graphX1" bindValueTo="$p1.x" /> , <mathInput name="graphY1" bindValueTo="$graphEq2" /><m> \bigg)</m></p>
+  <p><mathInput name="graphX1" bindValueTo="$p1.x" ><label><m>\bigg(</m></label></mathInput><mathInput name="graphY1" bindValueTo="$graphEq2" ><label>,</label></mathInput><m> \bigg)</m></p>
   <p>Second intersection point (drag or type):</p>
   <p><m>(x_2,y_2) =  </m></p>
-  <p><m>\bigg(</m> <mathInput name="graphX2" bindValueTo="$p2.x" /> , <mathInput name="graphY2" bindValueTo="$graphEq2" /><m> \bigg)</m></p>
+  <p><mathInput name="graphX2" bindValueTo="$p2.x" ><label><m>\bigg(</m></label></mathInput><mathInput name="graphY2" bindValueTo="$graphEq2" ><label>,</label></mathInput><m> \bigg)</m></p>
 </div>
 
 <p name="description">A cartesian graph ranging from -8 to 8 on the x-axis and -8 to 8 on the y-axis. An absolute value function corresponding to the equation <m>y = |x + 7|</m> is shown, with the vertex located at the point <m>(-7,0)</m>. A horizontal line corresponding to the equation <m>y = 1</m>. Two points appear on this line, initially at the coordinates <m>(-1,1)</m> and <m>(1,1)</m>. There is a label on the graph that states "drag points to correct locations!"</p>

@@ -37,13 +37,11 @@ About the problem: Construct a line with an undefined slope.
 
 
   <p><alert>Answer:</alert></p>  
-  <p><m>P_1 = </m> 
-    <mathInput name="userP1" bindValueTo="$dragPoint1" disabled="$ans1.creditAchieved">
+  <p><mathInput name="userP1" bindValueTo="$dragPoint1" disabled="$ans1.creditAchieved"><label><m>P_1 = </m></label>
       <description>Point P1 is currently at $dragPoint1.coords. Delete these coordinates and enter new ones or drag the point on the graph to adjust.</description>
     </mathInput>
   </p>
-  <p><m>P_2 = </m> 
-    <mathInput name="userP2" bindValueTo="$dragPoint2" disabled="$ans1.creditAchieved">
+  <p><mathInput name="userP2" bindValueTo="$dragPoint2" disabled="$ans1.creditAchieved"><label><m>P_2 = </m></label>
       <description>Point P2 is currently at $dragPoint2.coords. Delete these coordinates and enter new ones or drag the point on the graph to adjust.</description>
     </mathInput></p>
 

@@ -52,9 +52,8 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 
 
   
-<p><alert>Answer: </alert> <m>\text{min} = </m> 
-  <answer name="ans9" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userMin" />
+<p><answer name="ans9" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userMin" ><label><alert>Answer: </alert> <m>\text{min} = </m></label></mathInput>
     <award name="correct">
       <when><mathInput isResponse="true" extend="$userMin" /> = $k</when>
     </award>
@@ -119,7 +118,7 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 </setup>
   
 <p>Graph parabola with given equation:</p> 
-  <p><m>f(x) = </m> <mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>f(x) = </m></label></mathInput></p>
 
   <p>Graph a point at the proposed minimum value. How to find the coordinates of the vertex of a parabola from general form? Recall, there is a simple formula for the <m>x</m> value of the vertex, <math>x = -b/(2a)</math></p> 
   <p><m>(x, f(x)) = \bigg( </m><mathInput name="userX" >

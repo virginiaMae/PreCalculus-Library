@@ -44,10 +44,9 @@ A graphing tool is provided to help visualize the geometry of the problem, and a
 <me>f(x) = <math simplify="numbersPreserveOrder" extend="$f.formula" /></me>
 
 
-<p><alert>Answer:</alert> 
-  <answer name="ans1" disableAfterCorrect="true" forceFullCheckworkButton="true">
+<p><answer name="ans1" disableAfterCorrect="true" forceFullCheckworkButton="true">
     <description>You can enter the domain as an interval, such as <m>[0,a)</m> or an inequality involving <m>x</m>, such as <m>0 \leq x &lt; a</m></description>
-    <mathInput name="userDomain" />
+    <mathInput name="userDomain" ><label><alert>Answer:</alert></label></mathInput>
     <award name="allCorrect">
       <when>$userDomain = $interval or $userDomain = $ineqSol
       </when>
@@ -81,7 +80,7 @@ A graphing tool is provided to help visualize the geometry of the problem, and a
 **********************************************-->
   
 <aside><title>Optional Graphing tool</title>
-<p>Graph function: <m>\;f(x) = </m><mathInput name="mi" /></p>
+<p><mathInput name="mi" ><label>Graph function: <m>\;f(x) = </m></label></mathInput></p>
   <setup>
   <function name="miFunction">$mi</function>
   <boolean name="info">$mi.rawRendererValue != <text /></boolean>

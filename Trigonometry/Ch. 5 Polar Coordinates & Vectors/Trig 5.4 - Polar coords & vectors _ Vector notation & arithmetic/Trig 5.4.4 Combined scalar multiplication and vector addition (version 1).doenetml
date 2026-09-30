@@ -98,17 +98,13 @@ find <m name="expr">$a \vec{u} + $b \vec{v}</m></p>
 <p><alert>Graphing tip:</alert> The sum vector is the diagonal of the parallelogram formed by vectors <m>$a \vec{u}</m> and <m>$b \vec{v}</m></p>
 
 <p>Check sum vector <m>\vec{R}</m> displacements:</p>
-<p>
-  <m>\Delta x = </m>
-    <answer name="xGraph" weight="0">
-      <mathInput name="userXS" bindValueTo="$userSumx" />
+<p><answer name="xGraph" weight="0">
+      <mathInput name="userXS" bindValueTo="$userSumx" ><label><m>\Delta x = </m></label></mathInput>
       <award><when>$userXS = $sumG.displacement[1]</when></award>
     </answer>
 </p>
-<p>
-  <m>\Delta y = </m>
-    <answer name="yGraph" weight="0">
-      <mathInput name="userYS" bindValueTo="$userSumy" />
+<p><answer name="yGraph" weight="0">
+      <mathInput name="userYS" bindValueTo="$userSumy" ><label><m>\Delta y = </m></label></mathInput>
       <award><when>$userYS = $sumG.displacement[2]</when></award>
     </answer>
 </p>

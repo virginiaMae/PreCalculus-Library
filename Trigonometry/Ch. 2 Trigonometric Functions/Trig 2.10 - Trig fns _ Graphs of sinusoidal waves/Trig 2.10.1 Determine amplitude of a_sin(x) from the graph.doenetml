@@ -50,9 +50,8 @@ About the problem: Determine the amplitude of a sine wave from its graph. Varian
   </figure>
 
 
-    <p><alert>Answer:</alert> 
-        <m>\text{Amplitude} = </m>
-      <answer name="ans1" disableAfterCorrect forceFullCheckworkButton> <mathInput name="userAns" /> 
+    <p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton> <mathInput name="userAns" ><label><alert>Answer:</alert> 
+        <m>\text{Amplitude} = </m></label></mathInput> 
         <award name="correct" allowedErrorInNumbers="0.25" allowedErrorIsAbsolute="true">
           <when> $userAns = $a </when>
         </award> 

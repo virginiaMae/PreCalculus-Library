@@ -104,9 +104,9 @@ About the problem: Sum of two vector forces; answer in polar form. Graphing tool
 
 <p><alert>Graphing tip:</alert> The sum vector is the diagonal of the parallelogram formed by vectors <m>F_1</m> and <m>F_2</m></p>
 
-<p>Magnitude of <m>F_1 = </m><mathInput name="f1MagG" />, Direction angle: <mathInput name="f1DirG" /></p>
+<p><mathInput name="f1MagG" ><label>Magnitude of <m>F_1 = </m></label></mathInput><mathInput name="f1DirG" ><label>, Direction angle:</label></mathInput></p>
 
-<p>Magnitude of <m>F_2 = </m><mathInput name="f2MagG" />, Direction angle:<mathInput name="f2DirG" /></p>
+<p><mathInput name="f2MagG" ><label>Magnitude of <m>F_2 = </m></label></mathInput><mathInput name="f2DirG" ><label>, Direction angle:</label></mathInput></p>
   
 <p>Check sum vector, <m>F_1 + F_2</m>:</p>
 <p><mathInput name="userMagG" bindValueTo="$userMag"><label>Magnitude: </label></mathInput>

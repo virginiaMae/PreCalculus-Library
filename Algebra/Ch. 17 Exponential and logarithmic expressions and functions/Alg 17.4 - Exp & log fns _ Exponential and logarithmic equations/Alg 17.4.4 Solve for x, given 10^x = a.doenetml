@@ -39,9 +39,8 @@ Delete or comment out the <hint> to remove the Worked Example.
 
 
 <p><m>10^x = $rhs</m> </p>
-<p><alert>Answer: </alert> <m>x = </m>
-  <answer name="ans1" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userAns" />
+<p><answer name="ans1" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" ><label><alert>Answer: </alert> <m>x = </m></label></mathInput>
     <award name="correct">
       <when>$userAns = $sol</when>
     </award>

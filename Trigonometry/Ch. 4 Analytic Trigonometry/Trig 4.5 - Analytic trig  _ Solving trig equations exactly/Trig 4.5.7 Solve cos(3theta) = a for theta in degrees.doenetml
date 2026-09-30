@@ -206,21 +206,21 @@ About the problem: Solve the trigonometric equation cos(3theta) = a for theta, w
 
 <p><alert>Answer (4 parts):</alert> List four non-negative angles.</p><p><m>\theta = </m></p>
   <ol>
-    <li><mathInput name="userTheta1" disabled="$ans1.creditAchieved = 1"/></li>
-    <li><mathInput name="userTheta2" disabled="$ans1.creditAchieved = 1"/></li>
-    <li><mathInput name="userTheta3" disabled="$ans1.creditAchieved = 1"/></li>
-    <li><mathInput name="userTheta4" disabled="$ans1.creditAchieved = 1"/><m>^{\circ}</m></li>
+    <li><mathInput name="userTheta1" disabled="$ans1.creditAchieved = 1"/><mathInput name="userTheta2" disabled="$ans1.creditAchieved = 1"><label></li>
+    <li></label></mathInput><mathInput name="userTheta3" disabled="$ans1.creditAchieved = 1"><label></li>
+    <li></label></mathInput><mathInput name="userTheta4" disabled="$ans1.creditAchieved = 1"><label></li>
+    <li></label></mathInput><m>^{\circ}</m></li>
   </ol>
 
 <p><alert>Answer (2 parts):</alert> List two negative angles.</p>
   <p><m>\theta = </m></p>
   <ol>
-    <li><mathInput name="userTheta5" disabled="$ans1.creditAchieved = 1"/></li>
-    <li><mathInput name="userTheta6" disabled="$ans1.creditAchieved = 1"/><m>^{\circ}</m></li>
+    <li><mathInput name="userTheta5" disabled="$ans1.creditAchieved = 1"/><mathInput name="userTheta6" disabled="$ans1.creditAchieved = 1"><label></li>
+    <li></label></mathInput><m>^{\circ}</m></li>
   </ol>
 
-<p><alert>Answer:</alert>
-  <m>\text{Period} = </m><mathInput name="userPeriod" disabled="$ans1.creditAchieved = 1"/><m>^{\circ}</m>
+<p><mathInput name="userPeriod" disabled="$ans1.creditAchieved = 1"><label><alert>Answer:</alert>
+  <m>\text{Period} = </m></label></mathInput><m>^{\circ}</m>
 
 <answer name="ans1" matchPartial="true" disableAfterCorrect>
   <award name="correct">
@@ -302,10 +302,10 @@ About the problem: Solve the trigonometric equation cos(3theta) = a for theta, w
 <sideBySide widths="30% 70%">
 <div>
   <p>Enter the left-hand side of the given equation as a function of <m>\theta</m><footnote>To enter the greek letter, type "theta"</footnote>:</p>
-  <p><m>f(\theta) = </m><mathInput name="userEq" /></p>
+  <p><mathInput name="userEq" ><label><m>f(\theta) = </m></label></mathInput></p>
     <p><em>Note, you can leave the argument of the trig function as <m>3 \theta</m> above.</em></p>
   <p>Graph the right-hand side as a line.</p>
-  <p><m>y = </m><mathInput name="userRHS" /></p>
+  <p><mathInput name="userRHS" ><label><m>y = </m></label></mathInput></p>
   
   <p>Note, <m>f(\theta) = $userEq = y</m> at the intersection points.</p>
 </div>
@@ -327,20 +327,20 @@ About the problem: Solve the trigonometric equation cos(3theta) = a for theta, w
 <sideBySide>
 <div>
   <p>Check non-negative intersection points, <m>(\theta, $a)</m>:</p>
-  <p><m>P_1 = \bigg( </m> <mathInput name="userTheta1G" bindValueTo="$userTheta1" /><m>^{\circ}, $a\bigg)</m></p>
+  <p><mathInput name="userTheta1G" bindValueTo="$userTheta1" ><label><m>P_1 = \bigg( </m></label></mathInput><m>^{\circ}, $a\bigg)</m></p>
   
-  <p><m>P_2 = \bigg( </m> <mathInput name="userTheta2G" bindValueTo="$userTheta2" /><m>^{\circ}, $a\bigg)</m></p>
+  <p><mathInput name="userTheta2G" bindValueTo="$userTheta2" ><label><m>P_2 = \bigg( </m></label></mathInput><m>^{\circ}, $a\bigg)</m></p>
 
-  <p><m>P_3 = \bigg( </m> <mathInput name="userTheta3G" bindValueTo="$userTheta3" /><m>^{\circ}, $a\bigg)</m></p>
+  <p><mathInput name="userTheta3G" bindValueTo="$userTheta3" ><label><m>P_3 = \bigg( </m></label></mathInput><m>^{\circ}, $a\bigg)</m></p>
 
-  <p><m>P_4 = \bigg( </m> <mathInput name="userTheta4G" bindValueTo="$userTheta4" /><m>^{\circ}, $a\bigg)</m></p>
+  <p><mathInput name="userTheta4G" bindValueTo="$userTheta4" ><label><m>P_4 = \bigg( </m></label></mathInput><m>^{\circ}, $a\bigg)</m></p>
 </div>
 
 <div>
   <p>Check negative intersection points, <m>(\theta, $a)</m>:</p>
-  <p><m>P_5 = \bigg( </m> <mathInput name="userTheta5G" bindValueTo="$userTheta5" /><m>^{\circ}, $a\bigg)</m></p>
+  <p><mathInput name="userTheta5G" bindValueTo="$userTheta5" ><label><m>P_5 = \bigg( </m></label></mathInput><m>^{\circ}, $a\bigg)</m></p>
   
-  <p><m>P_6 = \bigg( </m> <mathInput name="userTheta6G" bindValueTo="$userTheta6" /><m>^{\circ}, $a\bigg)</m></p>
+  <p><mathInput name="userTheta6G" bindValueTo="$userTheta6" ><label><m>P_6 = \bigg( </m></label></mathInput><m>^{\circ}, $a\bigg)</m></p>
 </div>
 </sideBySide>
   

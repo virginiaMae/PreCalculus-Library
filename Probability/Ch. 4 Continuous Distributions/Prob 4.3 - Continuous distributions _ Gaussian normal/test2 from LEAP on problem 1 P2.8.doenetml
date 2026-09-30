@@ -97,12 +97,10 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 
   
-<p><alert>Answer (1 of 2):</alert> 
-  <m>\text{Lower limit} = </m>   
-      <mathInput name="userLower" disabled="$ans2.creditAchieved = 1"/></p>
+<p><mathInput name="userLower" disabled="$ans2.creditAchieved = 1"><label><alert>Answer (1 of 2):</alert> 
+  <m>\text{Lower limit} = </m></label></mathInput></p>
 
-<p><alert>Answer (2 of 2):</alert> <m>\text{Upper limit} = </m>   
-      <mathInput name="userUpper" disabled="$ans2.creditAchieved = 1"/>
+<p><mathInput name="userUpper" disabled="$ans2.creditAchieved = 1"><label><alert>Answer (2 of 2):</alert> <m>\text{Upper limit} = </m></label></mathInput>
 
   <answer name="ans2" disableAfterCorrect forceFullCheckworkButton>
       <award name="correct" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" credit="1" matchPartial="true">    

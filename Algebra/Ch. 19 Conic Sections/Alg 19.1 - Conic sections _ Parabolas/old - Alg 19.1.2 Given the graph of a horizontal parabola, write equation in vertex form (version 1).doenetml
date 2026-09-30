@@ -37,7 +37,7 @@ Doenet-Sync-Hash: 7b40d9d8915d62e8
   </curve>
   </graph>
 
-<p><m>x = </m> <mathInput name="userEq" />
+<p><mathInput name="userEq" ><label><m>x = </m></label></mathInput>
   <answer name="ans1">
     <award name="correct">
       <when>$userEq = $sol</when>

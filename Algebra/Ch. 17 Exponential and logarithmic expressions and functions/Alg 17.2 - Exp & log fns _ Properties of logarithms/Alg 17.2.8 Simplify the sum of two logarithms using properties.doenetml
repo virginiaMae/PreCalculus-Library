@@ -38,9 +38,8 @@ Delete or comment out the <hint> to remove the Worked Example.
 
 <p>If <m>\;$exprLHS = $exprRHS</m>, find <m>n</m>.</p> 
 
-<p><alert>Answer: </alert> <m>n = </m> 
-  <answer name="ans26" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userAns" />
+<p><answer name="ans26" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" ><label><alert>Answer: </alert> <m>n = </m></label></mathInput>
     <award name="correct" symbolicEquality="true">
       <when>$userAns = $c</when>
     </award>

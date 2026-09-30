@@ -50,10 +50,9 @@ About the problem: Determine the amplitude and vertical shift of a sine wave fro
   </figure>
 
 
-    <p><alert>Answer: </alert>
-        <m>y = </m> 
-      <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
-        <mathInput name="userEq" />
+    <p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+        <mathInput name="userEq" ><label><alert>Answer: </alert>
+        <m>y = </m></label></mathInput>
         <award name="correct" allowedErrorInNumbers="0.25" allowedErrorIsAbsolute="true"> 
           <when> $userEq = $f</when> 
         </award>

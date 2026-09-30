@@ -45,9 +45,8 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <p>Factor 
   <me>$fullExprExp</me>
 </p>
-  <p><alert>Answer: </alert> <m>$fullExprExp = </m>
-    <answer name="ans9" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userFactored" /> 
+  <p><answer name="ans9" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userFactored" ><label><alert>Answer: </alert> <m>$fullExprExp = </m></label></mathInput> 
       <award>
         <when>
           <hasSameFactoring>$userFactored $factoredExp</hasSameFactoring>

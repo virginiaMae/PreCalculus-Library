@@ -107,13 +107,11 @@ About the problem: This problem requires the student to use the Law of Sines to 
 
 
 <p><alert>Answer (3 parts):</alert></p>
-  <p>
-    <m>\angle \; C = </m><mathInput name="userC" disabled="$ans1.creditAchieved" /><m>^{\circ}</m>
+  <p><mathInput name="userC" disabled="$ans1.creditAchieved" ><label><m>\angle \; C = </m></label></mathInput><m>^{\circ}</m>
   </p>
-  <p>
-    <m>\text{side} \; a = </m><mathInput name="usera" disabled="$ans1.creditAchieved" />
+  <p><mathInput name="usera" disabled="$ans1.creditAchieved" ><label><m>\text{side} \; a = </m></label></mathInput>
   </p>
-  <p><m>\text{side} \; c = </m><mathInput name="userc" disabled="$ans1.creditAchieved" />
+  <p><mathInput name="userc" disabled="$ans1.creditAchieved" ><label><m>\text{side} \; c = </m></label></mathInput>
 
   
     <answer name="ans1">

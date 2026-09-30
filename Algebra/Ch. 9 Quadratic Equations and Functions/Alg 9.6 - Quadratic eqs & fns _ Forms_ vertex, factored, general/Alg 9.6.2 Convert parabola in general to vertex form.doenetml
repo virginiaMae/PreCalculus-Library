@@ -126,10 +126,10 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 </setup>
   
 <p>Graph parabola with given equation:</p> 
-  <p><m>y = </m> <mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>y = </m></label></mathInput></p>
 
   <p>Graph parabola in vertex form:</p> 
-  <p><m>y = </m> <mathInput name="eq2" /></p>
+  <p><mathInput name="eq2" ><label><m>y = </m></label></mathInput></p>
 
 <setup>
   <boolean name="info">$eq1.rawRendererValue != <text></text> and $eq2.rawRendererValue != <text></text></boolean>
@@ -229,10 +229,10 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 
 <example boxed><title>Use of Graphing Tool</title>
 <p>Graph parabola with given equation:</p> 
-  <p><m>y = </m> <mathInput name="eq1" prefill="$expr" disabled/></p>
+  <p><mathInput name="eq1" prefill="$expr" disabled><label><m>y = </m></label></mathInput></p>
 
   <p>Graph parabola in vertex form:</p> 
-  <p><m>y = </m> <mathInput name="eq2" prefill="$vertexForm" disabled/></p>
+  <p><mathInput name="eq2" prefill="$vertexForm" disabled><label><m>y = </m></label></mathInput></p>
 
  
 

@@ -108,9 +108,9 @@ About the problem: This problem requires the student to use the Law of Sines to 
 **********************************************-->
   
   
-<!-- <p><m>B = </m><mathInput name="userB" bindValueTo="$Binput" /><m>^{\circ}</m></p>
-<p><m>a = </m><mathInput name="usera" bindValueTo="$ainput" /></p>
-<p><m>b = </m><mathInput name="userb" bindValueTo="$binput" /></p>  
+<!-- <p><mathInput name="userB" bindValueTo="$Binput" ><label><m>B = </m></label></mathInput><m>^{\circ}</m></p>
+<p><mathInput name="usera" bindValueTo="$ainput" ><label><m>a = </m></label></mathInput></p>
+<p><mathInput name="userb" bindValueTo="$binput" ><label><m>b = </m></label></mathInput></p>  
   
     <answer name="ans1">
       <award name="correct" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" matchByExactPositions="true">   
@@ -122,9 +122,9 @@ About the problem: This problem requires the student to use the Law of Sines to 
 
 
 <p><alert>Answer (3 parts):</alert></p>  
-<p><m>\angle \; B = </m><mathInput name="userB" disabled="$ans1.creditAchieved = 1"/><m>^{\circ}</m></p>
-<p><m>\text{side}\; a = </m><mathInput name="usera" disabled="$ans1.creditAchieved = 1"/></p>
-<p><m>\text{side}\; b = </m><mathInput name="userb" disabled="$ans1.creditAchieved = 1"/>
+<p><mathInput name="userB" disabled="$ans1.creditAchieved = 1"><label><m>\angle \; B = </m></label></mathInput><m>^{\circ}</m></p>
+<p><mathInput name="usera" disabled="$ans1.creditAchieved = 1"><label><m>\text{side}\; a = </m></label></mathInput></p>
+<p><mathInput name="userb" disabled="$ans1.creditAchieved = 1"><label><m>\text{side}\; b = </m></label></mathInput>
   
     <answer name="ans1" disableAfterCorrect>
       <award name="correct" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" matchByExactPositions="true">   

@@ -51,10 +51,10 @@ Version 2: terms are subtracted; graphing tool provided.
 <sideBySide margins="5%" widths="30% 70%">
   
 <div><p>Enter the given function:</p> 
-  <p><m>f(x) = </m><mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>f(x) = </m></label></mathInput></p>
 
   <p>Enter the proposed solution :</p> 
-  <p><m>f($a) = </m> <mathInput name="graphSol" bindValueTo="$mi" /></p>
+  <p><mathInput name="graphSol" bindValueTo="$mi" ><label><m>f($a) = </m></label></mathInput></p>
 </div>
 
   
@@ -69,9 +69,8 @@ Version 2: terms are subtracted; graphing tool provided.
 </aside>   -->
 
   
-<p><alert>Answer: </alert> <m>f($a) = </m> 
-  <answer name="ans1" symbolicEquality="true" forceFullCheckworkButton disableAfterCorrect>
-    <mathInput name="mi" />
+<p><answer name="ans1" symbolicEquality="true" forceFullCheckworkButton disableAfterCorrect>
+    <mathInput name="mi" ><label><alert>Answer: </alert> <m>f($a) = </m></label></mathInput>
     <award name="allCorrect">
       <when>$mi = $sol</when>
     </award>

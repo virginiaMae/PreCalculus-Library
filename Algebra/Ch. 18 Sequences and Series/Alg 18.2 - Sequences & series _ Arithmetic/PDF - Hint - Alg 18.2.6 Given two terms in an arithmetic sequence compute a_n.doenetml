@@ -51,13 +51,12 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <!--testing-->
   <!-- 
 <p>If <m>\{a_n\}</m> is an arithmetic sequence with <m>a_{$p} = $m</m> and <m>a_{$sub2} = $a_sub2</m>, find <m>a_{$sub1}</m></p>
-  <p><alert>Answer: </alert><m>a_{$sub1} = </m>
+  <p><answer name="ans7" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput" ><label><alert>Answer: </alert><m>a_{$sub1} = </m>
 
 <graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
 </graph> -->
-      <!-- 
-    <answer name="ans7" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userInput" /> 
+      <!--</label></mathInput> 
       <award name="correct" credit="1">    
         <when>
       $userInput=<math simplify="true" extend="$a_sub1" />

@@ -46,10 +46,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
             User&#x2D;input of answer
 **********************************************-->
   
-<p><alert>Answer: </alert> <m>y = </m>
-  <answer name="ans10" disableAfterCorrect forceFullCheckworkButton>
+<p><answer name="ans10" disableAfterCorrect forceFullCheckworkButton>
   
-  <mathInput name="userEq"/>
+  <mathInput name="userEq"><label><alert>Answer: </alert> <m>y = </m></label></mathInput>
     <award name="basicCorrect">
       <when>$userEq = $correctEq</when>
     </award>
@@ -128,7 +127,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   <p>Drag the $dragPoint2.styleDescriptionWithNoun to the location of the second given point.</p>
   
   <p>Enter proposed equation for the line in slope-intercept form:</p> 
-   <p><m>y = </m><mathInput name="eq1" bindValueTo="$userEq" /></p>
+   <p><mathInput name="eq1" bindValueTo="$userEq" ><label><m>y = </m></label></mathInput></p>
   
 </div>
 

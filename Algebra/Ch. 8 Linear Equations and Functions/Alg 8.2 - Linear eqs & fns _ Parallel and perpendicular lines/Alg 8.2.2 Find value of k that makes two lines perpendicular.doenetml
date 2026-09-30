@@ -97,9 +97,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
     </conditionalContent>
   </span>
 </setup>
-<p>Graph line through first two points: <m>P_1 = </m> <mathInput name="p1" />, <m>P_2 = </m> <mathInput name="p2" /></p>
+<p><mathInput name="p1" ><label>Graph line through first two points: <m>P_1 = </m></label></mathInput><mathInput name="p2" ><label>, <m>P_2 = </m></label></mathInput></p>
 
-  <p>Graph line through second two points: <m>P_3 = </m> <mathInput name="p3" /> , <m>P_4 = </m> <mathInput name="p4" /></p>
+  <p><mathInput name="p3" ><label>Graph line through second two points: <m>P_3 = </m></label></mathInput><mathInput name="p4" ><label>, <m>P_4 = </m></label></mathInput></p>
 
 
 <figure>  
@@ -142,12 +142,12 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <aside><title>Optional Graphing tool</title>
 <sideBySide margins="5%" widths="30% 70%">
 <div><p>Graph line through first two points:</p> 
-  <p><m>P_1 = </m> <mathInput name="p1" /></p>
-  <p><m>P_2 = </m> <mathInput name="p2" /></p>
+  <p><mathInput name="p1" ><label><m>P_1 = </m></label></mathInput></p>
+  <p><mathInput name="p2" ><label><m>P_2 = </m></label></mathInput></p>
 
   <p>Graph line through second two points:</p> 
-  <p><m>P_3 = </m> <mathInput name="p3" /></p>
-  <p><m>P_4 = </m> <mathInput name="p4" /></p>
+  <p><mathInput name="p3" ><label><m>P_3 = </m></label></mathInput></p>
+  <p><mathInput name="p4" ><label><m>P_4 = </m></label></mathInput></p>
 </div>
 
   

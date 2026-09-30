@@ -64,8 +64,8 @@ The Worked Example can be hidden from veiw by commenting out the <hint> portion 
 Find the expected value of the amount of money you will win. Do not include the dollar sign in your answer. 
 
       
-<p><alert>Answer:</alert> <m>\text{Expected value} = \$</m>   <answer name="ans14" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userInput"  />
+<p><answer name="ans14" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput"  ><label><alert>Answer:</alert> <m>\text{Expected value} = \$</m></label></mathInput>
       
       <award name="correct" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" credit="1">   
         <when>

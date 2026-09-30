@@ -94,10 +94,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 
   <p>Enter the given exponential function <m>A(t) = Pe^{rt}</m>:</p>
-  <p><m>A(t) = </m> <mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>A(t) = </m></label></mathInput></p>
 
-  <p>Check data point at final time: <m>(t, A(t)) = \bigg(</m> <mathInput name="tFinal" bindValueTo="$userTime"/><m>,</m>
-  <mathInput name="finalAmount" displayDecimals="2" padZeros="true" />
+  <p><mathInput name="tFinal" bindValueTo="$userTime"><label>Check data point at final time: <m>(t, A(t)) = \bigg(</m></label></mathInput><mathInput name="finalAmount" displayDecimals="2" padZeros="true" ><label><m>,</m></label></mathInput>
     <m> \bigg)</m> </p>
 
 <figure>  

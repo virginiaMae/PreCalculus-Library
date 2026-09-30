@@ -84,13 +84,11 @@ Doenet-Sync-Hash: c0e16d4581ed4ad2
 
 
 <p><alert>Answer (3 parts):</alert></p>
-  <p>
-    <m>\angle \; A = </m><mathInput name="userA" disabled="$ans1.creditAchieved"/><m>^{\circ}</m>
+  <p><mathInput name="userA" disabled="$ans1.creditAchieved"><label><m>\angle \; A = </m></label></mathInput><m>^{\circ}</m>
   </p>
-  <p>
-    <m>\angle \; B = </m><mathInput name="userB" disabled="$ans1.creditAchieved"/><m>^{\circ}</m>
+  <p><mathInput name="userB" disabled="$ans1.creditAchieved"><label><m>\angle \; B = </m></label></mathInput><m>^{\circ}</m>
   </p>
-  <p><m>\text{side} \; b = </m><mathInput name="userb" disabled="$ans1.creditAchieved"/>
+  <p><mathInput name="userb" disabled="$ans1.creditAchieved"><label><m>\text{side} \; b = </m></label></mathInput>
 
   <setup>
      <boolean name="Atrue" allowedErrorInNumbers="1" allowedErrorIsAbsolute="true">

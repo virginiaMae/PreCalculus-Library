@@ -35,12 +35,12 @@ the other with mean <m>$m1</m> and standard deviation <m>$s</m>.</p>
 <p>Determine whether the following statements are <em>true</em> or <em>false</em>.</p>
 
 <div sectionWideCheckWork>
-<p>a)  The two distributions have the same shape. <answer name="ans1" inline="true">
+<p><answer name="ans1" inline="true"><label>a)  The two distributions have the same shape.</label>
   <choice credit="true">true</choice>
   <choice>false</choice>
 </answer>.</p>
 
-<p>a)  The two distributions are centered at the same place. <answer name="ans2" inline="true">
+<p><answer name="ans2" inline="true"><label>a)  The two distributions are centered at the same place.</label>
   <choice>true</choice>
   <choice credit="true">false</choice>
 </answer>.</p>

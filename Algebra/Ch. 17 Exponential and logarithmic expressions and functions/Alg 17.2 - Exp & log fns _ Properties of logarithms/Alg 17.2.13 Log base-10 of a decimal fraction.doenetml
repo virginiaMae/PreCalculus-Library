@@ -32,9 +32,8 @@ Delete or comment out the <hint> to remove the Worked Example.
 
 <p><m>y = \log_{10} <number simplify="true" extend="$c" /></m></p> 
 
-<p><alert>Answer: </alert> <m>y = </m> 
-  <answer name="ans31" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userAns" />
+<p><answer name="ans31" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" ><label><alert>Answer: </alert> <m>y = </m></label></mathInput>
     <award name="correct" symbolicEquality="true">
       <when>$userAns = <math simplify="true" extend="$b" /></when>
     </award>

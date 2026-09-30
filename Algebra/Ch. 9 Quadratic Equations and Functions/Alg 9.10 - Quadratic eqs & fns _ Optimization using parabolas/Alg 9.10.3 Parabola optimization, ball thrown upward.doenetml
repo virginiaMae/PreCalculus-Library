@@ -109,7 +109,7 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
   </span>
 </setup>
   
-<p>Graph parabola with given equation: <m>h(t) = </m> <mathInput name="eq1" /></p>
+<p><mathInput name="eq1" ><label>Graph parabola with given equation: <m>h(t) = </m></label></mathInput></p>
 
   <p>Graph a point at the proposed minimum value. How to find the coordinates of the vertex of a parabola from general form? Recall, there is a simple formula for the <m>x</m> (or in this case, the <m>t</m>) value of the vertex, <math>t = -b/(2a)</math></p> 
   <p><m>(t, h(t)) = \bigg( </m><mathInput name="tmax" >
@@ -192,10 +192,10 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
   
 <example boxed><title>Use of Graphing Tool</title>
   <p>Graph parabola with given equation:</p> 
-  <p><m>h(t) = </m> <mathInput name="eq1" prefill="-(1/5)t^2+18t+200" disabled/></p>
+  <p><mathInput name="eq1" prefill="-(1/5)t^2+18t+200" disabled><label><m>h(t) = </m></label></mathInput></p>
 
   <p>Graph a point at the proposed maximum height:</p> 
-  <p><m>(t, h(t)) = \bigg( </m><mathInput name="tmax" prefill="45" disabled/> , <mathInput name="hmax" prefill="$sol" disabled/> <m>\bigg)</m></p>
+  <p><mathInput name="tmax" prefill="45" disabled><label><m>(t, h(t)) = \bigg( </m></label></mathInput><mathInput name="hmax" prefill="$sol" disabled><label>,</label></mathInput> <m>\bigg)</m></p>
 
 <figure>
 <graph name="g1" xmin="-5" xmax="120" ymin="$ymin" ymax="$ymax">

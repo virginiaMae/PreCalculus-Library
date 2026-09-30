@@ -57,10 +57,8 @@ Delete or comment out the <hint> to remove the Worked Example.
 <!--testing-->
   
 <p>If <m>a_1 = $a</m> and <m>a_n = $expr</m>, find <m>a_$p</m>.</p>
-  <p><m>a_$p = </m>
-      
-    <answer name="ans2" >
-      <mathInput name="userInput"/> 
+  <p><answer name="ans2" >
+      <mathInput name="userInput"><label><m>a_$p = </m></label></mathInput> 
       <award name="correct">    
         <when>
       $userInput=$a_p{simplify}

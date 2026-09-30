@@ -146,15 +146,15 @@ version 3: more variants with 1 solution
   <sideBySide>
     <div>
       <p><alert>Solution 1:</alert></p>
-      <p><m>\angle \;B_1 = </m><mathInput name="userB2sol1" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m></p>
-      <p><m>\angle \;C_1 = </m><mathInput name="userC2sol1" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m></p>
-      <p><m>\text{side}\;b_1 = </m><mathInput name="userbsol1" disabled="$ans1.creditAchieved = 1" /></p>
+      <p><mathInput name="userB2sol1" disabled="$ans1.creditAchieved = 1" ><label><m>\angle \;B_1 = </m></label></mathInput><m>^{\circ}</m></p>
+      <p><mathInput name="userC2sol1" disabled="$ans1.creditAchieved = 1" ><label><m>\angle \;C_1 = </m></label></mathInput><m>^{\circ}</m></p>
+      <p><mathInput name="userbsol1" disabled="$ans1.creditAchieved = 1" ><label><m>\text{side}\;b_1 = </m></label></mathInput></p>
     </div>
     <div hide="$ci1.selectedIndices = 2">
       <p><alert>Solution 2:</alert></p>
-      <p><m>\angle \;B_2 = </m><mathInput name="userB2sol2" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m></p>
-      <p><m>\angle \;C_2 = </m><mathInput name="userC2sol2" disabled="$ans1.creditAchieved = 1" /><m>^{\circ}</m></p>
-      <p><m>\text{side}\;b_2 = </m><mathInput name="userbsol2" disabled="$ans1.creditAchieved = 1" /></p>
+      <p><mathInput name="userB2sol2" disabled="$ans1.creditAchieved = 1" ><label><m>\angle \;B_2 = </m></label></mathInput><m>^{\circ}</m></p>
+      <p><mathInput name="userC2sol2" disabled="$ans1.creditAchieved = 1" ><label><m>\angle \;C_2 = </m></label></mathInput><m>^{\circ}</m></p>
+      <p><mathInput name="userbsol2" disabled="$ans1.creditAchieved = 1" ><label><m>\text{side}\;b_2 = </m></label></mathInput></p>
     </div>
   </sideBySide>
        

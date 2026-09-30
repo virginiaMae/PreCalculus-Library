@@ -92,10 +92,10 @@ Doenet-Sync-Hash: 7d7e76062fd89b74
   
 <sideBySide margins="5%" widths="30% 70%">
 <div><p>Graph parabola with given equation, substituting <m>c</m> in:</p> 
-  <p><m>y = </m> <mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>y = </m></label></mathInput></p>
 
   <p>Graph parabola in the form <m>y = a(x + p)^2</m>:</p> 
-  <p><m>y = </m> <mathInput name="eq2" /></p>
+  <p><mathInput name="eq2" ><label><m>y = </m></label></mathInput></p>
   <p><booleanInput name="showParabola">
       <label>Click to show second parabola</label>
     </booleanInput>

@@ -66,11 +66,9 @@ Doenet-Sync-Hash: 7273dadfb0657ca9
 <p><alert>Answer (2 of 2):</alert> <em>Part 2 will appear when Part 1 is answered</em></p>
   <conditionalContent name="cc">
     <case condition="$otherSolutions.selectedIndices = 1">
-      <p>Intersection point: <m>(x,y) = \bigg( </m>
-        <mathInput name="userX" disabled="$ans3.creditAchieved = 1">
+      <p><mathInput name="userX" disabled="$ans3.creditAchieved = 1"><label>Intersection point: <m>(x,y) = \bigg( </m></label>
           <description>Enter x coordinate as an exact fraction or integer (not a decimal approximation)</description>
-        </mathInput>
-        , <mathInput name="userY" disabled="$ans3.creditAchieved = 1">
+        </mathInput><mathInput name="userY" disabled="$ans3.creditAchieved = 1"><label>,</label>
           <description>Enter y coordinate as an exact fraction or integer (not a decimal approximation)</description>
         </mathInput>
     <m> \bigg)</m></p>
@@ -184,12 +182,12 @@ Doenet-Sync-Hash: 7273dadfb0657ca9
 <!--testing-->
   
 <div>
-  <p>Enter the given equation of the first line: <mathInput name="graphEq1" /></p>
+  <p><mathInput name="graphEq1" ><label>Enter the given equation of the first line:</label></mathInput></p>
 
-  <p>Enter the given equation of the second line: <mathInput name="graphEq2" /></p>
+  <p><mathInput name="graphEq2" ><label>Enter the given equation of the second line:</label></mathInput></p>
 
-  <p>Check an intersection point:
-  <m>P = \bigg(</m> <mathInput name="graphX" bindValueTo="$cc.userX"/> , <mathInput name="graphY" bindValueTo="$cc.userY"/><m> \bigg)</m></p>
+  <p><mathInput name="graphX" bindValueTo="$cc.userX"><label>Check an intersection point:
+  <m>P = \bigg(</m></label></mathInput><mathInput name="graphY" bindValueTo="$cc.userY"><label>,</label></mathInput><m> \bigg)</m></p>
 </div>
 
 <figure>

@@ -109,10 +109,8 @@ About the problem: Given the graph of a general sinusoidal function, determine t
     </p>
 </setup>
 
-<p>
-    <m>y = </m>
-    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userEq" /> 
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userEq" ><label><m>y = </m></label></mathInput> 
       <award name="correct"> 
         <when>$checkExtrema</when> 
       </award> 

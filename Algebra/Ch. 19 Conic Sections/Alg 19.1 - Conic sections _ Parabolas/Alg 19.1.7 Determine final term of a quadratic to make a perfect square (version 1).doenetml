@@ -36,10 +36,10 @@ Doenet-Sync-Hash: a183d3702a88416f
   
 <sideBySide margins="5%" widths="30% 70%">
 <div><p>Graph parabola with given equation, substituting <m>c</m> in:</p> 
-  <p><m>y = </m> <mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>y = </m></label></mathInput></p>
 
   <p>Graph parabola in the form <m>y = (x + p)^2</m>:</p> 
-  <p><m>y = </m> <mathInput name="eq2" /></p>
+  <p><mathInput name="eq2" ><label><m>y = </m></label></mathInput></p>
   <p><booleanInput name="showParabola">
       <label>Click to show second parabola</label>
     </booleanInput>
@@ -61,8 +61,8 @@ Doenet-Sync-Hash: a183d3702a88416f
             User solution input
 **********************************************-->
 
-<!-- <p><m>c = </m><mathInput name="userC" /></p>
-<p><m>y = \bigg(x + </m> <mathInput name="userP" prefill="p" /><m>\bigg)^2</m>
+<!-- <p><mathInput name="userC" ><label><m>c = </m></label></mathInput></p>
+<p><mathInput name="userP" prefill="p" ><label><m>y = \bigg(x + </m></label></mathInput><m>\bigg)^2</m>
   <answer name="ans1">
     <award name="allCorrect" credit="1">
       <when>$userP = $p and $userC = $c</when> 

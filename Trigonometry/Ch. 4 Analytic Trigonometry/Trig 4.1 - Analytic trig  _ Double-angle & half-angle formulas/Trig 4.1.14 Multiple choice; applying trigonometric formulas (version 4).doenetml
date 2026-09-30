@@ -20,7 +20,7 @@ About the problem: Apply trigonometric formulas (angle sum, half&#x2D;angle, dou
 <!--*********************************************
             User solution input
 **********************************************-->  
-<p><alert>Answer: </alert> <answer name="ans1" shuffleOrder="true" maxNumAttempts="2" disableAfterCorrect>
+<p><answer name="ans1" shuffleOrder="true" maxNumAttempts="2" disableAfterCorrect><label><alert>Answer: </alert></label>
   <choice credit="1"><math name="sol">1 - 2/(csc^2 (theta))</math></choice>
   <choice><math>2 cos(theta)</math></choice>
   <choice><math>1 - 2 cos^2(theta)</math></choice>

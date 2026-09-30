@@ -42,7 +42,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
             User answer input
 **********************************************-->  
 <p><alert>Answer:</alert></p>  
-<p><m>\text{Principle} = \$</m> <mathInput name="userPrinciple" disabled="$ans11.creditAchieved = 1"/>
+<p><mathInput name="userPrinciple" disabled="$ans11.creditAchieved = 1"><label><m>\text{Principle} = \$</m></label></mathInput>
   <answer name="ans11" disableAfterCorrect="true">
     <description>Input your reponse as a decimal, rounding to the nearest $0.01. Do not include commas in your answer.</description>
     <award name="correctNumerical" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
@@ -116,10 +116,9 @@ where <m>A</m> is the accrual, or value at time <m>t</m>, <m>P</m> is the Princi
 
 
   <p>Enter the given exponential function <m>A(t) = Pe^{rt}</m>:</p>
-  <p><m>A(t) = </m> <mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>A(t) = </m></label></mathInput></p>
 
-  <p>Check data point at final time: <m>(t, A(t)) = \bigg(</m> <mathInput name="tFinal" bindValueTo="$userTime"/><m>,</m>
-  <mathInput name="finalAmount" displayDecimals="2" padZeros="true" />
+  <p><mathInput name="tFinal" bindValueTo="$userTime"><label>Check data point at final time: <m>(t, A(t)) = \bigg(</m></label></mathInput><mathInput name="finalAmount" displayDecimals="2" padZeros="true" ><label><m>,</m></label></mathInput>
     <m> \bigg)</m> </p>
 
 <figure>  

@@ -46,8 +46,8 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <p><em>Enter your answer as a decimal (between <m>0</m> and <m>1</m>). Do not enter a percent and do not use the percent symbol. Round your answer to five decimal places.</em></p>
 
 <p><alert>Answer:</alert> </p>
-<p><m>P(\text{you actually have dragon pox}) = </m>  <answer name="ans12" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userInput"/>
+<p><answer name="ans12" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userInput"><label><m>P(\text{you actually have dragon pox}) = </m></label></mathInput>
       <award name="correct" allowedErrorInNumbers="0.0001" allowedErrorIsAbsolute="true" credit="1" matchPartial="true">    
         <when>
       <mathInput isResponse="true" extend="$userInput" />=$probNumerical

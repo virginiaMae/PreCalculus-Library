@@ -45,16 +45,13 @@ Doenet-Sync-Hash: 327990a3651ea47b
 **********************************************-->
 
 
-<p><m>P_1 = </m> 
-  <mathInput name="user_P1" disabled="$ans1.creditAchieved = 1">
+<p><mathInput name="user_P1" disabled="$ans1.creditAchieved = 1"><label><m>P_1 = </m></label>
     <description>Enter in the format of a coordinate pair, (a,b)</description>
-  </mathInput>, 
-  <m>P_2 = </m> 
-  <mathInput name="user_P2" disabled="$ans1.creditAchieved = 1">
+  </mathInput><mathInput name="user_P2" disabled="$ans1.creditAchieved = 1"><label>, 
+  <m>P_2 = </m></label>
     <description>Enter in the format of a coordinate pair, (a,b)</description>
-  </mathInput>, 
-  <m>P_3 = </m> 
-  <mathInput name="user_P3" disabled="$ans1.creditAchieved = 1">
+  </mathInput><mathInput name="user_P3" disabled="$ans1.creditAchieved = 1"><label>, 
+  <m>P_3 = </m></label>
     <description>Enter in the format of a coordinate pair, (a,b)</description>
   </mathInput>
 
@@ -122,12 +119,12 @@ Doenet-Sync-Hash: 327990a3651ea47b
   </span>
 </setup>
 
-<p>Graph parabola: <m>y = </m><mathInput name="eq1" /></p>
+<p><mathInput name="eq1" ><label>Graph parabola: <m>y = </m></label></mathInput></p>
   
-<p>Graph circle with given equation: <m>x^2 + y^2 = </m> <mathInput name="userRSq" /></p>
+<p><mathInput name="userRSq" ><label>Graph circle with given equation: <m>x^2 + y^2 = </m></label></mathInput></p>
 
   <p>Check points of intersection:</p>
-  <p><m>P_1 = </m><mathInput name="graphP1" bindValueTo="$user_P1" /> , <m>P_2 = </m><mathInput name="graphP2" bindValueTo="$user_P2" /> , <m>P_3 = </m><mathInput name="graphP3" bindValueTo="$user_P3" /></p>
+  <p><mathInput name="graphP1" bindValueTo="$user_P1" ><label><m>P_1 = </m></label></mathInput><mathInput name="graphP2" bindValueTo="$user_P2" ><label>, <m>P_2 = </m></label></mathInput><mathInput name="graphP3" bindValueTo="$user_P3" ><label>, <m>P_3 = </m></label></mathInput></p>
 
 <figure> 
 <graph name="g1" ymin="-7" ymax="7" xmin="-7" xmax="7">

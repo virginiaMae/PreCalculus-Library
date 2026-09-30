@@ -109,10 +109,8 @@ version "a" : b values are 1/4, 1/3, 1/2 and c values range from -22 to -14
     </p>
 </setup>
 
-<p>
-    <m>y = </m>
-    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userEq" /> 
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userEq" ><label><m>y = </m></label></mathInput> 
       <award name="correct"> 
         <when>$checkExtrema</when> 
       </award> 

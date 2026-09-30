@@ -44,10 +44,8 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <p>Factor the numerator and denominator and cancel any common factors to reduce the fraction to simplest terms. 
   <me>$fullExprExp</me>
 </p>
-  <p><alert>Answer: </alert>
-      
-    <answer name="ans79" forceFullCheckworkButton disableAfterCorrect>
-      <mathInput name="userFraction"/> 
+  <p><answer name="ans79" forceFullCheckworkButton disableAfterCorrect>
+      <mathInput name="userFraction"><label><alert>Answer: </alert></label></mathInput> 
       <award name="correct" symbolicEquality="true" simplifyOnCompare="true">     
         <when>
       $userFraction=$factoredExprSimp

@@ -62,10 +62,9 @@ About the problem: Student computes the arctan of a given value (ranging through
 <!--testing-->
 
 <p>Evaluate the inverse tangent function at the specified input. Your answer should be in the form of an exact fraction in radians, not a decimal approximation.</p>
-<p><alert>Answer: </alert> <m name="eq">\arctan \left($a \right) = </m> 
-  <answer name="ans1" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" disableAfterCorrect="true" forceFullCheckworkButton>
+<p><answer name="ans1" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" disableAfterCorrect="true" forceFullCheckworkButton>
     <description> Type "pi" to enter the <m>\pi</m> symbol.</description>
-    <mathInput name="userAns" />
+    <mathInput name="userAns" ><label><alert>Answer: </alert> <m name="eq">\arctan \left($a \right) = </m></label></mathInput>
     <award name="correct">
       <when>$sol = $userAns and !$same</when>
     </award>

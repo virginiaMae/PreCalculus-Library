@@ -43,9 +43,8 @@ About the problem: Determine cos(half&#x2D;theta)) given cos(theta) and Q3&#x2D;
   
 
 
-<p><alert>Answer:</alert> <m>\cos\left(\frac{\theta}{2}\right) = </m>
-  <answer name="ans1" forceFullCheckWorkButton disableAfterCorrect> 
-    <mathInput name="userInput" />
+<p><answer name="ans1" forceFullCheckWorkButton disableAfterCorrect> 
+    <mathInput name="userInput" ><label><alert>Answer:</alert> <m>\cos\left(\frac{\theta}{2}\right) = </m></label></mathInput>
     <award name="correct1">
       <when>$userInput = $sol</when>
     </award>
@@ -118,10 +117,10 @@ About the problem: Determine cos(half&#x2D;theta)) given cos(theta) and Q3&#x2D;
 <number name="zeroFixed" fixed="true" hide="true">0</number>
 
 
-<p>Base of triangle, <m>s_1 = </m><mathInput name="A" prefill="5" /></p>
-<p>Vertical leg of triangle, <m>s_2 = </m><mathInput name="B" prefill="5" /></p>
-<p>Hypotenuse of triangle, <m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)</p>
-<p>Click here to visualize the angle <m>\frac{\theta}{2}</m> on the sketch: <booleanInput name="showHalfTheta" /></p>
+<p><mathInput name="A" prefill="5" ><label>Base of triangle, <m>s_1 = </m></label></mathInput></p>
+<p><mathInput name="B" prefill="5" ><label>Vertical leg of triangle, <m>s_2 = </m></label></mathInput></p>
+<p><mathInput name="C" prefill="5sqrt(2)" ><label>Hypotenuse of triangle, <m>s_3 = </m></label></mathInput> (hypotenuse)</p>
+<p><booleanInput name="showHalfTheta" ><label>Click here to visualize the angle <m>\frac{\theta}{2}</m> on the sketch:</label></booleanInput></p>
 
 
 <figure> 

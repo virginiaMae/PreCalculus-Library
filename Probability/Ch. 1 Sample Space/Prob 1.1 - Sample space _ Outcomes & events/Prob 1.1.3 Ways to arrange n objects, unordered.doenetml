@@ -29,9 +29,8 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 <p>From a set of <m>$n</m> objects, find the number of ways to arrange <m>$k</m> objects. Order is not important. In other words, find <m>C($n,$k)</m>.</p> 
 
       
-<p><alert>Answer:</alert>  <m>C($n,$k) = </m>
-  <answer name="ans4" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userInput" /> 
+<p><answer name="ans4" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput" ><label><alert>Answer:</alert>  <m>C($n,$k) = </m></label></mathInput> 
       <award name="correct" symbolicEquality="true" simplifyOnCompare="true" credit="1">    
         <when>
       $userInput=$combinationskOfN

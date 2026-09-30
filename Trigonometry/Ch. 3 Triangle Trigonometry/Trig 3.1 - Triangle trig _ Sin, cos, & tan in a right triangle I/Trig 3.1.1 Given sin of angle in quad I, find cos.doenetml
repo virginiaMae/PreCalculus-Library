@@ -74,10 +74,9 @@ Doenet-Sync-Hash: 154ce1e7fc839e50
 
 
   
-<p><alert>Answer: </alert> <m>\cos \theta = </m>
-  <answer name="ans1" forceFullCheckworkButton="true" disableAfterCorrect="true">
+<p><answer name="ans1" forceFullCheckworkButton="true" disableAfterCorrect="true">
     <description>If you need to enter a square root symbol, type "sqrt"</description>
-      <mathInput name="userAns" />
+      <mathInput name="userAns" ><label><alert>Answer: </alert> <m>\cos \theta = </m></label></mathInput>
       <award name="correct">   
         <when>
           $userAns = $sol
@@ -120,9 +119,9 @@ Doenet-Sync-Hash: 154ce1e7fc839e50
 <p>Adjust the triangle to match the problem at hand.</p>
 <sideBySide widths="30% 70%">
 <div>
-<p><m>a = </m><mathInput name="A" prefill="5" /></p>
-<p><m>b = </m><mathInput name="B" prefill="5" /></p>
-<p><m>c = </m><mathInput name="C" prefill="5sqrt(2)" /></p>
+<p><mathInput name="A" prefill="5" ><label><m>a = </m></label></mathInput></p>
+<p><mathInput name="B" prefill="5" ><label><m>b = </m></label></mathInput></p>
+<p><mathInput name="C" prefill="5sqrt(2)" ><label><m>c = </m></label></mathInput></p>
 <p hide="$actualLine3.length = $C">Triangle does not close.</p>
 </div>
 

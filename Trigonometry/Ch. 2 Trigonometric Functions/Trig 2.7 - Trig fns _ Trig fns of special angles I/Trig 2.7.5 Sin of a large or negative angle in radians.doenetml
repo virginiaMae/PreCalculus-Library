@@ -40,10 +40,9 @@ Doenet-Sync-Hash: 95b8ef85f5e168e2
 
 <p>Find $expr.  Enter your answer as an exact value using <alert>square roots</alert> when necessary.  Do not use a calculator to give a decimal approximation.</p>
 
-<p><alert>Answer: </alert> <m>$expr = </m>
-  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
     <description>If you need to enter a square root symbol, type "sqrt"</description>
-      <mathInput name="userAns"/>
+      <mathInput name="userAns"><label><alert>Answer: </alert> <m>$expr = </m></label></mathInput>
       <award name="correct" allowedErrorInNumbers="0.00000000001" allowedErrorIsAbsolute>
         <when>
           $userAns = $sol and !$same

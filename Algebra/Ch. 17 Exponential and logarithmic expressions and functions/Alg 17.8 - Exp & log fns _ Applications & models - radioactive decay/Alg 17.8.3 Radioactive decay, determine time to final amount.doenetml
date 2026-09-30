@@ -46,9 +46,8 @@ Delete or comment out the <hint> to remove the Worked Example.
 
 
   
-<p><alert>Answer: </alert> <m>\text{Time} = </m> 
-  <answer name="ans49" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userAns" />
+<p><answer name="ans49" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" ><label><alert>Answer: </alert> <m>\text{Time} = </m></label></mathInput>
     <award name="correctNumerical" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
       <when>$userAns = $finalTimeNumerical</when>
     </award>
@@ -110,22 +109,19 @@ where <m>N(t)</m> is the amount of the substance remaining at time <m>t</m>, <m>
 
   <p>Enter the exponential decay function:</p>
   <p><m>N(t) = N_0 e^{-\lambda t}</m>:</p>
-  <p><m>N(t) = </m> <mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>N(t) = </m></label></mathInput></p>
 
   <p>Data point at initial amount:</p> 
   <p><m>(t_0, N_0) = </m></p>
-  <p><m>\bigg(</m> <mathInput name="t0_g" /><m>,</m>
-  <mathInput name="N0_g" /><m> \bigg)</m> </p>
+  <p><mathInput name="t0_g" ><label><m>\bigg(</m></label></mathInput><mathInput name="N0_g" ><label><m>,</m></label></mathInput><m> \bigg)</m> </p>
 
   <p>Data point at half-life:</p> 
   <p><m>(t_{\text{half}}, N_{\text{half}}) = </m></p>
-  <p><m>\bigg(</m> <mathInput name="thalf_g" /><m>,</m>
-  <mathInput name="Nhalf_g" /><m> \bigg)</m> </p>
+  <p><mathInput name="thalf_g" ><label><m>\bigg(</m></label></mathInput><mathInput name="Nhalf_g" ><label><m>,</m></label></mathInput><m> \bigg)</m> </p>
 
   <p>Data point at final time:</p> 
   <p><m>(t_f, N_f) = </m></p>
-  <p><m>\bigg(</m> <mathInput name="tf_g" bindValueTo="$userAns" /><m>,</m>
-  <mathInput name="Nf_g" /><m> \bigg)</m> </p>
+  <p><mathInput name="tf_g" bindValueTo="$userAns" ><label><m>\bigg(</m></label></mathInput><mathInput name="Nf_g" ><label><m>,</m></label></mathInput><m> \bigg)</m> </p>
 
 <graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax">
   <function name="graphExpFunc" variables="t" styleNumber="5">$eq1</function>

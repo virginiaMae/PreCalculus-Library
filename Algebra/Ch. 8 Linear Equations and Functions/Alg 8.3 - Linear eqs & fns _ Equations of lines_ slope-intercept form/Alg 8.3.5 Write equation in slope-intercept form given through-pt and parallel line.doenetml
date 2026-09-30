@@ -45,10 +45,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 
 
-<p><alert>Answer:</alert> <m>y = </m>
-  <answer name="ans15" disableAfterCorrect forceFullCheckworkButton>
+<p><answer name="ans15" disableAfterCorrect forceFullCheckworkButton>
   
-  <mathInput name="userEq" />
+  <mathInput name="userEq" ><label><alert>Answer:</alert> <m>y = </m></label></mathInput>
     <award name="basicCorrect">
       <when>$userEq = $correctEq</when>
     </award>
@@ -147,10 +146,10 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 
 <p>The given parallel line is graphed below. Enter the given point that the second line passes through:</p> 
-<p><m>P = </m> <mathInput name="pCoords" /></p>
+<p><mathInput name="pCoords" ><label><m>P = </m></label></mathInput></p>
 
 <p>Enter proposed equation for the second line:</p> 
-<p><m>y = </m> <mathInput name="eq2" bindValueTo="$userEq" /></p>
+<p><mathInput name="eq2" bindValueTo="$userEq" ><label><m>y = </m></label></mathInput></p>
 
 <figure>  
 <graph name="g1">

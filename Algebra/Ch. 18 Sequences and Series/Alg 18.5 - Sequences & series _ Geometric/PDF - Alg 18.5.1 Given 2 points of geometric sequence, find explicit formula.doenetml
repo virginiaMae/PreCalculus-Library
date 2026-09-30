@@ -63,11 +63,11 @@ Doenet-Sync-Hash: 0a9e9b28b1f59655
 <!--*********************************************
             User solution input
 **********************************************-->    
-<p><alert>Answer:</alert> <m>g_n = </m> 
+<p><answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
+      <mathInput name="userInput" ><label><alert>Answer:</alert> <m>g_n = </m> 
   <graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
 </graph> 
-    <!-- <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
-      <mathInput name="userInput" /> 
+    <!--</label></mathInput> 
       <award name="correct" credit="1">    
         <when>$userInput=$formula</when>
       </award>
@@ -111,10 +111,9 @@ Doenet-Sync-Hash: 0a9e9b28b1f59655
   
 
   <p>Plot known points of the sequence:</p>
-  <p>1. Term number $n_1 of the sequence has value: <mathInput name="userValue1" /></p>
-  <p>2. Term number $n_k of the sequence has value: <mathInput name="userValue2" /></p>
-  <p>Plot general expression: <m>g_n = </m>
-    <mathInput name="graphExpr" bindValueTo="$userInput" >
+  <p><mathInput name="userValue1" ><label>1. Term number $n_1 of the sequence has value:</label></mathInput></p>
+  <p><mathInput name="userValue2" ><label>2. Term number $n_k of the sequence has value:</label></mathInput></p>
+  <p><mathInput name="graphExpr" bindValueTo="$userInput" ><label>Plot general expression: <m>g_n = </m></label>
       <description>This expression should contain the variable <m>n</m></description>
     </mathInput></p>
 

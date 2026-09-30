@@ -148,7 +148,7 @@ Answers are fill&#x2D;in the blank with an approximate decimal value. Partial cr
      </case>
     <case condition="$ci1.selectedIndices = 1 and $ans1a.justSubmitted and $invalidBn = true">
        <p>What (invalid) computed value for angle <m>B</m> led you to this conclusion?</p>
-         <p><m>\angle \; B = </m><mathInput name="userInvalidB" /><m>^{\circ}</m></p>
+         <p><mathInput name="userInvalidB" ><label><m>\angle \; B = </m></label></mathInput><m>^{\circ}</m></p>
          <answer name="ans0b" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
            <award name="correct0b">
              <when>$userInvalidB = $Bn</when>
@@ -158,8 +158,8 @@ Answers are fill&#x2D;in the blank with an approximate decimal value. Partial cr
      </case>
      <case condition="$ci1.selectedIndices = 2 and $ans1a.justSubmitted">
        <p>Enter values for angles <m>B</m> and <m>C</m>:</p>
-       <p><m>\angle \; B = </m><mathInput name="userB1sol" disabled="$ans1.creditAchieved = 1"/><m>^{\circ}</m></p>
-       <p><m>\angle \; C = </m><mathInput name="userC1sol" disabled="$ans1.creditAchieved = 1"/><m>^{\circ}</m></p>
+       <p><mathInput name="userB1sol" disabled="$ans1.creditAchieved = 1"><label><m>\angle \; B = </m></label></mathInput><m>^{\circ}</m></p>
+       <p><mathInput name="userC1sol" disabled="$ans1.creditAchieved = 1"><label><m>\angle \; C = </m></label></mathInput><m>^{\circ}</m></p>
          <answer name="ans1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" disableAfterCorrect>
            <award name="correct1">
              <when>$userB1sol = $B and $userC1sol = $C</when>
@@ -171,12 +171,12 @@ Answers are fill&#x2D;in the blank with an approximate decimal value. Partial cr
         <p>Enter values for angles <m>B</m> and <m>C</m> for both solutions:</p>
   
            <p><alert>Solution 1:</alert></p>
-           <p><m>B_1 = </m><mathInput name="userB2sol1" disabled="$ans2.creditAchieved = 1"/><m>^{\circ}</m></p>
-       <p><m>C_1 = </m><mathInput name="userC2sol1" disabled="$ans2.creditAchieved = 1"/><m>^{\circ}</m></p>
+           <p><mathInput name="userB2sol1" disabled="$ans2.creditAchieved = 1"><label><m>B_1 = </m></label></mathInput><m>^{\circ}</m></p>
+       <p><mathInput name="userC2sol1" disabled="$ans2.creditAchieved = 1"><label><m>C_1 = </m></label></mathInput><m>^{\circ}</m></p>
      
            <p><alert>Solution 2:</alert></p>
-           <p><m>B_2 = </m><mathInput name="userB2sol2" disabled="$ans2.creditAchieved = 1"/><m>^{\circ}</m></p>
-       <p><m>C_2 = </m><mathInput name="userC2sol2" disabled="$ans2.creditAchieved = 1"/><m>^{\circ}</m></p>
+           <p><mathInput name="userB2sol2" disabled="$ans2.creditAchieved = 1"><label><m>B_2 = </m></label></mathInput><m>^{\circ}</m></p>
+       <p><mathInput name="userC2sol2" disabled="$ans2.creditAchieved = 1"><label><m>C_2 = </m></label></mathInput><m>^{\circ}</m></p>
   
        
        <setup>

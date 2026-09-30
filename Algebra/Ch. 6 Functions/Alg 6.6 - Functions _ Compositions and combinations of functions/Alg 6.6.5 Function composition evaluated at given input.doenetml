@@ -64,8 +64,8 @@ The worked example can be hidden by commenting out the <hint> portion of the doc
 
 <p><alert>Answer: </alert></p>
 <ol>
-  <li><p><m>f(g($a)) = </m> <mathInput name="mi1" /></p></li>
-  <li><p><m>g(f($a)) = </m> <mathInput name="mi2" /></p></li>
+  <li><p><mathInput name="mi1" ><label><m>f(g($a)) = </m></label></mathInput></p></li>
+  <li><p><mathInput name="mi2" ><label><m>g(f($a)) = </m></label></mathInput></p></li>
 </ol>
   
   <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>

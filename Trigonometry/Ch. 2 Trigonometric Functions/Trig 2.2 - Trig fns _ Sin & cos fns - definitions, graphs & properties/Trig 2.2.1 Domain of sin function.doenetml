@@ -40,7 +40,7 @@ Doenet-Sync-Hash: 24eeb8c224a374d5
   
   
 <aside><title>Optional Graphing tool</title>
-<p>Graph function: <m>\;f(x) = </m><mathInput name="mi" /></p>
+<p><mathInput name="mi" ><label>Graph function: <m>\;f(x) = </m></label></mathInput></p>
   <setup>
   <function name="miFunction">$mi</function>
   <boolean name="info">$mi.rawRendererValue != <text /></boolean>

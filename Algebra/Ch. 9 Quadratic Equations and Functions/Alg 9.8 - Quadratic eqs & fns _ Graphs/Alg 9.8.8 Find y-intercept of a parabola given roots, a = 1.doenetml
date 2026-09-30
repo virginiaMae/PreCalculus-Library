@@ -34,9 +34,8 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 <p>A quadratic polynomial of the form <m>y = x^2 + bx +c</m> has <m>x</m>-intercepts at <m>x = $r</m> and <m>x = $s</m>. What is the <m>y</m>-intercept of this parabola?</p>
 
 
-<p><alert>Answer: </alert> <m>y\text{-intercept} = </m> 
-  <answer name="ans11" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userAns" />
+<p><answer name="ans11" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" ><label><alert>Answer: </alert> <m>y\text{-intercept} = </m></label></mathInput>
     <award name="correct">
       <when>$userAns = $yIntercept</when>
     </award>
@@ -105,12 +104,11 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 </setup>
   
 
-<p>The roots of the parabola are: <mathInput name="r1" />, <mathInput name="r2" /></p>
+<p><mathInput name="r1" ><label>The roots of the parabola are:</label></mathInput><mathInput name="r2" ><label>,</label></mathInput></p>
 
-<p>Since we know that the equation takes the form
+<p><answer inline="true" weight="0"><label>Since we know that the equation takes the form
    <m>y = x^2 +bx + c</m>, we also
-  know that <m>a = </m>
-  <answer inline="true" weight="0">
+  know that <m>a = </m></label>
     <choice credit="1">1</choice>
     <choice>0</choice>
     <choice>100</choice>
@@ -122,8 +120,8 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
   </p>
 
   <p>Graph point at the proposed <m>y</m>-intercept:</p> 
-  <p><m>(0, y) = </m>
-  <m>\bigg( 0, </m> <mathInput name="yInt" bindValueTo="$userAns">
+  <p><mathInput name="yInt" bindValueTo="$userAns"><label><m>(0, y) = </m>
+  <m>\bigg( 0, </m></label>
     <description>Enter y-coordinate, or y-intercept</description>
   </mathInput>
     <m>\bigg)</m></p>

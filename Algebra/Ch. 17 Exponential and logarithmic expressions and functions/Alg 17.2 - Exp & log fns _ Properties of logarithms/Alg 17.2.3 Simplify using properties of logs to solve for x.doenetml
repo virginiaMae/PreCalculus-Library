@@ -33,9 +33,8 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 <p>Given <me>$expr</me> find <m>x</m>.</p> 
 
-<p><alert>Answer: </alert> <m>x = </m> 
-  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userAns" />
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" ><label><alert>Answer: </alert> <m>x = </m></label></mathInput>
     <award name="correct" symbolicEquality="true">
       <when>$userAns = $sol</when>
     </award>

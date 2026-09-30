@@ -94,13 +94,11 @@ Answers are fill&#x2D;in the blank with an approximate decimal value.
 </setup>
 
 <p><alert>Answer (3 parts):</alert></p>
-  <p>
-    <m>\angle \; A = </m><mathInput name="userA" disabled="$ans1.creditAchieved" /><m>^{\circ}</m>
+  <p><mathInput name="userA" disabled="$ans1.creditAchieved" ><label><m>\angle \; A = </m></label></mathInput><m>^{\circ}</m>
   </p>
-  <p>
-    <m>\angle \; B = </m><mathInput name="userB" disabled="$ans1.creditAchieved" /><m>^{\circ}</m>
+  <p><mathInput name="userB" disabled="$ans1.creditAchieved" ><label><m>\angle \; B = </m></label></mathInput><m>^{\circ}</m>
   </p>
-  <p><m>\angle \; C = </m><mathInput name="userC" disabled="$ans1.creditAchieved" /><m>^{\circ}</m>
+  <p><mathInput name="userC" disabled="$ans1.creditAchieved" ><label><m>\angle \; C = </m></label></mathInput><m>^{\circ}</m>
 
     <answer name="ans1">
       <award name="correct">   

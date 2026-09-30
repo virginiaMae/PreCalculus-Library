@@ -39,10 +39,8 @@ Delete or comment out the <hint> to remove the Worked Example.
 <!--testing-->
   
 <p>If <m>a_1 = $a1</m> and <m>a_n = $expr</m>, find <m>a_4</m>.</p>
-<p><alert>Answer: </alert> <m>a_4 = </m>
-      
-    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton maxNumAttempts="3">
-      <mathInput name="userInput"/> 
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton maxNumAttempts="3">
+      <mathInput name="userInput"><label><alert>Answer: </alert> <m>a_4 = </m></label></mathInput> 
       <award name="correct" credit="1">    
         <when>
       $userInput = $a4

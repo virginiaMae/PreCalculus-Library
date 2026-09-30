@@ -58,9 +58,8 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <!--*********************************************
             User solution input
 **********************************************-->    
-<p><alert>Answer:</alert> <m>p_{$t3} = </m>     
-    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userP3" />
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userP3" ><label><alert>Answer:</alert> <m>p_{$t3} = </m></label></mathInput>
       <award><when>$userP3 = $p3</when></award>
     </answer> cells
   </p>
@@ -125,13 +124,13 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   
 
   <p>Plot known points of the sequence:</p>
-  <p>1. Term number $t1 of the sequence has value: <mathInput name="userValue1" /></p>
-  <p>2. Term number $t2 of the sequence has value: <mathInput name="userValue2" /></p>
-  <p>Plot general expression: <m>p_n = </m><mathInput name="graphExpr" bindValueTo="$userInput">
+  <p><mathInput name="userValue1" ><label>1. Term number $t1 of the sequence has value:</label></mathInput></p>
+  <p><mathInput name="userValue2" ><label>2. Term number $t2 of the sequence has value:</label></mathInput></p>
+  <p><mathInput name="graphExpr" bindValueTo="$userInput"><label>Plot general expression: <m>p_n = </m></label>
     <description>This expression should contain the variable <m>n</m>.</description>
   </mathInput>
   </p>
-  <p>Check population after <m>$t3</m> hours: <m>p_{$t3} = </m><mathInput name="graphP3" bindValueTo="$userP3" /></p>
+  <p><mathInput name="graphP3" bindValueTo="$userP3" ><label>Check population after <m>$t3</m> hours: <m>p_{$t3} = </m></label></mathInput></p>
 
   
 <graph xmin="$xmin1" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">

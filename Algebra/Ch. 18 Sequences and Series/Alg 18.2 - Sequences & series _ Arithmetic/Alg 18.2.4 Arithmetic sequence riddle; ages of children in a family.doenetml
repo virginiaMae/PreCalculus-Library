@@ -44,9 +44,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 **********************************************-->  
 
   
-<p><alert>Answer (1 of 2):</alert> What is the age of the youngest? <mathInput name="user_youngest" disabled="$ans1.creditAchieved=1"/></p>
+<p><mathInput name="user_youngest" disabled="$ans1.creditAchieved=1"><label><alert>Answer (1 of 2):</alert> What is the age of the youngest?</label></mathInput></p>
   
-<p><alert>Answer (2 of 2):</alert> What is the age of the oldest? <mathInput name="user_oldest" disabled="$ans1.creditAchieved=1"/>
+<p><mathInput name="user_oldest" disabled="$ans1.creditAchieved=1"><label><alert>Answer (2 of 2):</alert> What is the age of the oldest?</label></mathInput>
 
 <answer name="ans1" disableAfterCorrect>
   <award name="correct" matchPartial>

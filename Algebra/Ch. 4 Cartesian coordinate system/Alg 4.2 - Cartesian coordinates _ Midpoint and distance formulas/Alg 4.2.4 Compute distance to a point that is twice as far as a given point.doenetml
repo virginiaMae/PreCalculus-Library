@@ -107,8 +107,8 @@ About the problem: Use the distance formula to calculate the distance to a point
 **********************************************-->
 
 <p><alert>Answer (2 parts):</alert></p>
-  <p><m>C = </m> <mathInput name="userC" disabled="$ans1.creditAchieved = 1"/></p>
-  <p><m>\overline{AC} = </m> <mathInput name="userDistance" disabled="$ans1.creditAchieved = 1">
+  <p><mathInput name="userC" disabled="$ans1.creditAchieved = 1"><label><m>C = </m></label></mathInput></p>
+  <p><mathInput name="userDistance" disabled="$ans1.creditAchieved = 1"><label><m>\overline{AC} = </m></label>
     <description>If you need to enter a square root symbol, type "sqrt"</description>
   </mathInput>
     <answer name="ans1" disableAfterCorrect>

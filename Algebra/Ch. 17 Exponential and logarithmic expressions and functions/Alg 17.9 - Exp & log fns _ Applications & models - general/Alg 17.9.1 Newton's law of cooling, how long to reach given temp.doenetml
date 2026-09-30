@@ -56,9 +56,8 @@ In how many minutes will the coffee reach <m>130^{\circ} F</m>?  Round your answ
 
 
   
-<p><alert>Answer: </alert> <m>\text{Time} = </m> 
-  <answer name="ans50" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userAns" />
+<p><answer name="ans50" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" ><label><alert>Answer: </alert> <m>\text{Time} = </m></label></mathInput>
     <award name="correctNumerical" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
       <when>$userAns = $finalTimeNumerical</when>
     </award>
@@ -119,18 +118,15 @@ where <m>T_t</m> is the tempertaure of the substance at time <m>t</m>, <m>T_0</m
 </setup>
   <p>Data point at initial amount:</p> 
   <p><m>(t_0, T_0 &#x2D; T_m) = </m></p>
-  <p><m>\bigg(</m> <mathInput name="t0_g" /><m>,</m>
-  <mathInput name="T0_g" /><m> \bigg)</m> </p>
+  <p><mathInput name="t0_g" ><label><m>\bigg(</m></label></mathInput><mathInput name="T0_g" ><label><m>,</m></label></mathInput><m> \bigg)</m> </p>
 
   <p>Data point at <m>t = $t</m>:</p> 
   <p><m>($t, T_3 &#x2D; T_m) = </m></p>
-  <p><m>\bigg(</m> <mathInput name="tint_g" /><m>,</m>
-  <mathInput name="Tint_g" /><m> \bigg)</m> </p>
+  <p><mathInput name="tint_g" ><label><m>\bigg(</m></label></mathInput><mathInput name="Tint_g" ><label><m>,</m></label></mathInput><m> \bigg)</m> </p>
 
   <p>Data point at final time:</p> 
   <p><m>(t_f, T_f &#x2D; T_m) = </m></p>
-  <p><m>\bigg(</m> <mathInput name="tf_g" bindValueTo="$userAns" /><m>,</m>
-  <mathInput name="Tf_g" /><m> \bigg)</m> </p>
+  <p><mathInput name="tf_g" bindValueTo="$userAns" ><label><m>\bigg(</m></label></mathInput><mathInput name="Tf_g" ><label><m>,</m></label></mathInput><m> \bigg)</m> </p>
 
   
 <graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax">
@@ -143,7 +139,7 @@ where <m>T_t</m> is the tempertaure of the substance at time <m>t</m>, <m>T_0</m
 </graph>  
 <p>Enter the exponential decay function:</p>
   <p><m>T^*(t) = (T_t &#x2D; T_m) = (T_0 &#x2D; T_m)e^{&#x2D;kt}</m>:</p>
-  <p><m>T^*(t) = </m> <mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>T^*(t) = </m></label></mathInput></p>
 </aside>   -->
   
 

@@ -97,10 +97,8 @@ About the problem: Determine the amplitude and wavelength of a cosine wave from 
     </setup>
 
     <p><alert>Answer (2 parts):</alert></p>
-    <p><m>\text{Amplitude} = </m><mathInput name="userA" disabled="$ans1.creditAchieved"/></p>
-    <p>
-        <m>\text{Wavelength (in radians)} = </m>
-        <choiceInput name="lambdaChoice" disabled="$ans1.creditAchieved">
+    <p><mathInput name="userA" disabled="$ans1.creditAchieved"><label><m>\text{Amplitude} = </m></label></mathInput></p>
+    <p><choiceInput name="lambdaChoice" disabled="$ans1.creditAchieved"><label><m>\text{Wavelength (in radians)} = </m></label>
             <choice><math>8pi</math></choice>
             <choice><math>6pi</math></choice>
             <choice><math>4pi</math></choice>

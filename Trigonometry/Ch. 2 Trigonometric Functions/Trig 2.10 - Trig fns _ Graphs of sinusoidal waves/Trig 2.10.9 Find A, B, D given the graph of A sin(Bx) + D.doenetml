@@ -92,17 +92,11 @@ About the problem: Determine the equation parameters A, B, and D given the graph
     <p>$format</p>
 
     <p><alert>Answer (3 parts):</alert></p>
-    <p>
-        <m>y = </m>
-      <mathInput name="userA" disabled="$ans1.creditAchieved">
+    <p><mathInput name="userA" disabled="$ans1.creditAchieved"><label><m>y = </m></label>
         <description>Enter value for A</description>
-      </mathInput>
-          <m>\sin \bigg(</m>
-      <mathInput name="userB" disabled="$ans1.creditAchieved">
+      </mathInput><mathInput name="userB" disabled="$ans1.creditAchieved"><label><m>\sin \bigg(</m></label>
           <description>Enter value for B</description>
-      </mathInput>
-          <m>x\bigg) + </m> 
-      <mathInput name="userD" disabled="$ans1.creditAchieved">
+      </mathInput><mathInput name="userD" disabled="$ans1.creditAchieved"><label><m>x\bigg) + </m></label>
         <description>Enter value for D</description>
       </mathInput>
         <answer name="ans1">

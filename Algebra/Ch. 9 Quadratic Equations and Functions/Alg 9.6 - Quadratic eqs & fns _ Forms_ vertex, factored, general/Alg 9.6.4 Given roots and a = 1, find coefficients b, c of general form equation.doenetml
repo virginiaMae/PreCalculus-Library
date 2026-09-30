@@ -40,10 +40,9 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 
 
   
-<p><alert>Answer: </alert> <m>y = x^2 + </m> <mathInput name="userB" disabled="$ans12.creditAchieved = 1">
+<p><mathInput name="userB" disabled="$ans12.creditAchieved = 1"><label><alert>Answer: </alert> <m>y = x^2 + </m></label>
   <description>Enter <m>b</m> value, or coefficient for <m>x</m> term</description>
-</mathInput>
-  <m>x + </m> <mathInput name="userC" disabled="$ans12.creditAchieved = 1">
+</mathInput><mathInput name="userC" disabled="$ans12.creditAchieved = 1"><label><m>x + </m></label>
     <description>Enter <m>c</m> value, or constant term</description>
   </mathInput>
   <answer name="ans12" forceFullCheckworkButton disableAfterCorrect>
@@ -126,12 +125,11 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 <setup><number copy="$ymin" name="ref1" /><number copy="$ymax" name="ref2" /><number copy="$xmin" name="ref3" /><number copy="$xmax" name="ref4" /></setup>
   
 
-<p>The roots of the parabola are: <mathInput name="r1" />, <mathInput name="r2" /></p>
+<p><mathInput name="r1" ><label>The roots of the parabola are:</label></mathInput><mathInput name="r2" ><label>,</label></mathInput></p>
 
-<p>Since we know that the equation takes the form
+<p><answer inline="true" weight="0"><label>Since we know that the equation takes the form
    <m>y = x^2 +bx + c</m>, we also
-  know that <m>a = </m>
-  <answer inline="true" weight="0">
+  know that <m>a = </m></label>
     <choice credit="1">1</choice>
     <choice>0</choice>
     <choice>100</choice>
@@ -142,8 +140,8 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
   <m>y = </m> <math name="eq1" simplify>(x - $r1)(x - $r2)</math>
   </p>
 
-  <p>Graph parabola with proposed equation in general form:
-    <m>y = </m> <mathInput name="eq2" /></p>
+  <p><mathInput name="eq2" ><label>Graph parabola with proposed equation in general form:
+    <m>y = </m></label></mathInput></p>
 
 <figure>
 <graph name="g1" ymin="$ref1" ymax="$ref2" xmin="$ref3" xmax="$ref4">

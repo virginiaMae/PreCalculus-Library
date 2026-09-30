@@ -15,7 +15,7 @@ About the problem:
 
 
 <p>Which of the following normal distributions has the widest spread?</p>
-<p><alert>Answer:</alert> <choiceInput name="ans1">
+<p><choiceInput name="ans1"><label><alert>Answer:</alert></label>
   <choice credit="true">A normal distribution with <m>\mu = 1</m> and <m>\sigma = 3</m></choice>
   <choice>A normal distribution with <m>\mu = 0</m> and <m>\sigma = 2</m></choice>
   <choice>A normal distribution with <m>\mu = 2</m> and <m>\sigma = 1</m></choice>

@@ -31,8 +31,8 @@ Doenet-Sync-Hash: db10e2ca97644ad5
 <p>Find the next term in the arithmetic sequence:
   <me>a_n = $a1,\; $a2,\; $a3,\; $a4,\; $a5,\; \dots</me></p>
       
-<p><alert>Answer:</alert> <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
-      <mathInput name="userInput"/> 
+<p><answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
+      <mathInput name="userInput"><label><alert>Answer:</alert></label></mathInput> 
       <award name="correct" credit="1">    
         <when>
       $userInput = $sol

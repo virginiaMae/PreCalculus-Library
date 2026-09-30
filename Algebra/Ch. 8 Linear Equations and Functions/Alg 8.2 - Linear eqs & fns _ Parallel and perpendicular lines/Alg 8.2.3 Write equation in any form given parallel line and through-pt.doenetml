@@ -48,10 +48,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <p>Express the equation of the line any convenient form (i.e. standard form, point-slope form, or slope-intercept form).</p>
 
    
-<p><alert>Answer: </alert> 
-  <answer name="ans11" disableAfterCorrect forceFullCheckworkButton>
+<p><answer name="ans11" disableAfterCorrect forceFullCheckworkButton>
     <description>Note, your response should be in the form of an equation that contains an "=" sign, as well as a "y" and an "x"</description>
-    <mathInput name="userEq" />
+    <mathInput name="userEq" ><label><alert>Answer: </alert></label></mathInput>
     <award name="correct">
       <when>$userEq = $sol</when>
     </award>
@@ -104,9 +103,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
   
 
-<p>Enter the given point that the second line passes through: <m>P = </m> <mathInput name="pCoords" /></p>
+<p><mathInput name="pCoords" ><label>Enter the given point that the second line passes through: <m>P = </m></label></mathInput></p>
 
-<p>Enter proposed equation for the second line: <mathInput name="eq2" bindValueTo="$userEq" /></p>
+<p><mathInput name="eq2" bindValueTo="$userEq" ><label>Enter proposed equation for the second line:</label></mathInput></p>
 
 <figure>  
 <graph name="g1">
@@ -184,7 +183,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   <p><mathInput name="eq1" prefill="$line1Eq" disabled/></p>
 
   <p>Enter the given point that the second line passes through:</p> 
-  <p><m>P = </m> <mathInput name="pCoords" prefill="$p1.coords" disabled/></p>
+  <p><mathInput name="pCoords" prefill="$p1.coords" disabled><label><m>P = </m></label></mathInput></p>
 
    <p>Enter proposed equation for the second line:</p> 
    <p><mathInput name="eq2" prefill="y + 1 = 7(x - 3)" disabled/></p>

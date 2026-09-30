@@ -39,9 +39,8 @@ About the problem: Determine cos(2arccos(A)). Graphing tool provided for visuali
 </boolean>
 </setup>
   
-<p><alert>Answer: </alert>
-  <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
-    <mathInput name="userInput" />
+<p><answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+    <mathInput name="userInput" ><label><alert>Answer: </alert></label></mathInput>
     <award name="correct1">
       <when>$userInput = $sol and !$unSimplified</when>
     </award>

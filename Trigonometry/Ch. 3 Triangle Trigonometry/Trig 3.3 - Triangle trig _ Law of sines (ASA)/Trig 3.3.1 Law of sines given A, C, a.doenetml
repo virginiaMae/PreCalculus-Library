@@ -82,9 +82,9 @@ About the problem: This problem requires the student to use the Law of Sines to 
   
 
 <p><alert>Answer (3 parts):</alert></p>  
-<p><m>\angle \; B = </m><mathInput name="userB" disabled="$ans1.creditAchieved = 1"/><m>^{\circ}</m></p>
-<p><m>\text{side}\; b = </m><mathInput name="userb" disabled="$ans1.creditAchieved = 1"/></p>
-<p><m>\text{side}\; c = </m><mathInput name="userc" disabled="$ans1.creditAchieved = 1"/>
+<p><mathInput name="userB" disabled="$ans1.creditAchieved = 1"><label><m>\angle \; B = </m></label></mathInput><m>^{\circ}</m></p>
+<p><mathInput name="userb" disabled="$ans1.creditAchieved = 1"><label><m>\text{side}\; b = </m></label></mathInput></p>
+<p><mathInput name="userc" disabled="$ans1.creditAchieved = 1"><label><m>\text{side}\; c = </m></label></mathInput>
   
     <answer name="ans1" disableAfterCorrect>
       <award name="correct" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" matchByExactPositions="true">   

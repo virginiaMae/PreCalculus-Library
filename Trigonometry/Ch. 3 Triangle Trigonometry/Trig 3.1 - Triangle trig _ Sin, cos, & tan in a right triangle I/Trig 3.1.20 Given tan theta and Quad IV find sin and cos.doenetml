@@ -86,8 +86,8 @@ Doenet-Sync-Hash: b8550e48b41dbe29
 <p>Enter your answer as an exact value using <alert>square roots</alert> when necessary.  Do not use a calculator to give a decimal approximation.</p>
 
 <p><alert>Answer (2 parts):</alert></p>
-<p><m>\sin \theta = </m> <mathInput name="userSin" disabled="$ans1.creditAchieved = 1"/></p>
-<p><m>\cos \theta = </m> <mathInput name="userCos" disabled="$ans1.creditAchieved = 1"/>
+<p><mathInput name="userSin" disabled="$ans1.creditAchieved = 1"><label><m>\sin \theta = </m></label></mathInput></p>
+<p><mathInput name="userCos" disabled="$ans1.creditAchieved = 1"><label><m>\cos \theta = </m></label></mathInput>
   <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
     <description>To enter a square root symbol, type "sqrt"</description>
       <award name="correct">   
@@ -141,9 +141,9 @@ Doenet-Sync-Hash: b8550e48b41dbe29
 <p>Adjust the triangle to match the problem at hand. (Note triangle distances are always positive.)</p>
 <sideBySide widths="30% 70%">
 <div>
-<p><m>a = </m><mathInput name="A" prefill="5" /></p>
-<p><m>b = </m><mathInput name="B" prefill="5" /></p>
-<p><m>c = </m><mathInput name="C" prefill="5sqrt(2)" /></p>
+<p><mathInput name="A" prefill="5" ><label><m>a = </m></label></mathInput></p>
+<p><mathInput name="B" prefill="5" ><label><m>b = </m></label></mathInput></p>
+<p><mathInput name="C" prefill="5sqrt(2)" ><label><m>c = </m></label></mathInput></p>
 <p hide="$actualLine3.length = $C">Triangle does not close.</p>
 </div>
 
@@ -243,9 +243,9 @@ Doenet-Sync-Hash: b8550e48b41dbe29
 </answer></p>
 <sideBySide widths="30% 70%">
 <div>
-<p><m>a = </m><mathInput name="A" prefill="5" /></p>
-<p><m>b = </m><mathInput name="B" prefill="5" /></p>
-<p><m>c = </m><mathInput name="C" prefill="5sqrt(2)" /></p>
+<p><mathInput name="A" prefill="5" ><label><m>a = </m></label></mathInput></p>
+<p><mathInput name="B" prefill="5" ><label><m>b = </m></label></mathInput></p>
+<p><mathInput name="C" prefill="5sqrt(2)" ><label><m>c = </m></label></mathInput></p>
 <p hide="$actualLine3.length = $C">Triangle does not close.</p>
 </div>
 

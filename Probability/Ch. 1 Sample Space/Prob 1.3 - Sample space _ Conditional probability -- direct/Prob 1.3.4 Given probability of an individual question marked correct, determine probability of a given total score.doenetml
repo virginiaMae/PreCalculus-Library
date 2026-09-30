@@ -43,8 +43,8 @@ The Worked Example can be hidden from veiw by commenting out the <hint> portion 
 <p><em>Enter your answer as a decimal (between 0 and 1). Do not enter the answer as percent and do not include the percent symbol. Round your answer to five decimal places.</em></p>
 
       
-<p><alert>Answer: </alert> <m>P(\text{$c correct}) = </m>   <answer name="ans13" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userInput"/>
+<p><answer name="ans13" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput"><label><alert>Answer: </alert> <m>P(\text{$c correct}) = </m></label></mathInput>
       
       <award name="correct" allowedErrorInNumbers="0.001" allowedErrorIsAbsolute="true" credit="1">    
         <when>

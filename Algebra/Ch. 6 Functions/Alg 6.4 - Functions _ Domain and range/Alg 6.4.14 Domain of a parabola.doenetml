@@ -77,10 +77,9 @@ About the problem: Compute the domain of a parabola. Intervals may be entered us
     <caption>Graph of function <m>f</m></caption>
   </figure>
 
-  <p><alert>Answer:</alert> 
-    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+  <p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
       <description>You can enter the domain as an interval, such as <m>[0,a)</m> or an inequality involving <m>x</m>, such as <m>0 \leq x < a</m></description>
-      <mathInput name="userDomain" />
+      <mathInput name="userDomain" ><label><alert>Answer:</alert></label></mathInput>
       <award name="allCorrect">
         <when>$userDomain = $interval or $userDomain = R or $userDomain = $interval2
         </when>
@@ -151,7 +150,7 @@ About the problem: Compute the domain of a parabola. Intervals may be entered us
   <p><em><alert>Solution.</alert></em></p>
   <ul>
     <li><p>The <term>domain</term> of a function consists of the interval of input values over which the function is defined. Notice that the given function is a cubic polynomial. Are there any values of <m>x</m> that you can think of for which this function is <em>undefined</em>? Test it out by evaluating <m>f</m> at several values of <m>x</m> below!</p>
-      <p><m>f( </m><mathInput name="x" /><m> ) = $x^3 + $a = $$f($x)</m></p>
+      <p><mathInput name="x" ><label><m>f( </m></label></mathInput><m> ) = $x^3 + $a = $$f($x)</m></p>
     <p>Based on your tests, it should be clear that you can enter any numerical value for <m>x</m>, and still get a valid solution for <m>f(x)</m>. Therefore, the domain of this function is all real numbers, or the interval <math>(-infinity, infinity)</math></p>
     </li>
   

@@ -128,10 +128,8 @@ About the problem: Determine sin(A + B) given cos(A) and cos(B). Graphing tool p
         $int2, find <m>\sin(A+B)</m>.
     </p>
 
-    <p>
-        <m>\sin(A + B) = </m>
-        <answer name="ans1">
-             <mathInput name="userInput" /> <award>
+    <p><answer name="ans1">
+             <mathInput name="userInput" ><label><m>\sin(A + B) = </m></label></mathInput> <award>
                  <when>$userInput = $sol</when>
             </award>
         </answer>
@@ -166,10 +164,9 @@ About the problem: Determine sin(A + B) given cos(A) and cos(B). Graphing tool p
 
             <sideBySide widths="30% 70%">
                  <div>
-                    <p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
-                    <p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
-                    <p>
-                        <m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)
+                    <p><mathInput name="A" prefill="5" ><label><m>s_1 = </m></label></mathInput></p>
+                    <p><mathInput name="B" prefill="5" ><label><m>s_2 = </m></label></mathInput></p>
+                    <p><mathInput name="C" prefill="5sqrt(2)" ><label><m>s_3 = </m></label></mathInput> (hypotenuse)
                     </p>
                     <p hide="$actualLine3.length = $C">
                         Triangle does not close.
@@ -280,10 +277,9 @@ About the problem: Determine sin(A + B) given cos(A) and cos(B). Graphing tool p
 
             <sideBySide widths="30% 70%">
                  <div>
-                    <p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
-                    <p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
-                    <p>
-                        <m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)
+                    <p><mathInput name="A" prefill="5" ><label><m>s_1 = </m></label></mathInput></p>
+                    <p><mathInput name="B" prefill="5" ><label><m>s_2 = </m></label></mathInput></p>
+                    <p><mathInput name="C" prefill="5sqrt(2)" ><label><m>s_3 = </m></label></mathInput> (hypotenuse)
                     </p>
                     <p hide="$actualLine3.length = $C">
                         Triangle does not close.

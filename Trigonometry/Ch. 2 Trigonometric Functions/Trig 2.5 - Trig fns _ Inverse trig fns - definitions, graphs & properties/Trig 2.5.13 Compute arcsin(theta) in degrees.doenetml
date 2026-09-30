@@ -30,7 +30,7 @@ About the problem: Student computes the arcsin of a given value (ranging through
 
 <p>Evaluate the inverse sine function at the specified input. Enter your answer in degrees, but do not enter the degree symbol.</p>
   
-<p><alert>Answer: </alert> <m name="eq">\arcsin \left($a \right) = </m> <mathInput name="userAns" />
+<p><mathInput name="userAns" ><label><alert>Answer: </alert> <m name="eq">\arcsin \left($a \right) = </m></label></mathInput>
   <answer name="ans1" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" disableAfterCorrect>
     <award name="correct">
       <when>$solN = $userAns</when>

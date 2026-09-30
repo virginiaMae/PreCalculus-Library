@@ -36,8 +36,8 @@ About the problem: Simplify a rational expression involving variable exponents. 
 <p>Write the expression $expr where <m>a = $a</m>, <m>b = $b</m>, and <m>c = $c</m>, in the form <m>x^d y^e</m>.  Your answers will be the exponents <m>d</m> and <m>e</m> that you find.</p>
 
 <p><alert>Answer (2 parts): </alert></p>
-  <p><m>d = </m><mathInput name="userd" disabled="$ans1.creditAchieved = 1"/></p>
-  <p><m>e = </m><mathInput name="usere" disabled="$ans1.creditAchieved = 1"/>
+  <p><mathInput name="userd" disabled="$ans1.creditAchieved = 1"><label><m>d = </m></label></mathInput></p>
+  <p><mathInput name="usere" disabled="$ans1.creditAchieved = 1"><label><m>e = </m></label></mathInput>
 
       
     <answer name="ans1" forceFullCheckworkButton="true" disableAfterCorrect="true">

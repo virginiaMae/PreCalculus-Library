@@ -43,10 +43,9 @@ Doenet-Sync-Hash: 9efeb177d84a95c3
         approximation.
     </p>
 
-    <p><alert>Answer: </alert> <m>$expr = </m>
-      <answer name="ans1" maxNumAttempts="true" disableAfterCorrect="true"> 
+    <p><answer name="ans1" maxNumAttempts="true" disableAfterCorrect="true"> 
         <description>If you need to enter a square root symbol, type "sqrt"</description>
-        <mathInput name="userAns" /> <award name="correct" allowedErrorInNumbers="0.00000000001" allowedErrorIsAbsolute="true">
+        <mathInput name="userAns" ><label><alert>Answer: </alert> <m>$expr = </m></label></mathInput> <award name="correct" allowedErrorInNumbers="0.00000000001" allowedErrorIsAbsolute="true">
                  <when> $userAns = $sol and !$same </when>
             </award> <award name="numerical" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" credit="0"> <when> $userAns = $sol and !$same </when> </award> </answer>
     </p>

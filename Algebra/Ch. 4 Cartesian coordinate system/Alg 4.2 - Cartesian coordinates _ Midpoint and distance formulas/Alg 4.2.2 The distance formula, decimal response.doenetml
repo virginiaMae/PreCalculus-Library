@@ -51,10 +51,8 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <!--testing-->
   
 <p>Find the distance between the points $p1 and $p2. Express your answer as a decimal approximation, rounded to the nearest <m>0.01</m>.</p>
-  <p><alert>Answer:</alert> <m>\text{Distance} = </m>
-      
-    <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
-      <mathInput name="userDistance" /> 
+  <p><answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
+      <mathInput name="userDistance" ><label><alert>Answer:</alert> <m>\text{Distance} = </m></label></mathInput> 
       <award name="correctSymbolic" symbolicEquality="true" simplifyOnCompare="true">    
         <when>
       $userDistance=<math simplify="true" extend="$distance" />

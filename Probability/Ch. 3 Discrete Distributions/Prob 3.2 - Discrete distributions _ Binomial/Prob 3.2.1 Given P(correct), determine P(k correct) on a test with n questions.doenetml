@@ -37,8 +37,8 @@ The Worked Example can be hidden from veiw by commenting out the <hint> portion 
 <p>An exam has <m>$n</m> questions.  You will answer any given answer correctly with probability <m>p = $p</m>, independent of the other questions.  What is the probability that you will get exactly <m>$k</m> correct?  Express your answer as a decimal correct to the nearest 0.001.</p>
 
       
-<p><alert>Answer:</alert> <m>P(\text{$k correct}) = </m>   <answer name="ans11" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userInput"/>
+<p><answer name="ans11" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput"><label><alert>Answer:</alert> <m>P(\text{$k correct}) = </m></label></mathInput>
       
       <award name="correct" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" credit="1">    
         <when>

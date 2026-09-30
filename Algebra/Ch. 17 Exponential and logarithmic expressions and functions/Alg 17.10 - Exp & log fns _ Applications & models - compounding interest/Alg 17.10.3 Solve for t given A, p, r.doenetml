@@ -42,7 +42,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
             User answer input
 **********************************************-->  
 <p><alert>Answer:</alert></p>  
-<p><m>\text{Time} = </m> <mathInput name="userTime" disabled="$ans10.creditAchieved=1"/><m>\text{years}</m>
+<p><mathInput name="userTime" disabled="$ans10.creditAchieved=1"><label><m>\text{Time} = </m></label></mathInput><m>\text{years}</m>
   <answer name="ans10" disableAfterCorrect>
     <description>Round to the nearest 0.01 years</description>
     <award name="correctNumerical" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
@@ -116,10 +116,9 @@ where <m>A</m> is the accrual, or value at time <m>t</m>, <m>P</m> is the Princi
 
 
   <p>Enter the given exponential function <m>A(t) = Pe^{rt}</m>:</p>
-  <p><m>A(t) = </m> <mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>A(t) = </m></label></mathInput></p>
 
-  <p>Check data point at final time: <m>(t, A(t)) = \bigg(</m> <mathInput name="tFinal" bindValueTo="$userTime"/><m>,</m>
-  <mathInput name="finalAmount" prefill="$a">
+  <p><mathInput name="tFinal" bindValueTo="$userTime"><label>Check data point at final time: <m>(t, A(t)) = \bigg(</m></label></mathInput><mathInput name="finalAmount" prefill="$a"><label><m>,</m></label>
     <description>Note, the final amount is already entered for you for graphing purposes. You do not need to adjust it.</description>
   </mathInput>
     <m> \bigg)</m> </p>

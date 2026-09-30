@@ -115,10 +115,9 @@ About the problem: Determine cos(A &#x2D; B) given sin(A) and cos(B). Graphing t
 
 
   
-    <p><alert>Answer: </alert>
-        <m>\cos(A - B) = </m>
-        <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
-             <mathInput name="userInput" /> <award name="correct1">
+    <p><answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+             <mathInput name="userInput" ><label><alert>Answer: </alert>
+        <m>\cos(A - B) = </m></label></mathInput> <award name="correct1">
                  <when>$userInput = $sol</when>
             </award>
         </answer>
@@ -153,10 +152,9 @@ About the problem: Determine cos(A &#x2D; B) given sin(A) and cos(B). Graphing t
 
             <sideBySide widths="30% 70%">
                  <div>
-                    <p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
-                    <p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
-                    <p>
-                        <m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)
+                    <p><mathInput name="A" prefill="5" ><label><m>s_1 = </m></label></mathInput></p>
+                    <p><mathInput name="B" prefill="5" ><label><m>s_2 = </m></label></mathInput></p>
+                    <p><mathInput name="C" prefill="5sqrt(2)" ><label><m>s_3 = </m></label></mathInput> (hypotenuse)
                     </p>
                     <p hide="$actualLine3.length = $C">
                         Triangle does not close.
@@ -222,10 +220,9 @@ About the problem: Determine cos(A &#x2D; B) given sin(A) and cos(B). Graphing t
 
             <sideBySide widths="30% 70%">
                  <div>
-                    <p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
-                    <p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
-                    <p>
-                        <m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)
+                    <p><mathInput name="A" prefill="5" ><label><m>s_1 = </m></label></mathInput></p>
+                    <p><mathInput name="B" prefill="5" ><label><m>s_2 = </m></label></mathInput></p>
+                    <p><mathInput name="C" prefill="5sqrt(2)" ><label><m>s_3 = </m></label></mathInput> (hypotenuse)
                     </p>
                     <p hide="$actualLine3.length = $C">
                         Triangle does not close.

@@ -91,10 +91,8 @@ About the problem: This problem requires the student to use right triangle trigo
 </figure>
 
   
-<p><alert>Answer:</alert> <m>\text{Area} = </m>
- 
-    <answer name="ans1" forceFullCheckWorkButton disableAfterCorrect>
-      <mathInput name="userArea" />
+<p><answer name="ans1" forceFullCheckWorkButton disableAfterCorrect>
+      <mathInput name="userArea" ><label><alert>Answer:</alert> <m>\text{Area} = </m></label></mathInput>
       <award name="correct" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute>   
         <when>$userArea = $areaN</when>
       </award>

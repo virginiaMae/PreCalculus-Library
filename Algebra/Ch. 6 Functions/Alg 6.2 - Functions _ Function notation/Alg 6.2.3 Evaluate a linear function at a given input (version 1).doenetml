@@ -36,9 +36,8 @@ Version 2: terms are subtracted
 
 <p>Evaluate $expr at <m>x = $c</m>.</p>
 
-<p><alert>Answer: </alert> <m>f($c) = </m> 
-  <answer name="ans1" symbolicEquality="true" forceFullCheckworkButton disableAfterCorrect>
-    <mathInput name="mi" />
+<p><answer name="ans1" symbolicEquality="true" forceFullCheckworkButton disableAfterCorrect>
+    <mathInput name="mi" ><label><alert>Answer: </alert> <m>f($c) = </m></label></mathInput>
     <award name="allCorrect">
       <when>$mi = $sol</when>
     </award>

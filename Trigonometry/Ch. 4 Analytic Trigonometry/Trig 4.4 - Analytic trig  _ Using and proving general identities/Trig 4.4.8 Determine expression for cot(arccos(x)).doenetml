@@ -37,9 +37,8 @@ Optional graphing tool provided.
 
 
   
-<p><alert>Answer: </alert> <m>$expr = </m>
-  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userAns" />
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userAns" ><label><alert>Answer: </alert> <m>$expr = </m></label></mathInput>
       <award name="correct" symbolicEquality="true">   
         <when>
           $userAns = $sol or $userAns = $sol2 or $userAns = $sol3 or $userAns = $sol4 or $userAns = $sol5

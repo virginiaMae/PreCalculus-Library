@@ -45,8 +45,8 @@ About the problem: Find the quantity sold to maximize profit given the equation 
             User solution input
 **********************************************-->
 <p><alert>Answer (2 parts): </alert></p>
-<p>Quantity sold, <m>x = </m><mathInput name="user_x" disabled="$ans1.creditAchieved = 1"/></p>  
-<p><m>P_{max} = </m> <mathInput name="user_P" disabled="$ans1.creditAchieved = 1"/>
+<p><mathInput name="user_x" disabled="$ans1.creditAchieved = 1"><label>Quantity sold, <m>x = </m></label></mathInput></p>  
+<p><mathInput name="user_P" disabled="$ans1.creditAchieved = 1"><label><m>P_{max} = </m></label></mathInput>
   <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>    
     <award name="correct">
       <when>$user_x = $sol_x and $user_P = $sol_P</when>
@@ -106,10 +106,10 @@ About the problem: Find the quantity sold to maximize profit given the equation 
 </setup>
 
 <p>Graph parabola with given equation:</p> 
-  <p><m>P(x) = </m> <mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>P(x) = </m></label></mathInput></p>
 
   <p>Graph a point at the proposed maximum value. How to find the coordinates of the vertex of a parabola from general form? Recall, there is a simple formula for the <m>x</m> value of the vertex, <math>x = -b/(2a)</math></p> 
-  <p><m>(x, P(x)) = \bigg( </m><mathInput name="graphX" bindValueTo="$user_x" /> , <mathInput name="Pmax" bindValueTo="$user_P" /> <m>\bigg)</m></p>
+  <p><mathInput name="graphX" bindValueTo="$user_x" ><label><m>(x, P(x)) = \bigg( </m></label></mathInput><mathInput name="Pmax" bindValueTo="$user_P" ><label>,</label></mathInput> <m>\bigg)</m></p>
 
 <figure>  
 <graph name="g1" xmin="-10" xmax="$ref1" ymin="$ref2" ymax="$ref3">

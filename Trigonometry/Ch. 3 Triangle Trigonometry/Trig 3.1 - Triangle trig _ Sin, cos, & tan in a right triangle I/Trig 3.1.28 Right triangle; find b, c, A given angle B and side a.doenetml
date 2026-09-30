@@ -82,10 +82,9 @@ Doenet-Sync-Hash: 9e600f927c36ffe0
 
 
 <p><alert>Answer (3 parts):</alert></p>
-  <p><m>\text{side} \; b = </m><mathInput name="userb" disabled="$ans1.creditAchieved" /></p>
-  <p><m>\text{side} \; c = </m><mathInput name="userc" disabled="$ans1.creditAchieved" /></p>
-  <p>
-    <m>\angle \; A = </m><mathInput name="userA" disabled="$ans1.creditAchieved" /><m>^{\circ}</m>
+  <p><mathInput name="userb" disabled="$ans1.creditAchieved" ><label><m>\text{side} \; b = </m></label></mathInput></p>
+  <p><mathInput name="userc" disabled="$ans1.creditAchieved" ><label><m>\text{side} \; c = </m></label></mathInput></p>
+  <p><mathInput name="userA" disabled="$ans1.creditAchieved" ><label><m>\angle \; A = </m></label></mathInput><m>^{\circ}</m>
 
 
 

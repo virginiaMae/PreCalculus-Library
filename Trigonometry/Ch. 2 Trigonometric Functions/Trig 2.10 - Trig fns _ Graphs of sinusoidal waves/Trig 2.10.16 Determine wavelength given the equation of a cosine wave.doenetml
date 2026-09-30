@@ -32,11 +32,10 @@ Variants involve amplitudes ranging from 2 to 8 and vertical shifts ranging from
 
 <p>Find the wavelength of the graph of <me>$f.formula.</me></p>
 
-<p><alert>Answer: </alert>
-    <m>\text{wavelength} = </m> 
-    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
       <description>You might need to use the symbol for <m>\pi</m>...To do so, just type "pi".</description>
-      <mathInput name="userAns" />
+      <mathInput name="userAns" ><label><alert>Answer: </alert>
+    <m>\text{wavelength} = </m></label></mathInput>
          <award name="correct"> <when> $userAns = $lambda </when> </award> <award name="usedB" credit="0"> <when>$userAns = $b</when> </award> <award name="usedFreq" credit="0"> <when>$userAns = 1/$lambda</when> </award>
     </answer>
 </p>

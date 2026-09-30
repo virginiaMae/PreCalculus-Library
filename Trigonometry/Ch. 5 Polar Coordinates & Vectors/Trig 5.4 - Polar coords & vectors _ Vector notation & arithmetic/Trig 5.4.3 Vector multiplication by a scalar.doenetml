@@ -54,7 +54,7 @@ Find <m name="expr">$a \overrightarrow{u}</m></p>
 <p>In Cartesian form, your scaled vector is <m>$a \overrightarrow{u} = \langle $userX, $userY \rangle</m></p>
   
   
-<!-- <p><m>$expr = \bigg(</m><mathInput name="userX" minWidth="20" /> , <mathInput name="userY" minWidth="20" /><m>\bigg)</m></p>
+<!-- <p><mathInput name="userX" minWidth="20" ><label><m>$expr = \bigg(</m></label></mathInput><mathInput name="userY" minWidth="20" ><label>,</label></mathInput><m>\bigg)</m></p>
 
   <answer name="ans1" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true">
      <award name="correct1">
@@ -92,17 +92,13 @@ Find <m name="expr">$a \overrightarrow{u}</m></p>
 
 <div>
 <p>Check vector <m>a \overrightarrow{u}</m> displacements:</p>
-<p>
-  <m>\Delta x = </m>
-    <answer name="xGraph" weight="0">
-      <mathInput name="userXS" bindValueTo="$userX" />
+<p><answer name="xGraph" weight="0">
+      <mathInput name="userXS" bindValueTo="$userX" ><label><m>\Delta x = </m></label></mathInput>
       <award><when>$userXS = $multG.displacement[1]</when></award>
     </answer>
 </p>
-<p>
-  <m>\Delta y = </m>
-    <answer name="yGraph" weight="0">
-      <mathInput name="userYS" bindValueTo="$userY" />
+<p><answer name="yGraph" weight="0">
+      <mathInput name="userYS" bindValueTo="$userY" ><label><m>\Delta y = </m></label></mathInput>
       <award><when>$userYS = $multG.displacement[2]</when></award>
     </answer>
 </p>

@@ -45,9 +45,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <p>Find the equation of the line through the point <m>($a, $b)</m> and perpendicular to the line <m>y = <math name="eq1" simplify="numbersPreserveOrder">$mPerp x + $f</math></m>.  Express the equation of the line in <term>slope-intercept form</term>, <m>y = mx + b</m>.</p>
 
 
-<p><alert>Answer: </alert>
-  <m>y = </m><answer name="ans16" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userEq" />
+<p><answer name="ans16" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userEq" ><label><alert>Answer: </alert>
+  <m>y = </m></label></mathInput>
     <award name="correct">
       <when>$userEq = $correctEq</when>
     </award>
@@ -112,10 +112,10 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 </setup>
 
   <p>Enter the given point that the solution line passes through:</p> 
-  <p><m>P = </m> <mathInput name="pCoords" /></p>
+  <p><mathInput name="pCoords" ><label><m>P = </m></label></mathInput></p>
 
    <p>Enter proposed equation for the solution line in slope-intercept form:</p> 
-   <p><m>y = </m><mathInput name="eq2" bindValueTo="$userEq" /></p>
+   <p><mathInput name="eq2" bindValueTo="$userEq" ><label><m>y = </m></label></mathInput></p>
 
   
 

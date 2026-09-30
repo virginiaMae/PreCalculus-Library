@@ -63,12 +63,11 @@ Doenet-Sync-Hash: 8021ca2b2442d87e
             User&#x2D;input
 **********************************************-->
   
-  <p><alert>Answer:</alert> <m>a_{$n3} = </m>
+  <p><answer name="ans30" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput" ><label><alert>Answer:</alert> <m>a_{$n3} = </m>
 <graph displayXAxis="false" displayYAxis="false" aspectRatio="3" size="full" showNavigation="false">
 </graph> 
-<!-- 
-    <answer name="ans30" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userInput" />
+<!--</label></mathInput>
       <award name="correct" symbolicEquality="true" simplifyOnCompare="true" credit="1">    
         <when>$userInput = $a3</when>
       </award>
@@ -95,10 +94,10 @@ Doenet-Sync-Hash: 8021ca2b2442d87e
   
 
   <p>Plot known points of the sequence:</p>
-  <p>1. Term number $n1 of the sequence has value: <mathInput name="userValue1" /></p>
-  <p>2. Term number $n2 of the sequence has value: <mathInput name="userValue2" /></p>
-  <p>Test proposed common ratio <m>r</m>: <mathInput name="user_graph_r" /></p>
-  <p>Test proposed term <m>a_{$n3}</m>:<mathInput name="user_graph_a3" /></p>
+  <p><mathInput name="userValue1" ><label>1. Term number $n1 of the sequence has value:</label></mathInput></p>
+  <p><mathInput name="userValue2" ><label>2. Term number $n2 of the sequence has value:</label></mathInput></p>
+  <p><mathInput name="user_graph_r" ><label>Test proposed common ratio <m>r</m>:</label></mathInput></p>
+  <p><mathInput name="user_graph_a3" ><label>Test proposed term <m>a_{$n3}</m>:</label></mathInput></p>
 
 
 <conditionalContent>

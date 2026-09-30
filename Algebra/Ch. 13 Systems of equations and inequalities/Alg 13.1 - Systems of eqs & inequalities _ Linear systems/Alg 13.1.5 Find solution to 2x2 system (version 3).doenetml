@@ -62,11 +62,9 @@ About the problem: Given two linear equations, find the solution (x,y). This pro
 **********************************************-->
 
 <p><alert>Answer:</alert></p>
-<p>Intersection point: <m>(x,y) = \bigg( </m>
-  <mathInput name="userX" disabled="$ans1.creditAchieved = 1">
+<p><mathInput name="userX" disabled="$ans1.creditAchieved = 1"><label>Intersection point: <m>(x,y) = \bigg( </m></label>
     <description>Enter x coordinate</description>
-  </mathInput>
-  , <mathInput name="userY" disabled="$ans1.creditAchieved = 1">
+  </mathInput><mathInput name="userY" disabled="$ans1.creditAchieved = 1"><label>,</label>
     <description>Enter y coordinate</description>
   </mathInput>
     <m> \bigg)</m>
@@ -161,11 +159,11 @@ About the problem: Given two linear equations, find the solution (x,y). This pro
 
 
  
-<p>Enter the given equation of the first line: <mathInput name="graphEq1" /></p>
+<p><mathInput name="graphEq1" ><label>Enter the given equation of the first line:</label></mathInput></p>
 
-<p>Enter the given equation of the second line: <mathInput name="graphEq2" /></p>
+<p><mathInput name="graphEq2" ><label>Enter the given equation of the second line:</label></mathInput></p>
 
-<p>Proposed intersection point:<m>(x,y) =  \bigg(</m> <mathInput name="graphX" bindValueTo="$userX" /> , <mathInput name="graphY" bindValueTo="$userY" /><m> \bigg)</m></p>
+<p><mathInput name="graphX" bindValueTo="$userX" ><label>Proposed intersection point:<m>(x,y) =  \bigg(</m></label></mathInput><mathInput name="graphY" bindValueTo="$userY" ><label>,</label></mathInput><m> \bigg)</m></p>
 
 
 <figure>  

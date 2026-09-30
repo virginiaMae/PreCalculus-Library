@@ -38,9 +38,8 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 <p>If $exprLHS = $exprRHS, find <m>n</m>.</p> 
 
-<p><alert>Answer: </alert> <m>n = </m> 
-  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userAns" />
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" ><label><alert>Answer: </alert> <m>n = </m></label></mathInput>
     <award name="correct" symbolicEquality="true" simplifyOnCompare="true">
       <when>$userAns = $sol</when>
     </award>

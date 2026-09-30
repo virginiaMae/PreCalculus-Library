@@ -45,10 +45,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
             User&#x2D;input of answer
 **********************************************-->
 
-<p><alert>Answer: </alert> <m>y = </m>
-  <answer name="ans3" disableAfterCorrect forceFullCheckworkButton>
+<p><answer name="ans3" disableAfterCorrect forceFullCheckworkButton>
   
-  <mathInput name="userEq" />
+  <mathInput name="userEq" ><label><alert>Answer: </alert> <m>y = </m></label></mathInput>
     <award name="basicCorrect">
       <when>$userEq = $correctEq</when>
     </award>
@@ -141,9 +140,9 @@ where, <m>m</m> is the slope and <m>b</m> is the <m>y</m>-intercept.</p>
   </span>
 </setup>
   
-<p>Enter the given slope of the line: <mathInput name="userSlope"/></p>
-<p>Enter the given <m>y</m>-intercept: <mathInput name="userInt"/></p>
-<p>Enter the proposed equation of the line: <m>y = </m> <mathInput name="graphEq" bindValueTo="$userEq"/></p>
+<p><mathInput name="userSlope"><label>Enter the given slope of the line:</label></mathInput></p>
+<p><mathInput name="userInt"><label>Enter the given <m>y</m>-intercept:</label></mathInput></p>
+<p><mathInput name="graphEq" bindValueTo="$userEq"><label>Enter the proposed equation of the line: <m>y = </m></label></mathInput></p>
 
 <figure>
 <graph name="g1" grid="true">

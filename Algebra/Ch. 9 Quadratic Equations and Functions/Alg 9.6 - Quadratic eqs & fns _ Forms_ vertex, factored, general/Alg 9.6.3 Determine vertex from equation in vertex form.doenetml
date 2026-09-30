@@ -49,12 +49,9 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
             User solution input
 **********************************************-->
 
-<p><alert>Answer: </alert> <m>(h,k) = \bigg(</m> 
-  <mathInput name="userH" disabled="$ans7.creditAchieved">
+<p><mathInput name="userH" disabled="$ans7.creditAchieved"><label><alert>Answer: </alert> <m>(h,k) = \bigg(</m></label>
     <description>Enter x-coordinate of vertex</description>
-  </mathInput>
-    <m>,</m>
-  <mathInput name="userK" disabled="$ans7.creditAchieved" >
+  </mathInput><mathInput name="userK" disabled="$ans7.creditAchieved" ><label><m>,</m></label>
     <description>Enter y-coordinate of vertex</description>
   </mathInput>
     <m> \bigg)</m> 
@@ -124,12 +121,11 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 
  
 <p>Graph parabola with given equation:</p> 
-  <p><m>y = </m> <mathInput name="eq1" /></p>
+  <p><mathInput name="eq1" ><label><m>y = </m></label></mathInput></p>
 
   <p>Graph point at the proposed vertex:</p> 
   <p><m>(h,k) = </m></p>
-  <p><m>\bigg(</m> <mathInput name="graphH" bindValueTo="$userH" /><m>,</m>
-  <mathInput name="graphK" bindValueTo="$userK" /><m> \bigg)</m> </p>
+  <p><mathInput name="graphH" bindValueTo="$userH" ><label><m>\bigg(</m></label></mathInput><mathInput name="graphK" bindValueTo="$userK" ><label><m>,</m></label></mathInput><m> \bigg)</m> </p>
 
 <figure>  
 <graph name="g1" ymax="$ref1" ymin="$ref2">
@@ -184,12 +180,11 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 <example boxed><title>Use of Graphing Tool</title> 
 
 <div><p>Graph parabola with given equation:</p> 
-  <p><m>y = </m> <mathInput name="eq1" prefill="7(x-12)^2+27" disabled/></p>
+  <p><mathInput name="eq1" prefill="7(x-12)^2+27" disabled><label><m>y = </m></label></mathInput></p>
 
   <p>Graph point at the proposed vertex:</p> 
   <p><m>(h,k) = </m></p>
-  <p><m>\bigg(</m> <mathInput name="graphH" prefill="12" disabled/><m>,</m>
-  <mathInput name="graphK" prefill="27" disabled/><m> \bigg)</m> </p>
+  <p><mathInput name="graphH" prefill="12" disabled><label><m>\bigg(</m></label></mathInput><mathInput name="graphK" prefill="27" disabled><label><m>,</m></label></mathInput><m> \bigg)</m> </p>
 </div>
 
 <figure>

@@ -64,9 +64,8 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   
 <p>Solve for <m>x</m>.</p>
   <p><me>$exprLHS = ($exprRHS)</me></p>
-  <p><alert>Answer:</alert> <m>x = </m>   
-    <answer name="ans17" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userInput" /> 
+  <p><answer name="ans17" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput" ><label><alert>Answer:</alert> <m>x = </m></label></mathInput> 
       <award name="correct" symbolicEquality="true" simplifyOnCompare="true" credit="1">    
         <when>
       $userInput=<math simplify="true" extend="$xCorrect" />

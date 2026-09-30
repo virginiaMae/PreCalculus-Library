@@ -43,11 +43,11 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 <p><me>$expr</me></p>
 <p><alert>Answer (2 parts): </alert></p>
 <p><m>$expr </m></p>
-<p><m> = <math simplify="numbersPreserveOrder" >x^2 + $linearCoeff x</math> + </m> <mathInput name="userK" disabled="$ans1.creditAchieved = 1">
+<p><mathInput name="userK" disabled="$ans1.creditAchieved = 1"><label><m> = <math simplify="numbersPreserveOrder" >x^2 + $linearCoeff x</math> + </m></label>
   <description>Enter value for <m>k</m></description>
 </mathInput>
 </p>
-<p><m> = \bigg(</m> <mathInput name="userFactor" disabled="$ans1.creditAchieved = 1">
+<p><mathInput name="userFactor" disabled="$ans1.creditAchieved = 1"><label><m> = \bigg(</m></label>
   <description>Enter binomial term that is squared, this has format <m>x \pm a</m></description>
 </mathInput>
   <m>\bigg) ^2</m>

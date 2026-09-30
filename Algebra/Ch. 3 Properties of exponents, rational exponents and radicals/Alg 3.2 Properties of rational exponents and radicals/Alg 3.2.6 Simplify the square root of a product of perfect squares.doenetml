@@ -37,9 +37,8 @@ About the problem: Simplify the square root of a product of perfect squares.
 
 <p>Simplify.</p>
 
-<p><alert>Answer: </alert> <m>$expr = </m> 
-  <answer name="ans1" forceFullCheckworkButton="true" disableAfterCorrect="true">
-    <mathInput name="userAns" />
+<p><answer name="ans1" forceFullCheckworkButton="true" disableAfterCorrect="true">
+    <mathInput name="userAns" ><label><alert>Answer: </alert> <m>$expr = </m></label></mathInput>
     <award name="correct" symbolicEquality="true">
       <when>$userAns = $sol</when>
     </award>

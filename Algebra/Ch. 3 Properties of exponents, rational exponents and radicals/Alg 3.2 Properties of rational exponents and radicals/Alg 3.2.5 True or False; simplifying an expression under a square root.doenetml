@@ -16,8 +16,7 @@ Doenet-Sync-Hash: 66b6dd1c5fe26698
 
 <p>True or False?</p>
   <me>\sqrt{a^2 + b^2} = a + b</me>
-  <p><alert>Answer: </alert>
-    <answer name="ans_1" maxNumAttempts="1" disableAfterCorrect>
+  <p><answer name="ans_1" maxNumAttempts="1" disableAfterCorrect><label><alert>Answer: </alert></label>
       <choice>True</choice>
       <choice credit="1">False</choice>
     </answer></p>

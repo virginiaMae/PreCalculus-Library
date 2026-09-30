@@ -69,9 +69,8 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   <!--*********************************************
             User solution input
 **********************************************-->
-  <p><alert>Answer:</alert>
-    <m>a_n = </m>
-    <answer name="ans1" shuffleOrder="true" disableAfterCorrect maxNumAttempts="2">
+  <p><answer name="ans1" shuffleOrder="true" disableAfterCorrect maxNumAttempts="2"><label><alert>Answer:</alert>
+    <m>a_n = </m></label>
       <choice credit="1">$expr</choice>
       <choice>$expr_incorrect1</choice>
       <choice>$expr_incorrect2</choice>

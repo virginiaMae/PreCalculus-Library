@@ -85,9 +85,9 @@ Doenet-Sync-Hash: 0b0055be1d6e06ec
 
 <sideBySide>
 <div>
-<p>Tire diameter: <mathInput name="graph_d" /> <m>\text{cm}</m></p>
+<p><mathInput name="graph_d" ><label>Tire diameter:</label></mathInput> <m>\text{cm}</m></p>
 
-<p>Angle traveled in 1 second <alert>in radians</alert>: <mathInput name="user_arc" /> <m>\text{radians}</m></p>
+<p><mathInput name="user_arc" ><label>Angle traveled in 1 second <alert>in radians</alert>:</label></mathInput> <m>\text{radians}</m></p>
 </div>
   
 <div>

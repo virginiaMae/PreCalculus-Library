@@ -47,12 +47,12 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 
 
-<p><alert>Answer (1 of 2):</alert> <m>x</m>-intercept = <m>\bigg( </m><mathInput name="userXInt" disabled="$ans4.creditAchieved = 1" >
+<p><mathInput name="userXInt" disabled="$ans4.creditAchieved = 1" ><label><alert>Answer (1 of 2):</alert> <m>x</m>-intercept = <m>\bigg( </m></label>
   <description>Enter x-coordinate of the x-intercept.</description>
 </mathInput>
   <m>, 0 \bigg)</m></p>
 
-<p><alert>Answer (2 of 2):</alert> <m>y</m>-intercept = <m>\bigg( 0, </m> <mathInput name="userYInt" disabled="$ans4.creditAchieved = 1">
+<p><mathInput name="userYInt" disabled="$ans4.creditAchieved = 1"><label><alert>Answer (2 of 2):</alert> <m>y</m>-intercept = <m>\bigg( 0, </m></label>
   <description>Enter y-coordinate of the y-intercept.</description>
 </mathInput>
   <m>\bigg)</m></p>
@@ -122,11 +122,11 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 </setup>
 
   
-<p>Enter the given equation of the line (note, this is called standard form, Ax + By = C): <mathInput name="eq1" /></p>
+<p><mathInput name="eq1" ><label>Enter the given equation of the line (note, this is called standard form, Ax + By = C):</label></mathInput></p>
 
-   <p>Enter proposed <m>x</m>-intercept: <m>\bigg( </m><mathInput name="graphXInt" bindValueTo="$userXInt" /><m>, 0 \bigg)</m></p>
+   <p><mathInput name="graphXInt" bindValueTo="$userXInt" ><label>Enter proposed <m>x</m>-intercept: <m>\bigg( </m></label></mathInput><m>, 0 \bigg)</m></p>
 
-  <p>Enter proposed <m>y</m>-intercept: <m>\bigg( 0, </m> <mathInput name="graphYInt" bindValueTo="$userYInt" /><m>\bigg)</m></p>
+  <p><mathInput name="graphYInt" bindValueTo="$userYInt" ><label>Enter proposed <m>y</m>-intercept: <m>\bigg( 0, </m></label></mathInput><m>\bigg)</m></p>
 
 <figure> 
 <graph name="g1">

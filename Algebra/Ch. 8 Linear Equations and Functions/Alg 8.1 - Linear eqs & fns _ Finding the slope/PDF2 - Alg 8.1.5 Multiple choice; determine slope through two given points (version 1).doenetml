@@ -95,8 +95,8 @@ Version 2: undefined answer, randomized points
   </number>
 </setup>
   
-  <p>Enter the location of the first given point: <m>(x_1, y_1) = </m> <mathInput name="userP1"/></p>
-  <p>Enter the location of the second given point: <m>(x_2, y_2) = </m> <mathInput name="userP2"/></p>
+  <p><mathInput name="userP1"><label>Enter the location of the first given point: <m>(x_1, y_1) = </m></label></mathInput></p>
+  <p><mathInput name="userP2"><label>Enter the location of the second given point: <m>(x_2, y_2) = </m></label></mathInput></p>
 
 <figure>  
 <graph name="g1" grid="1 1">

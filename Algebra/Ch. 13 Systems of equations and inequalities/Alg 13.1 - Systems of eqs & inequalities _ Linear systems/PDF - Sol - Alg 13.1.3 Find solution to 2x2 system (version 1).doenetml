@@ -83,8 +83,7 @@ About the problem: Given two linear equations, find the solution (x,y). This pro
   <!-- 
   <mathInput name="userX" disabled="$ans1.creditAchieved = 1" >
     <description>Enter x coordinate</description>
-  </mathInput>
-  , <mathInput name="userY" disabled="$ans1.creditAchieved = 1">
+  </mathInput><mathInput name="userY" disabled="$ans1.creditAchieved = 1"><label>,</label>
     <description>Enter y coordinate</description>
   </mathInput>
     <m> \bigg)</m>

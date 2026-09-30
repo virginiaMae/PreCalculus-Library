@@ -143,9 +143,9 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 </setup>
 
   
-<p>Graph parabola with given equation:<m>y = </m> <mathInput name="eq1" /></p>
+<p><mathInput name="eq1" ><label>Graph parabola with given equation:<m>y = </m></label></mathInput></p>
 
-<p>Graph parabola in general form:<m>y = </m> <mathInput name="eq2" /></p>
+<p><mathInput name="eq2" ><label>Graph parabola in general form:<m>y = </m></label></mathInput></p>
 
 <figure>  
 <graph name="g1" ymax="$ymax" ymin="$ymin">
@@ -224,10 +224,10 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
   
 <sideBySide margins="5%" widths="30% 70%">
 <div><p>Graph parabola with given equation:</p> 
-  <p><m>y = </m> <mathInput name="eq1" prefill="$vertexForm" disabled/></p>
+  <p><mathInput name="eq1" prefill="$vertexForm" disabled><label><m>y = </m></label></mathInput></p>
 
   <p>Graph parabola in general form:</p> 
-  <p><m>y = </m> <mathInput name="eq2" prefill="$standardForm" disabled/></p>
+  <p><mathInput name="eq2" prefill="$standardForm" disabled><label><m>y = </m></label></mathInput></p>
   <p><booleanInput name="showParabola">
       <label>Click to show second parabola</label>
     </booleanInput>

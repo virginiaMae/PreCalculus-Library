@@ -63,9 +63,8 @@ About the problem: Determine sin(arccos(A) + arccos(B)). Graphing tool provided 
           Solution Input
 **********************************************-->
   
-<p><alert>Answer: </alert>
-<answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
-    <mathInput name="userInput" />
+<p><answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+    <mathInput name="userInput" ><label><alert>Answer: </alert></label></mathInput>
     <award name="correct">
       <when>$userInput = $sol and $notSimplified = false</when>
     </award>
@@ -112,17 +111,16 @@ About the problem: Determine sin(arccos(A) + arccos(B)). Graphing tool provided 
   
 <sideBySide widths="30% 70%">
 <div>
-<p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
-<p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
-<p><m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)</p>
+<p><mathInput name="A" prefill="5" ><label><m>s_1 = </m></label></mathInput></p>
+<p><mathInput name="B" prefill="5" ><label><m>s_2 = </m></label></mathInput></p>
+<p><mathInput name="C" prefill="5sqrt(2)" ><label><m>s_3 = </m></label></mathInput> (hypotenuse)</p>
 <p hide="$actualLine3.length = $C">Triangle does not close.</p>
 
 </div>
 
 <div>
   <p>Check <m>\sin(A)</m>:</p>
-  <p>
-  <m>\sin A = </m><mathInput name="userSinA" /> 
+  <p><mathInput name="userSinA" ><label><m>\sin A = </m></label></mathInput> 
     <answer name="checkSin" weight="0">
       <award><when>$userSinA = $sinOfA</when></award>
       <award name="sinSignError" credit="0"><when>$userSinA = -$sinOfA</when></award>
@@ -170,17 +168,16 @@ About the problem: Determine sin(arccos(A) + arccos(B)). Graphing tool provided 
   
 <sideBySide widths="30% 70%">
 <div>
-<p><m>s_1 = </m><mathInput name="A" prefill="5" /></p>
-<p><m>s_2 = </m><mathInput name="B" prefill="5" /></p>
-<p><m>s_3 = </m><mathInput name="C" prefill="5sqrt(2)" /> (hypotenuse)</p>
+<p><mathInput name="A" prefill="5" ><label><m>s_1 = </m></label></mathInput></p>
+<p><mathInput name="B" prefill="5" ><label><m>s_2 = </m></label></mathInput></p>
+<p><mathInput name="C" prefill="5sqrt(2)" ><label><m>s_3 = </m></label></mathInput> (hypotenuse)</p>
 <p hide="$actualLine3.length = $C">Triangle does not close.</p>
 
 </div>
 
 <div>
   <p>Check <m>\sin(B)</m>:</p>
-  <p>
-  <m>\sin B = </m><mathInput name="userSinB" /> 
+  <p><mathInput name="userSinB" ><label><m>\sin B = </m></label></mathInput> 
     <answer name="checkSin" weight="0">
       <award><when>$userSinB = $sinOfB</when></award>
       <award name="sinSignError" credit="0"><when>$userSinB = -$sinOfB</when></award>

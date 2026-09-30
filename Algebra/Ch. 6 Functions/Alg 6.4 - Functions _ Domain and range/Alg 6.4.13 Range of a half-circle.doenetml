@@ -55,10 +55,9 @@ About the problem: Compute the range of a half circle. Intervals may be entered 
   </figure>
 
   
-  <p><alert>Answer: </alert> 
-    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+  <p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
        <description>You can enter the range as an interval, such as <m>[0,a)</m> or an inequality involving <m>y</m>, such as <m>0 \leq y < a</m></description>
-      <mathInput name="userRange" />
+      <mathInput name="userRange" ><label><alert>Answer: </alert></label></mathInput>
       <award name="allCorrect">
         <when>$userRange = $interval or $userRange = <subsetOfReals name="ineq" displayMode="inequalities" variable="y">$interval</subsetOfReals>
         </when>

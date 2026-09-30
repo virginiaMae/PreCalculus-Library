@@ -101,10 +101,8 @@ About the problem: Determine the amplitude and wavelength of a sine wave from it
     </setup>
 
   <p><alert>Answer (2 parts):</alert></p>
-    <p><m>\text{Amplitude} = </m><mathInput name="userA" /></p>
-    <p>
-        <m>\text{Wavelength (in radians)} = </m>
-        <choiceInput name="lambdaChoice">
+    <p><mathInput name="userA" ><label><m>\text{Amplitude} = </m></label></mathInput></p>
+    <p><choiceInput name="lambdaChoice"><label><m>\text{Wavelength (in radians)} = </m></label>
             <choice><math>8pi</math></choice>
             <choice><math>6pi</math></choice>
             <choice><math>4pi</math></choice>

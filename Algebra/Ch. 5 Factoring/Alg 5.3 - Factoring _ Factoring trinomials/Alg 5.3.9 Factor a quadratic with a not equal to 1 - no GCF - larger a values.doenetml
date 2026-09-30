@@ -53,9 +53,8 @@ Doenet-Sync-Hash: 6cf5298e4417517c
 
 <p>Factor the polynomial 
   <me>$expr</me></p>
-  <p><alert>Answer:</alert> <m>$expr = </m>
-    <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
-      <mathInput name="userExpr" />
+  <p><answer name="ans1" forceFullCheckworkButton disableAfterCorrect>
+      <mathInput name="userExpr" ><label><alert>Answer:</alert> <m>$expr = </m></label></mathInput>
       <award>
         <when>
           <hasSameFactoring>$userExpr $factoredExpr</hasSameFactoring>

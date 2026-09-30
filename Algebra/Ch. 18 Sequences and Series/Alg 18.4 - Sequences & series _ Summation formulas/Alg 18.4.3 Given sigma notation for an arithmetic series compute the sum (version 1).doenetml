@@ -43,10 +43,8 @@ indSums = $indSums -->
            User Input of solution
 **********************************************-->
   
-  <p><alert>Answer: </alert><m>$expr = </m>
-      
-    <answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
-      <mathInput name="userInput" /> 
+  <p><answer name="ans1" disableAfterCorrect forceFullCheckWorkButton>
+      <mathInput name="userInput" ><label><alert>Answer: </alert><m>$expr = </m></label></mathInput> 
       <award name="correct" credit="1">    
         <when>$userInput=$sol</when>
       </award>

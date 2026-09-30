@@ -58,30 +58,26 @@ About the problem: Use substitution to evaluate a set of 4 expressions.
 <p>Evaluate each of the following expressions if <m>x = $x, y = $y</m> and <m>z = $z</m></p>
 
 <problems sectionWideCheckWork="true"><title>Answer:</title>
-<problem><p><m>$expr1 = </m> 
-  <answer forceFullCheckworkButton="true" disableAfterCorrect="true">
-    <mathInput name="user1" />
+<problem><p><answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+    <mathInput name="user1" ><label><m>$expr1 = </m></label></mathInput>
     <award>$sol1</award>
   </answer>
 </p>
 </problem>  
-<problem><p><m>$expr2 = </m> 
-  <answer forceFullCheckworkButton="true" disableAfterCorrect="true">
-    <mathInput name="user2" />
+<problem><p><answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+    <mathInput name="user2" ><label><m>$expr2 = </m></label></mathInput>
     <award>$sol2</award>
   </answer>
 </p>
 </problem> 
-<problem><p><m>$expr3 = </m> 
-  <answer forceFullCheckworkButton="true" disableAfterCorrect="true">
-    <mathInput name="user3" />
+<problem><p><answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+    <mathInput name="user3" ><label><m>$expr3 = </m></label></mathInput>
     <award>$sol3</award>
   </answer>
 </p>
 </problem> 
-<problem><p><m>$expr4 = </m> 
-  <answer forceFullCheckworkButton="true" disableAfterCorrect="true">
-    <mathInput name="user4" />
+<problem><p><answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+    <mathInput name="user4" ><label><m>$expr4 = </m></label></mathInput>
     <award>$sol4</award>
   </answer>
 </p>

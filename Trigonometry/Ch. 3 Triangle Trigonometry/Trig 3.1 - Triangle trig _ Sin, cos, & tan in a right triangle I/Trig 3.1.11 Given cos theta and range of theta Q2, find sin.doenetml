@@ -101,10 +101,9 @@ Doenet-Sync-Hash: d632cfcedcda3662
 
 
   
-<p><alert>Answer: </alert> <m>\sin \theta = </m>
-  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
     <description>If you need to enter a square root symbol, type "sqrt"</description>
-      <mathInput name="userAns" />
+      <mathInput name="userAns" ><label><alert>Answer: </alert> <m>\sin \theta = </m></label></mathInput>
       <award name="correct">   
         <when>
           $userAns = $sol
@@ -127,8 +126,7 @@ Doenet-Sync-Hash: d632cfcedcda3662
 <!-- 
 <aside><title>Graphing Tool</title>
 <p>Answer the following question to open the tool:</p>
-<p>In which quadrant is <m>\theta</m> ? <nbsp />
-  <answer name="pickQ" inline="true" weight="0">
+<p><answer name="pickQ" inline="true" weight="0"><label>In which quadrant is <m>\theta</m> ? <nbsp /></label>
     <choice>Quadrant I</choice>
     <choice credit="1">Quadrant II</choice>
     <choice>Quadrant III</choice>
@@ -140,9 +138,9 @@ Doenet-Sync-Hash: d632cfcedcda3662
 <p>Adjust the triangle to match the problem at hand. (Note triangle distances are always positive.)</p>
 <sideBySide widths="30% 70%">
 <div>
-<p><m>a = </m><mathInput name="A" prefill="4" /></p>
-<p><m>b = </m><mathInput name="B" prefill="3" /></p>
-<p><m>c = </m><mathInput name="C" prefill="5" /></p>
+<p><mathInput name="A" prefill="4" ><label><m>a = </m></label></mathInput></p>
+<p><mathInput name="B" prefill="3" ><label><m>b = </m></label></mathInput></p>
+<p><mathInput name="C" prefill="5" ><label><m>c = </m></label></mathInput></p>
 <p hide="$actualLine3.length = $C">Triangle does not close.</p>
 </div>
 

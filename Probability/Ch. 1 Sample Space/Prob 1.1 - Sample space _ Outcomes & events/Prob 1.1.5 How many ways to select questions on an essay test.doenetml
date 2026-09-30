@@ -32,10 +32,8 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 <p>An essay test consists of <m>$n</m> questions, of which you are to choose <m>$k</m> of them to answer. In how many ways can you choose the <m>$k</m> questions?</p> 
   
   <p><alert>Answer:</alert></p>
-  <p><m>\text{Number of ways to choose questions} = </m>
-      
-    <answer name="ans9" disableAfterCorrect forceFullCheckworkButton>
-      <mathInput name="userInput" /> 
+  <p><answer name="ans9" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput" ><label><m>\text{Number of ways to choose questions} = </m></label></mathInput> 
       <award name="correct" symbolicEquality="true" simplifyOnCompare="true" credit="1">    
         <when>
       $userInput=$binomkOfN

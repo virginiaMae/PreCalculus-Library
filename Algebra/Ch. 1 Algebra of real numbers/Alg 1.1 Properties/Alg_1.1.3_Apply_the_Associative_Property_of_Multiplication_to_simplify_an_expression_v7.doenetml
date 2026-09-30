@@ -73,17 +73,17 @@ About the problem: Use substitution to demonstrate the application of the associ
 </row>
 <row>
   <cell halign="right"><m>$lhs = </m></cell>
-  <cell halign="left"><mathInput name="userlhs1" /></cell>
+  <cell halign="left"><mathInput name="userlhs1" /><mathInput name="userlhs2" ><label></cell>
   <cell colSpan="2">Substitute variables, without simplifying</cell>
 </row>
 <row>
   <cell halign="right"><m> = </m></cell>
-  <cell halign="left"><mathInput name="userlhs2" /></cell>
+  <cell halign="left"></label></mathInput><mathInput name="userlhs3" ><label></cell>
   <cell colSpan="2">Partially simplify to a product of two factors</cell>
 </row>
 <row>
   <cell halign="right"><m> = </m></cell>
-  <cell halign="left"><mathInput name="userlhs3" /></cell>
+  <cell halign="left"></label></mathInput></cell>
   <cell colSpan="2">Multiply</cell>
 </row>
 </tabular>
@@ -92,26 +92,24 @@ About the problem: Use substitution to demonstrate the application of the associ
   <award>
     <when>$lhsSteps = $lhsUserSteps</when>
   </award>
-</answer>
-
-<tabular>
+</answer><mathInput name="userrhs1" ><label><tabular>
 <row header="true">
   <cell colSpan="2"><alert>Right-hand side</alert></cell>
   <cell colSpan="2" />
 </row>
 <row>
   <cell halign="right"><m>$rhs = </m></cell>
-  <cell halign="left"><mathInput name="userrhs1" /></cell>
+  <cell halign="left"></label></mathInput><mathInput name="userrhs2" ><label></cell>
   <cell colSpan="2">Substitute variables, without simplifying</cell>
 </row>
 <row>
   <cell halign="right"><m> = </m></cell>
-  <cell halign="left"><mathInput name="userrhs2" /></cell>
+  <cell halign="left"></label></mathInput><mathInput name="userrhs3" ><label></cell>
   <cell colSpan="2">Partially simplify to a product of two factors</cell>
 </row>
 <row>
   <cell halign="right"><m> = </m></cell>
-  <cell halign="left"><mathInput name="userrhs3" /></cell>
+  <cell halign="left"></label></mathInput></cell>
   <cell colSpan="2">Multiply</cell>
 </row>
 </tabular>
