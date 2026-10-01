@@ -29,7 +29,7 @@ About the problem: Student computes the inverse cosine of a given value (ranging
 <!--testing-->
 <p>Evaluate the inverse cosine function at the specified input. Enter your answer in degrees, but do not enter the degree symbol.</p>
   
-<p><mathInput name="userAns" ><label><alert>Answer: </alert><m name="eq">\cos^{-1} \left($a \right) = </m></label></mathInput>
+<p><alert>Answer: </alert><m name="eq">\cos^{-1} \left($a \right) = </m> <mathInput name="userAns" />
   <answer name="ans1" allowedErrorInNumbers="0.01" allowedErrorIsAbsolute="true" disableAfterCorrect>
     <award name="correct">
       <when>$solN = $userAns</when>
