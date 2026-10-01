@@ -38,10 +38,10 @@ The worked example can be removed by commenting out the <hint> portion of the do
             User solution input
 **********************************************-->
 <p><alert>Answer 3 parts)</alert></p>
-<p><mathInput name="userH" disabled="$ans1.creditAchieved = 1"><label><m>\text{Center} = \bigg(</m></label>
-  <description>Enter x-coordinate of the center</description></mathInput><mathInput name="userK" disabled="$ans1.creditAchieved = 1"><label>,</label><description>Enter y-coordinate of the center</description></mathInput> <m>\bigg)</m></p>
+<p><m>\text{Center} = \bigg(</m> <mathInput name="userH" disabled="$ans1.creditAchieved = 1">
+  <description>Enter x-coordinate of the center</description></mathInput>, <mathInput name="userK" disabled="$ans1.creditAchieved = 1"><description>Enter y-coordinate of the center</description></mathInput> <m>\bigg)</m></p>
 
-<p><mathInput name="userR" disabled="$ans1.creditAchieved = 1"><label><m>\text{radius} = </m></label></mathInput>
+<p><m>\text{radius} = </m> <mathInput name="userR" disabled="$ans1.creditAchieved = 1"/>
 
   <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
     <award name="allCorrect">
@@ -104,13 +104,13 @@ The worked example can be removed by commenting out the <hint> portion of the do
   </span>
 </setup>
   
-<p><mathInput name="eq1" ><label>Graph circle with given equation:</label></mathInput></p>
+<p>Graph circle with given equation: <mathInput name="eq1" /></p>
 
   
 <p>Graph circle with center and radius:</p> 
-<p><mathInput name="userHGraph" bindValueTo="$userH" ><label><m>\text{Center} = \bigg(</m></label></mathInput><mathInput name="userKGraph" bindValueTo="$userK" ><label>,</label></mathInput> <m>\bigg)</m></p>
+<p><m>\text{Center} = \bigg(</m> <mathInput name="userHGraph" bindValueTo="$userH" /> , <mathInput name="userKGraph" bindValueTo="$userK" /> <m>\bigg)</m></p>
 
-<p><mathInput name="userRGraph" bindValueTo="$userR" ><label><m>\text{radius} = </m></label></mathInput></p>
+<p><m>\text{radius} = </m> <mathInput name="userRGraph" bindValueTo="$userR" /></p>
 
 
 
