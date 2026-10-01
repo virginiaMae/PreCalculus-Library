@@ -46,9 +46,11 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
             User solution input
 **********************************************-->
 
-<p><mathInput name="userH" disabled="$ans3.creditAchieved"><label><alert>Answer: </alert> <m>(h,k) = \bigg(</m></label>
+<p><alert>Answer: </alert> <m>(h,k) = \bigg(</m> <mathInput name="userH" disabled="$ans3.creditAchieved">
   <description>Enter x-coordinate of vertex</description>
-</mathInput><mathInput name="userK" disabled="$ans3.creditAchieved"><label><m>,</m></label>
+</mathInput>
+  <m>,</m>
+  <mathInput name="userK" disabled="$ans3.creditAchieved">
     <description>Enter y-coordinate of vertex</description>
 </mathInput>
     <m> \bigg)</m> 
@@ -119,9 +121,10 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
   <number name="ymin">min($k - 10, -5)</number>
 </setup>
   
-<p><mathInput name="eq1" ><label>Graph parabola with given equation: <m>y = </m></label></mathInput></p>
+<p>Graph parabola with given equation: <m>y = </m> <mathInput name="eq1" /></p>
 
-<p><mathInput name="graphH" bindValueTo="$userH" ><label>Graph point at the proposed vertex:<m>(h,k) = \bigg(</m></label></mathInput><mathInput name="graphK" bindValueTo="$userK" ><label><m>,</m></label></mathInput><m> \bigg)</m> </p>
+<p>Graph point at the proposed vertex:<m>(h,k) = \bigg(</m> <mathInput name="graphH" bindValueTo="$userH" /><m>,</m>
+  <mathInput name="graphK" bindValueTo="$userK" /><m> \bigg)</m> </p>
 
 
 <figure>
@@ -212,9 +215,10 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 </setup>
   
 <p>Graph parabola with given equation:</p> 
-  <p><mathInput name="eq1" prefill="$expr" disabled><label><m>y = </m></label></mathInput></p>
+  <p><m>y = </m> <mathInput name="eq1" prefill="$expr" disabled/></p>
 
-  <p><mathInput name="graphH" prefill="$hAns" disabled><label>Graph point at the proposed vertex: <m>(h,k) = \bigg(</m></label></mathInput><mathInput name="graphK" prefill="$k" disabled><label><m>,</m></label></mathInput><m> \bigg)</m> </p>
+  <p>Graph point at the proposed vertex: <m>(h,k) = \bigg(</m> <mathInput name="graphH" prefill="$hAns" disabled/><m>,</m>
+  <mathInput name="graphK" prefill="$k" disabled/><m> \bigg)</m> </p>
 
 <figure>
 <graph name="g1" ymax="$ymax" ymin="$ymin">
