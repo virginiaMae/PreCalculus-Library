@@ -72,8 +72,9 @@ About the problem: Student computes the inverse cosine of a given value (ranging
 
 <p>Evaluate the inverse cosine function at the specified input. Your answer should be in the form of an exact fraction in radians, not a decimal approximation. </p>
   
-<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
-    <mathInput name="userAns" ><label><alert>Answer: </alert> <m name="eq">\cos^{-1} \left($a \right) = </m></label></mathInput>
+<p><alert>Answer: </alert> <m name="eq">\cos^{-1} \left($a \right) = </m> 
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <mathInput name="userAns" />
     <description>Type "pi" to enter the <m>\pi</m> symbol.</description>
     <award name="correct">
       <when>$sol = $userAns and !$same</when>
