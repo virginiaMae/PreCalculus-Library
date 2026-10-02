@@ -69,11 +69,15 @@ Doenet-Sync-Hash: 61676e8b9fe7a5e6
 
   <p><alert>Answer (5 parts):</alert></p>
   <ol>
-    <li><m>\cos \theta = </m> <mathInput name="userCos" disabled="$ans1.creditAchieved = 1"/><mathInput name="userTan" disabled="$ans1.creditAchieved = 1"><label></li>
-    <li><m>\tan \theta = </m></label></mathInput><mathInput name="userCot" disabled="$ans1.creditAchieved = 1"><label></li>
-    <li><m>\cot \theta = </m></label></mathInput><mathInput name="userSec" disabled="$ans1.creditAchieved = 1"><label></li>
-    <li><m>\sec \theta = </m></label></mathInput><mathInput name="userCsc" disabled="$ans1.creditAchieved = 1"><label></li>
-    <li><m>\csc \theta = </m></label></mathInput>
+    <li><m>\cos \theta = </m> <mathInput name="userCos" disabled="$ans1.creditAchieved = 1"/>
+    </li>
+    <li><m>\tan \theta = </m> <mathInput name="userTan" disabled="$ans1.creditAchieved = 1"/>
+    </li>
+    <li><m>\cot \theta = </m> <mathInput name="userCot" disabled="$ans1.creditAchieved = 1"/>
+    </li>
+    <li><m>\sec \theta = </m> <mathInput name="userSec" disabled="$ans1.creditAchieved = 1"/>
+    </li>
+    <li><m>\csc \theta = </m> <mathInput name="userCsc" disabled="$ans1.creditAchieved = 1"/>
     </li>
   </ol>
    
@@ -156,7 +160,9 @@ Doenet-Sync-Hash: 61676e8b9fe7a5e6
 <!-- <aside>
     <title>Graphing Tool</title>
     <p>Answer the following question to open the tool:</p>
-    <p><answer name="pickQ" inline="true" weight="0"><label>In which quadrant is <m>\theta</m> ? <nbsp /></label>
+    <p>
+        In which quadrant is <m>\theta</m> ? <nbsp />
+        <answer name="pickQ" inline="true" weight="0">
             <choice>Quadrant I</choice>
             <choice>Quadrant II</choice>
             <choice credit="1">Quadrant III</choice>
@@ -173,9 +179,9 @@ Doenet-Sync-Hash: 61676e8b9fe7a5e6
         </p>
         <sideBySide widths="30% 70%">
              <div>
-                <p><mathInput name="A" prefill="5" ><label><m>a = </m></label></mathInput></p>
-                <p><mathInput name="B" prefill="5" ><label><m>b = </m></label></mathInput></p>
-                <p><mathInput name="C" prefill="5sqrt(2)" ><label><m>c = </m></label></mathInput></p>
+                <p><m>a = </m><mathInput name="A" prefill="5" /></p>
+                <p><m>b = </m><mathInput name="B" prefill="5" /></p>
+                <p><m>c = </m><mathInput name="C" prefill="5sqrt(2)" /></p>
                 <p hide="$actualLine3.length = $C">
                     Triangle does not close.
                 </p>
