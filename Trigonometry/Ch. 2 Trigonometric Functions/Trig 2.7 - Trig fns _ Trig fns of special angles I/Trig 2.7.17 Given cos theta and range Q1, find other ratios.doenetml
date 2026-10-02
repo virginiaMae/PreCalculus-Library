@@ -69,19 +69,29 @@ Doenet-Sync-Hash: 08adcf5b1a4ae2c0
 
   <p><alert>Answer (5 parts):</alert></p>
   <ol>
-    <li><m>\sin \theta = </m> <mathInput name="userSin" disabled="$ans1.creditAchieved = 1"/>
+    <li><mathInput name="userSin" disabled="$ans1.creditAchieved = 1">
+    <label><m>\sin \theta = </m> </label>
+    </mathInput>
     </li>
-    <li><m>\tan \theta = </m> <mathInput name="userTan" disabled="$ans1.creditAchieved = 1"/>
+    <li><mathInput name="userTan" disabled="$ans1.creditAchieved = 1">
+    <label><m>\tan \theta = </m> </label>
+    </mathInput>
     </li>
-    <li><m>\cot \theta = </m> <mathInput name="userCot" disabled="$ans1.creditAchieved = 1"/>
+    <li><mathInput name="userCot" disabled="$ans1.creditAchieved = 1">
+    <label><m>\cot \theta = </m> </label>
+    </mathInput>
     </li>
-    <li><m>\sec \theta = </m> <mathInput name="userSec" disabled="$ans1.creditAchieved = 1"/>
+    <li><mathInput name="userSec" disabled="$ans1.creditAchieved = 1">
+    <label><m>\sec \theta = </m> </label>
+    </mathInput>
     </li>
-    <li><m>\csc \theta = </m> <mathInput name="userCsc" disabled="$ans1.creditAchieved = 1"/>
-    </li>
-  </ol>
+    <li><mathInput name="userCsc" disabled="$ans1.creditAchieved = 1">
+    <label><m>\csc \theta = </m> </label>
+    </mathInput>
+
    
-    <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+<answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <shortDescription>Check answer for all five parts</shortDescription>
       <description>To enter a square root symbol, type "sqrt"</description>
          <award name="correct">
              <when>
@@ -95,6 +105,8 @@ Doenet-Sync-Hash: 08adcf5b1a4ae2c0
             </when>
         </award>
     </answer>
+        </li>
+  </ol>
 
 <!--*********************************************
             Feedbacks

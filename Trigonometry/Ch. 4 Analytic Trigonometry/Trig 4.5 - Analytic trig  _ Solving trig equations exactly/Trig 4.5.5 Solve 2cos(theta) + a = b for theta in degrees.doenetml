@@ -184,23 +184,31 @@ About the problem: Solve the trigonometric equation 2cos(theta) + a = b for thet
 
 <p><alert>Answer (4 parts):</alert> List four non-negative angles.</p><p><m>\theta = </m></p>
   <ol>
-    <li><mathInput name="userTheta1" disabled="$ans1.creditAchieved = 1"/></li>
-    <li><mathInput name="userTheta2" disabled="$ans1.creditAchieved = 1"/></li>
-    <li><mathInput name="userTheta3" disabled="$ans1.creditAchieved = 1"/></li>
-    <li><mathInput name="userTheta4" disabled="$ans1.creditAchieved = 1"/><m>^{\circ}</m></li>
+    <li><mathInput name="userTheta1" disabled="$ans1.creditAchieved = 1">
+    <shortDescription>Enter first non-negative angle</shortDescription></mathInput></li>
+    <li><mathInput name="userTheta2" disabled="$ans1.creditAchieved = 1">
+    <shortDescription>Enter second non-negative angle</shortDescription></mathInput></li>
+    <li><mathInput name="userTheta3" disabled="$ans1.creditAchieved = 1">
+    <shortDescription>Enter third non-negative angle</shortDescription></mathInput></li>
+    <li><mathInput name="userTheta4" disabled="$ans1.creditAchieved = 1">
+    <shortDescription>Enter fourth non-negative angle</shortDescription></mathInput></li>
   </ol>
 
 <p><alert>Answer (2 parts):</alert> List two negative angles.</p>
   <p><m>\theta = </m></p>
   <ol>
-    <li><mathInput name="userTheta5" disabled="$ans1.creditAchieved = 1"/></li>
-    <li><mathInput name="userTheta6" disabled="$ans1.creditAchieved = 1"/><m>^{\circ}</m></li>
+    <li><mathInput name="userTheta5" disabled="$ans1.creditAchieved = 1">
+    <shortDescription>Enter first negative angle</shortDescription></mathInput></li>
+    <li><mathInput name="userTheta6" disabled="$ans1.creditAchieved = 1">
+    <shortDescription>Enter second negative angle</shortDescription></mathInput></li>
   </ol>
 
-<p><alert>Answer:</alert>
-  <m>\text{Period} = </m><mathInput name="userPeriod" disabled="$ans1.creditAchieved = 1"/><m>^{\circ}</m>
+<p><mathInput name="userPeriod" disabled="$ans1.creditAchieved = 1">
+<label><alert>Answer:</alert>
+  <m>\text{Period} = </m></label></mathInput><m>^{\circ}</m>
 
 <answer name="ans1" matchPartial="true" disableAfterCorrect>
+<shortDescription>Click to check angles and period</shortDescription>
   <award name="correct">
     <when>$theta1Correct and $theta2Correct and $theta3Correct and $theta4Correct and $theta5Correct and $theta6Correct and $periodCorrect</when>
   </award>
