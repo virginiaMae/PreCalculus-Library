@@ -2,7 +2,7 @@
 Doenet-Sync-ID: dX8wceGnPnkfL3ZKWvbyRP
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: 565494bd469b5077
+Doenet-Sync-Hash: 375e821723af479b
 -->
 <setup>
   <number copy="$xmin" name="ref1" />

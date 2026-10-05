@@ -2,7 +2,7 @@
 Doenet-Sync-ID: 7zHPcATLbZJiERUgGoyW7n
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: f0c34e343b23a6b0
+Doenet-Sync-Hash: 1a38629fb2cc20e9
 -->
 <setup><math copy="$xmin" name="ref1" /><math copy="$xmax" name="ref2" /><math copy="$ymin" name="ref3" /><math copy="$ymax" name="ref4" /><math copy="$xmin" name="ref5" /><math copy="$xmax" name="ref6" /><math copy="$ymin" name="ref7" /><math copy="$ymax" name="ref8" /></setup>
 <!--************************************************************
