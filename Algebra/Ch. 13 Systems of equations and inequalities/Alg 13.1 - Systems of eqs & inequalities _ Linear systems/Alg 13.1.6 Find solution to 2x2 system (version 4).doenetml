@@ -67,9 +67,9 @@ Doenet-Sync-Hash: 7273dadfb0657ca9
   <conditionalContent name="cc">
     <case condition="$otherSolutions.selectedIndices = 1">
       <p><mathInput name="userX" disabled="$ans3.creditAchieved = 1"><label>Intersection point: <m>(x,y) = \bigg( </m></label>
-          <description>Enter x coordinate as an exact fraction or integer (not a decimal approximation)</description>
+          <shortDescription>Enter x coordinate as an exact fraction or integer (not a decimal approximation)</shortDescription>
         </mathInput><mathInput name="userY" disabled="$ans3.creditAchieved = 1"><label>,</label>
-          <description>Enter y coordinate as an exact fraction or integer (not a decimal approximation)</description>
+          <shortDescription>Enter y coordinate as an exact fraction or integer (not a decimal approximation)</shortDescription>
         </mathInput>
     <m> \bigg)</m></p>
     </case>
@@ -89,6 +89,7 @@ Doenet-Sync-Hash: 7273dadfb0657ca9
 <!--testing-->
   
   <answer name="ans3" disableAfterCorrect forceFullCheckworkButton>
+  <shortDescription>Check your answer for the system of equations</shortDescription>
     <award name="allCorrect">
       <when>$cc.userX = $x and $cc.userY = $y</when>
     </award>

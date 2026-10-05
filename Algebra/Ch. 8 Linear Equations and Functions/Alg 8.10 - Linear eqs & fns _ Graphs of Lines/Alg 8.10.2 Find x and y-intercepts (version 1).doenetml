@@ -48,12 +48,12 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 
 <p><alert>Answer (1 of 2):</alert> <m>x</m>-intercept = <m>\bigg( </m><mathInput name="userXInt" disabled="$ans4.creditAchieved = 1" >
-  <description>Enter x-coordinate of the x-intercept.</description>
+  <shortDescription>Enter x-coordinate of the x-intercept.</shortDescription>
 </mathInput>
   <m>, 0 \bigg)</m></p>
 
 <p><alert>Answer (2 of 2):</alert> <m>y</m>-intercept = <m>\bigg( 0, </m> <mathInput name="userYInt" disabled="$ans4.creditAchieved = 1">
-  <description>Enter y-coordinate of the y-intercept.</description>
+  <shortDescription>Enter y-coordinate of the y-intercept.</shortDescription>
 </mathInput>
   <m>\bigg)</m></p>
   <answer name="ans4" disableAfterCorrect forceFullCheckworkButton>

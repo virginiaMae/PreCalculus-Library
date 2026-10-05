@@ -58,11 +58,11 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 **********************************************-->
 
 <p><alert>Answer: </alert> <m>(h,k) = \bigg(</m> <mathInput name="userH" disabled="$ans4.creditAchieved">
-  <description>Enter x-coordinate of vertex</description>
+  <shortDescription>Enter x-coordinate of vertex</shortDescription>
 </mathInput>
   <m>,</m>
   <mathInput name="userK" disabled="$ans4.creditAchieved">
-    <description>Enter y-coordinate of vertex</description>
+    <shortDescription>Enter y-coordinate of vertex</shortDescription>
 </mathInput>
     <m> \bigg)</m> 
   

@@ -68,20 +68,21 @@ Doenet-Sync-Hash: a599740c0cf496d6
 
   <p><alert>Answer (5 parts):</alert></p>
   <ol>
-    <li><m>\sin \theta = </m> <mathInput name="userSin" disabled="$ans1.creditAchieved = 1"/>
+    <li><mathInput name="userSin" disabled="$ans1.creditAchieved = 1"><label><m>\sin \theta = </m> </label></mathInput>
     </li>
-    <li><m>\cos \theta = </m> <mathInput name="userCos" disabled="$ans1.creditAchieved = 1"/>
+    <li><mathInput name="userCos" disabled="$ans1.creditAchieved = 1"><label><m>\cos \theta = </m> </label></mathInput>
     </li>
-    <li><m>\tan \theta = </m> <mathInput name="userTan" disabled="$ans1.creditAchieved = 1"/>
+    <li><mathInput name="userTan" disabled="$ans1.creditAchieved = 1"><label><m>\tan \theta = </m> </label></mathInput>
     </li>
-    <li><m>\cot \theta = </m> <mathInput name="userCot" disabled="$ans1.creditAchieved = 1"/>
+    <li><mathInput name="userCot" disabled="$ans1.creditAchieved = 1"><label><m>\cot \theta = </m> </label></mathInput>
     </li>
-    <li><m>\csc \theta = </m> <mathInput name="userCsc" disabled="$ans1.creditAchieved = 1"/>
+    <li><mathInput name="userCsc" disabled="$ans1.creditAchieved = 1"><label><m>\csc \theta = </m> </label></mathInput>
     </li>
   </ol>
    
 <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
   <description>To enter a square root symbol, type "sqrt"</description>
+  <shortDescription>Check all five answers</shortDescription>
      <award name="correct">
          <when>
              $userSin = $solSin and $userCos = $solCos and $userTan = $solTan

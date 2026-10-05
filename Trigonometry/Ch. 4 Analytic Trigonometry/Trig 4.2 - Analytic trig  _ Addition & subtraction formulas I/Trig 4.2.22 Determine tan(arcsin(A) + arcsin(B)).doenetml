@@ -43,7 +43,7 @@ About the problem: Determine tan(arcsin(A) + arcsin(B)). Graphing tool provided 
 </setup>
 
 <!--testing-->
-<p>sol = $sol</p>
+<!-- <p>sol = $sol</p>
 <p>solRaw = $solRaw</p>
 <p>numCheck1 = $numCheck1</p>
 <p>numCheck2 = $numCheck2</p>
@@ -59,7 +59,7 @@ About the problem: Determine tan(arcsin(A) + arcsin(B)). Graphing tool provided 
 <p>tanOfB = $tanOfB</p>
 <p>exprDisplay = $exprDisplay</p>
 <p>expr = $expr</p>
-<p>notSimplified = $notSimplified</p>
+<p>notSimplified = $notSimplified</p> -->
 <!--testing-->
 
 

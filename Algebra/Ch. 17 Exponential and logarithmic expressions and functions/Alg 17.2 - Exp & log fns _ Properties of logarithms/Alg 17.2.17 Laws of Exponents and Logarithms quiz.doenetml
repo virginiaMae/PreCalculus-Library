@@ -25,9 +25,11 @@ Doenet-Sync-Hash: 0f39c2b81294226e
 
 
 <setup>
-<row name="row1"><cell><m>b^0 = 1</m></cell><cell><m>\log_b{1} = </m>
+<row name="row1"><cell><m>b^0 = 1</m></cell><cell>
   <answer name="ans1" disableAfterCorrect>
-    <mathInput name="mi1" />
+    <mathInput name="mi1" >
+    <label><m>\log_b{1} = </m></label>
+    </mathInput>
     <award symbolicEquality="true" simplifyOnCompare="true">0</award>
   </answer>
 </cell>
@@ -37,9 +39,11 @@ Doenet-Sync-Hash: 0f39c2b81294226e
 </row>
 
 <row name="row2"><cell><m>b^1 = b</m></cell>
-  <cell><m>\log_b{b} = </m>
+  <cell>
   <answer name="ans2" disableAfterCorrect>
-    <mathInput name="mi2" />
+    <mathInput name="mi2">
+    <label><m>\log_b{b} = </m></label>
+    </mathInput>
     <award symbolicEquality="true" simplifyOnCompare="true">1</award>
   </answer>
 </cell>
@@ -48,9 +52,11 @@ Doenet-Sync-Hash: 0f39c2b81294226e
 <row name="solrow2"><cell><m>b^1 = b</m></cell><cell><m>\log_b{b} = 1</m></cell>
 </row>
 
-<row name="row3"><cell><m>b^m \cdot b^n = b^{m + n}</m></cell><cell><m>\log_b{x} + \log_b{y} = </m>
+<row name="row3"><cell><m>b^m \cdot b^n = b^{m + n}</m></cell><cell>
   <answer name="ans3" disableAfterCorrect>
-    <mathInput name="mi3" />
+    <mathInput name="mi3">
+    <label><m>\log_b{(xy)} = </m></label>
+    </mathInput>
     <award symbolicEquality="true" simplifyOnCompare="true">log_b (xy)</award>
     <award symbolicEquality="true" simplifyOnCompare="true">log_b xy</award>
   </answer></cell>
@@ -59,9 +65,11 @@ Doenet-Sync-Hash: 0f39c2b81294226e
 <row name="solrow3"><cell><m>b^m \cdot b^n = b^{m + n}</m></cell><cell><m>\log_b{x} + \log_b{y} = \log_b{(xy)}</m></cell>
 </row>
 
-<row name="row4"><cell><m>\frac{b^m}{b^n}</m></cell><cell><m>\log_b{x} - \log_b{y} = </m>
+<row name="row4"><cell><m>\frac{b^m}{b^n}</m></cell><cell>
   <answer name="ans4" disableAfterCorrect>
-    <mathInput name="mi4" />
+    <mathInput name="mi4">
+    <label><m>\log_b{x} - \log_b{y} = </m></label>
+    </mathInput>
     <award symbolicEquality="true" simplifyOnCompare="true">log_b(x/y)</award>
   </answer></cell>
 </row>
@@ -69,9 +77,11 @@ Doenet-Sync-Hash: 0f39c2b81294226e
 <row name="solrow4"><cell><m>\frac{b^m}{b^n}</m></cell><cell><m>\log_b{x} - \log_b{y} = \log_b{\bigg(\displaystyle\frac{x}{y}\bigg)}</m></cell>
 </row>
 
-<row name="row5"><cell><m>b^{-m} = \frac{1}{b^m}</m></cell><cell><m>\log_b{\frac{1}{x}} = </m>
+<row name="row5"><cell><m>b^{-m} = \frac{1}{b^m}</m></cell><cell>
  <answer name="ans5" disableAfterCorrect>
-    <mathInput name="mi5" />
+    <mathInput name="mi5">
+    <label><m>\log_b{\frac{1}{x}} = </m></label>
+    </mathInput>
     <award name="correct" symbolicEquality="true" simplifyOnCompare="true">-log_b(x)</award>
     <award symbolicEquality="true" simplifyOnCompare="true">-m</award>
   </answer>
@@ -81,9 +91,11 @@ Doenet-Sync-Hash: 0f39c2b81294226e
 <row name="solrow5"><cell><m>b^{-m} = \frac{1}{b^m}</m></cell><cell><m>\log_b{\frac{1}{x}} = -\log_b{(x)}</m></cell>
 </row>
 
-<row name="row6"><cell /><cell><m>b^{\log_b{x}} = </m>
+<row name="row6"><cell /><cell>
   <answer name="ans6" disableAfterCorrect>
-    <mathInput name="mi6" />
+    <mathInput name="mi6" >
+    <label><m>b^{\log_b{x}} = </m></label>
+    </mathInput>
     <award symbolicEquality="true" simplifyOnCompare="true">x</award>
   </answer></cell>
 </row>
@@ -91,9 +103,11 @@ Doenet-Sync-Hash: 0f39c2b81294226e
 <row name="solrow6"><cell /><cell><m>b^{\log_b{x}} = x</m></cell>
 </row>
   
-<row name="row7"><cell /><cell><m>\log_b{b^m} = </m>
+<row name="row7"><cell /><cell>
   <answer name="ans7" disableAfterCorrect>
-    <mathInput name="mi7" />
+    <mathInput name="mi7">
+    <label><m>\log_b{b^m} = </m></label>
+    </mathInput>
     <award symbolicEquality="true" simplifyOnCompare="true">m</award>
   </answer></cell>
 </row>
@@ -101,9 +115,11 @@ Doenet-Sync-Hash: 0f39c2b81294226e
 <row name="solrow7"><cell /><cell><m>\log_b{b^m} = m</m></cell>
 </row>
 
-<row name="row8"><cell><m>(b^m)^n = b^{m \cdot n}</m></cell><cell><m>\log_b{x^n} = </m>
+<row name="row8"><cell><m>(b^m)^n = b^{m \cdot n}</m></cell><cell>
   <answer name="ans8" disableAfterCorrect>
-    <mathInput name="mi8" />
+    <mathInput name="mi8" >
+    <label><m>\log_b{x^n} = </m></label>
+    </mathInput>
     <award symbolicEquality="true" simplifyOnCompare="true">n log_b (x)</award>
   </answer></cell>
 </row>

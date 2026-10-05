@@ -39,11 +39,12 @@ The worked example can be removed by commenting out the <hint> portion of the do
 **********************************************-->
 <p><alert>Answer 3 parts)</alert></p>
 <p><m>\text{Center} = \bigg(</m> <mathInput name="userH" disabled="$ans1.creditAchieved = 1">
-  <description>Enter x-coordinate of the center</description></mathInput>, <mathInput name="userK" disabled="$ans1.creditAchieved = 1"><description>Enter y-coordinate of the center</description></mathInput> <m>\bigg)</m></p>
+  <shortDescription>Enter x-coordinate of the center</shortDescription></mathInput>, <mathInput name="userK" disabled="$ans1.creditAchieved = 1"><shortDescription>Enter y-coordinate of the center</shortDescription></mathInput> <m>\bigg)</m></p>
 
-<p><m>\text{radius} = </m> <mathInput name="userR" disabled="$ans1.creditAchieved = 1"/>
+<p><mathInput name="userR" disabled="$ans1.creditAchieved = 1"><label><m>\text{radius} = </m> </label></mathInput>
 
   <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+  <shortDescription>Check center and radius</shortDescription>
     <award name="allCorrect">
       <when>$h = <mathInput isResponse="true" extend="$userH" /> and $k = <mathInput isResponse="true" extend="$userK" /> and $r = <mathInput isResponse="true" extend="$userR" /></when>
     </award>
@@ -108,9 +109,12 @@ The worked example can be removed by commenting out the <hint> portion of the do
 
   
 <p>Graph circle with center and radius:</p> 
-<p><m>\text{Center} = \bigg(</m> <mathInput name="userHGraph" bindValueTo="$userH" /> , <mathInput name="userKGraph" bindValueTo="$userK" /> <m>\bigg)</m></p>
+<p><m>\text{Center} = \bigg(</m> <mathInput name="userHGraph" bindValueTo="$userH" >
+<shortDescription>Enter x-coordinate of the center</shortDescription></mathInput>, <mathInput name="userKGraph" bindValueTo="$userK" >
+<shortDescription>Enter y-coordinate of the center</shortDescription></mathInput> <m>\bigg)</m></p>
 
-<p><m>\text{radius} = </m> <mathInput name="userRGraph" bindValueTo="$userR" /></p>
+<p><mathInput name="userRGraph" bindValueTo="$userR">
+<label><m>\text{radius} = </m> </label></mathInput></p>
 
 
 

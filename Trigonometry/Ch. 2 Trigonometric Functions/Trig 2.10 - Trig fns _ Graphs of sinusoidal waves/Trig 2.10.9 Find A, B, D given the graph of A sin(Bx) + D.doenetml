@@ -95,15 +95,15 @@ About the problem: Determine the equation parameters A, B, and D given the graph
     <p>
         <m>y = </m>
       <mathInput name="userA" disabled="$ans1.creditAchieved">
-        <description>Enter value for A</description>
+        <shortDescription>Enter value for A</shortDescription>
       </mathInput>
           <m>\sin \bigg(</m>
       <mathInput name="userB" disabled="$ans1.creditAchieved">
-          <description>Enter value for B</description>
+          <shortDescription>Enter value for B</shortDescription>
       </mathInput>
           <m>x\bigg) + </m> 
       <mathInput name="userD" disabled="$ans1.creditAchieved">
-        <description>Enter value for D</description>
+        <shortDescription>Enter value for D</shortDescription>
       </mathInput>
         <answer name="ans1">
             <award name="correct">
