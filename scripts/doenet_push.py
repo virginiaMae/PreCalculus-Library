@@ -6,6 +6,7 @@ Usage:
     python3 scripts/doenet_push.py --all
     python3 scripts/doenet_push.py --all --dry-run
     python3 scripts/doenet_push.py path/to/file.doenetml --force
+    python3 scripts/doenet_push.py --root path/to/folder --all
 
 Only the four Doenet-Sync-* lines are used for bookkeeping locally; they are
 NEVER sent to Doenet.org -- only the real DoenetML body is pushed, so the
@@ -24,13 +25,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import doenet_common as dc  # noqa: E402
 
-REPO_ROOT = dc.REPO_ROOT
 
 
 def find_all_tracked_files():
     paths = []
     for course in dc.COURSES:
-        course_dir = os.path.join(REPO_ROOT, course)
+        course_dir = os.path.join(dc.SYNC_ROOT, course)
         if not os.path.isdir(course_dir):
             continue
         for dirpath, _dirnames, filenames in os.walk(course_dir):
@@ -41,7 +41,7 @@ def find_all_tracked_files():
 
 
 def push_one(path, cookie, dry_run, force):
-    rel = os.path.relpath(path, REPO_ROOT)
+    rel = os.path.relpath(path, dc.SYNC_ROOT)
     with open(path, "r", encoding="utf-8") as f:
         text = f.read()
 
@@ -102,7 +102,10 @@ def main():
     parser.add_argument("--all", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--force", action="store_true")
+    parser.add_argument("--root", help="with --all, scan this folder (has a doenet-sync.json) instead of the three courses")
     args = parser.parse_args()
+    if args.root:
+        dc.configure_root(args.root)
 
     if not args.all and not args.paths:
         print("Provide file path(s), or use --all to scan the whole library.")

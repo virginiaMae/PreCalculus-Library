@@ -59,6 +59,28 @@ directly on the website), that file is skipped with a `CONFLICT` message —
 run `doenet_pull.py` again first, or re-run push with `--force` to overwrite
 the remote copy anyway.
 
+## Syncing other Doenet.org folders
+
+The same scripts can mirror any other Doenet.org folder into a local
+folder elsewhere on disk. Put a `doenet-sync.json` in that folder:
+
+```
+{
+  "folderId": "kP4hWuV6gEEfpWrhmVjEYa",
+  "ownerId": "pcKKBXm3cunporFKSGZD5D"
+}
+```
+
+(`folderId` is the last part of the folder's doenet.org URL; `ownerId` is
+optional and defaults to the account above.) Then pass `--root`:
+
+```
+python3 scripts/doenet_pull.py --root ../webwork-to-doenetml/umtymp-calculus1-f26
+python3 scripts/doenet_push.py --root ../webwork-to-doenetml/umtymp-calculus1-f26 --all
+```
+
+The cookie still comes from this repo's `.env`.
+
 ## Known limitations
 
 - Only handles individual activities (`singleDoc` type) — problem

@@ -3,6 +3,7 @@
 
 Usage:
     python3 scripts/doenet_pull.py [--course Algebra] [--dry-run]
+    python3 scripts/doenet_pull.py --root path/to/folder [--dry-run]
 
 A document already present locally (matched by its embedded Doenet-Sync-ID)
 is updated IN PLACE at its existing path, even if its name/folder changed on
@@ -18,14 +19,13 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import doenet_common as dc  # noqa: E402
 
-REPO_ROOT = dc.REPO_ROOT
 
 
 def build_local_index():
     """contentId -> (path, sync_fields, stripped_body)"""
     index = {}
     for course in dc.COURSES:
-        course_dir = os.path.join(REPO_ROOT, course)
+        course_dir = os.path.join(dc.SYNC_ROOT, course)
         if not os.path.isdir(course_dir):
             continue
         for dirpath, _dirnames, filenames in os.walk(course_dir):
@@ -47,19 +47,24 @@ def mirror_path(path_parts, name, content_id, claimed_paths):
     -- two different Doenet activities can share the exact same name."""
     parts = [dc.sanitize_path_component(p) for p in path_parts]
     base_name = dc.sanitize_path_component(name)
-    candidate = os.path.join(REPO_ROOT, *parts, base_name + ".doenetml")
+    candidate = os.path.join(dc.SYNC_ROOT, *parts, base_name + ".doenetml")
     if candidate not in claimed_paths and not os.path.exists(candidate):
         return candidate
     suffix = content_id[:6]
-    disambiguated = os.path.join(REPO_ROOT, *parts, f"{base_name} - {suffix}.doenetml")
+    disambiguated = os.path.join(dc.SYNC_ROOT, *parts, f"{base_name} - {suffix}.doenetml")
     return disambiguated
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--course", choices=list(dc.COURSES), default=None)
+    parser.add_argument("--root", help="sync this folder (has a doenet-sync.json) instead of the three courses")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
+    if args.root:
+        if args.course:
+            parser.error("--course and --root can't be combined")
+        dc.configure_root(args.root)
 
     cookie = dc.get_cookie()
     courses = [args.course] if args.course else list(dc.COURSES)
@@ -112,7 +117,7 @@ def main():
             )
 
             if args.dry_run:
-                print(f"  [dry-run] would {'create' if is_new else 'update'}: {os.path.relpath(target_path, REPO_ROOT)}")
+                print(f"  [dry-run] would {'create' if is_new else 'update'}: {os.path.relpath(target_path, dc.SYNC_ROOT)}")
             else:
                 os.makedirs(os.path.dirname(target_path), exist_ok=True)
                 with open(target_path, "w", encoding="utf-8") as f:
@@ -130,7 +135,7 @@ def main():
     if skipped_local_edits:
         print(f"  skipped (local edits not yet pushed, NOT overwritten): {len(skipped_local_edits)}")
         for p in skipped_local_edits:
-            print(f"    - {os.path.relpath(p, REPO_ROOT)}")
+            print(f"    - {os.path.relpath(p, dc.SYNC_ROOT)}")
 
 
 if __name__ == "__main__":

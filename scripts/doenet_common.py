@@ -27,6 +27,34 @@ COURSES = {
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENV_PATH = os.path.join(REPO_ROOT, ".env")
 
+# Directory that course folders live under. Defaults to this repo; see
+# configure_root() for syncing a folder elsewhere on disk.
+SYNC_ROOT = REPO_ROOT
+SYNC_CONFIG_NAME = "doenet-sync.json"
+
+
+def configure_root(root):
+    """Sync a single local folder instead of this repo's three courses.
+
+    `root` must contain a doenet-sync.json like
+        {"folderId": "kP4hWuV6gEEfpWrhmVjEYa", "ownerId": "pcKKBXm3cunporFKSGZD5D"}
+    (ownerId optional, defaults to OWNER_ID). The folder is treated as one
+    course named after its own directory, mirrored into root itself.
+    """
+    global SYNC_ROOT, COURSES, OWNER_ID
+    root = os.path.abspath(root)
+    config_path = os.path.join(root, SYNC_CONFIG_NAME)
+    if not os.path.exists(config_path):
+        raise SystemExit(f"No {SYNC_CONFIG_NAME} in {root}")
+    with open(config_path, "r", encoding="utf-8") as f:
+        config = json.load(f)
+    name = os.path.basename(root)
+    if sanitize_path_component(name) != name:
+        raise SystemExit(f"--root folder name {name!r} has characters pull would rewrite")
+    SYNC_ROOT = os.path.dirname(root)
+    COURSES = {name: config["folderId"]}
+    OWNER_ID = config.get("ownerId", OWNER_ID)
+
 # A dedicated, self-contained comment block prepended to the file (not
 # merged into the activity's own Title/Author comment). Anchored at the
 # very start of the file and matched byte-for-byte, so stripping it always
