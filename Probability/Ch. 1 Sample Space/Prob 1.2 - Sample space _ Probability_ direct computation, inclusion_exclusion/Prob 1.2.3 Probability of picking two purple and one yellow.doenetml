@@ -1,0 +1,115 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: gaZScaUzc3hrLEbq4N5Q1i
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: 63308d6a7bdfa3fb
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: A jar contains d marbles, a of which are yellow and b of which are purple.
+Three marbles are drawn without replacement; find the probability of picking two purple and one yellow.
+Students can answer with a reduced or an unreduced fraction.
+
+*************************************************************-->
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="3" to="9" />
+  <selectFromSequence name="b" from="4" to="8" />
+  <math name="d" simplify="true">$a + $b</math>
+  <math name="num" simplify="true">$a*$b($b - 1)/2</math>
+  <math name="den" simplify="true">$d($d - 1)($d - 2)/6</math>
+  <math name="sol" simplify="true">$num/$den</math>
+
+  <!-- for the sequential-picks solution -->
+  <number name="bm1">$b - 1</number>
+  <number name="dm1">$d - 1</number>
+  <number name="dm2">$d - 2</number>
+  <number name="seqNum">$a*$b*$bm1</number>
+  <number name="seqDen">$d*$dm1*$dm2</number>
+</setup>
+
+<!--******************************************************
+            Begin testing
+*******************************************************-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>d = $d</p>
+<p>sol = $sol</p> -->
+
+<!--******************************************************
+            End testing
+*******************************************************-->
+<p>A jar contains <m>$d</m> marbles, <m>$a</m> of which are yellow and <m>$b</m> are purple. Three marbles are drawn without replacement.</p>
+  
+<p>What is the probability that two purple marbles and one yellow marble are picked?</p>
+  
+
+
+<!--*********************************************
+            User solution input
+**********************************************-->  
+<p>
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <label><m>P(\text{2 purple and 1 yellow}) =</m></label>
+    <description>Enter your answer as a fraction</description>
+    $sol
+  </answer>
+</p>
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+<feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->  
+<!-- <givenAnswer>
+  <p><m>P(\text{2 purple and 1 yellow}) = $sol</m></p>
+</givenAnswer> -->
+
+<solution>
+  <p>Since the order of the marbles doesn't matter, we count combinations.
+  The number of ways to choose <m>3</m> of the <m>$d</m> marbles is
+  <m>C($d, 3) = $den</m>.
+  A successful draw chooses <m>2</m> of the <m>$b</m> purple marbles and <m>1</m> of the <m>$a</m> yellow marbles,
+  which can be done in <m>C($b, 2) \cdot C($a, 1) = $num</m> ways.</p>
+  <p>So
+    <md>
+      <mrow>P(\text{2 purple and 1 yellow}) &amp;= \frac{C($b, 2) \cdot C($a, 1)}{C($d, 3)}</mrow>
+      <mrow>&amp;= \frac{$num}{$den}</mrow>
+      <mrow>&amp;= $sol</mrow>
+    </md>
+  </p>
+
+  <p><alert>Alternate method:</alert> Consider the picks one at a time.</p>
+  <p>One way to get two purple and one yellow is to pick (purple, purple, yellow) in that order.
+  The first pick is purple with probability <m>\frac{$b}{$d}</m>. That leaves <m>$dm1</m> marbles,
+  <m>$bm1</m> of them purple, so the second pick is purple with probability <m>\frac{$bm1}{$dm1}</m>.
+  That leaves <m>$dm2</m> marbles, all <m>$a</m> yellow ones still among them, so the third pick is
+  yellow with probability <m>\frac{$a}{$dm2}</m>. Together,
+    <me>P(\text{purple, purple, yellow}) = \frac{$b}{$d} \cdot \frac{$bm1}{$dm1} \cdot \frac{$a}{$dm2} = \frac{$seqNum}{$seqDen}.</me>
+  </p>
+  <p>The yellow marble could also come first or second: (yellow, purple, purple) or (purple, yellow, purple).
+  Each of these orders has the same probability, since the numerators are the same three numbers
+  <m>$b</m>, <m>$bm1</m>, <m>$a</m> in a different order, and the denominators are always <m>$d</m>, <m>$dm1</m>, <m>$dm2</m>.
+  Adding the three orders,
+    <me>P(\text{2 purple and 1 yellow}) = 3 \cdot \frac{$seqNum}{$seqDen} = $sol.</me>
+  </p>
+</solution>
+</problem>

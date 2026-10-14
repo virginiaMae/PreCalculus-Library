@@ -2,7 +2,7 @@
 Doenet-Sync-ID: fa7Hbw8rvYj2UFavayByKk
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: e941e6524e99c885
+Doenet-Sync-Hash: 0daafc37b52580a2
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -54,7 +54,7 @@ non-reduced fraction.</em></p>
             User solution input
 **********************************************-->  
 <p><alert>Answer:</alert> <m>P(\text{all yellow marbles}) = </m>
-  <answer disableAfterCorrect forceFullCheckworkButton>$sol</answer>
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>$sol</answer>
 </p>
 
 <!--*********************************************
@@ -82,7 +82,7 @@ non-reduced fraction.</em></p>
 <p>Using the basic definition of the probability of an event, 
   <md>
   <mrow>P(E) &amp;= \frac{\text{number of outcomes in event E}}{\text{number of total outcomes}}</mrow>
-  <mrow>P($k \; \text{rainbow marbles}) &amp;= \frac{$num}{$den}</mrow>
+  <mrow>P(\text{all yellow marbles}) &amp;= \frac{$num}{$den}</mrow>
   <mrow>&amp;= \frac{$numSimp}{$denSimp}</mrow>
   <mrow>&amp;= <math simplify="true" extend="$sol" /></mrow>
   </md>
