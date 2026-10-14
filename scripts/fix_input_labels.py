@@ -178,7 +178,7 @@ def preceding_text_span(events, idx, text):
         return None, f"preceding tag is <{prev.name}>, not handled"
 
 
-def classify_answer(events, open_idx, close_idx):
+def classify_answer(events, open_idx, close_idx, text):
     """Returns one of: 'has-input' (skip, inner input handles it),
     'needs-label' (wrap answer itself), 'condition-only' (skip, nothing to label),
     'already-labeled' (skip)."""
@@ -187,6 +187,11 @@ def classify_answer(events, open_idx, close_idx):
     children = direct_children_names(events, open_idx, close_idx)
     if any(c in INPUT_TAGS for c in children):
         return "has-input"
+    if not children:
+        # No recognized child tags: a bare value like <answer>$sol</answer>
+        # still creates an input. Only truly empty answers have nothing to label.
+        inner = text[events[open_idx].end:events[close_idx].start]
+        return "needs-label" if inner.strip() else "condition-only"
     if all(c in ("award", "when") for c in children):
         return "condition-only"
     return "needs-label"
@@ -253,7 +258,7 @@ def analyze(text):
             if close_idx is None:
                 skips.append(SkipNote("answer", e.start, "unmatched closing tag (malformed?)"))
                 continue
-            classification = classify_answer(events, i, close_idx)
+            classification = classify_answer(events, i, close_idx, text)
             if classification in ("has-input", "already-labeled", "condition-only"):
                 continue
             span, reason = preceding_text_span(events, i, text)

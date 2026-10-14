@@ -2,7 +2,7 @@
 Doenet-Sync-ID: cuva2wQFkyY57Xb77a8zTg
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 9
-Doenet-Sync-Hash: da6bbd347b1afcf9
+Doenet-Sync-Hash: 97d4db902d1436f7
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -49,8 +49,7 @@ Delete or comment out the <hint> to remove the Worked Example.
   
 <p>Given the recursive formula for a sequence <me>a_n = $expr</me> and <m>a_1 = $a</m>, find <m>a_$p</m>.</p>
   
-<p><alert>Answer:</alert> <m>a_$p = </m>
-  <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>$a_p</answer>
+<p><answer name="ans1" forceFullCheckworkButton disableAfterCorrect><label><alert>Answer:</alert> <m>a_$p = </m></label>$a_p</answer>
 </p>
 
 

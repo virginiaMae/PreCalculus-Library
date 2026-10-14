@@ -2,7 +2,7 @@
 Doenet-Sync-ID: 19EwZYFfd4GGTaMBf1mym2
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 27
-Doenet-Sync-Hash: d515c56672cb2ee3
+Doenet-Sync-Hash: 6de9b9e3b300f011
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -101,7 +101,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
     
   </feedback>
 
-    <feedback condition="$ans75.numSubmissions > 2 and $ans74.creditAchieved != 1">
+    <feedback condition="$ans75.numSubmissions > 2 and $ans75.creditAchieved != 1">
     $helpText
   </feedback>
 

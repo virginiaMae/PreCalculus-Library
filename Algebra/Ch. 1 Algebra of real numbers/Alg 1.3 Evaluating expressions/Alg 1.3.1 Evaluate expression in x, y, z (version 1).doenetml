@@ -2,7 +2,7 @@
 Doenet-Sync-ID: i43BMXBp6Xunq7orAE1WPc
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: 3e5a426a993d5e47
+Doenet-Sync-Hash: 2cddf44bb8329943
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -57,25 +57,25 @@ About the problem: Use substitution to evaluate a set of 4 expressions.
 
 
 <problems sectionWideCheckWork="true"><title>Answer:</title>
-<problem><p><answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+<problem><p><answer name="ans1" forceFullCheckworkButton="true" disableAfterCorrect="true">
     <mathInput name="user1" ><label><m>$expr1 = </m></label></mathInput>
     <award>$sol1</award>
   </answer>
 </p>
 </problem>  
-<problem><p><answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+<problem><p><answer name="ans2" forceFullCheckworkButton="true" disableAfterCorrect="true">
     <mathInput name="user2" ><label><m>$expr2 = </m></label></mathInput>
     <award>$sol2</award>
   </answer>
 </p>
 </problem> 
-<problem><p><answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+<problem><p><answer name="ans3" forceFullCheckworkButton="true" disableAfterCorrect="true">
     <mathInput name="user3" ><label><m>$expr3 = </m></label></mathInput>
     <award>$sol3</award>
   </answer>
 </p>
 </problem> 
-<problem><p><answer forceFullCheckworkButton="true" disableAfterCorrect="true">
+<problem><p><answer name="ans4" forceFullCheckworkButton="true" disableAfterCorrect="true">
     <mathInput name="user4" ><label><m>$expr4 = </m></label></mathInput>
     <award>$sol4</award>
   </answer>
@@ -99,7 +99,7 @@ About the problem: Use substitution to evaluate a set of 4 expressions.
     <option>Perfect!</option>
   </select>
 </setup>
-  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$ans1.creditAchieved = 1 and $ans2.creditAchieved = 1 and $ans3.creditAchieved = 1 and $ans4.creditAchieved = 1">$correctFeedback</feedback>
 
   
 <solution>

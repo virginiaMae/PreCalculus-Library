@@ -2,7 +2,7 @@
 Doenet-Sync-ID: r1YdKcxJeVAjeHf6scnHsa
 Doenet-Sync-Version: 0.6.17
 Doenet-Sync-NumVariants: 8
-Doenet-Sync-Hash: 88527a964d8b8259
+Doenet-Sync-Hash: 4acd24e1630ae590
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -176,9 +176,7 @@ About the problem: Determine sin(A + B) given cos(A) and cos(B). Graphing tool p
                 </div>
 
                 <div>
-                    <p>
-                        Check <m>\sin(A) = </m>
-                        <answer name="checkSinA" weight="0">
+                    <p><answer name="checkSinA" weight="0"><label>Check <m>\sin(A) = </m></label>
                              $(../sinOfA)
                         </answer>
                     </p>
@@ -287,9 +285,7 @@ About the problem: Determine sin(A + B) given cos(A) and cos(B). Graphing tool p
                 </div>
 
                 <div>
-                    <p>
-                        Check <m>\sin(B) = </m>
-                        <answer name="checkSinB" weight="0">
+                    <p><answer name="checkSinB" weight="0"><label>Check <m>\sin(B) = </m></label>
                              $(../sinOfB)
                         </answer>
                     </p>

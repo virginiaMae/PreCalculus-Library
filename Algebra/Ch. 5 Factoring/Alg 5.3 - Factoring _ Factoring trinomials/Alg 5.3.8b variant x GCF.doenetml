@@ -2,7 +2,7 @@
 Doenet-Sync-ID: 4vzkt6fpYFN866xvnAEEAM
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: 93148d4d741e8699
+Doenet-Sync-Hash: 27d36fc7265589ff
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -74,7 +74,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
     <option>Perfect!</option>
   </select>
 </setup>
-  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$ans9.creditAchieved = 1">$correctFeedback</feedback>
 
    <feedback condition="$signError">
     <p>It looks like you have a sign error somewhere.</p>

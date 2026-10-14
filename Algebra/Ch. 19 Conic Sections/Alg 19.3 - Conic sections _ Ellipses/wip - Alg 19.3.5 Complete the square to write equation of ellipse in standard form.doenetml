@@ -2,7 +2,7 @@
 Doenet-Sync-ID: 2ooLBmmdCMXx9p8dcj4XLg
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: 9518decff3bacde3
+Doenet-Sync-Hash: 1ab9148ada6181d5
 -->
 <setup><number copy="$xmin" name="ref1" /><number copy="$xmax" name="ref2" /><number copy="$ymin" name="ref3" /><number copy="$ymax" name="ref4" /></setup>
 
@@ -80,6 +80,7 @@ Doenet-Sync-Hash: 9518decff3bacde3
 <p><mathInput name="userA" ><label><m>a = </m></label></mathInput><mathInput name="userB" ><label><nbsp /><nbsp /><nbsp /><m>b = </m></label></mathInput></p>
 
 <answer name="ans1">
+<shortDescription>Check your answer</shortDescription>
     <award name="allCorrect" matchPartial="true">
       <when>$h = $userH and $k = $userK and $a = $userA and $b = $userB</when>
     </award> 
@@ -108,7 +109,7 @@ Doenet-Sync-Hash: 9518decff3bacde3
   <feedback condition="$userB != $b and $ans1.responseHasBeenSubmitted">Your <m>b</m> value is incorrect.</feedback>
   <feedback condition="$userH != $h and $ans1.responseHasBeenSubmitted">Your <m>h</m> value is incorrect.</feedback>
   <feedback condition="$userK != $k and $ans1.responseHasBeenSubmitted">Your <m>k</m> value is incorrect.</feedback>
-  <feedback condition="$ans1.numSubmissions > 2 and $ans21.creditAchieved != 1">
+  <feedback condition="$ans1.numSubmissions > 2 and $ans1.creditAchieved != 1">
     <div name="helpText">
     <p>See the lesson on <ref to="https://open.lib.umn.edu/algebra/chapter/topic-5-7-completing-the-square/">Completing the Square</ref> for more information.</p>
     </div>

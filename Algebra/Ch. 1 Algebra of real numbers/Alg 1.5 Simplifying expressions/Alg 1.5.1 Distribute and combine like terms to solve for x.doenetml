@@ -2,7 +2,7 @@
 Doenet-Sync-ID: fBzbAwi2W8inQh6YvMLyWv
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: 3591c67f2cb9854a
+Doenet-Sync-Hash: d321784dcce91df7
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -39,8 +39,7 @@ About the problem: Distribute, combine like terms, and simplify to solve for x. 
   <me>$fullExpr = $solExpr</me>
 </p>
 
-<p><alert>Answer:</alert> <m>x = </m> 
-  <answer name="ans1" disableAfterCorrect="true" forceFullCheckworkButton>$x</answer>
+<p><answer name="ans1" disableAfterCorrect="true" forceFullCheckworkButton><label><alert>Answer:</alert> <m>x = </m></label>$x</answer>
 </p>
 
 

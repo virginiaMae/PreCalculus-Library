@@ -2,7 +2,7 @@
 Doenet-Sync-ID: 7uo8jAF38K1WepFBe4agxg
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: ce2d69111bf30bc0
+Doenet-Sync-Hash: e10cd7da08861e37
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -41,8 +41,7 @@ Delete or comment out the <hint> to remove the Worked Example.
 <p>If the explicit formula for a sequence is given by <m>a_n = $expr</m> find <m>a_$k</m>.</p>
 
 
-<p><alert>Answer:</alert> <m>a_$k = </m>
-    <answer name="ans1" forceFullCheckworkButton disableAfterCorrect maxNumAttempts="3">$sol</answer>
+<p><answer name="ans1" forceFullCheckworkButton disableAfterCorrect maxNumAttempts="3"><label><alert>Answer:</alert> <m>a_$k = </m></label>$sol</answer>
 </p>
 
  

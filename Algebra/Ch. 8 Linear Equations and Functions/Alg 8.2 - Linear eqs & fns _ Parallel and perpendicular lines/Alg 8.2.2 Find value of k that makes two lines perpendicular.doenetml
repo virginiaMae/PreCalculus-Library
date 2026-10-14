@@ -2,7 +2,7 @@
 Doenet-Sync-ID: 7HXNBNC1sQTN3mHNfFvBDB
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: b4089b4df9ea9cec
+Doenet-Sync-Hash: befb865647e68764
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -50,8 +50,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 
 
-<p><alert>Answer: </alert> <m>k = </m>
-  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>$sol</answer></p>
+<p><answer name="ans1" disableAfterCorrect forceFullCheckworkButton><label><alert>Answer: </alert> <m>k = </m></label>$sol</answer></p>
 
 
 <!--*********************************************

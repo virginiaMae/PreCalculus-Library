@@ -2,7 +2,7 @@
 Doenet-Sync-ID: jbB9aZNLAv2YtbwicwVztx
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: 78580379838c3ec3
+Doenet-Sync-Hash: 83c53d3e4c1122ae
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -144,7 +144,7 @@ About the problem: Use substitution to demonstrate the application of the associ
     <option>Perfect!</option>
   </select>
 </setup>
-  <feedback condition="$ans1.creditAchieved = 1">$correctFeedback</feedback>
+  <feedback condition="$ans1a.creditAchieved = 1 and $ans1b.creditAchieved = 1">$correctFeedback</feedback>
 
 
 

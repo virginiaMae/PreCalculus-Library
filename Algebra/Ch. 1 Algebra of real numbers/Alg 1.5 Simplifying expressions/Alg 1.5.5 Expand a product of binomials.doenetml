@@ -2,7 +2,7 @@
 Doenet-Sync-ID: 4f8MbNVDugLP1ugHTFhLui
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: e92c35042aa7121c
+Doenet-Sync-Hash: 21d61326d26a5dc8
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -36,8 +36,7 @@ About the problem: Use FOIL to expand a product of binomials.
   <p>Expand the following product into a single polynomial.</p>
     <me>$fullExpr</me>
   
-<p><alert>Answer:</alert>
-  <answer name="ans1" symbolicEquality="true" simplifyOnCompare="true" forceFullCheckworkButton disableAfterCorrect>
+<p><answer name="ans1" symbolicEquality="true" simplifyOnCompare="true" forceFullCheckworkButton disableAfterCorrect><label><alert>Answer:</alert></label>
     $solExpr
   </answer>
 </p>
