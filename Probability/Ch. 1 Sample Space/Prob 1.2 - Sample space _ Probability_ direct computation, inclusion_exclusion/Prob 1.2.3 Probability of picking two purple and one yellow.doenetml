@@ -1,12 +1,11 @@
 <!-- Doenet-Sync
 Doenet-Sync-ID: gaZScaUzc3hrLEbq4N5Q1i
 Doenet-Sync-Version: 0.7.28
-Doenet-Sync-NumVariants: 26
-Doenet-Sync-Hash: 63308d6a7bdfa3fb
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 6b0e56fa6d29e7dc
 -->
 <!--************************************************************
-Author: University of Minnesota PreCalculus Dept.
-Reviewed/Remixed by: Doenet team
+Author: Virginia Mae
 
 About the problem: A jar contains d marbles, a of which are yellow and b of which are purple.
 Three marbles are drawn without replacement; find the probability of picking two purple and one yellow.

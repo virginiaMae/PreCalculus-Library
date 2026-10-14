@@ -2,7 +2,7 @@
 Doenet-Sync-ID: fa7Hbw8rvYj2UFavayByKk
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: 0daafc37b52580a2
+Doenet-Sync-Hash: e00838d997f3db3d
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -46,15 +46,17 @@ About the problem: This is a general probabilty question about choosing marbles 
 *******************************************************-->
 <p>A bag contains <m>$d</m> marbles, <m>$a</m> are red, <m>$b</m> are green, and <m>$c</m> are yellow. If you draw <m>3</m> marbles
 without replacement then what is the probability that you get all yellows?</p>  
-<p><em>Leave your answer as a
-non-reduced fraction.</em></p>
 
 
 <!--*********************************************
             User solution input
 **********************************************-->  
-<p><alert>Answer:</alert> <m>P(\text{all yellow marbles}) = </m>
-  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>$sol</answer>
+<p>
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+    <label><m>P(\text{all yellow marbles}) = </m></label>
+    <description>Enter your answer as a fraction</description>
+    $sol
+  </answer>
 </p>
 
 <!--*********************************************
@@ -160,26 +162,3 @@ This answer can be left unreduced, if desired.</p>
 
 </hint>
 
-
-
-
-
-<!--******************************************************
-        Style Definitions
-*******************************************************-->  
-<setup>
-
-<!--blue, styleNumber 1 corrolary-->
-<styleDefinition styleNumber="7" fillColor="#648FFF" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#648FFF" />
-<!--red, styleNumber 2 corrolary-->
-<styleDefinition styleNumber="8" fillColor="#D4042D" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#D4042D" lineColor="#D4042D" lineOpacity="0.7" lineWidth="4" />
-<!--orange, styleNumber 3 corrolary-->
-<styleDefinition styleNumber="9" fillColor="#F19143" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#F19143" lineColor="#F19143" lineOpacity="0.7" lineWidth="4" />
-<!--purple, styleNumber 4 corrolary-->
-<styleDefinition styleNumber="10" fillColor="#644CD6" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#644CD6" lineColor="#644CD6" lineOpacity="0.7" lineWidth="4" />
-<!--black, styleNumber 5 corrolary-->
-<styleDefinition styleNumber="11" fillColor="black" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="black" lineColor="black" lineOpacity="0.7" lineWidth="4" />
-<!--green, styleNumber 1 but green corrolary-->
-<styleDefinition styleNumber="12" fillColor="#469152" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#469152" lineColor="#469152" lineOpacity="0.7" lineWidth="4" />
-
-</setup>

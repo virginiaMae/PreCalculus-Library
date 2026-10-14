@@ -2,7 +2,7 @@
 Doenet-Sync-ID: 8SUBUDazoDXfr6XELrFCUH
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: c40996514e91bcec
+Doenet-Sync-Hash: 93ea6f49c4022884
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -36,16 +36,20 @@ QUESTION: A jar contains $$d$$ ping pong balls, $$a$$ of which are blue and $$b$
 <!--******************************************************
             End testing
 *******************************************************-->
-<p>A jar contains <m>$d</m> ping pong balls, <m>$a</m> of which are blue and <m>$b</m> of which are red. Two ping pong balls are drawn without replacement. What is the probability that at least one ping pong ball is blue? In other words, what is the probability that the first ping pong ball is blue or the second ping pong ball is blue, or both?</p>
+<p>A jar contains <m>$d</m> ping pong balls, <m>$a</m> of which are blue and <m>$b</m> of which are red. Two ping pong balls are drawn without replacement. What is the probability that at least one ping pong ball is blue?</p>
+<p> In other words, what is the probability that the first ping pong ball is blue or the second ping pong ball is blue, or both?</p>
   
-<p><em>Enter your answer as a fraction. </em></p>
 
 
 <!--*********************************************
             User solution input
 **********************************************-->  
-<p><alert>Answer:</alert> <m>P(\text{at least one blue}) = </m>
-  <answer disableAfterCorrect forceFullCheckworkButton>$sol</answer>
+<p>
+  <answer name="ans1" disableAfterCorrect forceFullCheckworkButton>
+  $sol
+  <label><m>P(\text{at least one blue}) = </m></label>
+  <description>Enter your answer as a fraction.</description>
+  </answer>
 </p>
 
 <!--*********************************************
@@ -90,22 +94,3 @@ QUESTION: A jar contains $$d$$ ping pong balls, $$a$$ of which are blue and $$b$
 <p><em>Can you think of another way to do this involving only one probability computation?</em></p>
 </solution>
 </problem>
-<!--******************************************************
-        Style Definitions
-*******************************************************-->  
-<setup>
-
-<!--blue, styleNumber 1 corrolary-->
-<styleDefinition styleNumber="7" fillColor="#648FFF" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#648FFF" />
-<!--red, styleNumber 2 corrolary-->
-<styleDefinition styleNumber="8" fillColor="#D4042D" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#D4042D" lineColor="#D4042D" lineOpacity="0.7" lineWidth="4" />
-<!--orange, styleNumber 3 corrolary-->
-<styleDefinition styleNumber="9" fillColor="#F19143" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#F19143" lineColor="#F19143" lineOpacity="0.7" lineWidth="4" />
-<!--purple, styleNumber 4 corrolary-->
-<styleDefinition styleNumber="10" fillColor="#644CD6" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#644CD6" lineColor="#644CD6" lineOpacity="0.7" lineWidth="4" />
-<!--black, styleNumber 5 corrolary-->
-<styleDefinition styleNumber="11" fillColor="black" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="black" lineColor="black" lineOpacity="0.7" lineWidth="4" />
-<!--green, styleNumber 1 but green corrolary-->
-<styleDefinition styleNumber="12" fillColor="#469152" fillOpacity="0.1" markerSize="6" markerStyle="circle" markerColor="#469152" lineColor="#469152" lineOpacity="0.7" lineWidth="4" />
-
-</setup>
