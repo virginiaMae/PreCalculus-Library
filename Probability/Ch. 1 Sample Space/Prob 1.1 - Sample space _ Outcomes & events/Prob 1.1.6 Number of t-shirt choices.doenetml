@@ -2,7 +2,7 @@
 Doenet-Sync-ID: px8Q1bRrxZGcqGRZMY2CuZ
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: f0909362aa5617ca
+Doenet-Sync-Hash: 923c45a13ef230e0
 -->
 <!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
@@ -30,8 +30,7 @@ About the problem: Number of ways to choose; unsimplified responses accepted.
 
 <p>When making a choice to order a T-shirt online, how many choices do you have if you can pick from <m>$a</m> different colors, <m>$b</m> different shirt materials, and <m>$c</m> different art designs?</p>  
  <p><alert>Answer:</alert></p> 
-  <p><m>\text{Number of choices} = </m>
-    <answer name="ans1" forceFullCheckworkButton disableAfterCorrect>$sol
+  <p><answer name="ans1" forceFullCheckworkButton disableAfterCorrect><label><m>\text{Number of choices} = </m></label>$sol
     </answer>
   </p>
 
