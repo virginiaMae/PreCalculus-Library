@@ -2,7 +2,7 @@
 Doenet-Sync-ID: tgJU4djXX55aJUFDqgMzPF
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: 3a3173043b7595f4
+Doenet-Sync-Hash: d944ffff9e8a5e22
 -->
 <setup><number copy="$ymax" name="ref1" /><number copy="$ymin" name="ref2" /></setup><!--************************************************************
 Author: University of Minnesota PreCalculus Dept.
