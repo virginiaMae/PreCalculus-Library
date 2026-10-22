@@ -1,8 +1,8 @@
 <!-- Doenet-Sync
 Doenet-Sync-ID: 7DfFjHZuyQH3nWWyeKrXAa
 Doenet-Sync-Version: 0.7.28
-Doenet-Sync-NumVariants: 1
-Doenet-Sync-Hash: f24461a48f6d27d6
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: dd118cbccf0bca21
 -->
 
 <!--************************************************************
@@ -15,10 +15,7 @@ About the problem: Divide two rational expressions and simplify.
 A <givenAnswer> is presented.
 WebWorK source code is copied & commented out at the bottom of the document.
 *************************************************************-->
-
-
-
-
+<variantControl numVariants="26"/>
 <question><title />
 <setup>
   <selectFromSequence name="a" from="1" to="4"/>
@@ -35,10 +32,13 @@ WebWorK source code is copied & commented out at the bottom of the document.
   <math name="c4" simplify="numbersPreserveOrder">$b</math>
   <math name="ans1" simplify="numbersPreserveOrder">(2*x+1)*(2*x-1)</math>
   <math name="ans2" simplify="numbersPreserveOrder">(x+$c)*(x+$d)</math>
-  <me name="expr">\frac{<math simplify="numbersPreserveOrder"> x^2+$b1 x+$c1</math>}
+
+  <!-- \[\frac{2 x^2+$b1 x+$c1}{x^2+$b2 x-$c2}\div
+\frac{x^2+$b3 x+$c3}{2 x^2-$b4 x+$c4}\]  -->
+  <me name="expr">\frac{<math simplify="numbersPreserveOrder"> 2x^2+$b1 x+$c1</math>}
   {<math simplify="numbersPreserveOrder">x^2+$b2 x-$c2</math>}\div
   \frac{<math simplify="numbersPreserveOrder">x^2+$b3 x+$c3</math>}
-  {<math simplify="numbersPreserveOrder"> x^2-$b4 x+$c4</math>}</me>
+  {<math simplify="numbersPreserveOrder">2x^2-$b4 x+$c4</math>}</me>
 </setup>
 
 
