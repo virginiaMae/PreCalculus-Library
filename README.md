@@ -81,6 +81,46 @@ python3 scripts/doenet_push.py --root ../webwork-to-doenetml/umtymp-calculus1-f2
 
 The cookie still comes from this repo's `.env`.
 
+## Keeping the LEAP question bank current
+
+LEAP gets this library's problems through a question-bank JSON that is
+imported by hand. `scripts/leap_sync.py` brings an export of that bank up
+to date with the library:
+
+```
+# 1. sync the library with doenet.org first (pull/push above)
+# 2. export a fresh bank from LEAP into ../LEAP/
+python3 scripts/leap_sync.py "../LEAP/All Banks 10-22-2026.json"           # report only
+python3 scripts/leap_sync.py "../LEAP/All Banks 10-22-2026.json" --write   # writes "... synced.json"
+# 3. import "All Banks 10-22-2026 synced.json" into LEAP
+```
+
+- **What it changes.** For each bank question linked to a library activity,
+  the question's content is replaced with the library source. The
+  `Doenet-Sync` header is stripped.
+  - `LA - ` banks get the same source with `maxNumAttempts="1"` on every `<answer>`.
+  - If the library has an `-LA` version of a problem (e.g. `Alg 18.1.1-LA ...`),
+    the `LA - ` banks use that file as is.
+- **What it never changes.** Questions that aren't from the library, points,
+  and the export file itself.
+- **`leap-map.json`** (this repo) links each bank question label to a library
+  activity by `Doenet-Sync-ID`.
+  - New labels are mapped automatically by problem number. Entries with a
+    `review` note deserve a look.
+  - Set `"id": null` to leave a question alone, or add `"skip": true` to freeze it.
+- **LEAP-side edits.** The script keeps `../LEAP/leap-sync-state.json`. A
+  question edited in LEAP after the last sync is reported as a `CONFLICT` and
+  kept. Pass `--force "<question label>"` to overwrite it.
+- **`variant_indexes`** lists the variant numbers LEAP picks from.
+  - DoenetML wraps an out-of-range index back into range, so a mismatch never
+    breaks a problem. It only makes some variants come up more often.
+  - `--variants match` sets the list to `1..N` for files with
+    `<variantControl numVariants="N"/>`. Doenet.org's own `NumVariants` isn't
+    trusted for this; it can be stale.
+- **Each report also lists** library activities that aren't in any bank (add
+  them in LEAP) and bank questions with no library activity yet. Those are
+  tracked in `../LEAP/missing-from-library-checklist.md`.
+
 ## Known limitations
 
 - Only handles individual activities (`singleDoc` type) — problem
