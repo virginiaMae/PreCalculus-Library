@@ -1,0 +1,103 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: jEXyckdRcmKF58cu5UrTPX
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: b4feecca03eada27
+-->
+<!--************************************************************
+Author: University of Minnesota PreCalculus Dept.
+Reviewed/Remixed by: Doenet team
+
+About the problem: Find the y-intercept of a line when given a through-point and slope.
+*************************************************************-->
+<variantControl numVariants="26"/>
+<problem><title />
+<setup>
+  <selectFromSequence name="a" from="-6" to="6" />
+  <selectFromSequence name="b" from="-6" to="6" />
+  <selectFromSequence name="c" from="1" to="6" />
+  <selectFromSequence name="d" from="1" to="6" />
+  <selectFromSequence name="e" from="-1" to="1" exclude="0" />
+  <selectFromSequence name="f" from="-6" to="6" />
+  <point name="givenPt">($a, $b)</point>
+  <math name="m">$c $e/$d</math>
+  <math name="yInt">$b - $m $a</math>
+</setup>
+
+
+<!--testing-->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>c = $c</p>
+<p>d = $d</p>
+<p>e = $e</p>
+<p>f = $f</p>
+<p>m = $m</p>
+<p>yInt = $yInt</p>-->
+<!--testing-->
+
+
+<p>Find the <m>y</m>-intercept of the line through the point $givenPt with a slope of <m><math simplify="true" extend="$m" /></m>.</p>
+
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+  
+
+<p><answer name="ans8" disableAfterCorrect forceFullCheckworkButton> 
+  <mathInput name="userInt">
+    <label><m>b = </m></label></mathInput>
+    <award name="basicCorrect">
+      <when>$userInt = $yInt</when>
+    </award>
+</answer></p>
+
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$ans8.creditAchieved = 1 and $ans8.justSubmitted">$correctFeedback</feedback>
+
+    
+
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+  <setup>
+    <math name="step" simplify>$m $a</math>
+    <math name="absVstep" simplify>|$m $a|</math>
+  </setup>
+<md>
+  <mrow>$b \amp= <math simplify="true" extend="$m" /> ($a) + b \amp\text{substitute}\;x\;,y\;\text{values}</mrow>
+  <conditionalContent>
+    <case condition="$step < 0">
+      <mrow><math>$b + $absVstep</math>\amp= b \amp\text{solve for b}</mrow>
+    </case>
+    <case condition="$step > 0">
+      <mrow><math>$b - $step</math>\amp= b \amp\text{solve for b}</mrow>
+    </case>
+  </conditionalContent>
+  <mrow><math simplify="true" extend="$yInt" /> \amp= b \amp\text{simplify}</mrow>
+</md>
+</solution>
+</problem>
+
