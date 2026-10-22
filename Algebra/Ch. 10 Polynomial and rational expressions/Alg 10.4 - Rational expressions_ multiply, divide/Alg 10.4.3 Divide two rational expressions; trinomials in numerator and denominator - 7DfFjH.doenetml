@@ -1,0 +1,137 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 7DfFjHZuyQH3nWWyeKrXAa
+Doenet-Sync-Version: 0.7.28
+Doenet-Sync-NumVariants: 1
+Doenet-Sync-Hash: f24461a48f6d27d6
+-->
+
+<!--************************************************************
+Author: Derived from WebWorK open problem library
+Reviewed/Remixed by: Virginia Mae
+
+About the problem: Divide two rational expressions and simplify.
+ Users must factor 4 quadratic trinomial terms and cancel repeated 
+ binomial factors in the numerator and denominator.
+A <givenAnswer> is presented.
+WebWorK source code is copied & commented out at the bottom of the document.
+*************************************************************-->
+
+
+
+
+<question><title />
+<setup>
+  <selectFromSequence name="a" from="1" to="4"/>
+  <selectFromSequence name="b" from="1" to="2"/>
+  <selectFromSequence name="c" from="3" to="4"/>
+  <selectFromSequence name="d" from="1" to="4"/>
+  <math name="b1" simplify="numbersPreserveOrder">1+2*$a</math>
+  <math name="c1" simplify="numbersPreserveOrder">$a</math>
+  <math name="b2" simplify="numbersPreserveOrder">-$b+$c</math>
+  <math name="c2" simplify="numbersPreserveOrder">$b*$c</math>
+  <math name="b3" simplify="numbersPreserveOrder">$a+$d</math>
+  <math name="c3" simplify="numbersPreserveOrder">$a*$d</math>
+  <math name="b4" simplify="numbersPreserveOrder">2*$b+1</math>
+  <math name="c4" simplify="numbersPreserveOrder">$b</math>
+  <math name="ans1" simplify="numbersPreserveOrder">(2*x+1)*(2*x-1)</math>
+  <math name="ans2" simplify="numbersPreserveOrder">(x+$c)*(x+$d)</math>
+  <me name="expr">\frac{<math simplify="numbersPreserveOrder"> x^2+$b1 x+$c1</math>}
+  {<math simplify="numbersPreserveOrder">x^2+$b2 x-$c2</math>}\div
+  \frac{<math simplify="numbersPreserveOrder">x^2+$b3 x+$c3</math>}
+  {<math simplify="numbersPreserveOrder"> x^2-$b4 x+$c4</math>}</me>
+</setup>
+
+
+
+<p>Simplify the expression $expr and give your answer in the form of 
+<me>\frac{f(x)}{g(x)}.</me>
+</p>
+
+<p><mathInput name="mi1"><label><m>f(x) = </m></label></mathInput></p>
+<p><mathInput name="mi2"><label><m>g(x) = </m></label></mathInput>
+<answer matchPartial>
+<shortDescription>Check both responses</shortDescription>
+<award><when>$mi1 = $ans1 and $mi2 = $ans2</when></award></answer></p>
+
+
+
+<givenAnswer>
+<p><m>f(x) = $ans1</m></p>
+<p><m>g(x) = $ans2</m></p>
+</givenAnswer>
+</question>
+
+<!-- Generated from this WeBWorK problem: -->
+<!--
+#DESCRIPTION
+##  Algebra problem: Simplify expression
+##ENDDESCRIPTION
+
+ 
+## tcao , PAID on 11-24-2003
+
+## DBsubject(Algebra)
+## DBchapter(Operations on polynomial and rational expressions)
+## DBsection(Rational expressions: multiply, divide)
+## Date(6/3/2002)
+## MLT(RatExp3)
+## Level(3)
+## TitleText1('Precalculus')
+## AuthorText1('Stewart, Redlin, Watson')
+## EditionText1('3')
+## Section1('1.4')
+## Problem1('11')
+## TitleText2('College Algebra')
+## AuthorText2('Stewart, Redlin, Watson')
+## EditionText2('3')
+## Section2('1.5')
+## Problem2('13')
+## KEYWORDS('algebra', 'fraction functions')
+DOCUMENT();        # This should be the first executable line in the problem.
+
+loadMacros(
+  "PGstandard.pl",
+  "PGchoicemacros.pl",
+  "PGcourse.pl"
+);
+
+TEXT(beginproblem());
+
+$showPartialCorrectAnswers = 1;
+
+$a = random(1,4,1);
+$b = random(1,2,1);
+$c = random(3,4,1);
+$d = random(1,4,1);
+## [(2x+1)(x+$a)/(x-$b)(x+$c) \div (x+$a)(x+$d)/(x-$b)(2x-1)
+$b1 = 1+2*$a;
+$c1 = $a;
+$b2 = -$b+$c;
+$c2 = $b*$c;
+$b3 = $a+$d;
+$c3 = $a*$d;
+$b4 = 2*$b+1;
+$c4 = $b;
+
+BEGIN_TEXT
+Simplify the expression 
+\[\frac{2 x^2+$b1 x+$c1}{x^2+$b2 x-$c2}\div
+\frac{x^2+$b3 x+$c3}{2 x^2-$b4 x+$c4}\] 
+and give your answer in the form of
+\[\frac{f(x)}{g(x)}.\] 
+$BR
+Your answer for the function \(f(x)\) is : \{ans_rule(20) \}
+$BR
+Your answer for the function \(g(x)\) is : \{ans_rule(20) \}
+$BR
+END_TEXT
+
+$ans1 = "(2*x+1)*(2*x-1)";
+$ans2 = "(x+$c)*(x+$d)";
+
+ANS(fun_cmp($ans1));
+ANS(fun_cmp($ans2));
+
+ENDDOCUMENT();        # This should be the last executable line in the problem.
+
+-->
