@@ -121,6 +121,35 @@ python3 scripts/leap_sync.py "../LEAP/All Banks 10-22-2026.json" --write   # wri
   them in LEAP) and bank questions with no library activity yet. Those are
   tracked in `../LEAP/missing-from-library-checklist.md`.
 
+## Unique graph names
+
+A page that shows several DoenetML documents at once, like a LEAP assignment,
+breaks when two documents render a graph with the same id. Every graph in the
+library therefore carries a name built from its problem number, for example
+`alg_8_3_7_g1`.
+
+After adding or editing problems that contain graphs:
+
+```
+scripts/verify_graph_names.sh                    # check the proposed renames in the DoenetML engine
+python3 scripts/unique_graph_names.py --apply    # then apply them
+python3 scripts/doenet_push.py --all
+```
+
+- `unique_graph_names.py` renames graphs and updates their `$name`
+  references. It also names unnamed `conditionalContent`/`select`/`repeat`
+  blocks that hold a graph.
+- It's safe to rerun: graphs that already carry their file's prefix are skipped.
+- `verify_graph_names.sh` needs a built DoenetML checkout. It uses the fork in
+  `../DoenetML Batch Conversion/DoenetML` unless you set `DOENETML_DIR`.
+- The check runs each changed file before and after the rename, and flags:
+  - graph ids that are still shared or fall back to `_id_N`
+  - new errors or warnings
+  - values that differ
+
+  If a file draws fresh random numbers on every load, its values will differ
+  even without the rename. Run the unchanged file twice to rule that out.
+
 ## Known limitations
 
 - Only handles individual activities (`singleDoc` type) — problem
