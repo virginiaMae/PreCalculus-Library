@@ -124,7 +124,7 @@ About the problem: Determine cos(half&#x2D;theta)) given cos(theta) and Q3&#x2D;
 
 
 <figure> 
-<graph name="g1">
+<graph name="trig_4_1_6_g1">
   <shortDescription>This interactive sketch starts with a default triangle until specific information is supplied. Complete input fields and then view disclosure triangle below the sketch to see results </shortDescription>
   <description>$description</description>
     <point name="p1" styleNumber="2" coords="($zeroFixed,$zeroFixed)" />

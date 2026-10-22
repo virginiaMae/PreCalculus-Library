@@ -119,7 +119,7 @@ Doenet-Sync-Hash: 4025b5010f7a96fd
   <p><mathInput name="graphP1" bindValueTo="$user_P1" ><label>Check points of intersection: <m>P_1 = </m></label></mathInput><mathInput name="graphP2" bindValueTo="$user_P2" ><label>, <m>P_2 = </m></label></mathInput></p>
 
 <figure>
-<graph name="g1" ymin="$ref1" ymax="$ref2">
+<graph name="alg_19_5_3_g1" ymin="$ref1" ymax="$ref2">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <function name="givenParabola">$eq1</function>
@@ -144,7 +144,7 @@ Doenet-Sync-Hash: 4025b5010f7a96fd
 <p><m>P_1 = $sol1</m>, <m>P_2 = $sol2</m>. Note that points can be entered in either order.</p>
 
 <figure>
-<graph name="gsol" ymin="$ymin" ymax="$ymax">
+<graph name="alg_19_5_3_gsol" ymin="$ymin" ymax="$ymax">
   <shortDescription>Please see the disclosure triangle below the graph for details of the graph</shortDescription>
   <description>A $f.styleDescription parabola with equation <m>y = x^2</m> and a $g.styleDescription line with equation <m>y = $linear</m> are shown. Two points are also shown, a $solPt1.styleDescriptionWithNoun at $solPt1 and a $solPt2.styleDescriptionWithNoun at $solPt2. These points occur at the intersections of the line with the parabola.</description>
   $f $g

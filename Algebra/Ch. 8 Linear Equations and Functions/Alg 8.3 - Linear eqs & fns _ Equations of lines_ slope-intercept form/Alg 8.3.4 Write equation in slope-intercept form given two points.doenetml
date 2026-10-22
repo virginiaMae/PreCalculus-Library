@@ -215,7 +215,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   <me>y = \frac{7}{5}x + 2.</me></p>
 
 <p>We can check by graphing:</p>
-  <graph grid="true" xmin="-15" ymin="-15" xmax="15" ymax="15">
+  <graph name="alg_8_3_4_g1" grid="true" xmin="-15" ymin="-15" xmax="15" ymax="15">
     <description>A line with positive slope is shown passing through two points on a coordinate grid. The left-most point is $knownPoint.styleDescription and is located at <m>(-10,-12)</m>. Above and to the right, the second point is $yIntDemo.styleDescription and is located at <m>(5,9)</m>. The line is labeled with the equation <m>y = \frac{7}{5}x + 2</m></description>
     <line fixed="true" applyStyleToLabel="true" labelPosition="upperleft">y =7x/5 + 2
       <label><m>y = \frac{7}{5} x + 2</m></label>

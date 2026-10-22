@@ -46,7 +46,7 @@ About the problem: Compute the range of a half circle. Intervals may be entered 
 
   
   <figure>
-    <graph  xmin="-$a-2" xmax="$a + 2" ymin="-$a - 2" ymax="$a + 2" showNavigation="false" showBorder="false">
+    <graph name="alg_6_4_13_g1"  xmin="-$a-2" xmax="$a + 2" ymin="-$a - 2" ymax="$a + 2" showNavigation="false" showBorder="false">
       <shortDescription>A semicircular function. See disclosure triangle below the graph for more details.</shortDescription>
       <description>A semicircular function that intersects the x-axis at negative $a and $a, and intersects the y-axis at $yInt</description>
       $f

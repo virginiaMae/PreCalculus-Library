@@ -111,7 +111,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 </div>
 
   
-<graph name="g1" description="A blank cartesian graph upon which the absolute value function can be graphed.">
+<graph name="alg_2_1_1_g1" description="A blank cartesian graph upon which the absolute value function can be graphed.">
   <function name="f">$graphEq1</function>
   <line name="line2" equation="y = $graphEq2" fixed="true" styleNumber="2" />
   <point name="p1" coords="(-1, $graphY1)" styleNumber="5">
@@ -199,7 +199,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 </div>
 
 <p name="description">A cartesian graph ranging from -8 to 8 on the x-axis and -8 to 8 on the y-axis. An absolute value function corresponding to the equation <m>y = |x + 7|</m> is shown, with the vertex located at the point <m>(-7,0)</m>. A horizontal line corresponding to the equation <m>y = 1</m>. Two points appear on this line, initially at the coordinates <m>(-1,1)</m> and <m>(1,1)</m>. There is a label on the graph that states "drag points to correct locations!"</p>
-<graph name="g1" description="$description">
+<graph name="alg_2_1_1_g1_2" description="$description">
   <rectangle fixed="true" width="15" height="2" center="(0,-6)" styleNumber="13" filled="true" />
   <m anchor="(0,-6)" layer="2" fixed="true">{\large \text{drag points to the correct locations!}}</m>
   <function name="f">$graphEq1</function>

@@ -65,7 +65,7 @@ About the problem: Student computes the inverse cosine of a given value (ranging
   <feedback condition="$correct2 and $ans1.creditAchieved = 1">$correctFeedback</feedback>
 
   <feedback condition="$notInRange"><p>Recall that the range of the function <m>y = \cos^{-1}(x)</m> is <math>[0, pi]</math> (or, in degrees, <m>[0^{\circ}, 180^{\circ}]</m>).</p>
-  <graph size="small" xmin="-2" xmax="2" ymin="-pi/2" ymax="3pi/2">
+  <graph name="trig_2_5_12_g1" size="small" xmin="-2" xmax="2" ymin="-pi/2" ymax="3pi/2">
     <function>arccos(x)</function>
     <line fixed="true" styleNumber="6">y = 0</line>
     <line fixed="true" styleNumber="6">y = pi</line>

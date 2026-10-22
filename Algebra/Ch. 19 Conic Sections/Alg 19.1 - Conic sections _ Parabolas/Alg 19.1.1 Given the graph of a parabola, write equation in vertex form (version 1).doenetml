@@ -53,7 +53,7 @@ Doenet-Sync-Hash: 6562ac4b266bfb8a
 
 <p>Enter the equation of the parabola graphed below, using the vertex form <m>y = a(x - h)^2 + k</m></p>
   <figure>
-  <graph grid="1 1" xmin="-9" xmax="9" ymin="-9" ymax="9">
+  <graph name="alg_19_1_1_g1" grid="1 1" xmin="-9" xmax="9" ymin="-9" ymax="9">
     <shortDescription>A parabola opening $upDown. See disclosure triangle below the graph for more details.</shortDescription>
   <description>A quadratic function which opens $upDown is shown passing through three points. One point is the function's $minMax at $vertex. The other two points are located at $pL and $pR</description>
     $parabolaEq
@@ -136,7 +136,7 @@ $sol
 <example>
 <p><em>Enter the equation of the parabola graphed below, using the vertex form <m>y = a(x - h)^2 + k</m></em></p>
 
-  <graph grid="1 1" xmin="-9" xmax="9" ymin="-9" ymax="9">
+  <graph name="alg_19_1_1_g2" grid="1 1" xmin="-9" xmax="9" ymin="-9" ymax="9">
     <shortDescription>A parabola opening upward. See disclosure triangle below the graph for more details.</shortDescription>
   <description>A quadratic function which opens upward is shown passing through three points. One point is the function's minimum at <m>(2,-3)</m>. The other two points are located at $showPoint and $pL.</description>
     <parabola vertex="(2,-3)" through="(3,2)" styleNumber="5" />

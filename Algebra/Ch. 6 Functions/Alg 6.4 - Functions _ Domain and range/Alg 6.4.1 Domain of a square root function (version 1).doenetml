@@ -96,7 +96,7 @@ A graphing tool is provided to help visualize the geometry of the problem, and a
   </setup>
 
 <figure>
-<graph>
+<graph name="alg_6_4_1_g1">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   $miFunction
@@ -146,7 +146,7 @@ A graphing tool is provided to help visualize the geometry of the problem, and a
 <ul>
   <li>First, although it's not required to solve the problem, it's always helpful to graph the function to get a sense of its behavior:
     <figure>
-    <graph size="small" showNavigation="false">
+    <graph name="alg_6_4_1_g2" size="small" showNavigation="false">
       <shortDescription>Please see disclosure triangle below the graph for more details.</shortDescription>
       <description>A $f.styleDescription rational function is shown. From the left, the curve sweeps downward from positive infinity in the y-direction, along an apparent asymptote at around <m>x = -7</m>. It then crosses the y-axis at around <m>y = 1.9</m>, and gradually flattens out, extending towards positive infinity in the x-direction. It never crosses the x-axis.</description>
     $f

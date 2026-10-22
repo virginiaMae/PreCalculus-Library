@@ -114,7 +114,7 @@ About the problem: Sum of two vector forces; answer in polar form. Graphing tool
 </p>
 
 <figure>  
-<graph xmin="-60" xmax="60" ymin="-60" ymax="60">
+<graph name="trig_5_4_8_g1" xmin="-60" xmax="60" ymin="-60" ymax="60">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
 <point name="pT" fixLocation="true" styleNumber="5">(0,0)</point>

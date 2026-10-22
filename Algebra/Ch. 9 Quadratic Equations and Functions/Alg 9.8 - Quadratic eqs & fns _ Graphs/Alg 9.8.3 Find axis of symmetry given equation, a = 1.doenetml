@@ -146,7 +146,7 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
 <p>If your solution is correct the axis of symmetry will be a vertical line passing through the vertex of the parabola.</p>
 
 <figure>
-<graph name="g1" ymax="$ref1" ymin="$ref2">
+<graph name="alg_9_8_3_g1" ymax="$ref1" ymin="$ref2">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <function name="givenParabola" >$eq1</function>
@@ -204,7 +204,7 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
   <ul>
     <li>First, we factor the quadratic to obtain <m>y = $factoredExpr</m></li>
     <li>Next, we sketch the roots and a rough graph of the parabola; noting that, if expanded, the coefficient <m>a</m> of the quadratic equation would be equal to <m>1</m>, so the parabola will open upwards and pass through the two roots as shown below:
-  <graph xmin="-4" xmax="10" ymin="-4" ymax="10">
+  <graph name="alg_9_8_3_g2" xmin="-4" xmax="10" ymin="-4" ymax="10">
     <function name="f1">$factoredExpr</function>
     <point name="A" fixed="true" styleNumber="5">(1,0)</point>
     <point name="B" fixed="true" styleNumber="5">(4,0)</point>

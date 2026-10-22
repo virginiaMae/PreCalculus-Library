@@ -58,7 +58,7 @@ Doenet-Sync-Hash: 1ab9148ada6181d5
 </div>
 
   
-<graph name="g1" grid="true" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
+<graph name="doc_2ooLBm_g1" grid="true" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
   <curve parmin="0" parmax="2pi" variable="t" hide="$eq1 != $expr">($a cos(t) + $h, $b sin(t) + $k)</curve>
   <point name="userCenter" coords="($h, $k)" styleNumber="6" hide="$eq1 != $expr" />
   <curve name="userEllipseG" parmin="0" parmax="2pi" variable="t" styleNumber="2" layer="1">($userAGraph cos(t) + $userHGraph, $userBGraph sin(t) + $userKGraph)</curve>

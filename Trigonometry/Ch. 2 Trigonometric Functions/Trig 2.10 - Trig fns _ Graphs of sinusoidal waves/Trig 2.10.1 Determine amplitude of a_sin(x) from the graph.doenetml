@@ -33,7 +33,7 @@ About the problem: Determine the amplitude of a sine wave from its graph. Varian
  
 
   <figure>
-    <graph xmin="-8" xmax="8" xTickScaleFactor="pi" ymin="-6" ymax="6" aspectRatio="3/2">
+    <graph name="trig_2_10_1_g1" xmin="-8" xmax="8" xTickScaleFactor="pi" ymin="-6" ymax="6" aspectRatio="3/2">
       <shortDescription>Please see the disclosure triangle below the graph for additional details</shortDescription>
       <description>A sine function with repeating maxima at <m>y = $max1</m> and repeating minima at <m>y = $min1</m>. Two representative points on the function are shown. The first is a trough or a function minima which is graphed as a $min1Pt.styleDescriptionWithNoun and is located at <m>(-\frac{\pi}{2}, $min1)</m>. To the right, the second is peak or a function maxima, which is graphed as a $min1Pt.styleDescriptionWithNoun and located at <m>(\frac{\pi}{2}, $max1)</m>.</description>
         $f

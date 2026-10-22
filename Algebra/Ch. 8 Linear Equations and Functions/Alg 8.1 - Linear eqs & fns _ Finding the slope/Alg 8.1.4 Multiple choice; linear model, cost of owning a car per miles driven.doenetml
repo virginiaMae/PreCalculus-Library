@@ -53,7 +53,7 @@ About the problem: Determine the slope of a line given a graph showing two data 
 <p>The graph below shows the total cost <m>y</m> (in thousands of dollars) of owning and operating a car, where <m>x</m> is the number of miles driven (in thousands of miles). Find the rate of change of the cost per miles driven.</p>
 
 <figure>  
-<graph xmin="-18" xmax="$p2.x + 10" ymin="-4" ymax="14" showNavigation="false" showBorder="false">
+<graph name="alg_8_1_4_g1" xmin="-18" xmax="$p2.x + 10" ymin="-4" ymax="14" showNavigation="false" showBorder="false">
   <description>Graph of a straight line with a positive slope that passes through the origin. There are two points highlighted on the line, the first point is labeled <m>($m1, $c1)</m>. The second point on the line is above and to the right of the first point and is labeled <m>($m2, $c2)</m>. Next to the y-axis is a label that reads "Total Cost (in thousands of dollars)". Below the x-axis is a label that reads "Miles driven (in thousands of miles)".
   </description>
   $p1 $p2

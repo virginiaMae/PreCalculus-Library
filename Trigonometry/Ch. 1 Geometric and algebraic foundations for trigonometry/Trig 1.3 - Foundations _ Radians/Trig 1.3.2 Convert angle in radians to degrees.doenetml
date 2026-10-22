@@ -58,7 +58,7 @@ About the problem: This problem asks the student to convert an angle given in ra
       </award>
     </answer> degrees</p>
 
-<graph size="small" xmin="-2" xmax="2" ymin="-2" ymax="2" fixAxes="true" displayXAxisTickLabels="false" displayYAxisTickLabels="false">
+<graph name="trig_1_3_2_g1" size="small" xmin="-2" xmax="2" ymin="-2" ymax="2" fixAxes="true" displayXAxisTickLabels="false" displayYAxisTickLabels="false">
   <shortDescription>A visualization of the angle $angle radians. The unit circle is shown with two angles: a red angle for reference that extends from 0 radians to pi radians and terminates on the negative x-axis, and a second blue angle corresponding to the given angle of alpha equals $angle radians that terminates  $quad</shortDescription>
   <angle degrees="$a" radius="1" fixed="true">
     <label><m>\alpha</m></label>

@@ -117,7 +117,7 @@ Doenet-Sync-Hash: feba7a95b4ea4dff
  
   
 <figure>
-<graph name="g1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true" size="large" showNavigation="false">
+<graph name="trig_1_4_1_g1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true" size="large" showNavigation="false">
   <xLabel>Distance travelled (inches)</xLabel>
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>

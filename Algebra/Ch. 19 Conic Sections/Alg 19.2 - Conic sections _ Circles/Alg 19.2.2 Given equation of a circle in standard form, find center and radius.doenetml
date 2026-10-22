@@ -119,7 +119,7 @@ The worked example can be removed by commenting out the <hint> portion of the do
 
 
 <figure>  
-<graph name="g1">
+<graph name="alg_19_2_2_g1">
 <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <conditionalContent condition="$eq1 = $expr">

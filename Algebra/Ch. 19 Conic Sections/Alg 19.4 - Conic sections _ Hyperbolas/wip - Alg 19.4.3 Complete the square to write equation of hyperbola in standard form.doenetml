@@ -76,7 +76,7 @@ Doenet-Sync-Hash: 2554b6a3daa959fe
   xmax="$xmax{link='false'}" 
   ymin="$ymin{link='false'}" 
   ymax="$ymax{link='false'}"> -->
-<graph name="g1" grid="true">
+<graph name="doc_bgfhnj_g1" grid="true">
   <curve parmin="-pi" parmax="pi" variable="t" hide="$eq1 != $expr">
     ($a sec(t) + $h, $b tan(t) + $k)
   </curve>

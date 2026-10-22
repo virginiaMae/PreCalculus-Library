@@ -145,7 +145,7 @@ where, <m>m</m> is the slope and <m>b</m> is the <m>y</m>-intercept.</p>
 <p><mathInput name="graphEq" bindValueTo="$userEq"><label>Enter the proposed equation of the line: <m>y = </m></label></mathInput></p>
 
 <figure>
-<graph name="g1" grid="true">
+<graph name="alg_8_3_1_g1" grid="true">
     <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
     <point name="graphInt" fixed coords="(0,$userInt)">   

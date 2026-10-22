@@ -152,7 +152,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <p><mathInput name="eq2" bindValueTo="$userEq" ><label><m>y = </m></label></mathInput></p>
 
 <figure>  
-<graph name="g1">
+<graph name="alg_8_3_5_g1">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <line name="line1" equation="y = $m x +  $f">
@@ -229,7 +229,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 <p>We can check by graphing:</p>
   <figure>
-  <graph grid="true" xmin="-4" ymin="-4" xmax="10" ymax="20">
+  <graph name="alg_8_3_5_g2" grid="true" xmin="-4" ymin="-4" xmax="10" ymax="20">
     <description>A $main.styleDescriptionWithNoun with positive slope is shown passing through two points on a coordinate grid. This line is our solution and has the equation <m>y = $correctEq</m>. The left-most point is the y-intercept and is located at <m>(0,9)</m>. Above and to the right, the second point is located at <m>(2,12)</m>. A parallel $parLine.styleDescriptionWithNoun is shown with to the right of the $main.styleDescriptionWithNoun with equation <m>y = $m x + $f</m>.</description>
     <line name="main" fixed="true" applyStyleToLabel="true" labelPosition="upperleft">y = $correctEq
       <label><m>y = <math simplify="true" extend="$correctEq" /></m></label>

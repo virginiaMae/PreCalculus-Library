@@ -82,7 +82,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 <p>Find the upper and lower limits of a two sided, <m><math simplify="true" name="confInt">$s1.w *100</math> \%</m> confidence interval for a normally distributed population with a mean <m>$m</m> and standard deviation <m>$s</m>.  Round your answer to the nearest <m>0.01</m>.</p>
 
 <figure>
-<graph ymin="$ref1" ymax="$ref2" xmin="$ref3" xmax="$ref4" displayMode="block">
+<graph name="doc_t1rQht_g1" ymin="$ref1" ymax="$ref2" xmin="$ref3" xmax="$ref4" displayMode="block">
   <description>A bell curve shaped function on a graph. The x axis ranges from $xmin to $xmax. The peak of the bell curve occurse at an x value of $m. The middle portion of the bell is shaded below the function to the x axis, with the lower end of the shaded region occuring between $lowEndApxL and $lowEndApxR and the higher end of the shaded region occuring  between $highEndApxL and $highEndApxR.</description>
   $f
   <function>1/($s sqrt(2 pi)) e^(-(1/2)((x - $m)/$s)^2)</function>

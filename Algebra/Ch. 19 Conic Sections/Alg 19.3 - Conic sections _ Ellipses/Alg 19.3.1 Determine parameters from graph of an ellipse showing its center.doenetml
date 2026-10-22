@@ -47,7 +47,7 @@ Doenet-Sync-Hash: 8170712cc168f5c9
 </setup>
 
 <figure>
-<graph name="g1" grid="1 1">
+<graph name="alg_19_3_1_g1" grid="1 1">
   <shortDescription name="shortD">Graph of the given ellipse. See disclosure triangle below the graph for more details</shortDescription>
   <description name="description">An ellipse centered  the $xDist the y-axis and $yDist the x-axis. The ellipse is <number>2$b</number> units in height at it's tallest point, and <number>2$a</number> units across horizontally at it's widest point.</description>
   <point name="center">($h, $k)</point>
@@ -123,7 +123,7 @@ Doenet-Sync-Hash: 8170712cc168f5c9
 <li>From the given graph, we locate the center <m>(h, k)</m> at <m>($h, $k)</m>
 
 <figure>
-  <graph name="g2" grid="1 1">
+  <graph name="alg_19_3_1_g2" grid="1 1">
     $shortD
     $description
     $center
@@ -136,7 +136,7 @@ Doenet-Sync-Hash: 8170712cc168f5c9
 <li>We count the distance along the horizontal axis from the center of the ellipse to the perimeter. This is our <m>a</m> value. Here, <m>a = $a</m>.
 
 <figure>
-   <graph extend="$g2" name="g3">
+   <graph extend="$alg_19_3_1_g2" name="alg_19_3_1_g3">
      $shortD
      <description>$description There is also a line drawn horizontally through the center of the ellipse, showing that the distance from the center to the perimeter of the ellipse at its widest point is $a units.</description>
      <lineSegment name="hor" endpoints="$center ($h + $a, $k)" styleNumber="11" layer="2">
@@ -151,7 +151,7 @@ Doenet-Sync-Hash: 8170712cc168f5c9
 <li>We count the distance along the vertical axis from the center of the ellipse to the perimeter. This is our <m>b</m> value. Here, <m>b = $b</m>.
 
 <figure>
-   <graph extend="$g3" name="g4">
+   <graph extend="$alg_19_3_1_g3" name="alg_19_3_1_g4">
      $shortD
      <description>$description There is also a line drawn vertically through the center of the ellipse, showing that the distance from the center to the perimeter of the ellipse at its tallest point is $b units.</description>
      <lineSegment name="ver" endpoints="$center ($h, $k + $b)" styleNumber="11" layer="2">

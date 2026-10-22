@@ -119,7 +119,7 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
   </mathInput> <m>\bigg)</m></p>
 
 <figure>
-<graph name="g1" xmin="-1" xmax="7" ymin="$ref1" ymax="$ref2">
+<graph name="alg_9_10_3_g1" xmin="-1" xmax="7" ymin="$ref1" ymax="$ref2">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <function name="givenParabola" variables="t" domain="[0,infinity]">$eq1</function>
@@ -198,7 +198,7 @@ The Worked Example can be hidden by commenting out the <hint> portion of the doc
   <p><mathInput name="tmax" prefill="45" disabled><label><m>(t, h(t)) = \bigg( </m></label></mathInput><mathInput name="hmax" prefill="$sol" disabled><label>,</label></mathInput> <m>\bigg)</m></p>
 
 <figure>
-<graph name="g1" xmin="-5" xmax="120" ymin="$ymin" ymax="$ymax">
+<graph name="alg_9_10_3_g1_2" xmin="-5" xmax="120" ymin="$ymin" ymax="$ymax">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>A parabola and a point are shown on the graph. The $givenParabola.styleDescription parabola has equation <m>y = $eq1</m> and opens downward.  The proposed maximum point is shown as a $userVertex.styleDescriptionWithNoun and is located at $userVertex. The proposed maximum point does occur at the maximum of the function.</description>
   <function name="givenParabola" variables="t" domain="[0,infinity]">$eq1</function>

@@ -24,7 +24,7 @@ Doenet-Sync-Hash: 633468fa0accb562
 
 <p>Enter the equation of the parabola graphed below, using the vertex form <m>x = a(y - k)^2 + h</m>.</p>
 
-  <graph grid="1 1" xmin="-9" xmax="9" ymin="-9" ymax="9">
+  <graph name="doc_8MBgEM_g1" grid="1 1" xmin="-9" xmax="9" ymin="-9" ymax="9">
     <curve variable="t">($a t^2 + $h, t + $k)</curve>
     <point name="p1" styleNumber="5">($h +$a, $k + $c)</point>
     <label styleNumber="1" anchor="($p1.x + 0.5, $p1.y + 0.5)" positionFromAnchor="upperright">$p1.coords</label>

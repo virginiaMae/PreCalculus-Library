@@ -35,7 +35,7 @@ About the problem: Determine the type of symmetry (symmetric with respect to x&#
 <me>f(x) = $f</me>
 
 <figure>
-<graph xmin="-15" xmax="15" ymin="-3pi/4" ymax="3pi/4" yTickScaleFactor="pi">
+<graph name="alg_7_13_12_g1" xmin="-15" xmax="15" ymin="-3pi/4" ymax="3pi/4" yTickScaleFactor="pi">
 <shortDescription>Please see disclosure triangle below the graph for details</shortDescription>
   <description>A $f.styleDescriptionWithNoun is shown. This function is increasing throughout its domain. In the negative x-direction, the function approaches a horizontal asymptote from above at <math>y = -pi/2</math>. The function crosses the y-axis at the origin, and continues increasing as x increases in the positive x-direction as it approaches another horizontal asymptote from below at <math>y = pi/2</math>.</description>
  $f

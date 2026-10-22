@@ -154,7 +154,7 @@ Optional graphing tool provided. To hide the graphing tool, comment out the <asi
 </setup>
 
 <figure>
-<graph name="g1" grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true">
+<graph name="alg_4_2_5_g1" grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <point name="dp1" styleNumber="$styleNumber">(0,0)
@@ -185,7 +185,7 @@ Optional graphing tool provided. To hide the graphing tool, comment out the <asi
 <p><m>\text{Center} = $O</m></p>
 <p><m>r = $r</m></p> 
 
-<graph grid="1 1" xmin="$ref5" xmax="$ref6" ymin="$ref7" ymax="$ref8" identicalAxisScales="true">
+<graph name="alg_4_2_5_g2" grid="1 1" xmin="$ref5" xmax="$ref6" ymin="$ref7" ymax="$ref8" identicalAxisScales="true">
   $A $B $O 
   <circle center="$O" through="$A" styleNumber="$styleNumber" />
   <lineSegment endpoints="$O $B" styleNumber="5">

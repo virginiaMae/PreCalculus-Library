@@ -57,7 +57,7 @@ About the problem: This problem requires the student to use the Law of Cosines t
 
 
 <figure>
-<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+<graph name="trig_3_4_2_g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
   <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
   <description>A sketch of the given triangle.
     The lower-left corner of the triangle is point A which contains the unknown angle A. The unknown Angle C is in the lower-right corner. The apex of the triangle contains angle B which is labeled $angleB.degrees degrees. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A and is $a units, side length "b" is the base of the triangle and has unknown length, and side length "c" occurs opposite angle C and is $c units.</description>
@@ -185,7 +185,7 @@ About the problem: This problem requires the student to use the Law of Cosines t
 
 
 <figure>
-<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3.5" ymax="$pB.y + 3" identicalAxisScales="true">
+<graph name="trig_3_4_2_g1_2" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3.5" ymax="$pB.y + 3" identicalAxisScales="true">
   <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
   <description>A sketch of the given triangle.
     The lower-left corner of the triangle is point A which contains the unknown angle A. The unknown Angle C is in the lower-right corner. The apex of the triangle contains angle B which is labeled $angleB.degrees degrees. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A and is $a units, side length "b" is the base of the triangle and has unknown length, and side length "c" occurs opposite angle C and is $c units.</description>

@@ -39,7 +39,7 @@ About the problem: Determine the amplitude and vertical shift of a sine wave fro
   <p>The equation of the graph below has the format <me>y = A \cos(x) + D.</me></p>
   <p>Determine the parameters <m>A</m> and <m>D</m> in order to write the complete equation below.</p>
   <figure>
-    <graph xmin="-8" xmax="8" xTickScaleFactor="pi" ymin="$ymin" ymax="$ymax" aspectRatio="3/2">
+    <graph name="trig_2_10_6_g1" xmin="-8" xmax="8" xTickScaleFactor="pi" ymin="$ymin" ymax="$ymax" aspectRatio="3/2">
       <shortDescription>Please see the disclosure triangle below the graph for additional details</shortDescription>
       <description>A cosine function with repeating maxima at <m>y = $max1</m> and repeating minima at <m>y = $min1</m>. A $midline.styleDescriptionWithNoun representing the midline of the wave is described at <m>y = $b</m>. Two representative points on the function are shown. The first is a trough or a function minima which is graphed as a $min1Pt.styleDescriptionWithNoun and is located at <m>(-\pi, $min1)</m>. To the right, the second is peak or a function maxima, which is graphed as a $min1Pt.styleDescriptionWithNoun and located at <m>(0, $max1)</m>.</description>
         $f

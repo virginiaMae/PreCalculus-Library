@@ -139,7 +139,7 @@ Precise answers are required, but full simplification is not enforced.
       </p>
 
 
-   <graph grid="1 1" xmin="-2" xmax="12" ymin="-2" ymax="12">
+   <graph name="trig_2_6_6_g1" grid="1 1" xmin="-2" xmax="12" ymin="-2" ymax="12">
      <shortDescription>This sketch starts with a default preset triangle until problem-specific information is supplied. Complete input fields and then view disclosure triangle below the sketch to see results </shortDescription>
   <description>$description</description>
         <point name="p1" styleNumber="2" fixed="true" coords="(0,0)" />

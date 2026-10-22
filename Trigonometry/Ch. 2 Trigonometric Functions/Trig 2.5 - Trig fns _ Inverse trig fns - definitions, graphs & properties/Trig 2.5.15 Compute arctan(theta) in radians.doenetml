@@ -96,7 +96,7 @@ About the problem: Student computes the arctan of a given value (ranging through
   <feedback condition="$correct">$correctFeedback</feedback>
 
   <feedback condition="$notInRange"><p>Recall that the range of the function <m>y = \arctan(x)</m> is <math>(-pi/2, pi/2)</math> (or, in degrees, <m>(-90^{\circ}, 90^{\circ})</m>).</p>
-  <graph xmin="-8" xmax="8" ymin="-pi" ymax="pi" yTickScaleFactor="pi/2" identicalAxisScales="true">
+  <graph name="trig_2_5_15_g1" xmin="-8" xmax="8" ymin="-pi" ymax="pi" yTickScaleFactor="pi/2" identicalAxisScales="true">
     <function>arctan(x)</function>
     <line fixed="true" styleNumber="6">y = -pi/2</line>
     <line fixed="true" styleNumber="6">y = pi/2</line>

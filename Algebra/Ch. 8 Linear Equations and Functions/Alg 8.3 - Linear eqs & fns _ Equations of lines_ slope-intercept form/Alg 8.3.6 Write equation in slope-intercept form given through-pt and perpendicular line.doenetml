@@ -120,7 +120,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   
 
 <figure>  
-<graph name="g1">
+<graph name="alg_8_3_6_g1">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
     <line name="line1" equation="y = $eq1">
@@ -203,7 +203,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 <p>We can check by graphing:
   <figure>
-  <graph grid="true" xmin="-4" ymin="-4" xmax="10" ymax="10">
+  <graph name="alg_8_3_6_g2" grid="true" xmin="-4" ymin="-4" xmax="10" ymax="10">
     <shortDescription>Two perpendicular intersecting lines on a coordinate plane. See disclosure triangle below the graph for further details.</shortDescription>
     <description>A $l2.styleDescriptionWithNoun, with a steep positive slope passes through a $yIntDemo.styleDescriptionWithNoun at it's y-intercept, at $yIntDemo.  It is labeled with the equation $m2. A $l1.styleDescriptionWithNoun, with a shallow negative slope passes through a $knownPoint.styleDescriptionWithNoun, which is the given point at $knownPoint. This line is labeled with the equation $m1. The two lines cross eachother at right angles, and a right angle symbol is shown at their point of intersection, which is also the y-intercept of both lines, $yIntDemo.</description>
     <line name="l1" fixed="true" applyStyleToLabel="true" labelPosition="left">y = $correctEq

@@ -53,7 +53,7 @@ Delete or comment out the <hint> to remove the Worked Example.
 </setup>
 
 <figure>
-<graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" size="full" showNavigation="false" aspectRatio="3/2">
+<graph name="alg_17_9_4_g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" size="full" showNavigation="false" aspectRatio="3/2">
   <shortDescription>Graph of an exponentially decreasing function. Please see disclosure triangle below the graph for more details.</shortDescription>
   <description>Graph of a decreasing exponential function through two points. The y-axis is labelled "Temp" in degrees and the x-axis is labelled "Time" in minutes. The first data point shown is located at $p0.coords, and the second point is located at $ph.coords. There is a horizontal $ambient.styleDescriptionWithNoun labelled "Temperature of refrigerator: $a degrees" which represents the horizontal asymptote of the exponential function. </description>
   <label anchor="(5,2)" fixLocation="true"><m>\text{Time (min)}</m></label>
@@ -176,7 +176,7 @@ where <m>T_t</m> is the tempertaure of the substance at time <m>t</m>, <m>T_0</m
 </setup>
 
 <figure>
-<graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" size="full" aspectRatio="3/2">
+<graph name="alg_17_9_4_g1_2" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" size="full" aspectRatio="3/2">
   <shortDescription>Graph of an exponentially decreasing function. Please see disclosure triangle below the graph for more details.</shortDescription>
   <description>Graph of a decreasing exponential function through two points. The y-axis is labelled "Temp" in degrees and the x-axis is labelled "Time" in minutes. The first data point shown is located at $p0.coords, and the second point is located at $ph.coords. There is a horizontal $ambient.styleDescriptionWithNoun labelled "Temperature of refrigerator: $a degrees" which represents the horizontal asymptote of the exponential function. </description>
   <label anchor="(5,2)" fixLocation="true"><m>\text{Time (min)}</m></label>

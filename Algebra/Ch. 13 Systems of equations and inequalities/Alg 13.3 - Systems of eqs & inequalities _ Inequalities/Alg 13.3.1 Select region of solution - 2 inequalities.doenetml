@@ -78,7 +78,7 @@ greater-than-or-equal-to.
 <p>Select the region in the graph below which represents the solution to the system of linear inequalities. Then, select the correct linetype (solid or dashed) for each boundary line.</p> 
 
 
-<graph grid>
+<graph name="alg_13_3_1_g1" grid>
   $A $B $C $D
   $lineAB $lineCD
   <angle name="angle1" through="$fABleft $ip $fCDright" radius="100" styleNumber="1" hide="!$regionSelected = 1"/>

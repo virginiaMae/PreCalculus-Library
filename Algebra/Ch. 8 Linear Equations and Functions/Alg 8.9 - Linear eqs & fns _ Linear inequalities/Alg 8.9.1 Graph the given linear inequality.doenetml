@@ -79,7 +79,7 @@ greater-than-or-equal-to.
 
 <p>Graph the given inequality <me>$ineq</me></p>
 
-<graph grid="1 1">
+<graph name="alg_8_9_1_g1" grid="1 1">
   <shortDescription>This is an interactive graphing tool. Use sliders adjacent to the graph to adjust the location of the two points passing through the boundary line of the inequality. Use checkboxes below the graph to change the linetype from solid to dashed or to change the location of the shaded region. See disclosure triangle below the graph for a detailed description of the current state of the graph.</shortDescription>
   <description>A $userLine.styleDescription boundary line for a shaded region passes through point A located at $dp1.coords and point B located at $dp2.coords. The region $regionLocation is shaded.</description>
   <point name="dp1" styleNumber="5">(-6,6)<label><m>A</m></label><constrainToGrid/></point>
@@ -144,7 +144,7 @@ greater-than-or-equal-to.
 </span>
 </setup>
   
-  <graph grid="1 1" fixed>
+  <graph name="alg_8_9_1_g2" grid="1 1" fixed>
     <shortDescription>Graph of the given inequality. See disclosure triangle below the graph for additional information</shortDescription>
     <description>A $line.styleDescription boundary line for a shaded region passes through two points located at $xIntPoint and $yIntPoint. The region $regionLocationSol is shaded.</description>
     $line $xIntPoint $yIntPoint

@@ -102,7 +102,7 @@ Doenet-Sync-Hash: a048d87a9b6bc58f
 </setup>
 
 <figure> 
-<graph name="g1">
+<graph name="alg_19_1_5_g1">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <function name="givenParabola" styleNumber="1">$eq1</function>

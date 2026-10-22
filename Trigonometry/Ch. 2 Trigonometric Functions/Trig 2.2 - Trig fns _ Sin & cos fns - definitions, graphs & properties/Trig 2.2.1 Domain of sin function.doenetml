@@ -55,7 +55,7 @@ Doenet-Sync-Hash: 25f0e8d01d100201
   </setup>
 
 <figure>
-<graph ymin="-3" ymax="3" xTickScaleFactor="pi">
+<graph name="trig_2_2_1_g1" ymin="-3" ymax="3" xTickScaleFactor="pi">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   $miFunction

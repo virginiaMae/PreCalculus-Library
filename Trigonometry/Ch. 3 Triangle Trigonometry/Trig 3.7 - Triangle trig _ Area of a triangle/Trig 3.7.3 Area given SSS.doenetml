@@ -60,7 +60,7 @@ About the problem: This problem requires the student to use right triangle trigo
   
 
 <figure>
-<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+<graph name="trig_3_7_3_g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
       <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
   <description>A sketch of the given triangle.
     The lower-left corner of the triangle is point A. Angle C is in the lower-right corner. The apex of the triangle contains angle B. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A and is $a units, side length "b" is the base of the triangle and $b units, and side length "c" occurs opposite angle C and is $c units. A straight, vertical $hSeg.styleDescriptionWithNoun labelled "h" is drawn from the elevation of the base to point B at the apex.</description>
@@ -176,7 +176,7 @@ About the problem: This problem requires the student to use right triangle trigo
   </md>
 
 <figure>
-<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+<graph name="trig_3_7_3_g1_2" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="$xmin" xmax="$xmax" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
         <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
   <description>A sketch of the given triangle.
     The lower-left corner of the triangle is point A. Angle C is in the lower-right corner. The apex of the triangle contains angle B. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A and is $a units, side length "b" is the base of the triangle and $b units, and side length "c" occurs opposite angle C and is $c units. A straight, vertical $hSeg.styleDescriptionWithNoun labelled "h" is drawn from the elevation of the base to point B at the apex.</description>

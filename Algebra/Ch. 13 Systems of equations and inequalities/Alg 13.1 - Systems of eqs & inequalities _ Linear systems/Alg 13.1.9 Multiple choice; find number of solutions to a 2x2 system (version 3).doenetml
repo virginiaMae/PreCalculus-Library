@@ -129,7 +129,7 @@ Doenet-Sync-Hash: a12971413c2c7b42
 </div>
 
 <figure>
-<graph name="g1" grid="1 1">
+<graph name="alg_13_1_9_g1" grid="1 1">
   <description>$description</description>
   <shortDescription>This graph is interactive. Once new information is entered in the inputs above, the information contained in the disclosure triangle below the graph will update. See disclosure triangle for graphical content.</shortDescription>
   <point name="ip" coords="($graphX, $graphY)" styleNumber="5" fixed="true" layer="2">

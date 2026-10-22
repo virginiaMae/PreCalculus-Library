@@ -93,7 +93,7 @@ About the problem: Use the distance formula to calculate the distance to a point
   </span>
 </setup>
 <figure>
- <graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" grid="1 1">
+ <graph name="alg_4_2_4_g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" grid="1 1">
    <shortDescription>See disclosure triangle below the graph to see details</shortDescription>
   <description>A line with $slope slope passes through three $A.styleDescription points labeled, <m>A</m>, <m>B</m>, and <m>C</m>. A 1-to-1 coordinate grid is also shown to visually locate the points. Point <m>A</m> is located at $A, point <m>B</m> is located at $B and point <m>C</m> is located $relX the y-axis and $relY the x-axis.</description>
     $A $B $C

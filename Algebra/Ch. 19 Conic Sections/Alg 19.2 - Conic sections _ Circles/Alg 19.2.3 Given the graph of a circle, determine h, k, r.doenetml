@@ -71,7 +71,7 @@ Doenet-Sync-Hash: e38f45ae8b0c34fa
 <p>For the graph of the circle below whose equation is of the form <m>(x - h)^2 + (y - k)^2 = r^2</m>, find the center <m>(h,k)</m> and radius, <m>r</m>.</p>
 
   <figure>
-  <graph grid="1 1" name="g1">
+  <graph grid="1 1" name="alg_19_2_3_g1">
     <shortDescription>A circle on a coordinate grid. The center of the circle is $quadLocation and the size of the circle is $diameter units across. See disclosure triangle below the graph for more detailed information.</shortDescription>
     <description>The center of the circle is $centerLocation. Tracing outward from this center, the edge or perimeter of the circle is $r units in every direction.</description>
     <circle name="circle" center="($h, $k)" radius="$r" styleNumber="$styleNumber" />
@@ -141,7 +141,7 @@ Doenet-Sync-Hash: e38f45ae8b0c34fa
 <p>The standard form for the equation of a circle is 
   <me>(x - h)^2 + (y - k)^2 = r^2</me>
 From the given graph,
-  <graph extend="$g1">
+  <graph name="alg_19_2_3_g2" extend="$alg_19_2_3_g1">
     <lineSegment name="radius" endpoints="$circle.center ($circle.center[1] + $r, $circle.center[2])" styleNumber="11">
       <label><m>r = $r</m></label>
     </lineSegment>
@@ -173,7 +173,7 @@ we locate the center, which is at the point <m>$circle.center</m>. We count from
 </setup>
 
 <figure>
-  <graph grid="1 1">
+  <graph name="alg_19_2_3_g3" grid="1 1">
     <shortDescription>A circle on a coordinate grid. The center of the circle is in the second quadrant and the size of the circle is 4 units across. See disclosure triangle below the graph for more detailed information.</shortDescription>
     <description>The center of the circle is 3 units to the left of the y-axis and 7 units above the x-axis. Tracing outward from this center, the edge or perimeter of the circle is $r units in every direction.</description>
     <lineSegment name="radius" endpoints="$circle.center ($circle.center[1] + $r, $circle.center[2])" styleNumber="11">

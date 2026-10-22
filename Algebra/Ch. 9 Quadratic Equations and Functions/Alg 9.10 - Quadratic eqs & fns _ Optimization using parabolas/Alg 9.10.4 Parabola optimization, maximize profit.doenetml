@@ -112,7 +112,7 @@ About the problem: Find the quantity sold to maximize profit given the equation 
   <p><mathInput name="graphX" bindValueTo="$user_x" ><label><m>(x, P(x)) = \bigg( </m></label></mathInput><mathInput name="Pmax" bindValueTo="$user_P" ><label>,</label></mathInput> <m>\bigg)</m></p>
 
 <figure>  
-<graph name="g1" xmin="-10" xmax="$ref1" ymin="$ref2" ymax="$ref3">
+<graph name="alg_9_10_4_g1" xmin="-10" xmax="$ref1" ymin="$ref2" ymax="$ref3">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <function name="givenParabola" domain="[0,infinity]">$eq1</function>

@@ -57,7 +57,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
             Graph
 **********************************************-->
 <figure>
-  <graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" grid="1 1">
+  <graph name="alg_4_2_1_g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" grid="1 1">
    <shortDescription>Please see disclosure triangle below the graph for more details.</shortDescription>
     <description>A straight line on a coordinate grid. The line passes through two points; one point is located at $p1 and the second point is located at $p2</description>
     $p1 $p2 
@@ -150,7 +150,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 </setup>
 
 <figure>
-  <graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" grid="1 1">
+  <graph name="alg_4_2_1_g1_2" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax" grid="1 1">
        <shortDescription>Please see disclosure triangle below the graph for more details.</shortDescription>
     <description>A straight line on a coordinate grid. The line passes through two points; one point is located at $p1 and the second point is located at $p2</description>
     $p1 $p2 

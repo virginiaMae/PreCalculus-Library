@@ -47,7 +47,7 @@ Doenet-Sync-Hash: b62ffcef28dec837
   </md>
 
   <figure>
-  <graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-4" xmax="$b + 4" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+  <graph name="trig_3_1_28_g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-4" xmax="$b + 4" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
     <shortDescription>A right triangle consisting of acute angles A and B, with angle C a right angle. See disclosure triangle below the graph for more details.</shortDescription>
     <description>Angles on the triangle are labeled with capital letters A, B, and C. Side lengths are labeled with lowercase letters "a", "b", and "c". Side lengths are named to correspond with the angle that is opposite to the side. The leftmost point coincides with angle A, and opposite to this, side length "a" has length $a. Point C is the right angle and is directly to the right of point A along a horizontal plane. Opposite to point C, side length "c"  is the hypotenuse, or longest leg of the triangle, and its length is unknown. Finally, point B is directly above point C. The angle at point B is labeled as $B degrees. Opposite point B is the base of the triangle, side length "b" which has unknown length.</description>
     <point name="pA" fixed="true" labelPosition="left" styleNumber="5">

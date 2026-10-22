@@ -84,9 +84,9 @@ Doenet-Sync-Hash: df7597d6324c8d8d
   </setup>
   
   <figure>
-  <graph name="g1" xmin="-12" xmax="12" ymin="$ref1" ymax="$ref2">
+  <graph name="alg_19_1_3_g1" xmin="-12" xmax="12" ymin="$ref1" ymax="$ref2">
     <shortDescription>Graph of a parabola opening $direction. Please see disclosure triangle below the graph for more detailed information</shortDescription>
-  <description>A parabola passes through two given points. The first of these points is the vertex, a $g1.vertex.styleDescriptionWithNoun which is located at $g1.vertex. The second point is a $g1.staticPoint.styleDescriptionWithNoun which is at $staticPoint. The parabola opens $direction.</description>
+  <description>A parabola passes through two given points. The first of these points is the vertex, a $alg_19_1_3_g1.vertex.styleDescriptionWithNoun which is located at $alg_19_1_3_g1.vertex. The second point is a $alg_19_1_3_g1.staticPoint.styleDescriptionWithNoun which is at $staticPoint. The parabola opens $direction.</description>
     $parabolaEq
     <point name="vertex" draggable="false">($h,$k)</point>
     <label anchor="($vertex.x + 0.5, $vertex.y + 0.5)" positionFromAnchor="upperright" styleNumber="1">$vertex.coords</label>
@@ -190,7 +190,7 @@ $sol
 
 
 <figure>
-  <graph xmin="-4" xmax="12" ymin="-6" ymax="12">
+  <graph name="alg_19_1_3_g2" xmin="-4" xmax="12" ymin="-6" ymax="12">
     <shortDescription>Graph of a parabola opening upward. Please see disclosure triangle below the graph for more detailed information</shortDescription>
   <description>A parabola passes through two given points. The first of these points is the vertex, a $vertex.styleDescriptionWithNoun which is located at $vertex. The second point is a $staticPoint.styleDescriptionWithNoun which is at $staticPoint. The parabola opens upward</description>
     $parabolaEq

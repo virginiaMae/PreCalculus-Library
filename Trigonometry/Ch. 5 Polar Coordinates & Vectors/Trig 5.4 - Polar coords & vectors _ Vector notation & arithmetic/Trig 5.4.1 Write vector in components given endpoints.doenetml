@@ -116,7 +116,7 @@ About the problem: Given the endpoints of a vector, write it out in component fo
 </p>
 
 <figure>
-<graph grid="1 1" xmin="-6" xmax="6" ymin="-6" ymax="6">
+<graph name="trig_5_4_1_g1" grid="1 1" xmin="-6" xmax="6" ymin="-6" ymax="6">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
 <point name="pT" layer="2" hide="true">$graphCompTail

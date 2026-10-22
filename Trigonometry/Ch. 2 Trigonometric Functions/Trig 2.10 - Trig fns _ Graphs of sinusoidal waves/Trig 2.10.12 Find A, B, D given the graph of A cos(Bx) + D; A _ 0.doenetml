@@ -64,7 +64,7 @@ About the problem: Determine the equation parameters A, B, and D given the graph
     </p>
 
     <figure>
-    <graph xmin="$xmin" xmax="$xmax" xTickScaleFactor="pi" ymin="$ymin" ymax="$ymax" aspectRatio="3/2" size="large">
+    <graph name="trig_2_10_12_g1" xmin="$xmin" xmax="$xmax" xTickScaleFactor="pi" ymin="$ymin" ymax="$ymax" aspectRatio="3/2" size="large">
       <shortDescription>Please see the disclosure triangle below the graph for additional details</shortDescription>
       <description>A sinusoidal wave function with repeating maxima at <m>y = $peak</m> and repeating minima at <m>y = $valley</m>. A $midline.styleDescriptionWithNoun representing the midline of the wave is described at <m>y = $d</m>. Several highlighted extrema on the function are labelled as follows: There is a peak at <m>x = $negLabels[3]</m>, a valley at <m>x = $negLabels[2]</m>, and a peak at <m>x = $negLabels[1]</m>.
         To the right of the y-axis, there is a valley at <m>x = $posLabels[1]</m>, a peak at <m>x = $posLabels[2]</m>, and a valley at <m>x = $posLabels[3]</m>. 

@@ -91,7 +91,7 @@ About the problem: Given the graph of a general sinusoidal function, determine t
 </p>
 
   <figure>
-    <graph xmin="$ref1" xmax="$ref2" xTickScaleFactor="pi" ymin="$ref3" ymax="$ref4" aspectRatio="3/2" size="full" grid="pi/2 1">
+    <graph name="doc_dX8wce_g1" xmin="$ref1" xmax="$ref2" xTickScaleFactor="pi" ymin="$ref3" ymax="$ref4" aspectRatio="3/2" size="full" grid="pi/2 1">
       <shortDescription>Please see the disclosure triangle below the graph for additional details</shortDescription>
       <description>A sinusoidal wave function with repeating maxima at <m>y = $max1</m> and repeating minima at <m>y = $min1</m>. A $midline.styleDescriptionWithNoun representing the midline of the wave is described at <m>y = $b</m>. $f2.extrema.styleDescriptionWith points on the function are labelled as follows:  </description>
         $f1

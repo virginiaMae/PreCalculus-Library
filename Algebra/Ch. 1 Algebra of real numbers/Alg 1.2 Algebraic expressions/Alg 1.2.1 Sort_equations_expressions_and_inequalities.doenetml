@@ -71,7 +71,7 @@ About the problem: Given a set of mathematical statements, sort them into their 
 **********************************************-->
 <p>Sort each statement in the chart into its correct description, determining whether it is an <term>Inequality</term>, <term>Expression</term>, or <term>Equation</term>.</p>
 
-<graph displayXAxis="false" displayYAxis="false" showNavigation="false">
+<graph name="alg_1_2_1_g1" displayXAxis="false" displayYAxis="false" showNavigation="false">
   $eq1 $eq2 $eq3 $eq4 
   $expr1 $expr2 $expr3 $expr4
   $ineq1 $ineq2 $ineq3 $ineq4

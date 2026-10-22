@@ -127,7 +127,7 @@ Doenet-Sync-Hash: 48e19bd73088f3a7
   <p><mathInput name="graphP1" bindValueTo="$user_P1" ><label><m>P_1 = </m></label></mathInput><mathInput name="graphP2" bindValueTo="$user_P2" ><label>, <m>P_2 = </m></label></mathInput><mathInput name="graphP3" bindValueTo="$user_P3" ><label>, <m>P_3 = </m></label></mathInput></p>
 
 <figure> 
-<graph name="g1" ymin="-7" ymax="7" xmin="-7" xmax="7">
+<graph name="alg_19_5_5_g1" ymin="-7" ymax="7" xmin="-7" xmax="7">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <circle name="circ" styleNumber="1" radius="sqrt($userRSq)" fixed="true" />
@@ -152,7 +152,7 @@ Doenet-Sync-Hash: 48e19bd73088f3a7
 <solution>
 <p><m>P_1 = $sol1</m>, <m>P_2 = $sol2</m>, <m>P_3 = $sol3</m>. Note that points can be entered in any order.</p>
  
-<graph name="gsol" grid="1 1" ymin="-7" ymax="7" xmin="-7" xmax="7">
+<graph name="alg_19_5_5_gsol" grid="1 1" ymin="-7" ymax="7" xmin="-7" xmax="7">
   $circle $p1 $p2 $p3 $f
 </graph>
 </solution>

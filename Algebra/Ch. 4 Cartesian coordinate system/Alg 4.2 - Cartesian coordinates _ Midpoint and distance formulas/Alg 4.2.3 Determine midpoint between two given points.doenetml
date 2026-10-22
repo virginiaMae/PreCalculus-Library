@@ -120,7 +120,7 @@ About the problem: Determine the midpoint between two given endpoints. Points ar
 
 
 <figure>
-<graph name="g1" grid="1 1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax">
+<graph name="alg_4_2_3_g1" grid="1 1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <point name="graphC" styleNumber="5" coords="$graphCmi">

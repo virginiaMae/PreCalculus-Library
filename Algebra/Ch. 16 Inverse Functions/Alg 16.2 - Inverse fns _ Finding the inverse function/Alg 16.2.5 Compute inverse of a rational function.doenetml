@@ -103,7 +103,7 @@ The worked example can be hidden by commenting out the <hint> portion of the doc
 
   
 <figure> 
-<graph name="g1">
+<graph name="alg_16_2_5_g1">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   $miFunction
@@ -159,7 +159,7 @@ The worked example can be hidden by commenting out the <hint> portion of the doc
 <ul>
   <li><p>First, although it's not required to solve the problem, it's always helpful to graph the function to get a sense of its behavior:</p>
   <figure>
-  <graph name="g1">
+  <graph name="alg_16_2_5_g1_2">
     <shortDescription>A graph of the given line and the line <m>y = x</m>. See disclosure triangle below the graph for further details</shortDescription>
     <description>One function is shown. The $f.styleDescription line is the given function which has equation <m>y = $expr</m>. There is also a $diagonal.styleDescription diagonal line passes through the origin with slope <m>m = 1</m>.</description>
     <line name="diagonal" styleNumber="6" fixed="true">y = x</line>
@@ -194,7 +194,7 @@ The worked example can be hidden by commenting out the <hint> portion of the doc
   </p>
   </li>
   <li><p>We check by graphing our inverse function and it does indeed mirror our original function across the diagonal <m>y = x</m>.</p>
-    <graph extend="$g1">
+    <graph name="alg_16_2_5_g2" extend="$alg_16_2_5_g1_2">
       <description>Two functions are shown. The $f.styleDescription line is the given function which has equation <m>y = $expr</m> and the $miFunction.styleDescription function has equation <m>y = <math expand extend="$final"/></m>. There is also a $diagonal.styleDescription diagonal line passes through the origin with slope <m>m = 1</m>. The $miFunction.styleDescription function is the mirror image of the given function across the diagonal line.</description>
       <function styleNumber="2">$final</function>
       <legend extend="$_legend1">

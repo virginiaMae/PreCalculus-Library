@@ -91,7 +91,7 @@ A graphing tool is provided to help visualize the geometry of the problem, and a
   </setup>
 
 <figure>
-<graph>
+<graph name="alg_6_4_6_g1">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   $miFunction

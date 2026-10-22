@@ -133,7 +133,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   <p><mathInput name="graphP3" bindValueTo="$userP3" ><label>Check population after <m>$t3</m> hours: <m>p_{$t3} = </m></label></mathInput></p>
 
   
-<graph xmin="$xmin1" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">
+<graph name="alg_18_5_7_g1" xmin="$xmin1" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <point layer="2" styleNumber="2" labelPosition="lowerright">($t1, $userValue1)

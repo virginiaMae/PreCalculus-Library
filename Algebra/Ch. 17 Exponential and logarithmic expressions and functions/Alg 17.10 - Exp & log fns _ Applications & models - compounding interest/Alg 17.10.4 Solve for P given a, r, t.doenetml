@@ -122,7 +122,7 @@ where <m>A</m> is the accrual, or value at time <m>t</m>, <m>P</m> is the Princi
     <m> \bigg)</m> </p>
 
 <figure>  
-<graph name="g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax">
+<graph name="alg_17_10_4_g1" xmin="$xmin" xmax="$xmax" ymin="$ymin" ymax="$ymax">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <function name="graphExpFunc" variables="t" >$eq1</function>

@@ -69,7 +69,7 @@ About the problem: Compute the domain of a parabola. Intervals may be entered us
   <m>f(x) = <math name="fFormula" simplify="numbersPreserveOrder" extend="$f.formula" /></m>
     
 <figure>
-    <graph fixAxes showBorder="false">
+    <graph name="alg_6_4_14_g1" fixAxes showBorder="false">
       <shortDescription>A parabola opening $upDown. See disclosure triangle below the graph for more details.</shortDescription>
   <description>A quadratic function which opens $upDown with equation <m>f(x) =  $fFormula</m>. The function has a $minMax at $vertex</description>
       $f
@@ -139,7 +139,7 @@ About the problem: Compute the domain of a parabola. Intervals may be entered us
   <p><em>The domain of the function, <m>f(x) = <math name="fFormula" simplify="numbersPreserveOrder" extend="$f.formula" /></m> <nbsp /><nbsp /> is:</em></p>
   
 <figure>
-    <graph fixAxes showBorder="false">
+    <graph name="alg_6_4_14_g2" fixAxes showBorder="false">
       <shortDescription>A cubic polynomial function. See disclosure triangle below the graph for more details.</shortDescription>
   <description>A cubic polynomial function with equation <m>f(x) =  $fFormula</m>. The function has a change in its curvature and crosses the y-axis at <m>(0,2)</m>. To the left of the point <m>(0,2)</m>, the leftward leg of the function appears to extend at a steep positive slope towards the left indefinitely. To the right of the point <m>(0,2)</m>, the rightward leg of the function appears to extend at a steep positive slope towards the right indefinitely.</description>
       $f

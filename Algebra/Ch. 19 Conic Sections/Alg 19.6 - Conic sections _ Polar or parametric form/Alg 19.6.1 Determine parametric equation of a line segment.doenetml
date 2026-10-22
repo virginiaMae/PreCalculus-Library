@@ -126,7 +126,7 @@ Doenet-Sync-Hash: 9da34cb150e7aa1e
 
 
 <figure> 
-<graph name="g1" grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
+<graph name="alg_19_6_1_g1" grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
     <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   $pi $pf

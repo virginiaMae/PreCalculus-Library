@@ -117,7 +117,7 @@ Version 2: undefined answer, randomized points
   <p><mathInput name="userP2"><label>Enter the location of the second given point: <m>(x_2, y_2) = </m></label></mathInput></p>
 
 <figure>  
-<graph name="g1" grid="1 1">
+<graph name="alg_8_1_5_g1" grid="1 1">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <point name="dragPoint1">$userP1

@@ -189,7 +189,7 @@ About the problem: Determine sin(A + B) given cos(A) and cos(B). Graphing tool p
                         </m>-coordinate?
                     </feedback>
 
-                    <graph>
+                    <graph name="doc_r1YdKc_g1">
                         <point
                             name="p1"
                             styleNumber="2"
@@ -297,7 +297,7 @@ About the problem: Determine sin(A + B) given cos(A) and cos(B). Graphing tool p
                             y
                         </m>-coordinate?
                     </feedback>
-                    <graph>
+                    <graph name="doc_r1YdKc_g2">
                         <point
                             name="p1"
                             styleNumber="2"

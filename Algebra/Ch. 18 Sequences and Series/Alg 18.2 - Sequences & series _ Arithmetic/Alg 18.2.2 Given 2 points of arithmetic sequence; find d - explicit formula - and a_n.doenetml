@@ -161,9 +161,9 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   </p>
   <p><mathInput name="graph_x_n" bindValueTo="$user_a_n" ><label>Check <m>a_{$n} = </m></label></mathInput></p>
 
-<conditionalContent>
+<conditionalContent name="alg_18_2_2_aFp7jQ_c1">
   <case condition="$d > 0">
-<graph xmin="-5" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">
+<graph name="alg_18_2_2_aFp7jQ_g1" xmin="-5" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">
    <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   $graphFunc
@@ -186,7 +186,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   </case>
 
 <case condition="$d &lt; 0">
-  <graph xmin="-5" xmax="$xmax2" ymin="$ymin2" ymax="$ymax2">
+  <graph name="alg_18_2_2_aFp7jQ_g2" xmin="-5" xmax="$xmax2" ymin="$ymin2" ymax="$ymax2">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
     $graphFunc
@@ -294,7 +294,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   <p><mathInput name="graph_x_n" prefill="$x_n" disabled><label>Check <m>a_{$n} = </m></label></mathInput></p>
 
 
-<graph xmin="-5" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">
+<graph name="alg_18_2_2_aFp7jQ_g3" xmin="-5" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">
     <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>Two given sequence points are each graphed as a $sample.styleDescriptionWithNoun. Furthermore, a sequence of points are shown that trace out a straight line as defined by the general expression you provided. This line passes through the two given sequence points. The value you provided for sequence number 12 does lie on this straight line.</description>
   <point layer="2" styleNumber="2" labelPosition="lowerright">($a, $userValue1)

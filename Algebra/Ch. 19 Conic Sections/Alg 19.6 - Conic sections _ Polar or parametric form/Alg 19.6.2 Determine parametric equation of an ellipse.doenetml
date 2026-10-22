@@ -152,7 +152,7 @@ $p2 at time <m>t = $t2</m>, $p3 at time <m>t = $t3</m>, before returning to $p0 
 
 
 <figure> 
-<graph name="g1" grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
+<graph name="alg_19_6_2_g1" grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
     <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
     $p0 $p1 $p2 $p3

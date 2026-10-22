@@ -113,7 +113,7 @@ Doenet-Sync-Hash: f4d16bb448b4593b
     <p><mathInput name="graphP1" bindValueTo="$user_P1" ><label>Check points of intersection: <m>P_1 = </m></label></mathInput><mathInput name="graphP2" bindValueTo="$user_P2" ><label>, <m>P_2 = </m></label></mathInput></p>
 
 <figure> 
-<graph name="g1" ymin="-7" ymax="7" xmin="-7" xmax="7">
+<graph name="alg_19_5_4_g1" ymin="-7" ymax="7" xmin="-7" xmax="7">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <circle name="circ" radius="sqrt($userRSq)" fixed="true" />
@@ -137,7 +137,7 @@ Doenet-Sync-Hash: f4d16bb448b4593b
 <solution>
 <p><m>P_1 = $sol1</m>, <m>P_2 = $sol2</m>. Note that points can be entered in either order.</p>
  
-<graph name="gsol" grid="1 1" ymin="-7" ymax="7" xmin="-7" xmax="7">
+<graph name="alg_19_5_4_gsol" grid="1 1" ymin="-7" ymax="7" xmin="-7" xmax="7">
   $circle $line $p1 $p2
 </graph>
 </solution>

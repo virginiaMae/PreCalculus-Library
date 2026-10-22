@@ -123,7 +123,7 @@ About the problem: Determine tan(2theta)) given tan(theta) and Q2&#x2D;Q3. Graph
 
 
 <figure> 
-<graph name="g1">
+<graph name="trig_4_1_4_g1">
   <shortDescription>This interactive sketch starts with a default triangle until specific information is supplied. Complete input fields and then view disclosure triangle below the sketch to see results </shortDescription>
   <description>$description</description>
     <point name="p1" styleNumber="2" coords="($zeroFixed,$zeroFixed)" />

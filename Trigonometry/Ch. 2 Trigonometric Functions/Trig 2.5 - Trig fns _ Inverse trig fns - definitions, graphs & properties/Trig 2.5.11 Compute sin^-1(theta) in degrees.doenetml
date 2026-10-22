@@ -65,7 +65,7 @@ About the problem: Student computes the inverse sine of a given value (ranging t
   <feedback condition="$correct2">$correctFeedback</feedback>
 
   <feedback condition="$notInRange"><p>Recall that the range of the function <m>y = \sin^{-1}(x)</m> is <math>[-pi/2, pi/2]</math> (or, in degrees, <m>[-90^{\circ}, 90^{\circ}]</m>).</p>
-  <graph size="small" xmin="-2" xmax="2" ymin="-pi" ymax="pi">
+  <graph name="trig_2_5_11_g1" size="small" xmin="-2" xmax="2" ymin="-pi" ymax="pi">
     <function>arcsin(x)</function>
     <line fixed="true" styleNumber="6">y = pi/2</line>
     <line fixed="true" styleNumber="6">y = -pi/2</line>

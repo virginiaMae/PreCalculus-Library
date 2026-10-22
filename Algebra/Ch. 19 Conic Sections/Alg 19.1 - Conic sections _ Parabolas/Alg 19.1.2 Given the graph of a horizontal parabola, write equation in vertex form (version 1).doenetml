@@ -23,7 +23,7 @@ Doenet-Sync-Hash: f9e1a896dfd63973
 <p>Enter the equation of the parabola graphed below, using the vertex form <me>x = a(y - k)^2 + h</me></p>
 
 <figure>
-<graph grid="1 1" xmin="-9" xmax="9" ymin="-9" ymax="9">
+<graph name="alg_19_1_2_g1" grid="1 1" xmin="-9" xmax="9" ymin="-9" ymax="9">
   <shortDescription>Graph of a Horizontal parabola. Please see the disclosure triangle below the graph for additional details.</shortDescription>
   
   <description>

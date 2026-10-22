@@ -62,7 +62,7 @@ About the problem: This problem requires the student to use the Law of Sines to 
 <!-- /testing -->
 
 <figure>
-<graph name="g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="$b + 3" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
+<graph name="trig_3_3_5_g1" size="medium" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="$b + 3" ymin="-3" ymax="$pB.y + 3" identicalAxisScales="true">
     <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
   <description>A sketch of the given triangle.
     The lower-left corner of the triangle is point A which contains angle <m>A = $angleA.degrees</m> degrees. Angle C is in the lower-right corner and is unknown. The apex of the triangle contains angle B which is labeled $angleB.degrees degrees. Side length "a" occurs opposite angle A, side length "b" occurs opposite angle B and is labelled <m>b = $bn</m> and side length "c" occurs opposite angle C.</description>

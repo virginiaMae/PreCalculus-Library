@@ -102,7 +102,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 
 <figure>  
-<graph name="g1">
+<graph name="alg_8_2_2_g1">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <line name="line1" through="$P1 $P2">
@@ -226,7 +226,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   </li>
   <li><p>We can graph our solution to check our answer:</p>
     <figure>
-    <graph xmin="-1" xmax="19" ymin="-1" ymax="19">
+    <graph name="alg_8_2_2_g2" xmin="-1" xmax="19" ymin="-1" ymax="19">
       <shortDescription>Two perpendicular intersecting lines on a coordinate plane. See disclosure triangle below the graph for further details.</shortDescription>
       <description>A $line1.styleDescriptionWithNoun, with a steep positive slope passes through two points located at $P1 and $P2. A $line2.styleDescriptionWithNoun, with a shallow negative slope passes through two points located at $P3 and $P4. The two lines cross eachother at right angles, and a right angle symbol is shown at their point of intersection.</description>
       <line name="line1" through="$P1 $P2">

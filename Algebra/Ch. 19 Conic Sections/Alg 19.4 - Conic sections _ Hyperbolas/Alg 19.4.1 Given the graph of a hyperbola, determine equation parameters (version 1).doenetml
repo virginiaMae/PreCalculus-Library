@@ -38,7 +38,7 @@ Doenet-Sync-Hash: 32d26b9c273d3d61
 enter the values of <m>h</m>, <m>k</m>, <m>a</m>, and <m>b</m>.</p>
 
   <figure>
-  <graph grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
+  <graph name="alg_19_4_1_g1" grid="1 1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4">
     <shortDescription>Graph of a hyperbola opening vertically. Please see the disclosure triangle below the graph for additional details.</shortDescription>
       <description>
         A hyperbola opening vertically with center at <m>($h, $k)</m>. 

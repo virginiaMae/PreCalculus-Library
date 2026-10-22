@@ -71,7 +71,7 @@ greater-than-or-equal-to.
 
 <p>Given the graph below, write the inequality it represents.</p>
 
-  <graph grid="1 1" fixed>
+  <graph name="doc_oq6ywX_g1" grid="1 1" fixed>
     <shortDescription>Graph of the given inequality. See disclosure triangle below the graph for additional information</shortDescription>
     <description>A $line.styleDescription boundary line for a shaded region passes through two points located at $xIntPoint and $yIntPoint. The region $regionLocationSol is shaded.</description>
     $line $xIntPoint $yIntPoint

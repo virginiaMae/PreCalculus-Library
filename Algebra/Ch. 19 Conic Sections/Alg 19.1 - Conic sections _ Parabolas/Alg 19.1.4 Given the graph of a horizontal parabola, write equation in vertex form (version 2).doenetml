@@ -36,7 +36,7 @@ Doenet-Sync-Hash: 86d1c35cce11c4de
 <p>Enter the equation of the parabola graphed below, using the vertex form <me>x = a(y - k)^2 + h</me></p>
 
 <figure>
-  <graph xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true">
+  <graph name="alg_19_1_4_g1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true">
     <shortDescription>Graph of a horizontal parabola. Please see the disclosure triangle below the graph for additional details.</shortDescription>
     
     <description>

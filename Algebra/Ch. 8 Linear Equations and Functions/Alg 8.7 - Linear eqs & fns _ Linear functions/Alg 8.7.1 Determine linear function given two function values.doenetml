@@ -205,7 +205,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
 
 <p>We can check by graphing:</p>
   <figure>
-  <graph grid="true" xmin="-15" ymin="-15" xmax="15" ymax="15">
+  <graph name="alg_8_7_1_g1" grid="true" xmin="-15" ymin="-15" xmax="15" ymax="15">
     <description>A line with negative slope is shown passing through two points on a coordinate grid. The left-most point is $knownPoint.styleDescription and is located at <m>(-9,8)</m>. Above and to the right, the second point is $yIntDemo.styleDescription and is located at <m>(6,-7)</m>. The line is labeled with the equation <m>y = -x - 1</m></description>
     <function fixed="true" applyStyleToLabel="true" labelPosition="upperleft">-x - 1
       <label><m>f(x) = -x-1</m></label>

@@ -91,7 +91,7 @@ A graphing tool is provided to help visualize the geometry of the problem, and a
   </setup>
 
 <figure>
-<graph>
+<graph name="alg_6_4_5_g1">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   $miFunction
@@ -141,7 +141,7 @@ A graphing tool is provided to help visualize the geometry of the problem, and a
 <ul>
   <li>First, although it's not required to solve the problem, it's always helpful to graph the function to get a sense of its behavior:
 <figure>
-  <graph>
+  <graph name="alg_6_4_5_g2">
     <shortDescription>Graph of a decreasing rational function. See disclosure triangle below the graph for more details.</shortDescription>
     <description>A $f.styleDescription rational function is shown. The function is decreasing from left to right throughout its domain. There is a $asymptote.styleDescriptionWithNoun at <m>x = -$b</m> that represents the vertical asymptote of the function. If one zooms out, near the vertical asymptote at <m>x = -$b</m>, the function appears to continue to extend upwards and to the left indefinitely without ever crossing the asymptote. Back again to a normal view, the function proceeds vertically downward to the right of the vertical asymptote, crosses the y-axis at <m>y = $yInt</m>, and curves down and toward the x-axis in the positive x-direction. If one zooms out on the graph, in the positive x-direction the curve appears to continue indefinitely downward and to the right in this manner without ever crossing the x-axis or reaching the y-value of 0.</description>
     $f

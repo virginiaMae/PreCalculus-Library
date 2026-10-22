@@ -37,7 +37,7 @@ Doenet-Sync-Hash: 43ad6e6befa2f77e
 
 
 <figure>
-<graph name="g1" displayXAxis="false" displayYAxis="false" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true">
+<graph name="alg_19_3_2_g1" displayXAxis="false" displayYAxis="false" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true">
   <shortDescription name="shortD">Graph of the given ellipse. See disclosure triangle below the graph for more details</shortDescription>
   <description name="description">An ellipse and four $phr.styleDescription points are shown. Two of the points are located at the left and right sides of the widest portion of the ellipse. The left point is located at $phl and the right point is located at $phr. Two of the points are located at the top and bottom of the tallest portion of the ellipse. The top point is located at $pvt and the bottom point is located at $pvb.</description>
   <point name="phr" styleNumber="5" labelPosition="upperright">($h + $a, $k)
@@ -122,7 +122,7 @@ Doenet-Sync-Hash: 43ad6e6befa2f77e
 <ul>
 <li>From the given graph, we locate the center <m>(h, k)</m> at <m>($h, $k)</m> by taking the halfway point between the two points along the horizontal axis to determine <m>h</m>, and along the vertical axis to determine <m>k</m>.
   <figure>
-  <graph name="g2" displayXAxis="false" displayYAxis="false" xmin="$ref5" xmax="$ref6" ymin="$ref7" ymax="$ref8" identicalAxisScales="true" size="small">
+  <graph name="alg_19_3_2_g2" displayXAxis="false" displayYAxis="false" xmin="$ref5" xmax="$ref6" ymin="$ref7" ymax="$ref8" identicalAxisScales="true" size="small">
       <shortDescription name="shortD">Graph of the given ellipse. See disclosure triangle below the graph for more details</shortDescription>
     <description>$description Two lines representing the horizontal and vertical axes are also shown, a horizontal axis passing through the left and right points and a vertical axis passing through the top and bottom points. A $center.styleDescriptionWithNoun at the intersection of the two axes is located at $center.</description>
     $ellipse $phl $phr $pvt $pvb
@@ -137,7 +137,7 @@ Doenet-Sync-Hash: 43ad6e6befa2f77e
 </li>
 <li>In this problem, since we are given the intersection points of the ellipse and the horizontal axis, we can take half the distance between these two intersection points as our <m>a</m> value. Here, <m>a = $a</m>.
   <figure>
-   <graph extend="$g2" name="g3">
+   <graph extend="$alg_19_3_2_g2" name="alg_19_3_2_g3">
      <description>$description A $hor.styleDescriptionWithNoun is drawn from the center point to the right perimeter point and is labelled <m>a = $a</m>.</description>
      <lineSegment name="hor" endpoints="$center ($h + $a, $k)" styleNumber="2" layer="2">
        <label><m>a = $a</m></label>
@@ -148,7 +148,7 @@ Doenet-Sync-Hash: 43ad6e6befa2f77e
     </figure>
 </li>
 <li>In this problem, since we are given the intersection points of the ellipse and the vertical axis, we can take half the distance between these two intersection points as our <m>b</m> value. Here, <m>b = $b</m>.
-   <graph extend="$g3" name="g4">
+   <graph extend="$alg_19_3_2_g3" name="alg_19_3_2_g4">
      <description>$description A $ver.styleDescriptionWithNoun is drawn from the center point to the top perimeter point and is labelled <m>b = $b</m>.</description>
      <lineSegment name="ver" endpoints="$center ($h, $k + $b)" styleNumber="3" layer="2">
        <label><m>b = $b</m></label>

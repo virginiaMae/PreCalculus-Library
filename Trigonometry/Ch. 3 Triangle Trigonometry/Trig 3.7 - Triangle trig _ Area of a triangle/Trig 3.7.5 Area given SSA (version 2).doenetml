@@ -62,7 +62,7 @@ Version 2: there are always 2 solutions; this is given in the problem statement
 **********************************************-->
 
 <figure>
-<graph name="g1"  fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="13" ymin="-2" ymax="9" identicalAxisScales="true">  
+<graph name="trig_3_7_5_g1"  fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="13" ymin="-2" ymax="9" identicalAxisScales="true">  
     <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
   <description>An unscaled sketch of a general triangle is shown, with no dimensions labeled.
     The lower-left corner of the triangle is point A which contains the angle A. Angle C is in the lower-right corner. The apex of the triangle contains the angle B. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A, side length "b" is the base of the triangle, and side length "c" occurs opposite angle C. Finally, a perpendicular line, or altitude, is drawn from the apex to the base of the triangle. Since the apex at B is between points A and C, the altitude terminates within the extents of the base of the triangle.</description>
@@ -98,7 +98,7 @@ Version 2: there are always 2 solutions; this is given in the problem statement
 <p><mathInput name="userA1" disabled="$ans1.creditAchieved = 1"><label><alert>Answer 1:</alert> <m>A_1 = </m></label></mathInput>square units</p>
 
 <figure>
-<graph name="g2" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="13" ymin="-2" ymax="9" identicalAxisScales="true">
+<graph name="trig_3_7_5_g2" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="13" ymin="-2" ymax="9" identicalAxisScales="true">
   <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
   <description>An unscaled sketch of a general triangle is shown, with no dimensions labeled.
     The lower-left corner of the triangle is point A which contains the angle A. Angle C is in the lower-right corner, and is greater than 90 degrees.  The apex of the triangle contains the angle B. In this case, the apex extends out farther to the right than the base, giving the entire triangle a rightward slanting shape. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A, side length "b" is the base of the triangle, and side length "c" occurs opposite angle C. Finally, a perpendicular line, or altitude, is drawn from the apex to the elevation of the base of the triangle. Since the triangle slants to the right, the perpendicular line terminates outside the extent of the base of the triangle.</description>

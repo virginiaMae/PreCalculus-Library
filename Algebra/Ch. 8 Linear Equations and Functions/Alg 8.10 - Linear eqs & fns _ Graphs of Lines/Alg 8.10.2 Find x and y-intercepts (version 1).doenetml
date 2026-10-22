@@ -129,7 +129,7 @@ The "Worked Example" can be hidden from view by commenting out the <hint> portio
   <p>Enter proposed <m>y</m>-intercept: <m>\bigg( 0, </m> <mathInput name="graphYInt" bindValueTo="$userYInt" /><m>\bigg)</m></p>
 
 <figure> 
-<graph name="g1">
+<graph name="alg_8_10_2_g1">
   <shortDescription>This interactive graph starts blank until information is supplied. Complete input fields and then view disclosure triangle below the graph to see results </shortDescription>
   <description>$description</description>
   <point name="p1" coords="($userXInt, 0)" fixed="true" styleNumber="5">
@@ -206,7 +206,7 @@ The <m>y</m>-intercept is located at <m>(0,-4)</m></li>
 
 <p>We can check by graphing:</p>
   <figure>
-  <graph grid="true" xmin="-6" xmax="6" ymin="-6" ymax="6" size="small">
+  <graph name="alg_8_10_2_g2" grid="true" xmin="-6" xmax="6" ymin="-6" ymax="6" size="small">
     <description>A line with positive slope is shown passing through two points on a coordinate grid. The left-most point is the y-intercept and is located at <m>(0,-4)</m>. Above and to the right, the second point is the x-intercept and is located at <m>(\frac{5}{3},0)</m>.</description>
     <line fixed="true">12x - 5y = 20</line>
     <point name="xIntDemo" fixed="true" styleNumber="2">(5/3,0)

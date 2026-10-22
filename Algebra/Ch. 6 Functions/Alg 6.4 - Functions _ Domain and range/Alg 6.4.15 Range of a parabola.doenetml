@@ -75,7 +75,7 @@ About the problem: Compute the range of a parabola. Intervals may be entered usi
   <m>f(x) = <math name="fFormula" simplify="numbersPreserveOrder" extend="$f.formula" /></m>
 
   <figure>
-<graph  showNavigation="false" showBorder="false">
+<graph name="alg_6_4_15_g1"  showNavigation="false" showBorder="false">
   <shortDescription>A parabola opening $upDown. See disclosure triangle below the graph for more details.</shortDescription>
   <description>A quadratic function which opens $upDown with equation <m>f(x) =  $fFormula</m>. The function has a $minMax at $vertex</description>
       $f
@@ -146,7 +146,7 @@ About the problem: Compute the range of a parabola. Intervals may be entered usi
 
 
   <figure>
-  <graph showNavigation="false">
+  <graph name="alg_6_4_15_g2" showNavigation="false">
     <shortDescription>A quartic function opening upward. See disclosure triangle below the graph for more details.</shortDescription>
   <description>A quartic function which opens upward with equation <m>f(x) =  $fFormula</m>. The function has a minimum at $vertex</description>
       $f

@@ -30,7 +30,7 @@ Doenet-Sync-Hash: a4b412979c3ab707
 
 <p>Enter the equation of the parabola graphed below, using the vertex form <m>x = a(y - k)^2 + h</m>.</p>
 
-  <graph xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true">
+  <graph name="doc_jUAkhy_g1" xmin="$ref1" xmax="$ref2" ymin="$ref3" ymax="$ref4" identicalAxisScales="true">
     <curve variable="t">($a t^2 + $h, t + $k)</curve>
     <point name="p2" styleNumber="5">($h + $a, $k - $c)</point>
     <label anchor="($p2.x + 0.5, $p2.y)" positionFromAnchor="right">$p2.coords</label>

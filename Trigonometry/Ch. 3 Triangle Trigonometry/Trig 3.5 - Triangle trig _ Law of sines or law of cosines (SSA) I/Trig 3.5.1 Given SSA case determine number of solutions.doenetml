@@ -85,7 +85,7 @@ Answers are fill&#x2D;in the blank with an approximate decimal value. Partial cr
 
 
 <figure>
-<graph name="g1" size="small" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="13" ymin="-2" ymax="9" identicalAxisScales="true">
+<graph name="trig_3_5_1_g1" size="small" fixAxes="true" displayXAxis="false" displayYAxis="false" xmin="-3" xmax="13" ymin="-2" ymax="9" identicalAxisScales="true">
   <shortDescription>Please view disclosure triangle below the graph to see details</shortDescription>
   <description>An unscaled sketch of a general triangle is shown, with no dimensions labeled.
     The lower-left corner of the triangle is point A which contains the angle A. The unknown Angle C is in the lower-right corner. The apex of the triangle contains the unknown angle B. The sides of the triangle are labeled as follows: side length "a" occurs opposite angle A, side length "b" is the base of the triangle, and side length "c" occurs opposite angle C.</description>
