@@ -93,7 +93,19 @@ to date with the library:
 python3 scripts/leap_sync.py "../LEAP/All Banks 10-22-2026.json"           # report only
 python3 scripts/leap_sync.py "../LEAP/All Banks 10-22-2026.json" --write   # writes "... synced.json"
 # 3. import "All Banks 10-22-2026 synced.json" into LEAP
+# 4. delete the old copies of the imported banks in LEAP (the report lists them)
 ```
+
+- **Only changed banks are imported.** LEAP's import adds banks rather than
+  replacing them. So the synced file holds only the banks whose content
+  changed, each labeled with the sync date, e.g.
+  `Alg 1.1 - Algebra of real numbers / Properties (synced 10-23-2026)`.
+  - The old copies must then be deleted in LEAP by hand.
+  - A bank whose label has no sync date yet is always included, so the first
+    dated sync replaces every bank.
+  - `--all-banks` includes every bank regardless.
+  - If a bank shows up twice in an export, the report flags it so the
+    leftover copy can be deleted.
 
 - **What it changes.** For each bank question linked to a library activity,
   the question's content is replaced with the library source. The

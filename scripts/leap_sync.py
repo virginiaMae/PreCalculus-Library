@@ -11,6 +11,13 @@ Workflow: pull/push the library first, export a fresh bank from LEAP, run
 this, then import the "... synced.json" it writes next to the export. The
 export itself is never modified.
 
+LEAP's import adds banks instead of replacing them, so the synced file holds
+only the banks whose content changed, each labeled with today's date
+("Alg 1.1 - ... (synced 10-23-2026)"). After importing, delete the old copy
+of each of those banks in LEAP -- the report lists their labels. A bank whose
+label has no sync date yet is always included (that makes the first dated
+sync a full replacement); --all-banks includes every bank.
+
 leap-map.json (repo root, edit by hand) links each bank question label to a
 library activity by its Doenet-Sync-ID. Labels the script hasn't seen are
 mapped automatically by problem number (e.g. "Alg 1.1.1") and added on
@@ -33,6 +40,7 @@ is reported as a CONFLICT and kept, unless named with --force.
 
 import argparse
 import collections
+import datetime
 import difflib
 import hashlib
 import json
@@ -56,6 +64,13 @@ DRAFT_RE = re.compile(
 ANSWER_TAG_RE = re.compile(r"<answer\b[^>]*>")
 MAX_ATTEMPTS_RE = re.compile(r'\s*maxNumAttempts="[^"]*"')
 VARIANT_CONTROL_RE = re.compile(r'<variantControl\b[^>]*\bnumVariants="(\d+)"')
+# " (synced 10-23-2026)" at the end of a bank label
+SYNC_DATE_RE = re.compile(r"\s*\(synced \d{2}-\d{2}-\d{4}\)$")
+
+
+def base_label(label):
+    """A bank label without its sync date."""
+    return SYNC_DATE_RE.sub("", label)
 
 
 def problem_number(name):
@@ -171,6 +186,8 @@ def main():
     parser.add_argument("--force", action="append", default=[], metavar="LABEL",
                         help="overwrite this question even if it was edited in LEAP (repeatable)")
     parser.add_argument("--out", help="output path (default: '<export> synced.json')")
+    parser.add_argument("--all-banks", action="store_true",
+                        help="put every bank in the synced file, not just the changed ones")
     args = parser.parse_args()
 
     export_path = os.path.abspath(args.export)
@@ -195,8 +212,10 @@ def main():
     conflicts, variant_notes, stale_ids = [], [], set()
     mapped_ids = set()
 
-    for bank in banks:
-        is_la = bank["label"].startswith(LA_PREFIX)
+    changed_banks = set()   # indexes into banks
+    for bank_index, bank in enumerate(banks):
+        bank_name = base_label(bank["label"])
+        is_la = bank_name.startswith(LA_PREFIX)
         for q in bank["questions"]:
             label = q["label"]
             # New labels, and ones still waiting for a library activity, are
@@ -230,7 +249,7 @@ def main():
             else:
                 lib = library[cid]
                 new_content = la_transform(lib["body"]) if is_la else lib["body"]
-            slot = f"{bank['label']} || {label}"
+            slot = f"{bank_name} || {label}"
             seen = state.setdefault(slot, [])
             current = norm_hash(q["content"])
 
@@ -248,7 +267,8 @@ def main():
             else:
                 q["content"] = new_content
                 counts["updated"] += 1
-                changed[bank["label"]].append(label)
+                changed[bank_name].append(label)
+                changed_banks.add(bank_index)
 
             cap = lib["variant_cap"]
             want = cap and json.dumps(list(range(1, cap + 1)), separators=(",", ":"))
@@ -256,9 +276,27 @@ def main():
                 if args.variants == "match":
                     q["variant_indexes"] = want
                     counts["variant_indexes set"] += 1
+                    changed_banks.add(bank_index)
                 elif not is_la:
                     have = len(json.loads(q["variant_indexes"]))
                     variant_notes.append(f"{label}: bank lists {have}, <variantControl> says {cap}")
+
+    today = datetime.date.today().strftime("%m-%d-%Y")
+    undated = {i for i, b in enumerate(banks) if not SYNC_DATE_RE.search(b["label"])}
+    to_import = sorted(changed_banks | undated if not args.all_banks else range(len(banks)))
+    old_labels = [banks[i]["label"] for i in to_import]
+    for i in to_import:
+        banks[i]["label"] = f"{base_label(banks[i]['label'])} (synced {today})"
+    # An exact copy of a bank already going in would only import twice.
+    seen_banks, unique = set(), []
+    for i in to_import:
+        key = json.dumps(banks[i], sort_keys=True)
+        if key not in seen_banks:
+            seen_banks.add(key)
+            unique.append(i)
+    to_import = unique
+    dup_names = collections.Counter(base_label(b["label"]) for b in banks)
+    dup_names = sorted(n for n, k in dup_names.items() if k > 1)
 
     # ---- report ----
     print(f"Library: {len(library)} activities.  Bank: {len(banks)} banks, "
@@ -312,14 +350,36 @@ def main():
         print(f"\n{len(unmapped_numbered)} numbered bank questions have no library activity yet "
               f"(see LEAP/missing-from-library-checklist.md).")
 
+    if dup_names:
+        print(f"\n=== Banks that appear more than once in the export ({len(dup_names)}) ===")
+        print("  An old copy wasn't deleted after an import. Delete the older copy in LEAP and re-export.")
+        for n in dup_names:
+            print(f"  {n}")
+
+    print(f"\n=== Import: {len(to_import)} of {len(banks)} banks, labeled \"(synced {today})\" ===")
+    if not to_import:
+        print("  Nothing changed -- nothing to import.")
+    else:
+        if undated - changed_banks and not args.all_banks:
+            print(f"  ({len(undated - changed_banks)} of them only because their label has no sync date yet)")
+        if len(set(old_labels)) == len({b for b in (base_label(b["label"]) for b in banks)}):
+            print("  After importing, delete every old bank in LEAP (all of them are replaced).")
+        else:
+            print("  After importing, delete these old banks in LEAP:")
+            for l in sorted(set(old_labels)):
+                print(f"    {l}")
+
     if not args.write:
         print("\nReport only -- rerun with --write to save the synced bank.")
         return
-    with open(out_path, "w", encoding="utf-8") as f:
-        f.write(dump_like_leap(banks))
     save_json(MAP_PATH, leap_map)
     save_json(state_path, state)
-    print(f"\nWrote {out_path}\nImport that file into LEAP.")
+    if not to_import:
+        print("\nSaved leap-map.json and sync state; no bank file written.")
+        return
+    with open(out_path, "w", encoding="utf-8") as f:
+        f.write(dump_like_leap([banks[i] for i in to_import]))
+    print(f"\nWrote {out_path}\nImport that file into LEAP, then delete the old banks as listed above.")
 
 
 if __name__ == "__main__":
