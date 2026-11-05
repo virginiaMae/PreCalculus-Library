@@ -1,56 +1,80 @@
 <!-- Doenet-Sync
 Doenet-Sync-ID: 7qsHmLSXGQ8CLThakz6C68
 Doenet-Sync-Version: 0.7.28
-Doenet-Sync-NumVariants: 1
-Doenet-Sync-Hash: f55ac88d403a3551
+Doenet-Sync-NumVariants: 26
+Doenet-Sync-Hash: a96ea37ece1c3bb3
 -->
+<!--************************************************************
+Author: Derived from WebWorK open problem library
+Reviewed/Remixed by: Virginia Mae
 
-<question><title />
+About the problem: Divide two rational expressions and simplify. Only simplified expressions are accepted, with a feedback telling the user to simplify further if the answer is mathematically correct but unsimplified. 
+A <givenAnswer> is provided. The parameterization of the original WebWorK problem was modified to include exponents in the denominator of the top fraction that are greater than 1. 26 variants were checked by hand; comment out the <variantControl> specification if more variants are desired.
+
+WebWorK source code is copied & commented out at the bottom of the document.
+*************************************************************-->
+
+<variantControl numVariants="26"/>
+<question><title/>
 <setup>
-  <!-- Unrecognized pattern: my ( $f1stu, $f2stu ) = @{$student} -->
-  <!-- Unrecognized pattern: my ( $f1, $f2 ) = @{$correct} -->
-  <!-- Unrecognized pattern: return [1,1] -->
-  <!-- Unrecognized pattern: $ansHash->setMessage(2,"When dividing by a fraction, you need to multiply by its reciprocal") -->
-  <!-- Unrecognized pattern: return [0,0] -->
-  <!-- Unrecognized pattern: $ansHash->setMessage(2,"Simplify your answer further") -->
-  <!-- Unrecognized pattern: return [0,0] -->
-  <!-- Unrecognized pattern: } else {
-            return [0,0] -->
-  <!-- Unrecognized pattern: }
-    }
-  ) -->
-  <selectFromSequence name="a" from="3" to="9" step="2"/>
-  <selectFromSequence name="b" from="2" to="8" step="2"/>
-  <selectFromSequence name="n" from="2" to="9"/>
-  <math name="nm1">$n - 1</math>
-  <math name="fraction">\frac{\displaystyle \frac{$a}{x} }{ \displaystyle \frac{$b}{x^{$n}} }</math>
-  <math name="num" simplify="numbersPreserveOrder"><conditionalContent>
-    <case condition="$a = 3 && $b == 6">x^$nm1</case>
-    <case condition="$a = 9 && $b == 6">3 * x^$nm1</case>
-    <else>$a * x^$nm1</else>
-  </conditionalContent></math>
-  <math name="den" simplify="numbersPreserveOrder"><conditionalContent>
-    <case condition="$a = 3 && $b == 6">2</case>
-    <case condition="$a = 9 && $b == 6">2</case>
-    <else>$b</else>
-  </conditionalContent></math>
-  <math name="numbogus" simplify="numbersPreserveOrder">$a * $b</math>
-  <math name="denbogus" simplify="numbersPreserveOrder">x^($n+1)</math>
-  <!-- Unknown function MultiAnswer -->
-  
-  <math name="showfraction"><conditionalContent>
-    <case condition="($f1 = $f1stu && $f2 == $f2stu) and $f1 == $f1stu and $f2 == $f2stu and $numbogus==$f1stu || $denbogus==$f2stu and $f1*$f2stu==$f1stu*$f2 and $displayMode eq 'TeX'"></case>
-    <case condition="($f1 = $f1stu && $f2 == $f2stu) and $f1 == $f1stu and $f2 == $f2stu and $numbogus==$f1stu || $denbogus==$f2stu and $f1*$f2stu==$f1stu*$f2 and else"></case>
-  </conditionalContent></math>
+<selectFromSequence name="a" from="3" to="9" step="2"/>
+<selectFromSequence name="b" from="2" to="8" step="2"/>
+<selectFromSequence name="n" from="2" to="9"/>
+<selectFromSequence name="d" from="1" to="$n - 1"/>
+<number name="nmd">$n - $d</number>
+<math name="denTop" simplify>x^$d</math>
+<math name="expr">$a/$denTop/($b/(x^$n))</math>
+<math name="finalX" simplify>x^$nmd</math>
+<math name="sol" simplify>
+  <conditionalContent>
+    <case condition="$a = 3 and $b = 6">$finalX/2</case>
+    <case condition="$a = 9 and $b = 6">3 $finalX/2</case>
+    <else>$a $finalX/$b</else>
+  </conditionalContent>
+</math>
+<math name="sol2">
+  <conditionalContent>
+    <case condition="$a = 3 and $b = 6">(1/2) $finalX</case>
+    <case condition="$a = 9 and $b = 6">(3/2) $finalX</case>
+    <else>($a/$b) $finalX</else>
+  </conditionalContent>
+</math>
 </setup>
 
-<p>Perform the indicated operations.Express your answer in reduced form.</p>
-<p>$showfraction</p>
-<answer matchPartial><award><when>$mi1 = $multians</when></award></answer>
+<!-- testing -->
+<!-- <p>a = $a</p>
+<p>b = $b</p>
+<p>n = $n</p>
+<p>d = $d</p>
+<p>expr = $expr</p>
+<p>sol = $sol</p>
+<p>sol2 = $sol2</p> -->
+<!-- testing -->
+  
+
+<p>Perform the indicated operations. Express your answer in reduced form.</p>
+
+<p><answer name="ans1">
+  <mathInput name="userAns">
+    <label><m>\displaystyle{$expr} = </m></label>
+  </mathInput>
+  <award name="correct" credit="1" symbolicEquality>$sol</award>
+  <award name="correct2" credit="1" symbolicEquality>$sol2</award>
+  <award name="needsSimplify" credit="0">$sol</award>
+  <award name="bogus" credit="0">$a$b/(x^($n + $d))</award>
+</answer></p>
+
+<feedback name="noSimplify" condition="$needsSimplify">Simplify your answer further</feedback>
+<feedback name="reminder" condition="$bogus">When dividing by a fraction, you need to multiply by its reciprocal</feedback>
+
+<givenAnswer>
+<p><m>\displaystyle{$expr}\; </m><m> = $sol</m></p>
+</givenAnswer>
+  
 </question>
-<solution><p><alert> SOLUTION </alert></p>
-<p>We have<me> \frac{\displaystyle \frac{$a}{x} }{ \displaystyle \frac{$b}{x^{$n}} } =   \frac{$a}{x}\cdot \frac{x^{$n}}{$b} =   \frac{$num}{$den}. </me></p>
-</solution>
+
+
+
 
 <!-- Generated from this WeBWorK problem: -->
 <!--
@@ -225,3 +249,57 @@ Context()->normalStrings;
 ENDDOCUMENT();
 
 -->
+
+
+
+
+
+
+
+<!-- <question><title />
+<setup> -->
+  <!-- Unrecognized pattern: my ( $f1stu, $f2stu ) = @{$student} -->
+  <!-- Unrecognized pattern: my ( $f1, $f2 ) = @{$correct} -->
+  <!-- Unrecognized pattern: return [1,1] -->
+  <!-- Unrecognized pattern: $ansHash->setMessage(2,"When dividing by a fraction, you need to multiply by its reciprocal") -->
+  <!-- Unrecognized pattern: return [0,0] -->
+  <!-- Unrecognized pattern: $ansHash->setMessage(2,"Simplify your answer further") -->
+  <!-- Unrecognized pattern: return [0,0] -->
+  <!-- Unrecognized pattern: } else {
+            return [0,0] -->
+  <!-- Unrecognized pattern: }
+    }
+  ) -->
+  <!-- <selectFromSequence name="a" from="3" to="9" step="2"/>
+  <selectFromSequence name="b" from="2" to="8" step="2"/>
+  <selectFromSequence name="n" from="2" to="9"/>
+  <math name="nm1">$n - 1</math>
+  <math name="fraction">\frac{\displaystyle \frac{$a}{x} }{ \displaystyle \frac{$b}{x^{$n}} }</math>
+  <math name="num" simplify="numbersPreserveOrder"><conditionalContent>
+    <case condition="$a = 3 && $b == 6">x^$nm1</case>
+    <case condition="$a = 9 && $b == 6">3 * x^$nm1</case>
+    <else>$a * x^$nm1</else>
+  </conditionalContent></math>
+  <math name="den" simplify="numbersPreserveOrder"><conditionalContent>
+    <case condition="$a = 3 && $b == 6">2</case>
+    <case condition="$a = 9 && $b == 6">2</case>
+    <else>$b</else>
+  </conditionalContent></math>
+  <math name="numbogus" simplify="numbersPreserveOrder">$a * $b</math>
+  <math name="denbogus" simplify="numbersPreserveOrder">x^($n+1)</math> -->
+  <!-- Unknown function MultiAnswer -->
+  
+  <!-- <math name="showfraction"><conditionalContent>
+    <case condition="($f1 = $f1stu && $f2 == $f2stu) and $f1 == $f1stu and $f2 == $f2stu and $numbogus==$f1stu || $denbogus==$f2stu and $f1*$f2stu==$f1stu*$f2 and $displayMode eq 'TeX'"></case>
+    <case condition="($f1 = $f1stu && $f2 == $f2stu) and $f1 == $f1stu and $f2 == $f2stu and $numbogus==$f1stu || $denbogus==$f2stu and $f1*$f2stu==$f1stu*$f2 and else"></case>
+  </conditionalContent></math>
+</setup>
+
+<p>Perform the indicated operations.Express your answer in reduced form.</p>
+<p>$showfraction</p>
+<answer matchPartial><award><when>$mi1 = $multians</when></award></answer>
+</question>
+<solution><p><alert> SOLUTION </alert></p>
+<p>We have<me> \frac{\displaystyle \frac{$a}{x} }{ \displaystyle \frac{$b}{x^{$n}} } =   \frac{$a}{x}\cdot \frac{x^{$n}}{$b} =   \frac{$num}{$den}. </me></p>
+</solution> -->
+

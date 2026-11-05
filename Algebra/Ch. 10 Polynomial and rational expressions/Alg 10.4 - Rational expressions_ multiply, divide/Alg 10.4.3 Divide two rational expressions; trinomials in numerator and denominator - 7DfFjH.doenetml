@@ -2,7 +2,7 @@
 Doenet-Sync-ID: 7DfFjHZuyQH3nWWyeKrXAa
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 26
-Doenet-Sync-Hash: dd118cbccf0bca21
+Doenet-Sync-Hash: 66745dd4e0cd84d7
 -->
 
 <!--************************************************************
@@ -13,33 +13,54 @@ About the problem: Divide two rational expressions and simplify.
  Users must factor 4 quadratic trinomial terms and cancel repeated 
  binomial factors in the numerator and denominator.
 A <givenAnswer> is presented.
+Parameterization upgraded from the original WebWorK problem, whose answer
+ numerator was always (2x+1)(2x-1): every factor is now random. Two different
+ non-monic factors (2x±1, 2x±3, ... 3x±5) form the answer's numerator, and four
+ constants with different sizes and random signs give the monic factors, so
+ nothing cancels except the intended (x+a) and (x+b), and every quadratic is a
+ true trinomial.
 WebWorK source code is copied & commented out at the bottom of the document.
 *************************************************************-->
 <variantControl numVariants="26"/>
 <question><title />
 <setup>
-  <selectFromSequence name="a" from="1" to="4"/>
-  <selectFromSequence name="b" from="1" to="2"/>
-  <selectFromSequence name="c" from="3" to="4"/>
-  <selectFromSequence name="d" from="1" to="4"/>
-  <math name="b1" simplify="numbersPreserveOrder">1+2*$a</math>
-  <math name="c1" simplify="numbersPreserveOrder">$a</math>
-  <math name="b2" simplify="numbersPreserveOrder">-$b+$c</math>
-  <math name="c2" simplify="numbersPreserveOrder">$b*$c</math>
-  <math name="b3" simplify="numbersPreserveOrder">$a+$d</math>
-  <math name="c3" simplify="numbersPreserveOrder">$a*$d</math>
-  <math name="b4" simplify="numbersPreserveOrder">2*$b+1</math>
-  <math name="c4" simplify="numbersPreserveOrder">$b</math>
-  <math name="ans1" simplify="numbersPreserveOrder">(2*x+1)*(2*x-1)</math>
-  <math name="ans2" simplify="numbersPreserveOrder">(x+$c)*(x+$d)</math>
+  <!-- (lin1)(x+a)/((x+b)(x+c)) ÷ (x+a)(x+d)/((x+b)(lin2)) = (lin1)(lin2)/((x+c)(x+d)) -->
 
-  <!-- \[\frac{2 x^2+$b1 x+$c1}{x^2+$b2 x-$c2}\div
-\frac{x^2+$b3 x+$c3}{2 x^2-$b4 x+$c4}\]  -->
-  <me name="expr">\frac{<math simplify="numbersPreserveOrder"> 2x^2+$b1 x+$c1</math>}
-  {<math simplify="numbersPreserveOrder">x^2+$b2 x-$c2</math>}\div
-  \frac{<math simplify="numbersPreserveOrder">x^2+$b3 x+$c3</math>}
-  {<math simplify="numbersPreserveOrder">2x^2-$b4 x+$c4</math>}</me>
+  <!-- Two different linear factors for the answer's numerator. Each has
+       leading coefficient 2 or 3 and a constant that shares no factor with it,
+       so they can't cancel with a monic factor and their trinomials always
+       have a middle term. -->
+  <select name="lin" numToSelect="2">
+    2x+1 2x-1 2x+3 2x-3 2x+5 2x-5 3x+1 3x-1 3x+2 3x-2 3x+4 3x-4 3x+5 3x-5
+  </select>
+
+  <!-- Four constants with different sizes and random signs. Different sizes
+       mean no two monic factors are equal (no extra cancellation) or opposite
+       (no x^2 - k^2 without a middle term). -->
+  <selectFromSequence name="mag" from="1" to="6" numToSelect="4"/>
+  <selectFromSequence name="sgn" from="0" to="1" numToSelect="4" withReplacement/>
+  <number name="a">(-1)^($sgn[1]) * $mag[1]</number>
+  <number name="b">(-1)^($sgn[2]) * $mag[2]</number>
+  <number name="c">(-1)^($sgn[3]) * $mag[3]</number>
+  <number name="d">(-1)^($sgn[4]) * $mag[4]</number>
+
+  <!-- The four trinomials students factor -->
+  <math name="q1" expand>($lin[1])(x+$a)</math>
+  <math name="q2" expand>(x+$b)(x+$c)</math>
+  <math name="q3" expand>(x+$a)(x+$d)</math>
+  <math name="q4" expand>(x+$b)($lin[2])</math>
+
+  <math name="ans1" simplify="numbersPreserveOrder">($lin[1])($lin[2])</math>
+  <math name="ans2" simplify="numbersPreserveOrder">(x+$c)(x+$d)</math>
+
+  <me name="expr">\frac{$q1}{$q2} \div \frac{$q3}{$q4}</me>
 </setup>
+
+<!-- testing -->
+<!-- <p>lin = $lin, a = $a, b = $b, c = $c, d = $d</p>
+<p>q1 = $q1, q2 = $q2, q3 = $q3, q4 = $q4</p>
+<p>ans1 = $ans1, ans2 = $ans2</p> -->
+<!-- testing -->
 
 
 
