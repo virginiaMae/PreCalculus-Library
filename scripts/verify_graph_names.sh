@@ -7,12 +7,12 @@
 #   scripts/verify_graph_names.sh path/to/a.doenetml ...
 #
 # Needs a built DoenetML checkout (wasm + node_modules); defaults to the fork
-# in "DoenetML Batch Conversion". Override with DOENETML_DIR=/path/to/DoenetML.
+# in "DoenetML-fork". Override with DOENETML_DIR=/path/to/DoenetML.
 # The test file is copied in for the run and always removed afterwards.
 # Batches of 25 keep the vitest worker from running out of memory.
 set -e
 REPO="${0:A:h:h}"
-DOENETML_DIR="${DOENETML_DIR:-$REPO/../DoenetML Batch Conversion/DoenetML}"
+DOENETML_DIR="${DOENETML_DIR:-$REPO/../DoenetML-fork/DoenetML}"
 WORKER="$DOENETML_DIR/packages/doenetml-worker-javascript"
 TEST="$WORKER/src/test/verifyGraphNames.test.ts"
 [[ -f "$DOENETML_DIR/packages/doenetml-worker-rust/lib-js-wasm-binding/pkg/lib_doenetml_worker_bg.wasm" ]] \

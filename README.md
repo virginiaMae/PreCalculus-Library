@@ -153,7 +153,7 @@ python3 scripts/doenet_push.py --all
   blocks that hold a graph.
 - It's safe to rerun: graphs that already carry their file's prefix are skipped.
 - `verify_graph_names.sh` needs a built DoenetML checkout. It uses the fork in
-  `../DoenetML Batch Conversion/DoenetML` unless you set `DOENETML_DIR`.
+  `../DoenetML-fork/DoenetML` unless you set `DOENETML_DIR`.
 - The check runs each changed file before and after the rename, and flags:
   - graph ids that are still shared or fall back to `_id_N`
   - new errors or warnings
