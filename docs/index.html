@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PreCalculus Library Catalog</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1d2330; --muted: #5b6474; --line: #dde1e8; --soft: #f4f6f9;
+    --accent: #1f5fae; --chip: #e8eef8; --warn: #8a4b00; --warn-bg: #fff3e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171c; --fg: #e6e9ee; --muted: #a2aab7; --line: #2d333d; --soft: #1b1f26;
+      --accent: #7fb0f0; --chip: #23314a; --warn: #ffc47a; --warn-bg: #3a2a12;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); }
+  header, main { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+  header { padding-top: 24px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .meta { color: var(--muted); margin: 0 0 16px; }
+  a { color: var(--accent); }
+  [role=tablist] { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-top: 8px; }
+  [role=tab] { font: inherit; background: none; border: 1px solid transparent; border-bottom: none; padding: 8px 16px;
+    border-radius: 6px 6px 0 0; color: var(--muted); cursor: pointer; margin-bottom: -1px; }
+  [role=tab][aria-selected=true] { color: var(--fg); border-color: var(--line); background: var(--bg); font-weight: 600; }
+  .filters { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; padding: 16px 0 8px; }
+  .filters label { display: flex; flex-direction: column; font-size: .85rem; color: var(--muted); gap: 4px; }
+  .filters label.check { flex-direction: row; align-items: center; color: var(--fg); font-size: .95rem; }
+  input[type=search], select { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); }
+  input[type=search] { width: 280px; }
+  .count { color: var(--muted); margin: 4px 0 12px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+  thead th { position: sticky; top: 0; background: var(--soft); font-size: .85rem; color: var(--muted); z-index: 1; }
+  tr.group th { background: var(--soft); font-size: .95rem; color: var(--fg); padding-top: 14px; }
+  .code { font-weight: 600; white-space: nowrap; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { background: var(--chip); border-radius: 10px; padding: 1px 8px; font-size: .8rem; white-space: nowrap; }
+  .flag { background: var(--warn-bg); color: var(--warn); border-radius: 10px; padding: 1px 8px; font-size: .8rem; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .links a { margin-right: 8px; white-space: nowrap; }
+  details summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
+  h2.week { font-size: 1.15rem; margin: 32px 0 0; padding-bottom: 4px; border-bottom: 2px solid var(--line); }
+  h3.assignment { font-size: 1rem; margin: 18px 0 6px; }
+  ul.pool { margin: 6px 0; padding-left: 20px; }
+  ul.pool li { margin: 2px 0; }
+  td.num:first-child { width: 4.5em; white-space: nowrap; }
+  .about { max-width: 760px; }
+  .about code { background: var(--soft); padding: 1px 4px; border-radius: 4px; }
+  footer { max-width: 1280px; margin: 32px auto; padding: 0 20px; color: var(--muted); font-size: .85rem; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<header>
+  <h1>PreCalculus Library Catalog</h1>
+  <p class="meta" id="meta">Loading…</p>
+  <div role="tablist" aria-label="Views">
+    <button role="tab" id="tab-problems" aria-controls="view-problems" aria-selected="true">Problems</button>
+    <button role="tab" id="tab-assignments" aria-controls="view-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+    <button role="tab" id="tab-about" aria-controls="view-about" aria-selected="false" tabindex="-1">About</button>
+  </div>
+</header>
+
+<main>
+  <section role="tabpanel" id="view-problems" aria-labelledby="tab-problems">
+    <div class="filters">
+      <label>Search <input type="search" id="q" placeholder="Code, title, bank or assignment"></label>
+      <label>Course <select id="course"><option value="">All courses</option></select></label>
+      <label>Used in <select id="used">
+        <option value="">Any</option><option value="*">Any course offering</option><option value="-">No assignment</option>
+      </select></label>
+      <label>LEAP <select id="leap">
+        <option value="">Any</option><option value="yes">In a LEAP bank</option><option value="no">Not in a LEAP bank</option>
+      </select></label>
+      <label class="check"><input type="checkbox" id="drafts"> Show drafts</label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <table>
+      <caption class="visually-hidden">Library problems, grouped by chapter</caption>
+      <thead><tr>
+        <th scope="col">Problem</th><th scope="col">Links</th><th scope="col">Version</th>
+        <th scope="col" class="num">Variants</th><th scope="col">LEAP banks</th>
+        <th scope="col">Used in</th><th scope="col">Notes</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <section role="tabpanel" id="view-assignments" aria-labelledby="tab-assignments" hidden>
+    <div class="filters">
+      <label>Course offering <select id="offering"></select></label>
+    </div>
+    <div id="assignments"></div>
+  </section>
+
+  <section role="tabpanel" id="view-about" aria-labelledby="tab-about" hidden>
+    <div class="about">
+      <h2>Where this comes from</h2>
+      <p>This page is rebuilt from the
+        <a href="https://github.com/virginiaMae/PreCalculus-Library">PreCalculus-Library</a> repository by
+        <code>scripts/build_catalog.py</code>. Nothing on it is edited by hand. To change what it shows,
+        change the source and rebuild.</p>
+      <ul>
+        <li><strong>Problems</strong>: one per <code>.doenetml</code> file in <code>Algebra/</code>,
+          <code>Trigonometry/</code> and <code>Probability/</code>, kept in step with doenet.org by
+          <code>doenet_pull.py</code> / <code>doenet_push.py</code>.</li>
+        <li><strong>LEAP banks</strong>: from a LEAP question-bank export (<code>catalog/leap-banks.json</code>),
+          matched to problems through <code>leap-map.json</code>. Banks starting “LA -” are limited-attempt copies.</li>
+        <li><strong>Used in</strong>: from <code>catalog/assignments/&lt;course offering&gt;.csv</code>, one
+          file per course offering, listing the problems each LEAP assignment uses. “Random” means LEAP
+          picks some problems from a pool: the problems listed under it, or a whole library section.</li>
+        <li><strong>Notes</strong>: from <code>catalog/notes.csv</code>, kept by hand, one row per problem.</li>
+      </ul>
+      <p>“Doenet” opens the problem on doenet.org; “Source” opens its DoenetML in the repository.</p>
+    </div>
+  </section>
+</main>
+<footer id="footer"></footer>
+
+<script>
+(async function () {
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  let data;
+  try {
+    data = await (await fetch("catalog.json", { cache: "no-cache" })).json();
+  } catch (e) {
+    $("meta").textContent = "Could not load catalog.json.";
+    return;
+  }
+  const problems = data.problems;
+  const byId = Object.fromEntries(problems.map((p) => [p.id, p]));
+  const offerings = Object.keys(data.offerings);
+  const live = problems.filter((p) => !p.draft);
+
+  $("meta").textContent = `${live.length} problems · ${live.filter((p) => p.banks.length).length} in LEAP banks · ` +
+    `${live.filter((p) => p.usedIn.length).length} used in ${offerings.length} course offering${offerings.length === 1 ? "" : "s"} · ` +
+    `built ${data.built}`;
+  $("footer").textContent = `LEAP bank snapshot: ${data.leapSnapshot || "none"}.`;
+
+  for (const c of data.courses) $("course").add(new Option(c, c));
+  for (const o of offerings) {
+    $("used").add(new Option(o, o));
+    $("offering").add(new Option(o, o));
+  }
+
+  // ---- tabs ----
+  const tabs = [...document.querySelectorAll("[role=tab]")];
+  function select(tab) {
+    for (const t of tabs) {
+      const on = t === tab;
+      t.setAttribute("aria-selected", on);
+      t.tabIndex = on ? 0 : -1;
+      $(t.getAttribute("aria-controls")).hidden = !on;
+    }
+    history.replaceState(null, "", "#" + tab.id.slice(4));
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => select(t));
+    t.addEventListener("keydown", (e) => {
+      const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; select(n); n.focus(); }
+    });
+  });
+  const start = tabs.find((t) => "#" + t.id.slice(4) === location.hash);
+  if (start) select(start);
+
+  // ---- problems ----
+  const chips = (items, cls = "chip") => items.length
+    ? `<div class="chips">${items.map((x) => `<span class="${cls}">${esc(x)}</span>`).join("")}</div>` : "";
+
+  function problemRow(p) {
+    const banks = p.banks.length
+      ? `<details><summary>${p.banks.length} bank${p.banks.length === 1 ? "" : "s"}</summary>${chips(p.banks)}</details>`
+      : `<span class="muted">none</span>`;
+    const used = p.usedIn.length ? chips(p.usedIn.map((u) => `${u.offering}: ${u.assignment}${u.random ? " (random)" : ""}`)) : `<span class="muted">—</span>`;
+    const flags = [];
+    if (p.draft) flags.push("draft");
+    if (p.limitedAttempts) flags.push("limited attempts");
+    if (!String(p.version).startsWith("0.7")) flags.push("DoenetML " + p.version);
+    const notes = [p.accessibility && `<div><strong>Accessibility:</strong> ${esc(p.accessibility)}</div>`,
+      p.notes && `<div>${esc(p.notes)}</div>`].filter(Boolean).join("");
+    return `<tr>
+      <td><span class="code">${esc(p.code)}</span> ${esc(p.title)} ${chips(flags, "flag")}</td>
+      <td class="links"><a href="${esc(p.doenet)}">Doenet</a><a href="${esc(p.source)}">Source</a></td>
+      <td>${esc(p.version)}</td>
+      <td class="num">${p.variants ?? ""}</td>
+      <td>${banks}</td>
+      <td>${used}</td>
+      <td>${notes}</td>
+    </tr>`;
+  }
+
+  function renderProblems() {
+    const q = $("q").value.trim().toLowerCase();
+    const course = $("course").value, used = $("used").value, leap = $("leap").value, drafts = $("drafts").checked;
+    const shown = problems.filter((p) => {
+      if (!drafts && p.draft) return false;
+      if (course && p.course !== course) return false;
+      if (leap === "yes" && !p.banks.length) return false;
+      if (leap === "no" && p.banks.length) return false;
+      if (used === "*" && !p.usedIn.length) return false;
+      if (used === "-" && p.usedIn.length) return false;
+      if (used && used !== "*" && used !== "-" && !p.usedIn.some((u) => u.offering === used)) return false;
+      if (q) {
+        const hay = [p.code, p.title, p.chapter, p.section, p.notes, p.accessibility, ...p.banks,
+          ...p.usedIn.map((u) => u.offering + " " + u.assignment)].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+    let html = "", group = null;
+    for (const p of shown) {
+      const g = `${p.course} · ${p.chapter || "(no chapter)"}`;
+      if (g !== group) { group = g; html += `<tr class="group"><th colspan="7" scope="colgroup">${esc(g)}</th></tr>`; }
+      html += problemRow(p);
+    }
+    $("rows").innerHTML = html;
+    $("count").textContent = `Showing ${shown.length} of ${drafts ? problems.length : live.length} problems`;
+  }
+  for (const id of ["q", "course", "used", "leap", "drafts"]) $(id).addEventListener("input", renderProblems);
+  renderProblems();
+
+  // ---- assignments ----
+  const problemCell = (item) => {
+    const p = byId[item.id];
+    return p ? `<span class="code">${esc(p.code)}</span> ${esc(p.title)}`
+      : `${esc(item.code)} <span class="flag">not in the library</span>`;
+  };
+  const linkCell = (item) => {
+    const p = byId[item.id];
+    return p ? `<a href="${esc(p.doenet)}">Doenet</a><a href="${esc(p.source)}">Source</a>` : "";
+  };
+  const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+
+  function slotRows(slot) {
+    const random = slot.choose < slot.pool.length || slot.section;
+    if (!random) {
+      return slot.pool.map((item) => `<tr><td class="num">${esc(slot.label)}</td><td>${problemCell(item)}</td><td class="links">${linkCell(item)}</td></tr>`).join("");
+    }
+    const from = slot.section ? `all of ${esc(slot.section)} (${slot.pool.length})` : `${slot.pool.length} problems`;
+    const list = slot.pool.map((item) => `<li>${problemCell(item)} <span class="links">${linkCell(item)}</span></li>`).join("");
+    return `<tr><td class="num">${esc(slot.label)}</td><td colspan="2">
+      <span class="flag">random</span> ${plural(slot.choose, "problem")} chosen from ${from}
+      <details><summary>Show the pool</summary><ul class="pool">${list || "<li class=muted>empty</li>"}</ul></details></td></tr>`;
+  }
+
+  function renderAssignments() {
+    const o = $("offering").value;
+    if (!o) {
+      $("assignments").innerHTML = `<p class="muted">No course offerings yet. Add a CSV to <code>catalog/assignments/</code> and rebuild.</p>`;
+      return;
+    }
+    const off = data.offerings[o];
+    let html = `<p class="muted">${esc(off.title)} · ${plural(off.assignments.length, "assignment")}</p>`, group = null;
+    for (const a of off.assignments) {
+      if (a.group !== group) { group = a.group; if (group) html += `<h2 class="week">${esc(group)}</h2>`; }
+      const count = a.slots.reduce((n, s) => n + s.choose, 0);
+      html += `<h3 class="assignment">${esc(a.assignment)} <span class="muted">(${plural(count, "problem")})</span></h3>
+        <table><thead><tr><th scope="col" class="num">#</th><th scope="col">Problem</th><th scope="col">Links</th></tr></thead>
+        <tbody>${a.slots.map(slotRows).join("")}</tbody></table>`;
+    }
+    $("assignments").innerHTML = html;
+  }
+  $("offering").addEventListener("input", renderAssignments);
+  renderAssignments();
+})();
+</script>
+</body>
+</html>

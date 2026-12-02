@@ -133,6 +133,22 @@ python3 scripts/leap_sync.py "../LEAP/All Banks 10-22-2026.json" --write   # wri
   them in LEAP) and bank questions with no library activity yet. Those are
   tracked in `../LEAP/missing-from-library-checklist.md`.
 
+## Problem catalog
+
+<https://virginiamae.github.io/PreCalculus-Library/> lists every problem
+with its doenet.org and source links, its LEAP banks, the course assignments
+that use it, and hand-kept notes. GitHub Pages serves it from `docs/`, and
+`scripts/build_catalog.py` regenerates it; never edit `docs/` by hand. Its
+inputs are in `catalog/` (see `catalog/README.md`). To update it:
+
+```
+# after pulling from doenet.org, and after each LEAP import:
+python3 scripts/build_catalog.py --leap-export "../LEAP/All Banks <date>.json"
+# after editing catalog/assignments/*.csv or catalog/notes.csv:
+python3 scripts/build_catalog.py
+git add catalog docs && git commit -m "Rebuild catalog" && git push
+```
+
 ## Unique graph names
 
 A page that shows several DoenetML documents at once, like a LEAP assignment,

@@ -1,0 +1,2361 @@
+{
+ "source": "All Banks 10-28-2026 (2).json",
+ "banks": {
+  "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves": [
+   "Trig 2.10.1 Determine amplitude of a*sin(x) from the graph",
+   "Trig 2.10.10 Find A, B, D given the graph of A cos(Bx) + D",
+   "Trig 2.10.11 Find A, B, D given the graph of A sin(Bx) + D; A < 0",
+   "Trig 2.10.12 Find A, B, D given the graph of A cos(Bx) + D; A < 0",
+   "Trig 2.10.13a Find A, B, D given sinusoidal graph with either sine or cosine allowed; A > 0",
+   "Trig 2.10.13b Find A, B, D given sinusoidal graph with either sine or cosine allowed; A > 0 (version 1)",
+   "Trig 2.10.14a Find A, B, D given sinusoidal graph with either sine or cosine allowed; A < 0",
+   "Trig 2.10.14b Find A, B, D given sinusoidal graph with either sine or cosine allowed; A < 0",
+   "Trig 2.10.2 Determine amplitude of a*cos(x) from the graph",
+   "Trig 2.10.3 Determine amplitude of a*sin(x) + b from the graph",
+   "Trig 2.10.4 Determine amplitude of a*cos(x) + b from the graph",
+   "Trig 2.10.5 Find amplitude and vertical shift of sine function from the graph",
+   "Trig 2.10.6 Find amplitude and vertical shift of cosine function from the graph",
+   "Trig 2.10.7 Find wavelength and amplitude of a sine function from the graph",
+   "Trig 2.10.8 Find wavelength and amplitude of a cosine function from the graph",
+   "Trig 2.10.9 Find A, B, D given the graph of A sin(Bx) + D"
+  ],
+  "Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves": [
+   "Trig 2.10.15 Determine wavelength given the equation of a sine wave",
+   "Trig 2.10.16 Determine wavelength given the equation of a cosine wave",
+   "Trig 2.10.17a Determine equation given graph of a general sinusoidal function",
+   "Trig 2.10.17b Determine equation given graph of a general sinusoidal function",
+   "Trig 2.10.17c Determine equation given graph of a general sinusoidal function",
+   "Trig 2.10.17d Determine equation given graph of a general sinusoidal function",
+   "Trig 2.10.18 Find the phase shift of a sine graph given equation",
+   "Trig 2.10.19 Find the phase shift of a cosine graph given equation",
+   "Trig 2.10.20 Find phase shift given graph of a sine wave",
+   "Trig 2.10.21 Find phase shift given graph of a cosine wave",
+   "Trig 2.10.22 Multiple choice; determine vertical shift of a sine wave given equation",
+   "Trig 2.10.23 Multiple choice; determine period given equation",
+   "Trig 2.10.24 Multiple choice; determine phase shift given equation",
+   "Trig 2.10.25 Write equation of a cosine function given verbal description",
+   "Trig 2.10.26 Given equation of a sine function, determine the amplitude and period",
+   "Trig 2.10.27 Given equation of a sine function, determine vertical shift and phase shift"
+  ],
+  "Arithmetic": [
+   "1. Reduce a numerical fraction with common factors (version 1)",
+   "2. Reduce a numerical fraction with common factors (version 2)",
+   "3. Multiply fractions",
+   "4. Divide fractions",
+   "5. Add fractions then simplify",
+   "6. Subtract fractions then simplify"
+  ],
+  "Geometry": [
+   "1. Calculate the surface area of a sphere",
+   "2. Calculate the volume of a sphere",
+   "3. Calculate the volume of a cylinder",
+   "4. Calculate the volume of a cone",
+   "5. Calculate the volume of a pyramid with square base",
+   "6. Calculate the area of a trapezoid",
+   "Similar triangles; find missing length (version 1)"
+  ],
+  "Unit Circle Quiz": [
+   "Multiple choice; cos of an angle in degrees (no widget)",
+   "Multiple choice; cos of angle in radians (no widget)",
+   "Multiple choice; sin of an angle in degrees (no widget)",
+   "Multiple choice; sin of an angle in radians (no widget)"
+  ],
+  "Trig Function Quiz": [
+   "1. Sin of a large or negative angle in radians (no widget)",
+   "2. Cos of a large or negative angle in radians (no widget)",
+   "3. Sin of a large or negative angle in degrees (no widget)",
+   "4. Cos of a large or negative angle in degrees (no widget)"
+  ],
+  "1151 Video Lessons": [
+   "LEAP How-To",
+   "Video 1.5 and Trig 2.7.6",
+   "Video 3.5a and Trig 4.2.1",
+   "Video Lesson 1.1 and Trig 3.1.22",
+   "Video Lesson 1.5 and Trig 2.7.7",
+   "Video Lesson 1.6a and Trig 3.1.6",
+   "Video Lesson 1.6b and Trig 3.1.14",
+   "Video Lesson 1.7 and Trig 3.1.20",
+   "Video Lesson 2.2 and Trig 2.10.1",
+   "Video Lesson 2.3a and Trig 2.10.7",
+   "Video Lesson 2.3b and Trig 2.10.12",
+   "Video Lesson 2.5 and a worked example",
+   "Video Lesson 3.1a and example Trig 2.5.11",
+   "Video Lesson 3.1b and Trig 2.5.10",
+   "Video Lesson 3.2a and example Trig 2.7.24",
+   "Video Lesson 3.2b and Trig 2.5.15",
+   "Video Lesson 3.3 and Trig 2.2.1",
+   "Video Lesson 3.4 and Trig 2.6.1",
+   "Video Lesson 3.5b and Trig 4.2.9",
+   "Video Lesson 3.6a and example version of Trig 4.2.15",
+   "Video Lesson 3.7 and example of Trig 4.1.3",
+   "Video Lesson 4.1 and Trig 3.3.1",
+   "Video Lesson 4.4 and Example Trig 3.7.3",
+   "Video Lesson 5.1 and Trig 5.1.1 Example",
+   "Video Lesson 5.3 and Trig 5.4.4 example",
+   "Video Lesson 5.4 and Trig 5.4.8 example",
+   "Video Lesson 6.1 and Alg 19.2.2",
+   "Video Lesson 6.2 and Alg 19.3.2 example",
+   "Video Lesson 6.3 and Alg 19.1.1",
+   "Video Lesson 6.5 and Alg 19.1.7",
+   "Video Lesson 7.1a and Alg 13.1.7 example",
+   "Video Lesson 7.1b and Alg 13.1.3",
+   "Video Lesson 7.2 and Alg 13.1.10 example",
+   "Video Lesson 8.1 and Alg 18.1.4",
+   "Video Lesson 8.2 and Alg 18.4.4",
+   "Video Lesson 8.3 and Alg 18.2.6"
+  ],
+  "1031 Video Lessons": [
+   "Video Lesson 1.3 and Alg 10.6.3",
+   "Video Lesson 1.5 and Alg 10.5.7",
+   "Video Lesson 1.8 and Alg 3.2.11",
+   "Video Lesson 2.2 and Alg 18.1.1",
+   "Video Lesson 2.3 and Alg 18.2.2",
+   "Video Lesson 2.4 and Alg 18.5.1",
+   "Video Lesson 2.7 and Prob 4.3.1",
+   "Video Lesson 2.8 and Prob 1.5.1",
+   "Video Lesson 4.1 and Alg 8.8.2",
+   "Video Lesson 4.10 and Alg 8.3.1",
+   "Video Lesson 4.2 and Alg 8.11.1",
+   "Video Lesson 6.4 and 17.10.2",
+   "Video Lesson 7.1 and Alg 13.1.1",
+   "Video Lesson P1.5 and Prob 1.1.1",
+   "Video Lesson P2.6 and Prob 1.3.1"
+  ],
+  "Testing": [
+   "10 fill-in blanks",
+   "10-choices",
+   "5 math blanks",
+   "Alg 10.6.3* Factor rational expression; binomial terms cancel",
+   "Question 1",
+   "Revised Trig 2.10.7",
+   "Trig 2.10.7 test 1"
+  ],
+  "1271 Ch. 1 Preview Activities": [
+   "Algebra Review",
+   "Exponentials & Logarithms Review",
+   "Preview Activity 1.1.1",
+   "Preview Activity 1.2.1",
+   "Preview Activity 1.2.2* Ex 1",
+   "Preview Activity 1.2.2* Ex 2",
+   "Preview Activity 1.2.3* Ex 1",
+   "Preview Activity 1.2.3* Ex 2",
+   "Preview Activity 1.2.3* Ex 3",
+   "Preview Activity 1.3.1",
+   "Preview Activity 1.4.1",
+   "Preview Activity 1.5.1",
+   "Preview Activity 1.6.1",
+   "Preview Activity 1.7.1",
+   "Preview Activity 1.8.1",
+   "Trigonometry Review"
+  ],
+  "Active Calculus I:  Chapter 1: Preview Activities": [
+   "Preview  Activity 3.1.1",
+   "Preview Activity 1.1.1",
+   "Preview Activity 1.2.1",
+   "Preview Activity 1.3.1",
+   "Preview Activity 1.4.1",
+   "Preview Activity 1.5.1",
+   "Preview Activity 1.6.1",
+   "Preview Activity 1.7.1",
+   "Preview Activity 1.8.1",
+   "Preview Activity 2.1.1",
+   "Preview Activity 2.2.1",
+   "Preview Activity 2.3.1",
+   "Preview Activity 2.4.1",
+   "Preview Activity 2.5.1",
+   "Preview Activity 2.6.1",
+   "Preview Activity 2.7.1",
+   "Preview Activity 2.8.1",
+   "Preview Activity 3.1.2* Second Derivative Review",
+   "Preview Activity 3.3.1",
+   "Preview Activity 3.4.1",
+   "Preview Activity 3.5.1",
+   "Preview Activity 3.5.2* Practice modeling with mathematics",
+   "Preview Activity 4.1.1",
+   "Preview Activity 4.2.1",
+   "Preview Activity 4.3.1",
+   "Preview Activity 4.3.2* Definite integral geometry practice",
+   "Preview Activity 4.4.1",
+   "Preview Activity 4.4.2* Antiderivative Practice",
+   "Preview Activity 5.1.1",
+   "Preview Activity 5.2.1",
+   "Preview Activity 5.3.1",
+   "Preview Activity 5.3.2* Practice finding indefinite integrals using substitution",
+   "Preview Activity 5.4.1",
+   "Preview Activity 5.5.1",
+   "Preview Activity 5.6.1"
+  ],
+  "Active Calculus I: Chapter 1: Additional Content": [
+   "1.1 Algebra Review",
+   "1.1 Exponentials & Logarithms Review",
+   "1.1 Trigonometry Review",
+   "1.4 Matching",
+   "1.4 Sketch derivative of a cubic",
+   "1.7 Absolute Value Derivative",
+   "1.7 Continuity activity piecewise function",
+   "1.7 Differentiability of a piecewise function",
+   "1.7 Differentiability/Continuity concept check",
+   "1.8 Tangent Line Interpretation",
+   "2.3 Practicing with the Correct Rules",
+   "2.3 Product and quotient rule, conceptually",
+   "2.4 Applied Practice - derivatives of trig functions",
+   "2.4 Practice - products and quotients of trig functions",
+   "2.8 LHopitals practice",
+   "3.1 Derivative Tests Practice",
+   "4.2 underOver",
+   "4.3 velocity application",
+   "Derivative behavior based on graph",
+   "Graphical Limits"
+  ],
+  "Active Calculus I: Chapter 1: Activities": [
+   "Activity 1.1.2",
+   "Activity 1.1.3",
+   "Activity 1.2.2",
+   "Activity 1.5.2",
+   "Activity 1.5.3",
+   "Activity 1.6.2",
+   "Activity 1.7.2",
+   "Activity 1.7.4",
+   "Activity 2.1.3",
+   "Activity 2.1.4",
+   "Activity 2.5.4",
+   "Activity 2.6.2",
+   "Activity 2.7.3",
+   "Activity 2.7.4",
+   "Activity 2.8.3",
+   "Activity 3.1.2",
+   "Activity 3.1.3",
+   "Activity 3.4.2",
+   "Activity 3.4.3",
+   "Activity 3.4.6* Fence",
+   "Activity 3.5.2",
+   "Activity 3.5.3",
+   "Activity 4.1.2",
+   "Activity 4.1.4",
+   "Activity 4.2.2",
+   "Activity 4.2.4",
+   "Activity 4.3.2",
+   "Activity 4.3.3",
+   "Activity 4.4.3",
+   "Activity 4.4.4",
+   "Activity 5.1.3",
+   "Activity 5.1.4",
+   "Activity 5.2.2",
+   "Activity 5.2.4",
+   "Activity 5.3.5* U-sub strategy",
+   "Activity 5.3.6* Practice with u-substitution",
+   "Activity 5.4.5* Mixed practice Integration By Parts",
+   "Activity 5.6.3"
+  ],
+  "1271 Ch. 2 Preview Activities": [],
+  "Alg 10.6* - Problems for HW 1.3 pool": [
+   "Alg 10.6.11* Factor rational expression; constant GCF in numerator, all terms positive",
+   "Alg 10.6.12* Factor rational expression; numerator has GCF of x, all positive terms",
+   "Alg 10.6.3* Factor rational expression; binomial terms cancel",
+   "Alg 10.6.6* Factor rational expression; GCF of x in denominator",
+   "Alg 10.6.7* Factor rational expression; denominator is a difference of squares"
+  ],
+  "HW 6.1 Pool": [
+   "Alg 17.2.1 Evaluate base-10 logarithms",
+   "Alg 17.2.13 Log base-10 of a decimal fraction",
+   "Alg 17.2.6 Log base-10 of a fraction, powers of 10",
+   "Alg 17.2.7 Log base-10 of 10^n",
+   "Alg 17.2.8 Simplify the sum of two logarithms using properties",
+   "Alg 17.4.5 Solve for x, given log_10 (x) = -m"
+  ],
+  "17.2b Laws of Logs and Exponents Quiz": [
+   "Alg 17.2.17 Laws of Exponents and Logarithms quiz"
+  ],
+  "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves": [
+   "Trig 2.10.1 Determine amplitude of a*sin(x) from the graph",
+   "Trig 2.10.10 Find A, B, D given the graph of A cos(Bx) + D",
+   "Trig 2.10.11 Find A, B, D given the graph of A sin(Bx) + D; A < 0",
+   "Trig 2.10.12 Find A, B, D given the graph of A cos(Bx) + D; A < 0",
+   "Trig 2.10.13a Find A, B, D given sinusoidal graph with either sine or cosine allowed; A > 0",
+   "Trig 2.10.13b Find A, B, D given sinusoidal graph with either sine or cosine allowed; A > 0 (version 1)",
+   "Trig 2.10.14a Find A, B, D given sinusoidal graph with either sine or cosine allowed; A < 0",
+   "Trig 2.10.14b Find A, B, D given sinusoidal graph with either sine or cosine allowed; A < 0",
+   "Trig 2.10.2 Determine amplitude of a*cos(x) from the graph",
+   "Trig 2.10.3 Determine amplitude of a*sin(x) + b from the graph",
+   "Trig 2.10.4 Determine amplitude of a*cos(x) + b from the graph",
+   "Trig 2.10.5 Find amplitude and vertical shift of sine function from the graph",
+   "Trig 2.10.6 Find amplitude and vertical shift of cosine function from the graph",
+   "Trig 2.10.7 Find wavelength and amplitude of a sine function from the graph",
+   "Trig 2.10.8 Find wavelength and amplitude of a cosine function from the graph",
+   "Trig 2.10.9 Find A, B, D given the graph of A sin(Bx) + D"
+  ],
+  "LA - Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves": [
+   "Trig 2.10.15 Determine wavelength given the equation of a sine wave",
+   "Trig 2.10.16 Determine wavelength given the equation of a cosine wave",
+   "Trig 2.10.17a Determine equation given graph of a general sinusoidal function",
+   "Trig 2.10.17b Determine equation given graph of a general sinusoidal function",
+   "Trig 2.10.17c Determine equation given graph of a general sinusoidal function",
+   "Trig 2.10.17d Determine equation given graph of a general sinusoidal function",
+   "Trig 2.10.18 Find the phase shift of a sine graph given equation",
+   "Trig 2.10.19 Find the phase shift of a cosine graph given equation",
+   "Trig 2.10.20 Find phase shift given graph of a sine wave",
+   "Trig 2.10.21 Find phase shift given graph of a cosine wave",
+   "Trig 2.10.22 Multiple choice; determine vertical shift of a sine wave given equation",
+   "Trig 2.10.23 Multiple choice; determine period given equation",
+   "Trig 2.10.24 Multiple choice; determine phase shift given equation",
+   "Trig 2.10.25 Write equation of a cosine function given verbal description",
+   "Trig 2.10.26 Given equation of a sine function, determine the amplitude and period",
+   "Trig 2.10.27 Given equation of a sine function, determine vertical shift and phase shift"
+  ],
+  "LA - Arithmetic": [
+   "1. Reduce a numerical fraction with common factors (version 1)",
+   "2. Reduce a numerical fraction with common factors (version 2)",
+   "3. Multiply fractions",
+   "4. Divide fractions",
+   "5. Add fractions then simplify",
+   "6. Subtract fractions then simplify"
+  ],
+  "LA - Geometry": [
+   "1. Calculate the surface area of a sphere",
+   "2. Calculate the volume of a sphere",
+   "3. Calculate the volume of a cylinder",
+   "4. Calculate the volume of a cone",
+   "5. Calculate the volume of a pyramid with square base",
+   "6. Calculate the area of a trapezoid",
+   "Similar triangles; find missing length (version 1)"
+  ],
+  "LA - Unit Circle Quiz": [
+   "Multiple choice; cos of an angle in degrees (no widget)",
+   "Multiple choice; cos of angle in radians (no widget)",
+   "Multiple choice; sin of an angle in degrees (no widget)",
+   "Multiple choice; sin of an angle in radians (no widget)"
+  ],
+  "LA - Trig Function Quiz": [
+   "1. Sin of a large or negative angle in radians (no widget)",
+   "2. Cos of a large or negative angle in radians (no widget)",
+   "3. Sin of a large or negative angle in degrees (no widget)",
+   "4. Cos of a large or negative angle in degrees (no widget)"
+  ],
+  "LA - 1151 Video Lessons": [
+   "LEAP How-To",
+   "Video 1.5 and Trig 2.7.6",
+   "Video 3.5a and Trig 4.2.1",
+   "Video Lesson 1.1 and Trig 3.1.22",
+   "Video Lesson 1.5 and Trig 2.7.7",
+   "Video Lesson 1.6a and Trig 3.1.6",
+   "Video Lesson 1.6b and Trig 3.1.14",
+   "Video Lesson 1.7 and Trig 3.1.20",
+   "Video Lesson 2.2 and Trig 2.10.1",
+   "Video Lesson 2.3a and Trig 2.10.7",
+   "Video Lesson 2.3b and Trig 2.10.12",
+   "Video Lesson 2.5 and a worked example",
+   "Video Lesson 3.1a and example Trig 2.5.11",
+   "Video Lesson 3.1b and Trig 2.5.10",
+   "Video Lesson 3.2a and example Trig 2.7.24",
+   "Video Lesson 3.2b and Trig 2.5.15",
+   "Video Lesson 3.3 and Trig 2.2.1",
+   "Video Lesson 3.4 and Trig 2.6.1",
+   "Video Lesson 3.5b and Trig 4.2.9",
+   "Video Lesson 3.6a and example version of Trig 4.2.15",
+   "Video Lesson 3.7 and example of Trig 4.1.3",
+   "Video Lesson 4.1 and Trig 3.3.1",
+   "Video Lesson 4.4 and Example Trig 3.7.3",
+   "Video Lesson 5.1 and Trig 5.1.1 Example",
+   "Video Lesson 5.3 and Trig 5.4.4 example",
+   "Video Lesson 5.4 and Trig 5.4.8 example",
+   "Video Lesson 6.1 and Alg 19.2.2",
+   "Video Lesson 6.2 and Alg 19.3.2 example",
+   "Video Lesson 6.3 and Alg 19.1.1",
+   "Video Lesson 6.5 and Alg 19.1.7",
+   "Video Lesson 7.1a and Alg 13.1.7 example",
+   "Video Lesson 7.1b and Alg 13.1.3",
+   "Video Lesson 7.2 and Alg 13.1.10 example",
+   "Video Lesson 8.1 and Alg 18.1.4",
+   "Video Lesson 8.2 and Alg 18.4.4",
+   "Video Lesson 8.3 and Alg 18.2.6"
+  ],
+  "LA - 1031 Video Lessons": [
+   "Video Lesson 1.3 and Alg 10.6.3",
+   "Video Lesson 1.5 and Alg 10.5.7",
+   "Video Lesson 1.8 and Alg 3.2.11",
+   "Video Lesson 2.2 and Alg 18.1.1",
+   "Video Lesson 2.3 and Alg 18.2.2",
+   "Video Lesson 2.4 and Alg 18.5.1",
+   "Video Lesson 2.7 and Prob 4.3.1",
+   "Video Lesson 2.8 and Prob 1.5.1",
+   "Video Lesson 4.1 and Alg 8.8.2",
+   "Video Lesson 4.10 and Alg 8.3.1",
+   "Video Lesson 4.2 and Alg 8.11.1",
+   "Video Lesson 6.4 and 17.10.2",
+   "Video Lesson 7.1 and Alg 13.1.1",
+   "Video Lesson P1.5 and Prob 1.1.1",
+   "Video Lesson P2.6 and Prob 1.3.1"
+  ],
+  "LA - Alg 10.6* - Problems for HW 1.3 pool": [
+   "Alg 10.6.11* Factor rational expression; constant GCF in numerator, all terms positive",
+   "Alg 10.6.12* Factor rational expression; numerator has GCF of x, all positive terms",
+   "Alg 10.6.3* Factor rational expression; binomial terms cancel",
+   "Alg 10.6.6* Factor rational expression; GCF of x in denominator",
+   "Alg 10.6.7* Factor rational expression; denominator is a difference of squares"
+  ],
+  "LA - HW 6.1 Pool": [
+   "Alg 17.2.1 Evaluate base-10 logarithms",
+   "Alg 17.2.13 Log base-10 of a decimal fraction",
+   "Alg 17.2.6 Log base-10 of a fraction, powers of 10",
+   "Alg 17.2.7 Log base-10 of 10^n",
+   "Alg 17.2.8 Simplify the sum of two logarithms using properties",
+   "Alg 17.4.5 Solve for x, given log_10 (x) = -m"
+  ],
+  "LA - 17.2b Laws of Logs and Exponents Quiz": [
+   "Alg 17.2.17 Laws of Exponents and Logarithms quiz"
+  ],
+  "1241 Gateway Exam": [
+   "1. composition of cubic with cubic root",
+   "10. Solve quadratic, leading coeff 1",
+   "11. Solving linear equation in single variable",
+   "12. Solve linear equation in two variables",
+   "13. Equation of line through two points",
+   "14. Equation of line through point with given slope",
+   "15. Simplify linear inequality with absolute value",
+   "16. Simplify linear inequality",
+   "17. Iterate linear function",
+   "18. iterate logistic function",
+   "19. transform inequality with linear function",
+   "2. composition of exponential with quadratic",
+   "20. Solve quadratic times monomial by factoring",
+   "21. Solve factored polynomial equals zero",
+   "22. Solve quadratic from sum and sum of squares word problem",
+   "23. Solve quadratic from difference and sum of squares word problem",
+   "3. Rewrite exponential of linear",
+   "4. Rewrite product of exponentials as exponential",
+   "5. Half-life or doubling time",
+   "6. Rewrite sum of constant times logs",
+   "7. Rewrite log of product of exponentiated polynomials",
+   "8. zeros of quadratic equals quadratic",
+   "9. Factor quadratic, leading coeff 1"
+  ],
+  "Tutorial": [
+   "LEAP Tutorial - 1",
+   "LEAP Tutorial - 2",
+   "LEAP Tutorial - 3",
+   "LEAP Tutorial - 4",
+   "LEAP Tutorial - 5",
+   "LEAP Tutorial - 6"
+  ],
+  "MA1049 Activities": [
+   "MA1049 - Answer Key Week 1",
+   "MA1049 - Answer Key Week 10",
+   "MA1049 - Answer Key Week 11",
+   "MA1049 - Answer Key Week 2",
+   "MA1049 - Answer Key Week 3",
+   "MA1049 - Answer Key Week 4",
+   "MA1049 - Answer Key Week 5",
+   "MA1049 - Answer Key Week 6",
+   "MA1049 - Answer Key Week 7",
+   "MA1049 - Answer Key Week 8",
+   "MA1049 - Answer Key Week 9",
+   "MA1049 Week 1 Activity",
+   "MA1049 Week 10 Activity",
+   "MA1049 Week 11 Activity",
+   "MA1049 Week 2 Activity",
+   "MA1049 Week 3 Activity",
+   "MA1049 Week 4 Activity",
+   "MA1049 Week 5 Activity",
+   "MA1049 Week 6 Activity",
+   "MA1049 Week 7 Activity",
+   "MA1049 Week 8 Activity",
+   "MA1049 Week 9 Activity"
+  ],
+  "MA1269 Activities": [
+   "MA1269 - Answer Key Week 1",
+   "MA1269 - Answer Key Week 10",
+   "MA1269 - Answer Key Week 11",
+   "MA1269 - Answer Key Week 12",
+   "MA1269 - Answer Key Week 2 - Part 1",
+   "MA1269 - Answer Key Week 2 - Part 2",
+   "MA1269 - Answer Key Week 3",
+   "MA1269 - Answer Key Week 4",
+   "MA1269 - Answer Key Week 5",
+   "MA1269 - Answer Key Week 6",
+   "MA1269 - Answer Key Week 7",
+   "MA1269 - Answer Key Week 8",
+   "MA1269 - Answer Key Week 9",
+   "MA1269 Week 1 Activity",
+   "MA1269 Week 10 Activity",
+   "MA1269 Week 11 Activity",
+   "MA1269 Week 12 Activity",
+   "MA1269 Week 2 Activity - Part 1",
+   "MA1269 Week 2 Activity - Part 2",
+   "MA1269 Week 3 Activity",
+   "MA1269 Week 4 Activity",
+   "MA1269 Week 5 Activity",
+   "MA1269 Week 6 Activity",
+   "MA1269 Week 7 Activity",
+   "MA1269 Week 8 Activity",
+   "MA1269 Week 9 Activity"
+  ],
+  "Alg 1.1 - Algebra of real numbers / Properties": [
+   "Alg 1.1.1 Write equivalent expressions using Commutative Property of Addition",
+   "Alg 1.1.2 Write equivalent expressions using Commutative Property of Multiplication",
+   "Alg 1.1.3 Apply the Associative Property of Multiplication to simplify an expression"
+  ],
+  "Alg 1.2 - Algebra of real numbers / Algebraic expressions": [
+   "Alg 1.2.1 Sort equations, expressions and inequalities",
+   "Alg 1.2.2 Write two equivalent algebraic expressions from written description; sum",
+   "Alg 1.2.3 Write two equivalent algebraic expressions from written description; difference",
+   "Alg 1.2.4 Write two equivalent algebraic expressions from written description; product",
+   "Alg 1.2.5 Write two equivalent algebraic expressions from written description; quotient",
+   "Alg 1.2.6 Write two equivalent algebraic expressions from written description; compound (version 1)",
+   "Alg 1.2.7 Write two equivalent algebraic expressions from written description; compound (version 2)",
+   "Alg 1.2.8 Write two equivalent algebraic expressions from written description; compound (version 3)",
+   "Alg 1.2.9 Write two equivalent algebraic expressions from written description; compound (version 4)"
+  ],
+  "Trig 1.3 - Foundations / Radians, converting radians & degrees": [
+   "Trig 1.3.1 Convert angle in degrees to radians; angles up to 315 degrees",
+   "Trig 1.3.2 Convert angle in radians to degrees",
+   "Trig 1.3.3 Convert angle in degrees to radians; large or negative angles",
+   "Trig 1.3.4 Convert angle in radians to degrees; multiple choice"
+  ],
+  "Trig 1.4 - Foundations / Arc length, sector area, angular and linear velocity": [
+   "Trig 1.4.1 Angular speed to linear speed of a tractor",
+   "Trig 1.4.2 Angular speed to linear speed of a bicycle",
+   "Trig 1.4.3 Linear speed to angular speed of a car",
+   "Trig 1.4.4 Linear speed to angular speed of a wheelbarrow"
+  ],
+  "Alg 1.3 - Algebra of real numbers / Evaluating expressions": [
+   "Alg 1.3.1 Evaluate expression in x, y, z (version 1)",
+   "Alg 1.3.2 Evaluate expression in x, y, z (version 2)",
+   "Alg 1.3.3 Evaluation, equation of a circle",
+   "Alg 1.3.4 Puzzle: Determine number of solutions to x plus y plus z = 20"
+  ],
+  "Trig 1.5 - Foundations / Reference angles (using coterminal angles)": [],
+  "Trig 2.1 - Trig fns / Unit circle": [
+   "Trig 2.1.1 Determine equivalent angle in degrees"
+  ],
+  "Trig 2.2 - Trig fns / Sin & cos fns - definitions, graphs & properties": [
+   "Trig 2.2.1 Domain of sin function",
+   "Trig 2.2.2 Domain of cos",
+   "Trig 2.2.3 Range of sin",
+   "Trig 2.2.4 Range of cos"
+  ],
+  "Trig 2.3 - Trig fns / Tan & cot fns - definitions, graphs & properties": [
+   "Trig 2.3.1 Range of tan"
+  ],
+  "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties": [
+   "Trig 2.5.1 Domain of arcsin",
+   "Trig 2.5.10 Compute arccos(theta) in radians",
+   "Trig 2.5.11 Compute sin^-1(theta) in degrees",
+   "Trig 2.5.12 Compute cos^-1(theta) in degrees",
+   "Trig 2.5.13 Compute arcsin(theta) in degrees",
+   "Trig 2.5.14 Compute arccos(theta) in degrees",
+   "Trig 2.5.15 Compute arctan(theta) in radians",
+   "Trig 2.5.16 Apply definition of arcsin(x)",
+   "Trig 2.5.17 Apply definition of arccos(x)",
+   "Trig 2.5.18 Apply definition of arctan(x)",
+   "Trig 2.5.2 Domain of arccos",
+   "Trig 2.5.3 Domain of arctan",
+   "Trig 2.5.4 Range of arcsin",
+   "Trig 2.5.5 Range of arccos",
+   "Trig 2.5.6 Range of arctan function",
+   "Trig 2.5.7 Compute sin^-1(theta) in radians",
+   "Trig 2.5.8 Compute cos^-1(theta) in radians",
+   "Trig 2.5.9 Compute arcsin(theta) in radians"
+  ],
+  "Trig 2.6 - Trig fns / Combinations and compositions of fns": [
+   "Trig 2.6.1 Find cos(arcsin(x))",
+   "Trig 2.6.2 Find sin(arccos(x))",
+   "Trig 2.6.3 Find tan(arcsin(x))",
+   "Trig 2.6.4 Find tan(arccos(x))",
+   "Trig 2.6.5 Find sin(arctan(x))",
+   "Trig 2.6.6 Find cos(arctan(x))"
+  ],
+  "Trig 2.7 (I) Trig fns / Trig fns of special angles": [
+   "Trig 2.7.1 Multiple choice; cos of angle in degrees",
+   "Trig 2.7.10 Multiple choice; sin of a large or negative angle in degrees",
+   "Trig 2.7.11 Given cot and quad I, find other ratios",
+   "Trig 2.7.12 Given sec and quad I, find other ratios",
+   "Trig 2.7.13 Given csc and quad I, find other ratios",
+   "Trig 2.7.2 Multiple choice; sin of angle in degrees",
+   "Trig 2.7.3 Multiple choice; cos of angle in radians",
+   "Trig 2.7.4 Multiple choice; sin of angle in radians",
+   "Trig 2.7.5 Sin of a large or negative angle in radians",
+   "Trig 2.7.5 Sin of a large or negative angle in radians - widget",
+   "Trig 2.7.6 Cos of a large or negative angle in radians",
+   "Trig 2.7.7 Sin of a large or negative angle in degrees",
+   "Trig 2.7.7 Sin of a large or negative angle in degrees - with widget",
+   "Trig 2.7.8 Cos of a large or negative angle in degrees",
+   "Trig 2.7.8 Cos of a large or negative angle in degrees - widget",
+   "Trig 2.7.9 Multiple choice; cos of large or negative angle in degrees"
+  ],
+  "Trig 2.8 - Trig fns / Trig fns of non-special angles": [
+   "Trig 2.8.1 Given two trig ratios select correct quadrant",
+   "Trig 2.8.2 Multiple choice; select sin given tan",
+   "Trig 2.8.3 Multiple choice; select sec and cot given sin"
+  ],
+  "Trig 3.3 - Triangle trig / Law of sines (ASA)": [
+   "Trig 3.3.1 Law of sines given A, C, a",
+   "Trig 3.3.2 Law of sines given A, B, a",
+   "Trig 3.3.3 Law of sines given B, C, a",
+   "Trig 3.3.4 Law of sines given A, C, b",
+   "Trig 3.3.5 Law of sines given A, B, b",
+   "Trig 3.3.6 Law of sines given B, C, b",
+   "Trig 3.3.7 Law of sines given A, C, c",
+   "Trig 3.3.8 Law of sines given A, B, c",
+   "Trig 3.3.9 Law of sines given B, C, c"
+  ],
+  "Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)": [
+   "Trig 3.4.1 Law of cosines given A, b, c",
+   "Trig 3.4.2 Law of cosines given B, a, c",
+   "Trig 3.4.3 Law of cosines given C, a, b",
+   "Trig 3.4.4 Law of cosines given SSS (version 1)",
+   "Trig 3.4.5 Law of cosines given SSS (version 2)"
+  ],
+  "Trig 3.5 - Triangle trig / Law of sines or law of cosines (SSA)": [
+   "Trig 3.5.1 Given SSA case determine number of solutions",
+   "Trig 3.5.2 Given SSA case determine number of solutions (version 1)",
+   "Trig 3.5.3 Given SSA case determine number of solutions (version 2)",
+   "Trig 3.5.4 Given SSA case determine number of solutions (version 3)",
+   "Trig 3.5.5 Given SSA case determine number of solutions (version 4)",
+   "Trig 3.5.6 Given SSA case determine number of solutions (version 5)"
+  ],
+  "Alg 1.4 - Algebra of real numbers / Inequalities and intervals": [
+   "Alg 1.4.1 Multiple choice; which x value satisfies the inequality (version 1)",
+   "Alg 1.4.2 Multiple choice; which x value satisfies the inequality (version 2)",
+   "Alg 1.4.3 Multiple choice; which x value satisfies the inequality (version 3)",
+   "Alg 1.4.4 Solve an inequality in x and answer in interval notation (version 2)",
+   "Alg 1.4.5 Solve an inequality in x and answer in interval notation (version 1)"
+  ],
+  "Alg 1.5 - Algebra of real numbers / Simplifying expressions": [
+   "Alg 1.5.1 Distribute and combine like terms to solve for x",
+   "Alg 1.5.2 Expand the binomial (a*m minus b)^2",
+   "Alg 1.5.3 Multiple choice; expanding polynomials",
+   "Alg 1.5.4 Simplify (ax plus bx)",
+   "Alg 1.5.5 Expand a product of binomials"
+  ],
+  "Alg 1.6 - Algebra of real numbers / Solving linear equations in one variable": [
+   "Alg 1.6.1 Multiple choice; simplify and solve for x (version 1)",
+   "Alg 1.6.2 Multiple choice; simplify and solve for x (version 2)"
+  ],
+  "Alg 1.7 - Algebra of real numbers / Isolating variables": [
+   "Alg 1.7.1 Simplify an expression with multiple variables to solve for x, y, or z",
+   "Alg 1.7.2 Simplify an expression with multiple variables to solve for one variable; selected variable in denominator"
+  ],
+  "Alg 1.8 - Algebra of real numbers / Scientific notation": [],
+  "Alg 2.1 - Absolute value / Solving equations with absolute values": [
+   "Alg 2.1.1 Solve absolute value equation for x (version 1)",
+   "Alg 2.1.2 Solve absolute value equation for x (version 2)",
+   "Alg 2.1.3 Solve absolute value equation for x (version 3)"
+  ],
+  "Alg 2.2 - Absolute value / Graphs with absolute values": [],
+  "Alg 2.3 - Absolute value / Absolute value inequalities": [
+   "Alg 2.3.1 Solve an absolute value inequality for x (version 1)"
+  ],
+  "Alg 2.4 - Absolute value / Applications using absolute values": [],
+  "Alg 3.1 - Exponents & radicals / Properties of exponents": [
+   "Alg 3.1.1 Multiple-choice; find equivalent expression for sum of algebraic fractions",
+   "Alg 3.1.2 Rewrite an algebraic expression using negative exponents",
+   "Alg 3.1.3 Simplifying with negative exponents",
+   "Alg 3.1.4 Negative exponents and multiplying binomials",
+   "Alg 3.1.5 Multiple choice; solve for x, fraction raised to x^th power",
+   "Alg 3.1.6 Simplify a rational expression involving variable exponents",
+   "Alg 3.1.7 Unsightly rational expression raised to the power 0",
+   "Alg 3.1.8 Unsightly algebraic expression with several terms raised to the power 0",
+   "Alg 3.1.9 Simplify product with one term raised to negative exponent"
+  ],
+  "Alg 3.2 (I) Exponents & radicals / Properties of rational exponents and radicals": [
+   "Alg 3.2.1 Rationalize and simplify",
+   "Alg 3.2.2 Simplify the product of two square roots",
+   "Alg 3.2.3 Difference of terms involving square roots",
+   "Alg 3.2.4 Simplify a ratio of square root terms",
+   "Alg 3.2.5 True or False; simplifying an expression under a square root",
+   "Alg 3.2.6 Simplify the square root of a product of perfect squares",
+   "Alg 3.2.7 Rationalize the denominator; x over binomial",
+   "Alg 3.2.8 Rationalize the denominator; quotient of binomials"
+  ],
+  "Alg 4.1 - Cartesian coordinates / Plotting points": [
+   "Alg 4.1.1 Graph points on a coordinate plane",
+   "Alg 4.1.2 Explore symmetries on the coordinate plane",
+   "Alg 4.1.3 Given a graph with points write coordinates"
+  ],
+  "Alg 4.2 - Cartesian coordinates / Midpoint and distance formulas": [
+   "Alg 4.2.1 The distance formula, exact response",
+   "Alg 4.2.2 The distance formula, decimal response",
+   "Alg 4.2.3 Determine midpoint between two given points",
+   "Alg 4.2.4 Compute distance to a point that is twice as far as a given point",
+   "Alg 4.2.5 Find center and radius of a circle given the endpoints of the diameter"
+  ],
+  "Alg 4.3 - Cartesian coordinates / Circles": [
+   "Alg 4.3.1 Find center and radius of a circle given the endpoints of the diameter"
+  ],
+  "Alg 5.1 - Factoring / Factoring: common factors": [
+   "Alg 5.1.1 BA-Basics - Simplify the product of two rational expressions"
+  ],
+  "Alg 5.2 - Factoring / Factoring by grouping": [
+   "Alg 5.2.1 Factor a cubic with grouping",
+   "Alg 5.2.1b variant x GCF",
+   "Alg 5.2.2 Factor a cubic by grouping; all positive terms",
+   "Alg 5.2.3 Factor a cubic by grouping; constant GCF",
+   "Alg 5.2.4 Factor a quartic by grouping; GCF constant times x",
+   "Alg 5.2.5 Factor a cubic by grouping; constant GCF, difference of squares",
+   "Alg 5.2.6 Factor a cubic by grouping - no GCF - difference of squares factor",
+   "Alg 5.2.6a variant int GCF"
+  ],
+  "Alg 5.3 - Factoring / Factoring trinomials": [
+   "Alg 5.3.1 Factoring a general quadratic trinomial with graphing tool",
+   "Alg 5.3.2 Factor a quadratic - a not equal to 1 - no GCF",
+   "Alg 5.3.2a variant int GCF",
+   "Alg 5.3.3 Factor a quadratic; a = 1, linear term is negative",
+   "Alg 5.3.4 Factor a quadratic; a = 1, constant term is negative",
+   "Alg 5.3.5 Factor a quadratic; a = 1, linear and constant terms are negative",
+   "Alg 5.3.6 Factor a quadratic; a = 1, linear and constant terms are positive",
+   "Alg 5.3.7 Factor a quadratic; a not equal to 1, constant GCF",
+   "Alg 5.3.8 Factor a general quadratic with a = 1 - no GCF",
+   "Alg 5.3.8b variant x GCF",
+   "Alg 5.3.9 Factor a quadratic with a not equal to 1 - no GCF - larger a values",
+   "Alg 5.3.9b variant x GCF"
+  ],
+  "Alg 5.4 - Factoring / Factoring: special forms": [
+   "Alg 5.4.1 Factor a quadratic - difference of squares - a = 1",
+   "Alg 5.4.1c variant x*int GCF",
+   "Alg 5.4.2 Factor a quadratic - difference of squares - a not equal to 1 - no GCF",
+   "Alg 5.4.2a variant int GCF",
+   "Alg 5.4.3 Factor a quadratic; difference of squares, a not equal to 1, constant GCF",
+   "Alg 5.4.4 Factor a quadratic; difference of squares, GCF constant times x"
+  ],
+  "Alg 6.1 - Functions / Definition, concept": [
+   "Alg 6.1.1 Multiple choice; draw conclusions from a table of function values",
+   "Alg 6.1.2 Evaluate f(x) for f(x plus  h) for a polynomial",
+   "Alg 6.1.3 Evaluate f(x) for f(x plus h) for a square root function",
+   "Alg 6.1.4 Evaluate f(x) for f(x plus  h) for a rational function"
+  ],
+  "Alg 6.2 - Functions / Function notation": [
+   "Alg 6.2.1 Evaluate a cubic function at a given input",
+   "Alg 6.2.2 Sum of two functions evaluated at distinct inputs",
+   "Alg 6.2.3 Evaluate a linear function at a given input (version 1)",
+   "Alg 6.2.4 Evaluate a quadratic function at a given input (version 1)",
+   "Alg 6.2.5 Evaluate a linear function at a given input (version 2)",
+   "Alg 6.2.6 Evaluate a quadratic function at a given input (version 2)",
+   "Alg 6.2.7 Evaluate a rational function with linear terms",
+   "Alg 6.2.8 Evaluate a factored quadratic function"
+  ],
+  "Alg 6.3 - Functions / Graphs": [
+   "Alg 6.3.1 Is a function increasing or decreasing at a given input?"
+  ],
+  "Alg 6.4 - Functions / Domain and range": [
+   "Alg 6.4.1 Domain of a square root function (version 1)",
+   "Alg 6.4.10 Domain of a square root function (version 4)",
+   "Alg 6.4.11 Domain of a square root function (version 5)",
+   "Alg 6.4.12 Domain of a half-circle",
+   "Alg 6.4.13 Range of a half-circle",
+   "Alg 6.4.14 Domain of a parabola",
+   "Alg 6.4.15 Range of a parabola",
+   "Alg 6.4.16 Multiple choice; find domain of logarithmic function with square root",
+   "Alg 6.4.2 Domain of rational function, square root in denominator (version 1)",
+   "Alg 6.4.3 Domain of rational function, square root in denominator (version 2)",
+   "Alg 6.4.4 Domain of rational function, square root in denominator (version 3)",
+   "Alg 6.4.5 Domain of rational function, square root in denominator (version 4)",
+   "Alg 6.4.6 Domain of rational function, square root in denominator (version 5)",
+   "Alg 6.4.7 Multiple choice; find domain of rational function",
+   "Alg 6.4.8 Domain of a square root function (version 2)",
+   "Alg 6.4.9 Domain of a square root function (version 3)",
+   "test 6.4.10 without numberline"
+  ],
+  "Alg 6.5 - Functions / Piecewise functions": [
+   "Alg 6.5.1 Evaluate a piecewise function at 3 given inputs (version 1)",
+   "Alg 6.5.2 Evaluate a piecewise function at 3 given inputs (version 2)",
+   "Alg 6.5.3 Given the graph of a piecewise function write the equation (version 1)",
+   "Alg 6.5.4 Given the equation of a piecewise function construct the graph (version 1)"
+  ],
+  "Alg 6.6 - Functions / Compositions and combinations of functions": [
+   "Alg 6.6.1 Multiple choice; find g(x) given f(g(x))",
+   "Alg 6.6.10 Graphical Function Arithmetic - linear piecewise 1",
+   "Alg 6.6.11 Function arithmetic from tabular values",
+   "Alg 6.6.12 Function composition with linear input",
+   "Alg 6.6.13 Composition of two functions",
+   "Alg 6.6.14 Function composition with product input",
+   "Alg 6.6.15 Composition of three functions",
+   "Alg 6.6.16 Simplifying f(x+h) input for linear functions",
+   "Alg 6.6.17 Simplifying f(x + h) input for general quadratic functions",
+   "Alg 6.6.18 Simplifying f(x + h) input for factored quadratic functions",
+   "Alg 6.6.19 Building toward the difference quotient",
+   "Alg 6.6.2 Sum of two functions evaluated at distinct inputs",
+   "Alg 6.6.20 Simplify a difference quotient and determine coefficients",
+   "Alg 6.6.3 Rearrange a function in terms of a substitution variable",
+   "Alg 6.6.4 Multiple choice; function composition",
+   "Alg 6.6.5 Function composition evaluated at given input",
+   "Alg 6.6.6 Simplify (f + g)(x)",
+   "Alg 6.6.7 Simplify (f - g)(x)",
+   "Alg 6.6.8 Simplify (f * g)(x)",
+   "Alg 6.6.9 Simplify (f / g)(x)"
+  ],
+  "Alg 6.7 - Functions / Difference Quotient": [
+   "Alg 6.7.1 Average rate of change of a function",
+   "Alg 6.7.2 Compute the difference quotient; square root function",
+   "Alg 6.7.3 Compute the difference quotient; rational function"
+  ],
+  "Alg 6.8 - Functions / Interpretation and applications": [],
+  "Alg 7.1 - Transformations / Shifts: vertical and horizontal": [],
+  "Alg 7.2 - Transformations / Scale changes: vertical and horizontal": [],
+  "Alg 7.3 - Transformations / Shift and scale change": [],
+  "Alg 7.4 - Transformations / Reflect": [],
+  "Alg 7.5 - Transformations / Reflect and shift": [],
+  "Alg 7.6 - Transformations / Reflect and scale change": [],
+  "Alg 7.7 - Transformations / Symmetry: even, odd, neither": [
+   "Alg 7.7.1 Apply the definition of even symmetry to evaluate a function",
+   "Alg 7.7.10 Function e^(-x); even, odd or neither",
+   "Alg 7.7.11 Function arcsin(x); even, odd or neither",
+   "Alg 7.7.12 Function arccos(x); even, odd or neither",
+   "Alg 7.7.13 Function arctan(x); even, odd or neither",
+   "Alg 7.7.2 Apply the definition of odd symmetry to evaluate a function",
+   "Alg 7.7.3 Construct an odd function satisfying geometric criteria",
+   "Alg 7.7.4 Function sin(x); even, odd or neither",
+   "Alg 7.7.5 Function cos(x); even, odd or neither",
+   "Alg 7.7.6 Function x^2; even, odd or neither",
+   "Alg 7.7.7 Function x^2 plus 2x; even, odd or neither",
+   "Alg 7.7.8 Rational function; even, odd or neither",
+   "Alg 7.7.9 Function e^x; even, odd or neither"
+  ],
+  "Alg 7.8 - Transformations / Three or more transformations": [],
+  "Alg 7.9 - Transformations / Vertical shifts": [],
+  "Alg 7.10 - Transformations / Horizontal shifts": [],
+  "Alg 7.11 - Transformations / Vertical stretches and compressions": [],
+  "Alg 7.12 - Transformations / Horizontal stretches and compressions": [],
+  "Alg 7.13 - Transformations / Reflections and symmetry": [
+   "Alg 7.13.1 Multiple choice; determine symmetry of sin(x) given graph",
+   "Alg 7.13.10 Multiple choice; determine symmetry of e^(-x) given graph",
+   "Alg 7.13.11 Multiple choice; determine symmetry of arcsin(x) given graph",
+   "Alg 7.13.12 Multiple choice; determine symmetry of arctan(x) given graph",
+   "Alg 7.13.13 Multiple choice; determine symmetry of a circle given graph",
+   "Alg 7.13.14 Multiple choice; determine symmetry of arccos(x) given graph",
+   "Alg 7.13.15 Multiple choice; determine symmetry of a quadratic given equation",
+   "Alg 7.13.16 Multiple choice; determine symmetry of a shifted cubic given equation",
+   "Alg 7.13.17 Multiple choice; determine symmetry of a stretched cubic given equation",
+   "Alg 7.13.18 Multiple choice; determine symmetry of a shifted quadratic given equation",
+   "Alg 7.13.19 Multiple choice; determine symmetry of an ellipse given equation",
+   "Alg 7.13.2 Multiple choice; determine symmetry of tan(x) given graph",
+   "Alg 7.13.20 Multiple choice; determine symmetry of a rational function given equation",
+   "Alg 7.13.21 Multiple choice; determine symmetry given y = 1/x",
+   "Alg 7.13.22 Multiple choice; determine symmetry given equation of a quadratic in y",
+   "Alg 7.13.3 Multiple choice; determine symmetry of cos(x) given graph",
+   "Alg 7.13.4 Multiple choice; determine symmetry of (1/x) given graph",
+   "Alg 7.13.5 Multiple choice; determine symmetry of x^2 plus (1/x^2) given graph",
+   "Alg 7.13.6 Multiple choice; determine symmetry of e^x given graph",
+   "Alg 7.13.7 Multiple choice; determine symmetry of x^2 given graph",
+   "Alg 7.13.8 Multiple choice; determine symmetry of x^2 plus 2x given graph",
+   "Alg 7.13.9 Multiple choice; determine symmetry of (x^2 plus 1)/x given graph"
+  ],
+  "Trig 3.7 - Triangle trig / Area of a triangle": [
+   "Trig 3.7.1 Area given SAS",
+   "Trig 3.7.2 Area given AAS",
+   "Trig 3.7.3 Area given SSS",
+   "Trig 3.7.4 Area given SSA (version 1)",
+   "Trig 3.7.5 Area given SSA (version 2)"
+  ],
+  "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas": [
+   "Trig 4.1.1 Determine sin(2theta) given cos(theta) and Q1-Q2",
+   "Trig 4.1.10 Determine tan(half arccos(A))",
+   "Trig 4.1.11 Determine tan(half arcsin(A))",
+   "Trig 4.1.12 Multiple choice; applying trigonometric formulas (version 2)",
+   "Trig 4.1.13 Multiple choice; applying trigonometric formulas (version 3)",
+   "Trig 4.1.14 Multiple choice; applying trigonometric formulas (version 4)",
+   "Trig 4.1.3 Determine cos(2theta) given sin(theta) and Q2-Q3",
+   "Trig 4.1.4 Determine tan(2theta) given tan(theta) and Q2-Q3",
+   "Trig 4.1.5 Determine sin(half-theta) given cos(theta) and Q1-Q2",
+   "Trig 4.1.6 Determine cos(half-theta) given cos(theta) and Q3-Q4",
+   "Trig 4.1.7 Determine cos(2 arccos(A))",
+   "Trig 4.1.8 Determine cos(2 arctan(A))",
+   "Trig 4.1.9 Determine sin(2 arcsin(A))"
+  ],
+  "Alg 7.14 - Transformations / Graphs": [
+   "Alg 7.14.1 Construct an odd function satisfying geometric criteria"
+  ],
+  "Alg 8.1 - Linear eqs & fns / Finding the slope": [
+   "Alg 8.1.1 True or False; slope of a line (version 1)",
+   "Alg 8.1.2 True or False; slope of a line (version 2)",
+   "Alg 8.1.3 True or False; slope of a line (version 3)",
+   "Alg 8.1.4 Multiple choice; linear model, cost of owning a car per miles driven",
+   "Alg 8.1.5 Multiple choice; determine slope through two given points (version 1)",
+   "Alg 8.1.6 Multiple choice; determine slope through two given points (version 2)",
+   "Alg 8.1.7 Construct a line with slope m",
+   "Alg 8.1.8 Construct a line with undefined slope"
+  ],
+  "Alg 8.2 - Linear eqs & fns / Parallel and perpendicular lines": [
+   "Alg 8.2.1 Find value of k that makes two lines parallel",
+   "Alg 8.2.2 Find value of k that makes two lines perpendicular",
+   "Alg 8.2.3 Write equation in any form given parallel line and through-pt"
+  ],
+  "Alg 8.3 - Linear eqs & fns / Equations of lines: slope-intercept form": [
+   "Alg 8.3.1 Write equation in slope-intercept form given slope and y-intercept",
+   "Alg 8.3.2 Given general form, rewrite equation in slope-intercept form",
+   "Alg 8.3.3 Write equation in slope-intercept form given through-pt and slope",
+   "Alg 8.3.4 Write equation in slope-intercept form given two points",
+   "Alg 8.3.5 Write equation in slope-intercept form given through-pt and parallel line",
+   "Alg 8.3.6 Write equation in slope-intercept form given through-pt and perpendicular line",
+   "Alg 8.3.7 Find y-intercept given through-pt and slope"
+  ],
+  "Alg 8.4 - Linear eqs & fns / Equations of lines: point-slope form": [],
+  "Alg 8.5 - Linear eqs & fns / Equations of lines: standard form": [],
+  "Alg 8.6 - Linear eqs & fns / Equations of lines: general": [],
+  "Alg 8.7 - Linear eqs & fns / Linear functions": [
+   "Alg 8.7.1 Determine linear function given two function values"
+  ],
+  "Alg 8.8 - Linear eqs & fns / Linear equations": [
+   "Alg 8.8.2 Solve linear equation for x",
+   "Alg 8.8.3 Write equation in any form given parallel line and through-pt"
+  ],
+  "Alg 8.9 - Linear eqs & fns / Linear inequalities": [],
+  "Alg 8.10 - Linear eqs & fns / Graphs of Lines": [
+   "Alg 8.10.1 Multiple choice; geometric characteristics of a linear equation",
+   "Alg 8.10.2 Find x and y-intercepts (version 1)",
+   "Alg 8.10.3 Find x and y-intercepts (version 2)",
+   "Alg 8.10.4 True or False; slope of a line (version 1)",
+   "Alg 8.10.5 True or False; slope of a line (version 2)",
+   "Alg 8.10.6 True or False; slope of a line (version 3)"
+  ],
+  "Alg 8.11 - Linear eqs & fns / Applications and models": [
+   "Alg 8.11.1 Population growth of a city",
+   "Alg 8.11.2 Determine parametric equation of a line segment",
+   "Alg 8.11.2 Multiple choice; linear model, cost of owning a car per miles driven"
+  ],
+  "Alg 9.1 - Quadratic eqs & fns / Solve by factoring": [
+   "Alg 9.1.1 Find roots of a parabola given factored form",
+   "Alg 9.1.2 Solve quadratic equation in general form by factoring, a = 1",
+   "Alg 9.1.3 Construct a parabola given geometric description of solutions (version 1)",
+   "Alg 9.1.4 Construct a parabola given geometric description of solutions (version 2)",
+   "Alg 9.1.5 Construct a parabola given geometric description of solutions (version 3)",
+   "Alg 9.1.6 Find x-coordinate of vertex of a parabola"
+  ],
+  "Alg 9.2 - Quadratic eqs & fns / Completing the square": [
+   "Alg 9.2.1 Multiple choice; interpret equation of a circle",
+   "Alg 9.2.2 What is the constant k required to form a perfect square? (version 1)",
+   "Alg 9.2.3 What is the constant k required to form a perfect square? (version 2)",
+   "Alg 9.2.4 What is the constant k required to form a perfect square? (version 3)",
+   "Alg 9.2.5 Solve quadratic equation by completing the square",
+   "Alg 9.2.6 Complete the square to write equation of parabola in vertex form"
+  ],
+  "Alg 9.3 - Quadratic eqs & fns / Quadratic formula": [
+   "Alg 9.3.1 Find roots of a parabola using the quadratic formula; precise response",
+   "Alg 9.3.2 Find roots of a parabola using the quadratic formula; decimal response",
+   "Alg 9.5.3 Solve quadratic equation in general form using the quadratic formula"
+  ],
+  "Alg 9.4 - Quadratic eqs & fns / Complex roots": [],
+  "Alg 9.5 - Quadratic eqs & fns / Solving equations": [],
+  "Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general": [
+   "Alg 9.6.1 Convert parabola given in vertex form to general form",
+   "Alg 9.6.10 Find roots of a parabola given vertex form",
+   "Alg 9.6.11",
+   "Alg 9.6.12 Multiple choice; compare parabolas in different forms",
+   "Alg 9.6.2 Convert parabola in general to vertex form",
+   "Alg 9.6.3 Determine vertex from equation in vertex form",
+   "Alg 9.6.4 Given roots and a = 1, find coefficients b, c of general form equation",
+   "Alg 9.6.5 Compute factored form given vertex form",
+   "Alg 9.6.6 Find vertex of a parabola given factored form",
+   "Alg 9.6.7 Find coefficients in general form given vertex form (version 1)",
+   "Alg 9.6.8 Find coefficients in general form given vertex form (version 2)",
+   "Alg 9.6.9 Given an unformatted quadratic equation, simplify to general form"
+  ],
+  "Alg 9.7 - Quadratic eqs & fns / Inequalities": [],
+  "Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas": [
+   "Trig 4.2.1 Determine sin(A plus B) given cos(A) and cos(B)",
+   "Trig 4.2.2 Determine sin(A- B) given cos(A) and cos(B)",
+   "Trig 4.2.3 Determine cos(A- B) given sin(A) and cos(B)",
+   "Trig 4.2.4 Determine cos(A plus B) given cos(A) and sin(B)",
+   "Trig 4.2.5 Determine sin(A plus B) given tan(A) and cos(B)",
+   "Trig 4.2.6 Determine sin(A- B) given sin(A) and tan(B)",
+   "Trig 4.2.7 Determine cos(A- B) given tan(A) and sin(B)",
+   "Trig 4.2.8 Determine cos(A plus B) given cos(A) and cos(B)"
+  ],
+  "Trig 4.3 - Analytic trig  / Using and proving basic identities": [
+   "Trig 4.3.1 Multiple choice; select the unequal expression by applying trig identities",
+   "Trig 4.3.2 Multiple choice; simplify trigonometric expression using identities (version 1)",
+   "Trig 4.3.3 Multiple choice; simplify trigonometric expression using identities (version 2)",
+   "Trig 4.3.4 Multiple choice; simplify trigonometric expression using identities (version 3)"
+  ],
+  "Trig 4.4 - Analytic trig  / Using and proving general identities": [
+   "Trig 4.4.1 Determine expression for cos(arcsin(x))",
+   "Trig 4.4.10 Determine expression for csc(arccos(x))",
+   "Trig 4.4.11 Determine expression for sin(arctan(x))",
+   "Trig 4.4.12 Determine expression for cos(arctan(x))",
+   "Trig 4.4.13 Determine expression for cot(arctan(x))",
+   "Trig 4.4.14 Determine expression for sec(arctan(x))",
+   "Trig 4.4.15 Determine expression for csc(arctan(x))",
+   "Trig 4.4.2 Determine expression for tan(arcsin(x))",
+   "Trig 4.4.3 Determine expression for cot(arcsin(x))",
+   "Trig 4.4.4 Determine expression for sec(arcsin(x))",
+   "Trig 4.4.5 Determine expression for csc(arcsin(x))",
+   "Trig 4.4.6 Determine expression for sin(arccos(x))",
+   "Trig 4.4.7 Determine expression for tan(arccos(x))",
+   "Trig 4.4.8 Determine expression for cot(arccos(x))",
+   "Trig 4.4.9 Determine expression for sec(arccos(x))"
+  ],
+  "Trig 4.5 - Analytic trig  / Solving trig equations exactly": [
+   "Trig 4.5.1 Multiple choice; solve equation involving sin^2(3theta) exactly",
+   "Trig 4.5.10 Solve a sin(theta) = b for theta in degrees",
+   "Trig 4.5.11 Solve quadratic equation in sin(theta) or cos(theta) in degrees",
+   "Trig 4.5.12 Solve sin(4theta) = a for theta in degrees",
+   "Trig 4.5.2 Number of solutions to a cos(2 theta) = b",
+   "Trig 4.5.3 Solve sin(theta) = a for theta in degrees (version 1)",
+   "Trig 4.5.4 Solve sin(theta) = a for theta in degrees (version 2)",
+   "Trig 4.5.5 Solve 2cos(theta) + a = b for theta in degrees",
+   "Trig 4.5.6 Solve a - sin^2(theta) = b for theta in degrees",
+   "Trig 4.5.7 Solve cos(3theta) = a for theta in degrees",
+   "Trig 4.5.8 Solve cos(theta) = a for theta in degrees (version 1)",
+   "Trig 4.5.9 Solve cos(theta) = a for theta in degrees (version 2)"
+  ],
+  "Trig 4.6 - Analytic trig  / Solving trig equations numerically": [
+   "Trig 4.6.1 Determine cos(2 arccos(A))",
+   "Trig 4.6.2 Determine cos(2 arctan(A))",
+   "Trig 4.6.3 Determine sin(2 arcsin(A))",
+   "Trig 4.6.4 Determine tan(half arccos(A))",
+   "Trig 4.6.5 Determine tan(half arcsin(A))"
+  ],
+  "Trig 5.1 - Polar coords & vectors / Polar and rectangular coordinates": [
+   "Trig 5.1.1 Convert from polar coordinates to Cartesian all quadrants",
+   "Trig 5.1.10 Simplify (a plus bi)^6 (version 2)",
+   "Trig 5.1.2 Convert from Cartesian to polar coordinates all quadrants",
+   "Trig 5.1.3 Simplify (a + bi)^3",
+   "Trig 5.1.4 Simplify (a plus bi)^4",
+   "Trig 5.1.5 Simplify (a plus bi)^5 (version 1)",
+   "Trig 5.1.6 Simplify (a plus bi)^6 (version 1)",
+   "Trig 5.1.7 Simplify (a plus bi)^3 (version 2)",
+   "Trig 5.1.8 Simplify (a plus bi)^4 (version 2)",
+   "Trig 5.1.9 Simplify (a plus bi)^5 (version 2)"
+  ],
+  "Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic": [
+   "Trig 5.4.1 Write vector in components given endpoints",
+   "Trig 5.4.10 Applied vector addition, boat with current",
+   "Trig 5.4.11 Applied vector addition, plane with wind",
+   "Trig 5.4.2 Sum of two vectors",
+   "Trig 5.4.3 Vector multiplication by a scalar",
+   "Trig 5.4.4 Combined scalar multiplication and vector addition (version 1)",
+   "Trig 5.4.5 Find the norm of a vector given basis vector notation",
+   "Trig 5.4.6 Combined scalar multiplication and vector addition (version 2)",
+   "Trig 5.4.7 Multiple choice; vector notation",
+   "Trig 5.4.8 Sum two vector forces in polar form",
+   "Trig 5.4.9 Applied vector addition, a turning boat"
+  ],
+  "Prob 1.1 - Sample space / Outcomes & events": [
+   "Prob 1.1.1 How many sequences of k heads in n coin flips",
+   "Prob 1.1.2 Ways to arrange objects in a set, ordered",
+   "Prob 1.1.3 Ways to arrange n objects, unordered",
+   "Prob 1.1.4 How many ways to seat people in a row",
+   "Prob 1.1.5 How many ways to select questions on an essay test",
+   "Prob 1.1.6 Number of t-shirt choices",
+   "Prob 1.1.7 Ways to select people for a committee"
+  ],
+  "Prob 1.3 - Sample space / Conditional probability -- direct": [
+   "Prob 1.3.1 Roll 2 dice; determine probability of given sum",
+   "Prob 1.3.2 Determine probability of k heads in n coin flips (version 1)",
+   "Prob 1.3.3 Determine probability of k head in n coin flips decimal response (version 2)",
+   "Prob 1.3.4 Given probability of an individual question marked correct, determine probability of a given total score"
+  ],
+  "Prob 1.5 - Sample space / Bayes theorem - inverse probability": [
+   "Prob 1.5.1 Dragon Pox, determine probability of an accurate test result"
+  ],
+  "Prob 3.2 - Discrete distributions / Binomial": [
+   "Prob 3.2.1 Given P(correct), determine P(k correct) on a test with n questions"
+  ],
+  "Prob 4.3 - Continuous distributions / Gaussian normal": [
+   "Prob 4.3.1 Determine limits of a confidence interval for a normally distributed population",
+   "Prob 4.3.2 Compare two normal distributions - T or F",
+   "Prob 4.3.3 Multiple-choice- Which distribution has the widest spread"
+  ],
+  "Alg 9.8 - Quadratic eqs & fns / Graphs": [
+   "Alg 9.8.1 Multiple choice; parabola geometry",
+   "Alg 9.8.10 Find x-coordinate of vertex of a parabola",
+   "Alg 9.8.2 Multiple choice; determine max or min of a parabola given equation",
+   "Alg 9.8.3 Find axis of symmetry given equation, a = 1",
+   "Alg 9.8.4 Find axis of symmetry given equation, a not  = 1",
+   "Alg 9.8.5 Find vertex given equation, a = 1",
+   "Alg 9.8.6 Find vertex given equation, a not = 1",
+   "Alg 9.8.7 Find the y-intercept of a parabola given in vertex form",
+   "Alg 9.8.8 Find y-intercept of a parabola given roots, a = 1",
+   "Alg 9.8.9"
+  ],
+  "Alg 9.9 - Quadratic eqs & fns / Applications and models": [],
+  "Alg 9.10 - Quadratic eqs & fns / Optimization using parabolas": [
+   "Alg 9.10.1 Find the maximum of a quadratic function",
+   "Alg 9.10.2 Find the minimum of a quadratic function",
+   "Alg 9.10.3 Parabola optimization, ball thrown upward",
+   "Alg 9.10.4 Parabola optimization, maximize profit"
+  ],
+  "Alg 10.1 - Polynomial & rational exprs / Polynomials: add, subtract": [],
+  "Alg 10.2 - Polynomial & rational exprs / Polynomials: multiply": [],
+  "Alg 10.3 - Polynomial & rational exprs / Polynomials: divide": [],
+  "Alg 10.4 - Polynomial & rational exprs / Rational expressions: multiply, divide": [],
+  "Alg 10.5 - Polynomial & rational exprs / Rational expressions: add, subtract": [
+   "Alg 10.5.1 Simplify the difference of two rational expressions",
+   "Alg 10.5.10 Sum of two fractions, x in numerator and denominator",
+   "Alg 10.5.2 Add two rational expressions; numerators are constants",
+   "Alg 10.5.3 Subtract two rational expressions; numerators are constants",
+   "Alg 10.5.4 Add two rational expressions; one numerator is a binomial",
+   "Alg 10.5.5 Subtract two rational expressions; one numerator is a binomial",
+   "Alg 10.5.6 Sum a binomial and an algebraic fraction",
+   "Alg 10.5.7 Difference of a binomial and an algebraic fraction",
+   "Alg 10.5.8 Add two rational expressions; both contain binomials",
+   "Alg 10.5.9 Subtract two rational expressions; both contain binomials"
+  ],
+  "Alg 10.6 - Polynomial & rational exprs / Simplify rational expressions": [
+   "Alg 10.6.1 Simplify by rationalizing the denominator",
+   "Alg 10.6.10 Factor rational expression; constant GCF in numerator",
+   "Alg 10.6.11 Factor rational expression; constant GCF in numerator, all terms positive",
+   "Alg 10.6.12 Factor rational expression; numerator has GCF of x, all positive terms",
+   "Alg 10.6.13 Multiple choice; simplify complex fraction",
+   "Alg 10.6.2 Factor rational expression; no GCF, quadratic numerator and cubic denominator",
+   "Alg 10.6.3 Factor rational expression; binomial terms cancel",
+   "Alg 10.6.4 Factor rational expression; numerator GCF constant times x, cubic in denominator",
+   "Alg 10.6.5 Factor rational expression; denominator cubic with difference of squares",
+   "Alg 10.6.6 Factor rational expression; GCF of x in denominator",
+   "Alg 10.6.7 Factor rational expression; denominator is a difference of squares",
+   "Alg 10.6.8 Factor rational expression; constant GCF in numerator, denominator is a difference of squares",
+   "Alg 10.6.9 Factor rational expression; numerator is cubic with GCF of x"
+  ],
+  "Alg 10.7 - Polynomial & rational exprs / Partial fractions": [],
+  "Alg 11.1 - Polynomial eqs & fns / Polynomial equations": [],
+  "Alg 11.2 - Polynomial eqs & fns / Polynomial functions": [],
+  "Alg 11.3 - Polynomial eqs & fns / Inequalities involving polynomials": [],
+  "Alg 11.4 - Polynomial eqs & fns / Remainder and factor theorems": [],
+  "Alg 11.5 - Polynomial eqs & fns / Zeros and multiplicities": [],
+  "Alg 11.6 - Polynomial eqs & fns / Counting zeros": [],
+  "Alg 11.7 - Polynomial eqs & fns / Graphs of polynomials": [],
+  "Alg 11.8 - Polynomial eqs & fns / Applications and models": [],
+  "Alg 11.9 - Polynomial eqs & fns / Complex roots": [],
+  "Alg 12.1 - Variation & power fns / Direct variation": [],
+  "Alg 12.2 - Variation & power fns / Inverse variation": [],
+  "Alg 12.3 - Variation & power fns / Mixed variation": [],
+  "Alg 12.4 - Variation & power fns / Power functions": [],
+  "Alg 12.5 - Variation & power fns / Applications of power functions": [],
+  "Alg 13.1 - Systems of eqs & inequalities / Linear systems": [
+   "Alg 13.1.10 Find solution to 3x3 system (version 1)",
+   "Alg 13.1.11 Find solution to 3x3 system (version 2)",
+   "Alg 13.1.2 Multiple choice; intersection of lines",
+   "Alg 13.1.3 Find solution to 2x2 system (version 1)",
+   "Alg 13.1.5 Find solution to 2x2 system (version 3)",
+   "Alg 13.1.6 Find solution to 2x2 system (version 4)",
+   "Alg 13.1.7 Multiple choice; find number of solutions to a 2x2 system (version 1)",
+   "Alg 13.1.8 Multiple choice; find number of solutions to a 2x2 system (version 2)",
+   "Alg 13.1.9 Multiple choice; find number of solutions to a 2x2 system (version 3)"
+  ],
+  "Alg 13.2 - Systems of eqs & inequalities / Nonlinear systems": [
+   "Alg 13.2.1 Determine the x-coordinates of intersections of quadratic and linear",
+   "Alg 13.2.2 Determine the x-coordinates of intersections of circle and linear"
+  ],
+  "Alg 14.1 - Fns with fractional exp & radicals / Functions with fractional exponents": [],
+  "Alg 14.2 - Fns with fractional exp & radicals / Radical functions": [],
+  "Alg 14.3 - Fns with fractional exp & radicals / Equations": [],
+  "Alg 14.4 - Fns with fractional exp & radicals / Applications": [],
+  "Alg 15.1 - Rational eqs & fns / Simplifying": [
+   "Alg 15.1.1"
+  ],
+  "Alg 15.2 - Rational eqs & fns / Rational equations": [],
+  "Alg 15.3 - Rational eqs & fns / Rational functions": [],
+  "Alg 15.4 - Rational eqs & fns / Rational inequalities": [
+   "Alg 15.4.1 Solve a rational inequality for x (version 1)"
+  ],
+  "Alg 15.5 - Rational eqs & fns / Graphs of rational functions": [
+   "Alg 15.5.1",
+   "Alg 15.5.2"
+  ],
+  "Alg 15.6 - Rational eqs & fns / Asymptotes": [
+   "Alg 15.6.1",
+   "Alg 15.6.2"
+  ],
+  "Alg 15.7 - Rational eqs & fns / Applications and models": [],
+  "Alg 16.1 - Inverse fns / 1-1 functions": [],
+  "Alg 16.2 - Inverse fns / Finding the inverse function": [
+   "Alg 16.2.1",
+   "Alg 16.2.2",
+   "Alg 16.2.3",
+   "Alg 16.2.4 Compute inverse of a linear function",
+   "Alg 16.2.5 Compute inverse of a rational function",
+   "Alg 16.2.6 Compute inverse of a square root function (version 1)",
+   "Alg 16.2.7 Compute inverse of a square root function (version 2)"
+  ],
+  "Alg 16.3 - Inverse fns / Interpreting the inverse functions": [],
+  "Alg 17.1 - Exp & log fns / Exponential functions": [
+   "Alg 17.1.1 Unsightly rational expression raised to the power 0",
+   "Alg 17.1.2 Unsightly algebraic expression with several terms raised to the power 0",
+   "Alg 17.1.3 Simplify product with one term raised to negative exponent",
+   "Alg 17.1.4 Numerical fraction raised to rational exponent, 1/2",
+   "Alg 17.1.5 Numerical fraction raised to a rational exponent, 3/2",
+   "Alg 17.1.6 Numerical fraction raised to a negative rational exponent, -1/2",
+   "Alg 17.1.7 Numerical fraction raised to rational exponent, 1/3",
+   "Alg 17.1.8 Numerical fraction raised to rational exponent, 2/3",
+   "Alg 17.1.9 Numerical fraction raised to a negative rational exponent, -1/3"
+  ],
+  "Alg 17.2 - Exp & log fns / Properties of logarithms": [
+   "Alg 17.2.1 Evaluate base-10 logarithms",
+   "Alg 17.2.10 Simplify a fraction times logarithmic term using properties (version 1)",
+   "Alg 17.2.11 Simplify a fraction times logarithmic term using properties (version 2)",
+   "Alg 17.2.12 Simplify a fraction times logarithmic term using properties (version 3)",
+   "Alg 17.2.13 Log base-10 of a decimal fraction",
+   "Alg 17.2.14 Simplify an expression of the form log_x (x^a)",
+   "Alg 17.2.15 Simplify log_a (nth root of a)",
+   "Alg 17.2.16 Simplify log_a(a raised to a rational exponent)",
+   "Alg 17.2.2 Evaluate log with arbitrary base",
+   "Alg 17.2.3 Simplify using properties of logs to solve for x",
+   "Alg 17.2.4 Evaluate log of a fraction with arbitrary base",
+   "Alg 17.2.5 Equate logarithmic expressions to solve for x",
+   "Alg 17.2.6 Log base-10 of a fraction, powers of 10",
+   "Alg 17.2.7 Log base-10 of 10^n",
+   "Alg 17.2.8 Simplify the sum of two logarithms using properties",
+   "Alg 17.2.9 Simplify a difference of logarithmic terms using properties"
+  ],
+  "Alg 17.3 - Exp & log fns / Logarithmic functions": [
+   "Alg 17.3.1",
+   "Alg 17.3.2"
+  ],
+  "Alg 17.4 - Exp & log fns / Exponential and logarithmic equations": [
+   "Alg 17.4.1 Find log_a(1)",
+   "Alg 17.4.2 Apply definition of logarithms to solve for x",
+   "Alg 17.4.3",
+   "Alg 17.4.4 Solve for x, given 10^x = a",
+   "Alg 17.4.5 Solve for x, given log_10 (x) = -m",
+   "Alg 17.4.6 Exponential equation with base e, solve for x (version 1)",
+   "Alg 17.4.7 Exponential equation with base e, solve for x (version 2)"
+  ],
+  "Alg 17.5 - Exp & log fns / Inequalities": [],
+  "Alg 17.6 - Exp & log fns / Graphs": [],
+  "Alg 17.7 - Exp & log fns / Applications & models - population growth": [],
+  "Alg 17.8 - Exp & log fns / Applications & models - radioactive decay": [
+   "Alg 17.8.1 Radioactive decay, determine final amount after t years",
+   "Alg 17.8.2 Radioactive decay, determine half-life",
+   "Alg 17.8.3 Radioactive decay, determine time to final amount",
+   "Alg 17.8.4"
+  ],
+  "Alg 17.9 - Exp & log fns / Applications & models - general": [
+   "Alg 17.9.1 Newton's law of cooling, how long to reach given temp",
+   "Alg 17.9.2",
+   "Alg 17.9.3 Newton's law of cooling, temp after a given time",
+   "Alg 17.9.4 Given graph, determine rate of cooling"
+  ],
+  "Alg 17.10 - Exp & log fns / Applications & models - compounding interest": [
+   "Alg 17.10.1 Multiple choice; which compounding strategy yields greatest return",
+   "Alg 17.10.2 Solve for A given p,r,t",
+   "Alg 17.10.3 Solve for t given A, p, r",
+   "Alg 17.10.4 Solve for P given a, r, t",
+   "Alg 17.10.5 Solve for r, given A, P, t"
+  ],
+  "Alg 18.1 - Sequences & series / Notation": [
+   "Alg 18.1.1 Given recursive formula for a sequence find a_n (version 1)",
+   "Alg 18.1.2",
+   "Alg 18.1.3 Given recursive formula for a sequence find a_n (version 2)",
+   "Alg 18.1.4 Given explicit formula for a sequence find a_n",
+   "Alg 18.1.5 Given explicit formula for an exponential sequence find a_n",
+   "Alg 18.1.6 Given explicit formula for a quadratic sequence find a_n",
+   "Alg 18.1.7 Evaluate recursive formula for a range of n (version 1)"
+  ],
+  "Alg 18.2 - Sequences & series / Arithmetic": [
+   "Alg 18.2.1 Given recursive formula for arithmetic sequence determine explicit formula",
+   "Alg 18.2.2 Given 2 points of arithmetic sequence; find d, explicit formula, and a_n",
+   "Alg 18.2.3 Multiple choice; determine explicit formula for arithmetic sequence",
+   "Alg 18.2.4 Arithmetic sequence riddle; ages of children in a family",
+   "Alg 18.2.6 Given two terms in an arithmetic sequence compute a_n",
+   "Alg 18.2.7 Given two terms in an arithmetic sequence find explicit formula",
+   "Alg 18.2.8 Find the next term of an arithmetic sequence"
+  ],
+  "Alg 18.3 - Sequences & series / Binomial theorem": [
+   "Alg 18.3.1 Binomial expansion (version 1)",
+   "Alg 18.3.2 Binomial expansion (version 2)",
+   "Alg 18.3.3 Binomial expansion (version 3)",
+   "Alg 18.3.4 Binomial expansion (version 4)",
+   "Alg 18.3.5",
+   "Alg 18.3.6"
+  ],
+  "Alg 18.4 - Sequences & series / Summation formulas": [
+   "Alg 18.4.1",
+   "Alg 18.4.10",
+   "Alg 18.4.11",
+   "Alg 18.4.2",
+   "Alg 18.4.3 Given sigma notation for an arithmetic series compute the sum (version 1)",
+   "Alg 18.4.4 Given sigma notation for an arithmetic series find initial and final terms",
+   "Alg 18.4.5 Given several terms of an arithmetic series compute the sum (version 1)",
+   "Alg 18.4.6 Given sigma notation for an arithmetic series compute the sum (version 2)",
+   "Alg 18.4.7",
+   "Alg 18.4.8 Given several terms of a geometric series compute the sum",
+   "Alg 18.4.9 Given sigma notation of a geometric series compute the sum; index from 1"
+  ],
+  "Alg 18.5 - Sequences & series / Geometric": [
+   "Alg 18.5.1 Given 2 points of geometric sequence, find explicit formula",
+   "Alg 18.5.2",
+   "Alg 18.5.3",
+   "Alg 18.5.4",
+   "Alg 18.5.5 Given two terms in a geometric sequence, find the common ratio",
+   "Alg 18.5.6 Given two terms in a geometric sequence, find the nth term",
+   "Alg 18.5.7 Geometric sequence, bacterial growth"
+  ],
+  "Alg 19.1 - Conic sections / Parabolas": [
+   "Alg 19.1.1 Given the graph of a parabola, write equation in vertex form (version 1)",
+   "Alg 19.1.2 Given the graph of a horizontal parabola, write equation in vertex form (version 1)",
+   "Alg 19.1.3 Given the graph of a parabola, write equation in vertex form (version 2)",
+   "Alg 19.1.4 Given the graph of a horizontal parabola, write equation in vertex form (version 2)",
+   "Alg 19.1.5 Convert a quadratic equation from general to vertex form by completing the square (version 1)",
+   "Alg 19.1.6 Convert a quadratic equation from general to vertex form by completing the square (version 2)",
+   "Alg 19.1.7 Determine final term of a quadratic to make a perfect square (version 1)",
+   "Alg 19.1.8 Determine final term of a quadratic to make a perfect square (version 2)",
+   "Alg 19.1.9"
+  ],
+  "Alg 19.2 - Conic sections / Circles": [
+   "Alg 19.2.1",
+   "Alg 19.2.10",
+   "Alg 19.2.11",
+   "Alg 19.2.12",
+   "Alg 19.2.13",
+   "Alg 19.2.2 Given equation of a circle in standard form, find center and radius",
+   "Alg 19.2.3 Given the graph of a circle, determine h, k, r",
+   "Alg 19.2.4 Given the equation of a circle in normalized standard form, find h,k, r",
+   "Alg 19.2.5",
+   "Alg 19.2.6",
+   "Alg 19.2.7",
+   "Alg 19.2.8 Complete the square to find center and radius of a circle",
+   "Alg 19.2.9"
+  ],
+  "Alg 19.3 - Conic sections / Ellipses": [
+   "Alg 19.3.1 Determine parameters from graph of an ellipse showing its center",
+   "Alg 19.3.2 Determine parameters from graph of an ellipse showing critical points",
+   "Alg 19.3.3 Given the equation of an ellipse in normalized form, determine parameters",
+   "Alg 19.3.4 Given the equation of an ellipse, determine parameters",
+   "Alg 19.3.5",
+   "Alg 19.3.6"
+  ],
+  "Alg 19.4 - Conic sections / Hyperbolas": [
+   "Alg 19.4.1 Given the graph of a hyperbola, determine equation parameters (version 1)",
+   "Alg 19.4.2 Given the graph of a hyperbola, determine equation parameters (version 2)",
+   "Alg 19.4.3"
+  ],
+  "Alg 19.5 - Conic sections / Intersections of conics": [
+   "Alg 19.5.1",
+   "Alg 19.5.2",
+   "Alg 19.5.3 Intersections of a parabola with a line",
+   "Alg 19.5.4 Intersections of a circle with a line",
+   "Alg 19.5.5 Intersections of a circle with parabola"
+  ],
+  "Alg 19.6 - Conic sections / Polar or parametric form": [
+   "Alg 19.6.1 Determine parametric equation of a line segment",
+   "Alg 19.6.2 Determine parametric equation of an ellipse",
+   "Alg 19.6.3"
+  ],
+  "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle": [
+   "Trig 3.1.1 Given sin of angle in quad I, find cos",
+   "Trig 3.1.10 Given cos theta and range of theta Q3, find sin",
+   "Trig 3.1.11 Given cos theta and range of theta Q2, find sin",
+   "Trig 3.1.12 Given cos theta and range of theta Q1, find sin",
+   "Trig 3.1.13 Given sin theta and range of theta Q4, find cos",
+   "Trig 3.1.14 Given sin theta and range of theta Q3, find cos",
+   "Trig 3.1.15 Given sin theta and range of theta Q2, find cos",
+   "Trig 3.1.16 Given sin theta and range of theta Q1, find cos",
+   "Trig 3.1.2 Given sin of angle in quad II, find cos",
+   "Trig 3.1.3 Given sin of angle in quad III, find cos",
+   "Trig 3.1.4 Given sin of angle in quad IV, find cos",
+   "Trig 3.1.5 Given cos of angle in quad I, find sin",
+   "Trig 3.1.6 Given cos of angle in quad II, find sin",
+   "Trig 3.1.7 Given cos of angle in quad III, find sin",
+   "Trig 3.1.8 Given cos of angle in quad IV, find sin",
+   "Trig 3.1.9 Given cos theta and range of theta Q4, find sin"
+  ],
+  "Trig 3.1 (II) Triangle trig / Sin, cos, & tan in a right triangle": [
+   "Trig 3.1.17 Given tan theta and Quad I, find sin and cos",
+   "Trig 3.1.18 Given tan theta and Quad II, find sin and cos",
+   "Trig 3.1.19 Given tan theta and Quad III, find sin and cos",
+   "Trig 3.1.20 Given tan theta and Quad IV find sin and cos",
+   "Trig 3.1.21 Given tan theta and range Q3, find sin and cos"
+  ],
+  "Prob 2.1 - Random variables / Expectation": [
+   "Prob 2.1.1 Expected value of raffle winnings"
+  ],
+  "Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III": [
+   "Trig 3.1.22 Right triangle; find A, B, b given a and hypotenuse",
+   "Trig 3.1.23 Right triangle; find A, B, c given a and b",
+   "Trig 3.1.24 Right triangle; find A, B, a given b and hypotenuse",
+   "Trig 3.1.25 Right triangle; find a, b, B given angle A and hypotenuse",
+   "Trig 3.1.26 Right triangle; find a, c, B given angle A and side b",
+   "Trig 3.1.27 Right triangle; find b, c, B given angle A and side a",
+   "Trig 3.1.28 Right triangle; find b, c, A given angle B and side a",
+   "Trig 3.1.29 Right triangle; find a, c, A given angle B and side b",
+   "Trig 3.1.30 Right triangle; Find a, b, A given angle B and hypotenuse"
+  ],
+  "Trig 2.7 (II) Trig fns / Trig fns of special angles": [
+   "Trig 2.7.14 Given cos theta and range Q4, find all other ratios",
+   "Trig 2.7.15 Given cos theta and range Q2, find other ratios",
+   "Trig 2.7.16 Given cos theta and range Q3, find other ratios",
+   "Trig 2.7.17 Given cos theta and range Q1, find other ratios",
+   "Trig 2.7.18 Given sin theta and range Q1, find other ratios",
+   "Trig 2.7.19 Given sin theta and range Q2, find other ratios",
+   "Trig 2.7.20 Given sin theta and range Q3, find other ratios",
+   "Trig 2.7.21 Given sin theta and range Q4, find other ratios"
+  ],
+  "Trig 4.2 (II) Analytic trig  / Addition & subtraction formulas": [
+   "Trig 4.2.10 Determine tan(A + B) given sin(A), sin(B)",
+   "Trig 4.2.11 Multiple choice; applying trigonometric formulas (version 1)",
+   "Trig 4.2.12 Multiple choice; applying trigonometric formulas (version 2)",
+   "Trig 4.2.9 Determine tan(A- B) given tan(A), tan(B)"
+  ],
+  "Trig 4.2 (IV) Analytic trig  / Addition & subtraction formulas": [
+   "Trig 4.2.21 Determine tan(arctan(A)- arctan(B))",
+   "Trig 4.2.22 Determine tan(arcsin(A) + arcsin(B))"
+  ],
+  "Trig 4.2 (III) Analytic trig  / Addition & subtraction formulas": [
+   "Trig 4.2.13 Determine sin (arccos(A) + arccos(B))",
+   "Trig 4.2.14 Determine sin(arccos(A)- arccos(B))",
+   "Trig 4.2.15 Determine cos(arcsin(A)- arccos(B))",
+   "Trig 4.2.16 Determine cos(arccos(A) + arcsin(B))",
+   "Trig 4.2.17 Determine sin(arctan(A) + arccos(B))",
+   "Trig 4.2.18 Determine sin(arcsin(A)- arctan(B))",
+   "Trig 4.2.19 Determine cos(arctan(A)- arcsin(B))",
+   "Trig 4.2.20 Determine cos(arccos(A) + arccos(B))"
+  ],
+  "Alg 3.2(II) Exponents & radicals / Properties of rational exponents and radicals": [
+   "Alg 3.2.10 Numerical fraction raised to a rational exponent, 3/2",
+   "Alg 3.2.11 Numerical fraction raised to a negative rational exponent, -1/2",
+   "Alg 3.2.12 Numerical fraction raised to rational exponent, 1/3",
+   "Alg 3.2.13 Numerical fraction raised to rational exponent, 2/3",
+   "Alg 3.2.14 Numerical fraction raised to a negative rational exponent, -1/3",
+   "Alg 3.2.9 Numerical fraction raised to rational exponent, 1/2"
+  ],
+  "Trig 3.5 (II) Triangle trig / Law of sines or law of cosines (SSA)": [
+   "Trig 3.5.7 SSA triangle determine number of solutions and solve (version 1)",
+   "Trig 3.5.8 SSA triangle determine number of solutions and solve (version 2)",
+   "Trig 3.5.9 SSA triangle determine number of solutions and solve (version 3)"
+  ],
+  "Prob 1.2 - Sample space / Probability: direct computation, inclusion/exclusion": [
+   "Prob 1.2.1 Probability of picking all yellow marbles out of a bag",
+   "Prob 1.2.2 Probability of picking at least one blue ping-pong ball",
+   "Prob 1.2.3 Probability of picking two purple and one yellow"
+  ],
+  "Trig 2.7 (III) Trig fns / Trig fns of special angles": [
+   "Trig 2.7.22 Multiple choice; tan of angle in degrees",
+   "Trig 2.7.23 Multiple choice; tan of angle in radians",
+   "Trig 2.7.24 Tan any angle degrees",
+   "Trig 2.7.25 Tan any angle radians"
+  ],
+  "LA - Alg 1.1 - Algebra of real numbers / Properties": [
+   "Alg 1.1.1 Write equivalent expressions using Commutative Property of Addition",
+   "Alg 1.1.2 Write equivalent expressions using Commutative Property of Multiplication",
+   "Alg 1.1.3 Apply the Associative Property of Multiplication to simplify an expression"
+  ],
+  "LA - Alg 1.2 - Algebra of real numbers / Algebraic expressions": [
+   "Alg 1.2.1 Sort equations, expressions and inequalities",
+   "Alg 1.2.2 Write two equivalent algebraic expressions from written description; sum",
+   "Alg 1.2.3 Write two equivalent algebraic expressions from written description; difference",
+   "Alg 1.2.4 Write two equivalent algebraic expressions from written description; product",
+   "Alg 1.2.5 Write two equivalent algebraic expressions from written description; quotient",
+   "Alg 1.2.6 Write two equivalent algebraic expressions from written description; compound (version 1)",
+   "Alg 1.2.7 Write two equivalent algebraic expressions from written description; compound (version 2)",
+   "Alg 1.2.8 Write two equivalent algebraic expressions from written description; compound (version 3)",
+   "Alg 1.2.9 Write two equivalent algebraic expressions from written description; compound (version 4)"
+  ],
+  "LA - Trig 1.3 - Foundations / Radians, converting radians & degrees": [
+   "Trig 1.3.1 Convert angle in degrees to radians; angles up to 315 degrees",
+   "Trig 1.3.2 Convert angle in radians to degrees",
+   "Trig 1.3.3 Convert angle in degrees to radians; large or negative angles",
+   "Trig 1.3.4 Convert angle in radians to degrees; multiple choice"
+  ],
+  "LA - Trig 1.4 - Foundations / Arc length, sector area, angular and linear velocity": [
+   "Trig 1.4.1 Angular speed to linear speed of a tractor",
+   "Trig 1.4.2 Angular speed to linear speed of a bicycle",
+   "Trig 1.4.3 Linear speed to angular speed of a car",
+   "Trig 1.4.4 Linear speed to angular speed of a wheelbarrow"
+  ],
+  "LA - Alg 1.3 - Algebra of real numbers / Evaluating expressions": [
+   "Alg 1.3.1 Evaluate expression in x, y, z (version 1)",
+   "Alg 1.3.2 Evaluate expression in x, y, z (version 2)",
+   "Alg 1.3.3 Evaluation, equation of a circle",
+   "Alg 1.3.4 Puzzle: Determine number of solutions to x plus y plus z = 20"
+  ],
+  "LA - Trig 1.5 - Foundations / Reference angles (using coterminal angles)": [],
+  "LA - Trig 2.1 - Trig fns / Unit circle": [
+   "Trig 2.1.1 Determine equivalent angle in degrees"
+  ],
+  "LA - Trig 2.2 - Trig fns / Sin & cos fns - definitions, graphs & properties": [
+   "Trig 2.2.1 Domain of sin function",
+   "Trig 2.2.2 Domain of cos",
+   "Trig 2.2.3 Range of sin",
+   "Trig 2.2.4 Range of cos"
+  ],
+  "LA - Trig 2.3 - Trig fns / Tan & cot fns - definitions, graphs & properties": [
+   "Trig 2.3.1 Range of tan"
+  ],
+  "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties": [
+   "Trig 2.5.1 Domain of arcsin",
+   "Trig 2.5.10 Compute arccos(theta) in radians",
+   "Trig 2.5.11 Compute sin^-1(theta) in degrees",
+   "Trig 2.5.12 Compute cos^-1(theta) in degrees",
+   "Trig 2.5.13 Compute arcsin(theta) in degrees",
+   "Trig 2.5.14 Compute arccos(theta) in degrees",
+   "Trig 2.5.15 Compute arctan(theta) in radians",
+   "Trig 2.5.16 Apply definition of arcsin(x)",
+   "Trig 2.5.17 Apply definition of arccos(x)",
+   "Trig 2.5.18 Apply definition of arctan(x)",
+   "Trig 2.5.2 Domain of arccos",
+   "Trig 2.5.3 Domain of arctan",
+   "Trig 2.5.4 Range of arcsin",
+   "Trig 2.5.5 Range of arccos",
+   "Trig 2.5.6 Range of arctan function",
+   "Trig 2.5.7 Compute sin^-1(theta) in radians",
+   "Trig 2.5.8 Compute cos^-1(theta) in radians",
+   "Trig 2.5.9 Compute arcsin(theta) in radians"
+  ],
+  "LA - Trig 2.6 - Trig fns / Combinations and compositions of fns": [
+   "Trig 2.6.1 Find cos(arcsin(x))",
+   "Trig 2.6.2 Find sin(arccos(x))",
+   "Trig 2.6.3 Find tan(arcsin(x))",
+   "Trig 2.6.4 Find tan(arccos(x))",
+   "Trig 2.6.5 Find sin(arctan(x))",
+   "Trig 2.6.6 Find cos(arctan(x))"
+  ],
+  "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles": [
+   "Trig 2.7.1 Multiple choice; cos of angle in degrees",
+   "Trig 2.7.10 Multiple choice; sin of a large or negative angle in degrees",
+   "Trig 2.7.11 Given cot and quad I, find other ratios",
+   "Trig 2.7.12 Given sec and quad I, find other ratios",
+   "Trig 2.7.13 Given csc and quad I, find other ratios",
+   "Trig 2.7.2 Multiple choice; sin of angle in degrees",
+   "Trig 2.7.3 Multiple choice; cos of angle in radians",
+   "Trig 2.7.4 Multiple choice; sin of angle in radians",
+   "Trig 2.7.5 Sin of a large or negative angle in radians",
+   "Trig 2.7.5 Sin of a large or negative angle in radians - widget",
+   "Trig 2.7.6 Cos of a large or negative angle in radians",
+   "Trig 2.7.7 Sin of a large or negative angle in degrees",
+   "Trig 2.7.7 Sin of a large or negative angle in degrees - with widget",
+   "Trig 2.7.8 Cos of a large or negative angle in degrees",
+   "Trig 2.7.8 Cos of a large or negative angle in degrees - widget",
+   "Trig 2.7.9 Multiple choice; cos of large or negative angle in degrees"
+  ],
+  "LA - Trig 2.8 - Trig fns / Trig fns of non-special angles": [
+   "Trig 2.8.1 Given two trig ratios select correct quadrant",
+   "Trig 2.8.2 Multiple choice; select sin given tan",
+   "Trig 2.8.3 Multiple choice; select sec and cot given sin"
+  ],
+  "LA - Trig 3.3 - Triangle trig / Law of sines (ASA)": [
+   "Trig 3.3.1 Law of sines given A, C, a",
+   "Trig 3.3.2 Law of sines given A, B, a",
+   "Trig 3.3.3 Law of sines given B, C, a",
+   "Trig 3.3.4 Law of sines given A, C, b",
+   "Trig 3.3.5 Law of sines given A, B, b",
+   "Trig 3.3.6 Law of sines given B, C, b",
+   "Trig 3.3.7 Law of sines given A, C, c",
+   "Trig 3.3.8 Law of sines given A, B, c",
+   "Trig 3.3.9 Law of sines given B, C, c"
+  ],
+  "LA - Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)": [
+   "Trig 3.4.1 Law of cosines given A, b, c",
+   "Trig 3.4.2 Law of cosines given B, a, c",
+   "Trig 3.4.3 Law of cosines given C, a, b",
+   "Trig 3.4.4 Law of cosines given SSS (version 1)",
+   "Trig 3.4.5 Law of cosines given SSS (version 2)"
+  ],
+  "LA - Trig 3.5 - Triangle trig / Law of sines or law of cosines (SSA)": [
+   "Trig 3.5.1 Given SSA case determine number of solutions",
+   "Trig 3.5.2 Given SSA case determine number of solutions (version 1)",
+   "Trig 3.5.3 Given SSA case determine number of solutions (version 2)",
+   "Trig 3.5.4 Given SSA case determine number of solutions (version 3)",
+   "Trig 3.5.5 Given SSA case determine number of solutions (version 4)",
+   "Trig 3.5.6 Given SSA case determine number of solutions (version 5)"
+  ],
+  "LA - Alg 1.4 - Algebra of real numbers / Inequalities and intervals": [
+   "Alg 1.4.1 Multiple choice; which x value satisfies the inequality (version 1)",
+   "Alg 1.4.2 Multiple choice; which x value satisfies the inequality (version 2)",
+   "Alg 1.4.3 Multiple choice; which x value satisfies the inequality (version 3)",
+   "Alg 1.4.4 Solve an inequality in x and answer in interval notation (version 2)",
+   "Alg 1.4.5 Solve an inequality in x and answer in interval notation (version 1)"
+  ],
+  "LA - Alg 1.5 - Algebra of real numbers / Simplifying expressions": [
+   "Alg 1.5.1 Distribute and combine like terms to solve for x",
+   "Alg 1.5.2 Expand the binomial (a*m minus b)^2",
+   "Alg 1.5.3 Multiple choice; expanding polynomials",
+   "Alg 1.5.4 Simplify (ax plus bx)",
+   "Alg 1.5.5 Expand a product of binomials"
+  ],
+  "LA - Alg 1.6 - Algebra of real numbers / Solving linear equations in one variable": [
+   "Alg 1.6.1 Multiple choice; simplify and solve for x (version 1)",
+   "Alg 1.6.2 Multiple choice; simplify and solve for x (version 2)"
+  ],
+  "LA - Alg 1.7 - Algebra of real numbers / Isolating variables": [
+   "Alg 1.7.1 Simplify an expression with multiple variables to solve for x, y, or z",
+   "Alg 1.7.2 Simplify an expression with multiple variables to solve for one variable; selected variable in denominator"
+  ],
+  "LA - Alg 1.8 - Algebra of real numbers / Scientific notation": [],
+  "LA - Alg 2.1 - Absolute value / Solving equations with absolute values": [
+   "Alg 2.1.1 Solve absolute value equation for x (version 1)",
+   "Alg 2.1.2 Solve absolute value equation for x (version 2)",
+   "Alg 2.1.3 Solve absolute value equation for x (version 3)"
+  ],
+  "LA - Alg 2.2 - Absolute value / Graphs with absolute values": [],
+  "LA - Alg 2.3 - Absolute value / Absolute value inequalities": [
+   "Alg 2.3.1 Solve an absolute value inequality for x (version 1)"
+  ],
+  "LA - Alg 2.4 - Absolute value / Applications using absolute values": [],
+  "LA - Alg 3.1 - Exponents & radicals / Properties of exponents": [
+   "Alg 3.1.1 Multiple-choice; find equivalent expression for sum of algebraic fractions",
+   "Alg 3.1.2 Rewrite an algebraic expression using negative exponents",
+   "Alg 3.1.3 Simplifying with negative exponents",
+   "Alg 3.1.4 Negative exponents and multiplying binomials",
+   "Alg 3.1.5 Multiple choice; solve for x, fraction raised to x^th power",
+   "Alg 3.1.6 Simplify a rational expression involving variable exponents",
+   "Alg 3.1.7 Unsightly rational expression raised to the power 0",
+   "Alg 3.1.8 Unsightly algebraic expression with several terms raised to the power 0",
+   "Alg 3.1.9 Simplify product with one term raised to negative exponent"
+  ],
+  "LA - Alg 3.2 (I) Exponents & radicals / Properties of rational exponents and radicals": [
+   "Alg 3.2.1 Rationalize and simplify",
+   "Alg 3.2.2 Simplify the product of two square roots",
+   "Alg 3.2.3 Difference of terms involving square roots",
+   "Alg 3.2.4 Simplify a ratio of square root terms",
+   "Alg 3.2.5 True or False; simplifying an expression under a square root",
+   "Alg 3.2.6 Simplify the square root of a product of perfect squares",
+   "Alg 3.2.7 Rationalize the denominator; x over binomial",
+   "Alg 3.2.8 Rationalize the denominator; quotient of binomials"
+  ],
+  "LA - Alg 4.1 - Cartesian coordinates / Plotting points": [
+   "Alg 4.1.1 Graph points on a coordinate plane",
+   "Alg 4.1.2 Explore symmetries on the coordinate plane",
+   "Alg 4.1.3 Given a graph with points write coordinates"
+  ],
+  "LA - Alg 4.2 - Cartesian coordinates / Midpoint and distance formulas": [
+   "Alg 4.2.1 The distance formula, exact response",
+   "Alg 4.2.2 The distance formula, decimal response",
+   "Alg 4.2.3 Determine midpoint between two given points",
+   "Alg 4.2.4 Compute distance to a point that is twice as far as a given point",
+   "Alg 4.2.5 Find center and radius of a circle given the endpoints of the diameter"
+  ],
+  "LA - Alg 4.3 - Cartesian coordinates / Circles": [
+   "Alg 4.3.1 Find center and radius of a circle given the endpoints of the diameter"
+  ],
+  "LA - Alg 5.1 - Factoring / Factoring: common factors": [
+   "Alg 5.1.1 BA-Basics - Simplify the product of two rational expressions"
+  ],
+  "LA - Alg 5.2 - Factoring / Factoring by grouping": [
+   "Alg 5.2.1 Factor a cubic with grouping",
+   "Alg 5.2.1b variant x GCF",
+   "Alg 5.2.2 Factor a cubic by grouping; all positive terms",
+   "Alg 5.2.3 Factor a cubic by grouping; constant GCF",
+   "Alg 5.2.4 Factor a quartic by grouping; GCF constant times x",
+   "Alg 5.2.5 Factor a cubic by grouping; constant GCF, difference of squares",
+   "Alg 5.2.6 Factor a cubic by grouping - no GCF - difference of squares factor",
+   "Alg 5.2.6a variant int GCF"
+  ],
+  "LA - Alg 5.3 - Factoring / Factoring trinomials": [
+   "Alg 5.3.1 Factoring a general quadratic trinomial with graphing tool",
+   "Alg 5.3.2 Factor a quadratic - a not equal to 1 - no GCF",
+   "Alg 5.3.2a variant int GCF",
+   "Alg 5.3.3 Factor a quadratic; a = 1, linear term is negative",
+   "Alg 5.3.4 Factor a quadratic; a = 1, constant term is negative",
+   "Alg 5.3.5 Factor a quadratic; a = 1, linear and constant terms are negative",
+   "Alg 5.3.6 Factor a quadratic; a = 1, linear and constant terms are positive",
+   "Alg 5.3.7 Factor a quadratic; a not equal to 1, constant GCF",
+   "Alg 5.3.8 Factor a general quadratic with a = 1 - no GCF",
+   "Alg 5.3.8b variant x GCF",
+   "Alg 5.3.9 Factor a quadratic with a not equal to 1 - no GCF - larger a values",
+   "Alg 5.3.9b variant x GCF"
+  ],
+  "LA - Alg 5.4 - Factoring / Factoring: special forms": [
+   "Alg 5.4.1 Factor a quadratic - difference of squares - a = 1",
+   "Alg 5.4.1c variant x*int GCF",
+   "Alg 5.4.2 Factor a quadratic - difference of squares - a not equal to 1 - no GCF",
+   "Alg 5.4.2a variant int GCF",
+   "Alg 5.4.3 Factor a quadratic; difference of squares, a not equal to 1, constant GCF",
+   "Alg 5.4.4 Factor a quadratic; difference of squares, GCF constant times x"
+  ],
+  "LA - Alg 6.1 - Functions / Definition, concept": [
+   "Alg 6.1.1 Multiple choice; draw conclusions from a table of function values",
+   "Alg 6.1.2 Evaluate f(x) for f(x plus  h) for a polynomial",
+   "Alg 6.1.3 Evaluate f(x) for f(x plus h) for a square root function",
+   "Alg 6.1.4 Evaluate f(x) for f(x plus  h) for a rational function"
+  ],
+  "LA - Alg 6.2 - Functions / Function notation": [
+   "Alg 6.2.1 Evaluate a cubic function at a given input",
+   "Alg 6.2.2 Sum of two functions evaluated at distinct inputs",
+   "Alg 6.2.3 Evaluate a linear function at a given input (version 1)",
+   "Alg 6.2.4 Evaluate a quadratic function at a given input (version 1)",
+   "Alg 6.2.5 Evaluate a linear function at a given input (version 2)",
+   "Alg 6.2.6 Evaluate a quadratic function at a given input (version 2)",
+   "Alg 6.2.7 Evaluate a rational function with linear terms",
+   "Alg 6.2.8 Evaluate a factored quadratic function"
+  ],
+  "LA - Alg 6.3 - Functions / Graphs": [
+   "Alg 6.3.1 Is a function increasing or decreasing at a given input?"
+  ],
+  "LA - Alg 6.4 - Functions / Domain and range": [
+   "Alg 6.4.1 Domain of a square root function (version 1)",
+   "Alg 6.4.10 Domain of a square root function (version 4)",
+   "Alg 6.4.11 Domain of a square root function (version 5)",
+   "Alg 6.4.12 Domain of a half-circle",
+   "Alg 6.4.13 Range of a half-circle",
+   "Alg 6.4.14 Domain of a parabola",
+   "Alg 6.4.15 Range of a parabola",
+   "Alg 6.4.16 Multiple choice; find domain of logarithmic function with square root",
+   "Alg 6.4.2 Domain of rational function, square root in denominator (version 1)",
+   "Alg 6.4.3 Domain of rational function, square root in denominator (version 2)",
+   "Alg 6.4.4 Domain of rational function, square root in denominator (version 3)",
+   "Alg 6.4.5 Domain of rational function, square root in denominator (version 4)",
+   "Alg 6.4.6 Domain of rational function, square root in denominator (version 5)",
+   "Alg 6.4.7 Multiple choice; find domain of rational function",
+   "Alg 6.4.8 Domain of a square root function (version 2)",
+   "Alg 6.4.9 Domain of a square root function (version 3)",
+   "test 6.4.10 without numberline"
+  ],
+  "LA - Alg 6.5 - Functions / Piecewise functions": [
+   "Alg 6.5.1 Evaluate a piecewise function at 3 given inputs (version 1)",
+   "Alg 6.5.2 Evaluate a piecewise function at 3 given inputs (version 2)",
+   "Alg 6.5.3 Given the graph of a piecewise function write the equation (version 1)",
+   "Alg 6.5.4 Given the equation of a piecewise function construct the graph (version 1)"
+  ],
+  "LA - Alg 6.6 - Functions / Compositions and combinations of functions": [
+   "Alg 6.6.1 Multiple choice; find g(x) given f(g(x))",
+   "Alg 6.6.10 Graphical Function Arithmetic - linear piecewise 1",
+   "Alg 6.6.11 Function arithmetic from tabular values",
+   "Alg 6.6.12 Function composition with linear input",
+   "Alg 6.6.13 Composition of two functions",
+   "Alg 6.6.14 Function composition with product input",
+   "Alg 6.6.15 Composition of three functions",
+   "Alg 6.6.16 Simplifying f(x+h) input for linear functions",
+   "Alg 6.6.17 Simplifying f(x + h) input for general quadratic functions",
+   "Alg 6.6.18 Simplifying f(x + h) input for factored quadratic functions",
+   "Alg 6.6.19 Building toward the difference quotient",
+   "Alg 6.6.2 Sum of two functions evaluated at distinct inputs",
+   "Alg 6.6.20 Simplify a difference quotient and determine coefficients",
+   "Alg 6.6.3 Rearrange a function in terms of a substitution variable",
+   "Alg 6.6.4 Multiple choice; function composition",
+   "Alg 6.6.5 Function composition evaluated at given input",
+   "Alg 6.6.6 Simplify (f + g)(x)",
+   "Alg 6.6.7 Simplify (f - g)(x)",
+   "Alg 6.6.8 Simplify (f * g)(x)",
+   "Alg 6.6.9 Simplify (f / g)(x)"
+  ],
+  "LA - Alg 6.7 - Functions / Difference Quotient": [
+   "Alg 6.7.1 Average rate of change of a function",
+   "Alg 6.7.2 Compute the difference quotient; square root function",
+   "Alg 6.7.3 Compute the difference quotient; rational function"
+  ],
+  "LA - Alg 6.8 - Functions / Interpretation and applications": [],
+  "LA - Alg 7.1 - Transformations / Shifts: vertical and horizontal": [],
+  "LA - Alg 7.2 - Transformations / Scale changes: vertical and horizontal": [],
+  "LA - Alg 7.3 - Transformations / Shift and scale change": [],
+  "LA - Alg 7.4 - Transformations / Reflect": [],
+  "LA - Alg 7.5 - Transformations / Reflect and shift": [],
+  "LA - Alg 7.6 - Transformations / Reflect and scale change": [],
+  "LA - Alg 7.7 - Transformations / Symmetry: even, odd, neither": [
+   "Alg 7.7.1 Apply the definition of even symmetry to evaluate a function",
+   "Alg 7.7.10 Function e^(-x); even, odd or neither",
+   "Alg 7.7.11 Function arcsin(x); even, odd or neither",
+   "Alg 7.7.12 Function arccos(x); even, odd or neither",
+   "Alg 7.7.13 Function arctan(x); even, odd or neither",
+   "Alg 7.7.2 Apply the definition of odd symmetry to evaluate a function",
+   "Alg 7.7.3 Construct an odd function satisfying geometric criteria",
+   "Alg 7.7.4 Function sin(x); even, odd or neither",
+   "Alg 7.7.5 Function cos(x); even, odd or neither",
+   "Alg 7.7.6 Function x^2; even, odd or neither",
+   "Alg 7.7.7 Function x^2 plus 2x; even, odd or neither",
+   "Alg 7.7.8 Rational function; even, odd or neither",
+   "Alg 7.7.9 Function e^x; even, odd or neither"
+  ],
+  "LA - Alg 7.8 - Transformations / Three or more transformations": [],
+  "LA - Alg 7.9 - Transformations / Vertical shifts": [],
+  "LA - Alg 7.10 - Transformations / Horizontal shifts": [],
+  "LA - Alg 7.11 - Transformations / Vertical stretches and compressions": [],
+  "LA - Alg 7.12 - Transformations / Horizontal stretches and compressions": [],
+  "LA - Alg 7.13 - Transformations / Reflections and symmetry": [
+   "Alg 7.13.1 Multiple choice; determine symmetry of sin(x) given graph",
+   "Alg 7.13.10 Multiple choice; determine symmetry of e^(-x) given graph",
+   "Alg 7.13.11 Multiple choice; determine symmetry of arcsin(x) given graph",
+   "Alg 7.13.12 Multiple choice; determine symmetry of arctan(x) given graph",
+   "Alg 7.13.13 Multiple choice; determine symmetry of a circle given graph",
+   "Alg 7.13.14 Multiple choice; determine symmetry of arccos(x) given graph",
+   "Alg 7.13.15 Multiple choice; determine symmetry of a quadratic given equation",
+   "Alg 7.13.16 Multiple choice; determine symmetry of a shifted cubic given equation",
+   "Alg 7.13.17 Multiple choice; determine symmetry of a stretched cubic given equation",
+   "Alg 7.13.18 Multiple choice; determine symmetry of a shifted quadratic given equation",
+   "Alg 7.13.19 Multiple choice; determine symmetry of an ellipse given equation",
+   "Alg 7.13.2 Multiple choice; determine symmetry of tan(x) given graph",
+   "Alg 7.13.20 Multiple choice; determine symmetry of a rational function given equation",
+   "Alg 7.13.21 Multiple choice; determine symmetry given y = 1/x",
+   "Alg 7.13.22 Multiple choice; determine symmetry given equation of a quadratic in y",
+   "Alg 7.13.3 Multiple choice; determine symmetry of cos(x) given graph",
+   "Alg 7.13.4 Multiple choice; determine symmetry of (1/x) given graph",
+   "Alg 7.13.5 Multiple choice; determine symmetry of x^2 plus (1/x^2) given graph",
+   "Alg 7.13.6 Multiple choice; determine symmetry of e^x given graph",
+   "Alg 7.13.7 Multiple choice; determine symmetry of x^2 given graph",
+   "Alg 7.13.8 Multiple choice; determine symmetry of x^2 plus 2x given graph",
+   "Alg 7.13.9 Multiple choice; determine symmetry of (x^2 plus 1)/x given graph"
+  ],
+  "LA - Trig 3.7 - Triangle trig / Area of a triangle": [
+   "Trig 3.7.1 Area given SAS",
+   "Trig 3.7.2 Area given AAS",
+   "Trig 3.7.3 Area given SSS",
+   "Trig 3.7.4 Area given SSA (version 1)",
+   "Trig 3.7.5 Area given SSA (version 2)"
+  ],
+  "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas": [
+   "Trig 4.1.1 Determine sin(2theta) given cos(theta) and Q1-Q2",
+   "Trig 4.1.10 Determine tan(half arccos(A))",
+   "Trig 4.1.11 Determine tan(half arcsin(A))",
+   "Trig 4.1.12 Multiple choice; applying trigonometric formulas (version 2)",
+   "Trig 4.1.13 Multiple choice; applying trigonometric formulas (version 3)",
+   "Trig 4.1.14 Multiple choice; applying trigonometric formulas (version 4)",
+   "Trig 4.1.3 Determine cos(2theta) given sin(theta) and Q2-Q3",
+   "Trig 4.1.4 Determine tan(2theta) given tan(theta) and Q2-Q3",
+   "Trig 4.1.5 Determine sin(half-theta) given cos(theta) and Q1-Q2",
+   "Trig 4.1.6 Determine cos(half-theta) given cos(theta) and Q3-Q4",
+   "Trig 4.1.7 Determine cos(2 arccos(A))",
+   "Trig 4.1.8 Determine cos(2 arctan(A))",
+   "Trig 4.1.9 Determine sin(2 arcsin(A))"
+  ],
+  "LA - Alg 7.14 - Transformations / Graphs": [
+   "Alg 7.14.1 Construct an odd function satisfying geometric criteria"
+  ],
+  "LA - Alg 8.1 - Linear eqs & fns / Finding the slope": [
+   "Alg 8.1.1 True or False; slope of a line (version 1)",
+   "Alg 8.1.2 True or False; slope of a line (version 2)",
+   "Alg 8.1.3 True or False; slope of a line (version 3)",
+   "Alg 8.1.4 Multiple choice; linear model, cost of owning a car per miles driven",
+   "Alg 8.1.5 Multiple choice; determine slope through two given points (version 1)",
+   "Alg 8.1.6 Multiple choice; determine slope through two given points (version 2)",
+   "Alg 8.1.7 Construct a line with slope m",
+   "Alg 8.1.8 Construct a line with undefined slope"
+  ],
+  "LA - Alg 8.2 - Linear eqs & fns / Parallel and perpendicular lines": [
+   "Alg 8.2.1 Find value of k that makes two lines parallel",
+   "Alg 8.2.2 Find value of k that makes two lines perpendicular",
+   "Alg 8.2.3 Write equation in any form given parallel line and through-pt"
+  ],
+  "LA - Alg 8.3 - Linear eqs & fns / Equations of lines: slope-intercept form": [
+   "Alg 8.3.1 Write equation in slope-intercept form given slope and y-intercept",
+   "Alg 8.3.2 Given general form, rewrite equation in slope-intercept form",
+   "Alg 8.3.3 Write equation in slope-intercept form given through-pt and slope",
+   "Alg 8.3.4 Write equation in slope-intercept form given two points",
+   "Alg 8.3.5 Write equation in slope-intercept form given through-pt and parallel line",
+   "Alg 8.3.6 Write equation in slope-intercept form given through-pt and perpendicular line"
+  ],
+  "LA - Alg 8.4 - Linear eqs & fns / Equations of lines: point-slope form": [],
+  "LA - Alg 8.5 - Linear eqs & fns / Equations of lines: standard form": [],
+  "LA - Alg 8.6 - Linear eqs & fns / Equations of lines: general": [],
+  "LA - Alg 8.7 - Linear eqs & fns / Linear functions": [
+   "Alg 8.7.1 Determine linear function given two function values"
+  ],
+  "LA - Alg 8.8 - Linear eqs & fns / Linear equations": [
+   "Alg 8.8.1 Find point of intersection of two lines",
+   "Alg 8.8.2 Solve linear equation for x",
+   "Alg 8.8.3 Write equation in any form given parallel line and through-pt"
+  ],
+  "LA - Alg 8.9 - Linear eqs & fns / Linear inequalities": [],
+  "LA - Alg 8.10 - Linear eqs & fns / Graphs of Lines": [
+   "Alg 8.10.1 Multiple choice; geometric characteristics of a linear equation",
+   "Alg 8.10.2 Find x and y-intercepts (version 1)",
+   "Alg 8.10.3 Find x and y-intercepts (version 2)",
+   "Alg 8.10.4 True or False; slope of a line (version 1)",
+   "Alg 8.10.5 True or False; slope of a line (version 2)",
+   "Alg 8.10.6 True or False; slope of a line (version 3)"
+  ],
+  "LA - Alg 8.11 - Linear eqs & fns / Applications and models": [
+   "Alg 8.11.1 Population growth of a city",
+   "Alg 8.11.2 Determine parametric equation of a line segment",
+   "Alg 8.11.2 Multiple choice; linear model, cost of owning a car per miles driven"
+  ],
+  "LA - Alg 9.1 - Quadratic eqs & fns / Solve by factoring": [
+   "Alg 9.1.1 Find roots of a parabola given factored form",
+   "Alg 9.1.2 Solve quadratic equation in general form by factoring, a = 1",
+   "Alg 9.1.3 Construct a parabola given geometric description of solutions (version 1)",
+   "Alg 9.1.4 Construct a parabola given geometric description of solutions (version 2)",
+   "Alg 9.1.5 Construct a parabola given geometric description of solutions (version 3)",
+   "Alg 9.1.6 Find x-coordinate of vertex of a parabola"
+  ],
+  "LA - Alg 9.2 - Quadratic eqs & fns / Completing the square": [
+   "Alg 9.2.1 Multiple choice; interpret equation of a circle",
+   "Alg 9.2.2 What is the constant k required to form a perfect square? (version 1)",
+   "Alg 9.2.3 What is the constant k required to form a perfect square? (version 2)",
+   "Alg 9.2.4 What is the constant k required to form a perfect square? (version 3)",
+   "Alg 9.2.5 Solve quadratic equation by completing the square",
+   "Alg 9.2.6 Complete the square to write equation of parabola in vertex form"
+  ],
+  "LA - Alg 9.3 - Quadratic eqs & fns / Quadratic formula": [
+   "Alg 9.3.1 Find roots of a parabola using the quadratic formula; precise response",
+   "Alg 9.3.2 Find roots of a parabola using the quadratic formula; decimal response",
+   "Alg 9.5.3 Solve quadratic equation in general form using the quadratic formula"
+  ],
+  "LA - Alg 9.4 - Quadratic eqs & fns / Complex roots": [],
+  "LA - Alg 9.5 - Quadratic eqs & fns / Solving equations": [],
+  "LA - Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general": [
+   "Alg 9.6.1 Convert parabola given in vertex form to general form",
+   "Alg 9.6.10 Find roots of a parabola given vertex form",
+   "Alg 9.6.11",
+   "Alg 9.6.12 Multiple choice; compare parabolas in different forms",
+   "Alg 9.6.2 Convert parabola in general to vertex form",
+   "Alg 9.6.3 Determine vertex from equation in vertex form",
+   "Alg 9.6.4 Given roots and a = 1, find coefficients b, c of general form equation",
+   "Alg 9.6.5 Compute factored form given vertex form",
+   "Alg 9.6.6 Find vertex of a parabola given factored form",
+   "Alg 9.6.7 Find coefficients in general form given vertex form (version 1)",
+   "Alg 9.6.8 Find coefficients in general form given vertex form (version 2)",
+   "Alg 9.6.9 Given an unformatted quadratic equation, simplify to general form"
+  ],
+  "LA - Alg 9.7 - Quadratic eqs & fns / Inequalities": [],
+  "LA - Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas": [
+   "Trig 4.2.1 Determine sin(A plus B) given cos(A) and cos(B)",
+   "Trig 4.2.2 Determine sin(A- B) given cos(A) and cos(B)",
+   "Trig 4.2.3 Determine cos(A- B) given sin(A) and cos(B)",
+   "Trig 4.2.4 Determine cos(A plus B) given cos(A) and sin(B)",
+   "Trig 4.2.5 Determine sin(A plus B) given tan(A) and cos(B)",
+   "Trig 4.2.6 Determine sin(A- B) given sin(A) and tan(B)",
+   "Trig 4.2.7 Determine cos(A- B) given tan(A) and sin(B)",
+   "Trig 4.2.8 Determine cos(A plus B) given cos(A) and cos(B)"
+  ],
+  "LA - Trig 4.3 - Analytic trig  / Using and proving basic identities": [
+   "Trig 4.3.1 Multiple choice; select the unequal expression by applying trig identities",
+   "Trig 4.3.2 Multiple choice; simplify trigonometric expression using identities (version 1)",
+   "Trig 4.3.3 Multiple choice; simplify trigonometric expression using identities (version 2)",
+   "Trig 4.3.4 Multiple choice; simplify trigonometric expression using identities (version 3)"
+  ],
+  "LA - Trig 4.4 - Analytic trig  / Using and proving general identities": [
+   "Trig 4.4.1 Determine expression for cos(arcsin(x))",
+   "Trig 4.4.10 Determine expression for csc(arccos(x))",
+   "Trig 4.4.11 Determine expression for sin(arctan(x))",
+   "Trig 4.4.12 Determine expression for cos(arctan(x))",
+   "Trig 4.4.13 Determine expression for cot(arctan(x))",
+   "Trig 4.4.14 Determine expression for sec(arctan(x))",
+   "Trig 4.4.15 Determine expression for csc(arctan(x))",
+   "Trig 4.4.2 Determine expression for tan(arcsin(x))",
+   "Trig 4.4.3 Determine expression for cot(arcsin(x))",
+   "Trig 4.4.4 Determine expression for sec(arcsin(x))",
+   "Trig 4.4.5 Determine expression for csc(arcsin(x))",
+   "Trig 4.4.6 Determine expression for sin(arccos(x))",
+   "Trig 4.4.7 Determine expression for tan(arccos(x))",
+   "Trig 4.4.8 Determine expression for cot(arccos(x))",
+   "Trig 4.4.9 Determine expression for sec(arccos(x))"
+  ],
+  "LA - Trig 4.5 - Analytic trig  / Solving trig equations exactly": [
+   "Trig 4.5.1 Multiple choice; solve equation involving sin^2(3theta) exactly",
+   "Trig 4.5.10 Solve a sin(theta) = b for theta in degrees",
+   "Trig 4.5.11 Solve quadratic equation in sin(theta) or cos(theta) in degrees",
+   "Trig 4.5.12 Solve sin(4theta) = a for theta in degrees",
+   "Trig 4.5.2 Number of solutions to a cos(2 theta) = b",
+   "Trig 4.5.3 Solve sin(theta) = a for theta in degrees (version 1)",
+   "Trig 4.5.4 Solve sin(theta) = a for theta in degrees (version 2)",
+   "Trig 4.5.5 Solve 2cos(theta) + a = b for theta in degrees",
+   "Trig 4.5.6 Solve a - sin^2(theta) = b for theta in degrees",
+   "Trig 4.5.7 Solve cos(3theta) = a for theta in degrees",
+   "Trig 4.5.8 Solve cos(theta) = a for theta in degrees (version 1)",
+   "Trig 4.5.9 Solve cos(theta) = a for theta in degrees (version 2)"
+  ],
+  "LA - Trig 4.6 - Analytic trig  / Solving trig equations numerically": [
+   "Trig 4.6.1 Determine cos(2 arccos(A))",
+   "Trig 4.6.2 Determine cos(2 arctan(A))",
+   "Trig 4.6.3 Determine sin(2 arcsin(A))",
+   "Trig 4.6.4 Determine tan(half arccos(A))",
+   "Trig 4.6.5 Determine tan(half arcsin(A))"
+  ],
+  "LA - Trig 5.1 - Polar coords & vectors / Polar and rectangular coordinates": [
+   "Trig 5.1.1 Convert from polar coordinates to Cartesian all quadrants",
+   "Trig 5.1.10 Simplify (a plus bi)^6 (version 2)",
+   "Trig 5.1.2 Convert from Cartesian to polar coordinates all quadrants",
+   "Trig 5.1.3 Simplify (a + bi)^3",
+   "Trig 5.1.4 Simplify (a plus bi)^4",
+   "Trig 5.1.5 Simplify (a plus bi)^5 (version 1)",
+   "Trig 5.1.6 Simplify (a plus bi)^6 (version 1)",
+   "Trig 5.1.7 Simplify (a plus bi)^3 (version 2)",
+   "Trig 5.1.8 Simplify (a plus bi)^4 (version 2)",
+   "Trig 5.1.9 Simplify (a plus bi)^5 (version 2)"
+  ],
+  "LA - Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic": [
+   "Trig 5.4.1 Write vector in components given endpoints",
+   "Trig 5.4.10 Applied vector addition, boat with current",
+   "Trig 5.4.11 Applied vector addition, plane with wind",
+   "Trig 5.4.2 Sum of two vectors",
+   "Trig 5.4.3 Vector multiplication by a scalar",
+   "Trig 5.4.4 Combined scalar multiplication and vector addition (version 1)",
+   "Trig 5.4.5 Find the norm of a vector given basis vector notation",
+   "Trig 5.4.6 Combined scalar multiplication and vector addition (version 2)",
+   "Trig 5.4.7 Multiple choice; vector notation",
+   "Trig 5.4.8 Sum two vector forces in polar form",
+   "Trig 5.4.9 Applied vector addition, a turning boat"
+  ],
+  "LA - Prob 1.1 - Sample space / Outcomes & events": [
+   "Prob 1.1.1 How many sequences of k heads in n coin flips",
+   "Prob 1.1.2 Ways to arrange objects in a set, ordered",
+   "Prob 1.1.3 Ways to arrange n objects, unordered",
+   "Prob 1.1.4 How many ways to seat people in a row",
+   "Prob 1.1.5 How many ways to select questions on an essay test",
+   "Prob 1.1.6 Number of t-shirt choices",
+   "Prob 1.1.7 Ways to select people for a committee"
+  ],
+  "LA - Prob 1.3 - Sample space / Conditional probability -- direct": [
+   "Prob 1.3.1 Roll 2 dice; determine probability of given sum",
+   "Prob 1.3.2 Determine probability of k heads in n coin flips (version 1)",
+   "Prob 1.3.3 Determine probability of k head in n coin flips decimal response (version 2)",
+   "Prob 1.3.4 Given probability of an individual question marked correct, determine probability of a given total score"
+  ],
+  "LA - Prob 1.5 - Sample space / Bayes theorem - inverse probability": [
+   "Prob 1.5.1 Dragon Pox, determine probability of an accurate test result"
+  ],
+  "LA - Prob 3.2 - Discrete distributions / Binomial": [
+   "Prob 3.2.1 Given P(correct), determine P(k correct) on a test with n questions"
+  ],
+  "LA - Prob 4.3 - Continuous distributions / Gaussian normal": [
+   "Prob 4.3.1 Determine limits of a confidence interval for a normally distributed population",
+   "Prob 4.3.2 Compare two normal distributions - T or F",
+   "Prob 4.3.3 Multiple-choice- Which distribution has the widest spread"
+  ],
+  "LA - Alg 9.8 - Quadratic eqs & fns / Graphs": [
+   "Alg 9.8.1 Multiple choice; parabola geometry",
+   "Alg 9.8.10 Find x-coordinate of vertex of a parabola",
+   "Alg 9.8.2 Multiple choice; determine max or min of a parabola given equation",
+   "Alg 9.8.3 Find axis of symmetry given equation, a = 1",
+   "Alg 9.8.4 Find axis of symmetry given equation, a not  = 1",
+   "Alg 9.8.5 Find vertex given equation, a = 1",
+   "Alg 9.8.6 Find vertex given equation, a not = 1",
+   "Alg 9.8.7 Find the y-intercept of a parabola given in vertex form",
+   "Alg 9.8.8 Find y-intercept of a parabola given roots, a = 1",
+   "Alg 9.8.9"
+  ],
+  "LA - Alg 9.9 - Quadratic eqs & fns / Applications and models": [],
+  "LA - Alg 9.10 - Quadratic eqs & fns / Optimization using parabolas": [
+   "Alg 9.10.1 Find the maximum of a quadratic function",
+   "Alg 9.10.2 Find the minimum of a quadratic function",
+   "Alg 9.10.3 Parabola optimization, ball thrown upward",
+   "Alg 9.10.4 Parabola optimization, maximize profit"
+  ],
+  "LA - Alg 10.1 - Polynomial & rational exprs / Polynomials: add, subtract": [],
+  "LA - Alg 10.2 - Polynomial & rational exprs / Polynomials: multiply": [],
+  "LA - Alg 10.3 - Polynomial & rational exprs / Polynomials: divide": [],
+  "LA - Alg 10.4 - Polynomial & rational exprs / Rational expressions: multiply, divide": [],
+  "LA - Alg 10.5 - Polynomial & rational exprs / Rational expressions: add, subtract": [
+   "Alg 10.5.1 Simplify the difference of two rational expressions",
+   "Alg 10.5.10 Sum of two fractions, x in numerator and denominator",
+   "Alg 10.5.2 Add two rational expressions; numerators are constants",
+   "Alg 10.5.3 Subtract two rational expressions; numerators are constants",
+   "Alg 10.5.4 Add two rational expressions; one numerator is a binomial",
+   "Alg 10.5.5 Subtract two rational expressions; one numerator is a binomial",
+   "Alg 10.5.6 Sum a binomial and an algebraic fraction",
+   "Alg 10.5.7 Difference of a binomial and an algebraic fraction",
+   "Alg 10.5.8 Add two rational expressions; both contain binomials",
+   "Alg 10.5.9 Subtract two rational expressions; both contain binomials"
+  ],
+  "LA - Alg 10.6 - Polynomial & rational exprs / Simplify rational expressions": [
+   "Alg 10.6.1 Simplify by rationalizing the denominator",
+   "Alg 10.6.10 Factor rational expression; constant GCF in numerator",
+   "Alg 10.6.11 Factor rational expression; constant GCF in numerator, all terms positive",
+   "Alg 10.6.12 Factor rational expression; numerator has GCF of x, all positive terms",
+   "Alg 10.6.13 Multiple choice; simplify complex fraction",
+   "Alg 10.6.2 Factor rational expression; no GCF, quadratic numerator and cubic denominator",
+   "Alg 10.6.3 Factor rational expression; binomial terms cancel",
+   "Alg 10.6.4 Factor rational expression; numerator GCF constant times x, cubic in denominator",
+   "Alg 10.6.5 Factor rational expression; denominator cubic with difference of squares",
+   "Alg 10.6.6 Factor rational expression; GCF of x in denominator",
+   "Alg 10.6.7 Factor rational expression; denominator is a difference of squares",
+   "Alg 10.6.8 Factor rational expression; constant GCF in numerator, denominator is a difference of squares",
+   "Alg 10.6.9 Factor rational expression; numerator is cubic with GCF of x"
+  ],
+  "LA - Alg 10.7 - Polynomial & rational exprs / Partial fractions": [],
+  "LA - Alg 11.1 - Polynomial eqs & fns / Polynomial equations": [],
+  "LA - Alg 11.2 - Polynomial eqs & fns / Polynomial functions": [],
+  "LA - Alg 11.3 - Polynomial eqs & fns / Inequalities involving polynomials": [],
+  "LA - Alg 11.4 - Polynomial eqs & fns / Remainder and factor theorems": [],
+  "LA - Alg 11.5 - Polynomial eqs & fns / Zeros and multiplicities": [],
+  "LA - Alg 11.6 - Polynomial eqs & fns / Counting zeros": [],
+  "LA - Alg 11.7 - Polynomial eqs & fns / Graphs of polynomials": [],
+  "LA - Alg 11.8 - Polynomial eqs & fns / Applications and models": [],
+  "LA - Alg 11.9 - Polynomial eqs & fns / Complex roots": [],
+  "LA - Alg 12.1 - Variation & power fns / Direct variation": [],
+  "LA - Alg 12.2 - Variation & power fns / Inverse variation": [],
+  "LA - Alg 12.3 - Variation & power fns / Mixed variation": [],
+  "LA - Alg 12.4 - Variation & power fns / Power functions": [],
+  "LA - Alg 12.5 - Variation & power fns / Applications of power functions": [],
+  "LA - Alg 13.1 - Systems of eqs & inequalities / Linear systems": [
+   "Alg 13.1.10 Find solution to 3x3 system (version 1)",
+   "Alg 13.1.11 Find solution to 3x3 system (version 2)",
+   "Alg 13.1.2 Multiple choice; intersection of lines",
+   "Alg 13.1.3 Find solution to 2x2 system (version 1)",
+   "Alg 13.1.5 Find solution to 2x2 system (version 3)",
+   "Alg 13.1.6 Find solution to 2x2 system (version 4)",
+   "Alg 13.1.7 Multiple choice; find number of solutions to a 2x2 system (version 1)",
+   "Alg 13.1.8 Multiple choice; find number of solutions to a 2x2 system (version 2)",
+   "Alg 13.1.9 Multiple choice; find number of solutions to a 2x2 system (version 3)"
+  ],
+  "LA - Alg 13.2 - Systems of eqs & inequalities / Nonlinear systems": [
+   "Alg 13.2.1 Determine the x-coordinates of intersections of quadratic and linear",
+   "Alg 13.2.2 Determine the x-coordinates of intersections of circle and linear"
+  ],
+  "LA - Alg 14.1 - Fns with fractional exp & radicals / Functions with fractional exponents": [],
+  "LA - Alg 14.2 - Fns with fractional exp & radicals / Radical functions": [],
+  "LA - Alg 14.3 - Fns with fractional exp & radicals / Equations": [],
+  "LA - Alg 14.4 - Fns with fractional exp & radicals / Applications": [],
+  "LA - Alg 15.1 - Rational eqs & fns / Simplifying": [
+   "Alg 15.1.1"
+  ],
+  "LA - Alg 15.2 - Rational eqs & fns / Rational equations": [],
+  "LA - Alg 15.3 - Rational eqs & fns / Rational functions": [],
+  "LA - Alg 15.4 - Rational eqs & fns / Rational inequalities": [
+   "Alg 15.4.1 Solve a rational inequality for x (version 1)"
+  ],
+  "LA - Alg 15.5 - Rational eqs & fns / Graphs of rational functions": [
+   "Alg 15.5.1",
+   "Alg 15.5.2"
+  ],
+  "LA - Alg 15.6 - Rational eqs & fns / Asymptotes": [
+   "Alg 15.6.1",
+   "Alg 15.6.2"
+  ],
+  "LA - Alg 15.7 - Rational eqs & fns / Applications and models": [],
+  "LA - Alg 16.1 - Inverse fns / 1-1 functions": [],
+  "LA - Alg 16.2 - Inverse fns / Finding the inverse function": [
+   "Alg 16.2.1",
+   "Alg 16.2.2",
+   "Alg 16.2.3",
+   "Alg 16.2.4 Compute inverse of a linear function",
+   "Alg 16.2.5 Compute inverse of a rational function",
+   "Alg 16.2.6 Compute inverse of a square root function (version 1)",
+   "Alg 16.2.7 Compute inverse of a square root function (version 2)"
+  ],
+  "LA - Alg 16.3 - Inverse fns / Interpreting the inverse functions": [],
+  "LA - Alg 17.1 - Exp & log fns / Exponential functions": [
+   "Alg 17.1.1 Unsightly rational expression raised to the power 0",
+   "Alg 17.1.2 Unsightly algebraic expression with several terms raised to the power 0",
+   "Alg 17.1.3 Simplify product with one term raised to negative exponent",
+   "Alg 17.1.4 Numerical fraction raised to rational exponent, 1/2",
+   "Alg 17.1.5 Numerical fraction raised to a rational exponent, 3/2",
+   "Alg 17.1.6 Numerical fraction raised to a negative rational exponent, -1/2",
+   "Alg 17.1.7 Numerical fraction raised to rational exponent, 1/3",
+   "Alg 17.1.8 Numerical fraction raised to rational exponent, 2/3",
+   "Alg 17.1.9 Numerical fraction raised to a negative rational exponent, -1/3"
+  ],
+  "LA - Alg 17.2 - Exp & log fns / Properties of logarithms": [
+   "Alg 17.2.1 Evaluate base-10 logarithms",
+   "Alg 17.2.10 Simplify a fraction times logarithmic term using properties (version 1)",
+   "Alg 17.2.11 Simplify a fraction times logarithmic term using properties (version 2)",
+   "Alg 17.2.12 Simplify a fraction times logarithmic term using properties (version 3)",
+   "Alg 17.2.13 Log base-10 of a decimal fraction",
+   "Alg 17.2.14 Simplify an expression of the form log_x (x^a)",
+   "Alg 17.2.15 Simplify log_a (nth root of a)",
+   "Alg 17.2.16 Simplify log_a(a raised to a rational exponent)",
+   "Alg 17.2.2 Evaluate log with arbitrary base",
+   "Alg 17.2.3 Simplify using properties of logs to solve for x",
+   "Alg 17.2.4 Evaluate log of a fraction with arbitrary base",
+   "Alg 17.2.5 Equate logarithmic expressions to solve for x",
+   "Alg 17.2.6 Log base-10 of a fraction, powers of 10",
+   "Alg 17.2.7 Log base-10 of 10^n",
+   "Alg 17.2.8 Simplify the sum of two logarithms using properties",
+   "Alg 17.2.9 Simplify a difference of logarithmic terms using properties"
+  ],
+  "LA - Alg 17.3 - Exp & log fns / Logarithmic functions": [
+   "Alg 17.3.1",
+   "Alg 17.3.2"
+  ],
+  "LA - Alg 17.4 - Exp & log fns / Exponential and logarithmic equations": [
+   "Alg 17.4.1 Find log_a(1)",
+   "Alg 17.4.2 Apply definition of logarithms to solve for x",
+   "Alg 17.4.3",
+   "Alg 17.4.4 Solve for x, given 10^x = a",
+   "Alg 17.4.5 Solve for x, given log_10 (x) = -m",
+   "Alg 17.4.6 Exponential equation with base e, solve for x (version 1)",
+   "Alg 17.4.7 Exponential equation with base e, solve for x (version 2)"
+  ],
+  "LA - Alg 17.5 - Exp & log fns / Inequalities": [],
+  "LA - Alg 17.6 - Exp & log fns / Graphs": [],
+  "LA - Alg 17.7 - Exp & log fns / Applications & models - population growth": [],
+  "LA - Alg 17.8 - Exp & log fns / Applications & models - radioactive decay": [
+   "Alg 17.8.1 Radioactive decay, determine final amount after t years",
+   "Alg 17.8.2 Radioactive decay, determine half-life",
+   "Alg 17.8.3 Radioactive decay, determine time to final amount",
+   "Alg 17.8.4"
+  ],
+  "LA - Alg 17.9 - Exp & log fns / Applications & models - general": [
+   "Alg 17.9.1 Newton's law of cooling, how long to reach given temp",
+   "Alg 17.9.2",
+   "Alg 17.9.3 Newton's law of cooling, temp after a given time",
+   "Alg 17.9.4 Given graph, determine rate of cooling"
+  ],
+  "LA - Alg 17.10 - Exp & log fns / Applications & models - compounding interest": [
+   "Alg 17.10.1 Multiple choice; which compounding strategy yields greatest return",
+   "Alg 17.10.2 Solve for A given p,r,t",
+   "Alg 17.10.3 Solve for t given A, p, r",
+   "Alg 17.10.4 Solve for P given a, r, t",
+   "Alg 17.10.5 Solve for r, given A, P, t"
+  ],
+  "LA - Alg 18.1 - Sequences & series / Notation": [
+   "Alg 18.1.1 Given recursive formula for a sequence find a_n (version 1)",
+   "Alg 18.1.2",
+   "Alg 18.1.3 Given recursive formula for a sequence find a_n (version 2)",
+   "Alg 18.1.4 Given explicit formula for a sequence find a_n",
+   "Alg 18.1.5 Given explicit formula for an exponential sequence find a_n",
+   "Alg 18.1.6 Given explicit formula for a quadratic sequence find a_n",
+   "Alg 18.1.7 Evaluate recursive formula for a range of n (version 1)"
+  ],
+  "LA - Alg 18.2 - Sequences & series / Arithmetic": [
+   "Alg 18.2.1 Given recursive formula for arithmetic sequence determine explicit formula",
+   "Alg 18.2.2 Given 2 points of arithmetic sequence; find d, explicit formula, and a_n",
+   "Alg 18.2.3 Multiple choice; determine explicit formula for arithmetic sequence",
+   "Alg 18.2.4 Arithmetic sequence riddle; ages of children in a family",
+   "Alg 18.2.6 Given two terms in an arithmetic sequence compute a_n",
+   "Alg 18.2.7 Given two terms in an arithmetic sequence find explicit formula",
+   "Alg 18.2.8 Find the next term of an arithmetic sequence"
+  ],
+  "LA - Alg 18.3 - Sequences & series / Binomial theorem": [
+   "Alg 18.3.1 Binomial expansion (version 1)",
+   "Alg 18.3.2 Binomial expansion (version 2)",
+   "Alg 18.3.3 Binomial expansion (version 3)",
+   "Alg 18.3.4 Binomial expansion (version 4)",
+   "Alg 18.3.5",
+   "Alg 18.3.6"
+  ],
+  "LA - Alg 18.4 - Sequences & series / Summation formulas": [
+   "Alg 18.4.1",
+   "Alg 18.4.10",
+   "Alg 18.4.11",
+   "Alg 18.4.2",
+   "Alg 18.4.3 Given sigma notation for an arithmetic series compute the sum (version 1)",
+   "Alg 18.4.4 Given sigma notation for an arithmetic series find initial and final terms",
+   "Alg 18.4.5 Given several terms of an arithmetic series compute the sum (version 1)",
+   "Alg 18.4.6 Given sigma notation for an arithmetic series compute the sum (version 2)",
+   "Alg 18.4.7",
+   "Alg 18.4.8 Given several terms of a geometric series compute the sum",
+   "Alg 18.4.9 Given sigma notation of a geometric series compute the sum; index from 1"
+  ],
+  "LA - Alg 18.5 - Sequences & series / Geometric": [
+   "Alg 18.5.1 Given 2 points of geometric sequence, find explicit formula",
+   "Alg 18.5.2",
+   "Alg 18.5.3",
+   "Alg 18.5.4",
+   "Alg 18.5.5 Given two terms in a geometric sequence, find the common ratio",
+   "Alg 18.5.6 Given two terms in a geometric sequence, find the nth term",
+   "Alg 18.5.7 Geometric sequence, bacterial growth"
+  ],
+  "LA - Alg 19.1 - Conic sections / Parabolas": [
+   "Alg 19.1.1 Given the graph of a parabola, write equation in vertex form (version 1)",
+   "Alg 19.1.2 Given the graph of a horizontal parabola, write equation in vertex form (version 1)",
+   "Alg 19.1.3 Given the graph of a parabola, write equation in vertex form (version 2)",
+   "Alg 19.1.4 Given the graph of a horizontal parabola, write equation in vertex form (version 2)",
+   "Alg 19.1.5 Convert a quadratic equation from general to vertex form by completing the square (version 1)",
+   "Alg 19.1.6 Convert a quadratic equation from general to vertex form by completing the square (version 2)",
+   "Alg 19.1.7 Determine final term of a quadratic to make a perfect square (version 1)",
+   "Alg 19.1.8 Determine final term of a quadratic to make a perfect square (version 2)",
+   "Alg 19.1.9"
+  ],
+  "LA - Alg 19.2 - Conic sections / Circles": [
+   "Alg 19.2.1",
+   "Alg 19.2.10",
+   "Alg 19.2.11",
+   "Alg 19.2.12",
+   "Alg 19.2.13",
+   "Alg 19.2.2 Given equation of a circle in standard form, find center and radius",
+   "Alg 19.2.3 Given the graph of a circle, determine h, k, r",
+   "Alg 19.2.4 Given the equation of a circle in normalized standard form, find h,k, r",
+   "Alg 19.2.5",
+   "Alg 19.2.6",
+   "Alg 19.2.7",
+   "Alg 19.2.8 Complete the square to find center and radius of a circle",
+   "Alg 19.2.9"
+  ],
+  "LA - Alg 19.3 - Conic sections / Ellipses": [
+   "Alg 19.3.1 Determine parameters from graph of an ellipse showing its center",
+   "Alg 19.3.2 Determine parameters from graph of an ellipse showing critical points",
+   "Alg 19.3.3 Given the equation of an ellipse in normalized form, determine parameters",
+   "Alg 19.3.4 Given the equation of an ellipse, determine parameters",
+   "Alg 19.3.5",
+   "Alg 19.3.6"
+  ],
+  "LA - Alg 19.4 - Conic sections / Hyperbolas": [
+   "Alg 19.4.1 Given the graph of a hyperbola, determine equation parameters (version 1)",
+   "Alg 19.4.2 Given the graph of a hyperbola, determine equation parameters (version 2)",
+   "Alg 19.4.3"
+  ],
+  "LA - Alg 19.5 - Conic sections / Intersections of conics": [
+   "Alg 19.5.1",
+   "Alg 19.5.2",
+   "Alg 19.5.3 Intersections of a parabola with a line",
+   "Alg 19.5.4 Intersections of a circle with a line",
+   "Alg 19.5.5 Intersections of a circle with parabola"
+  ],
+  "LA - Alg 19.6 - Conic sections / Polar or parametric form": [
+   "Alg 19.6.1 Determine parametric equation of a line segment",
+   "Alg 19.6.2 Determine parametric equation of an ellipse",
+   "Alg 19.6.3"
+  ],
+  "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle": [
+   "Trig 3.1.1 Given sin of angle in quad I, find cos",
+   "Trig 3.1.10 Given cos theta and range of theta Q3, find sin",
+   "Trig 3.1.11 Given cos theta and range of theta Q2, find sin",
+   "Trig 3.1.12 Given cos theta and range of theta Q1, find sin",
+   "Trig 3.1.13 Given sin theta and range of theta Q4, find cos",
+   "Trig 3.1.14 Given sin theta and range of theta Q3, find cos",
+   "Trig 3.1.15 Given sin theta and range of theta Q2, find cos",
+   "Trig 3.1.16 Given sin theta and range of theta Q1, find cos",
+   "Trig 3.1.2 Given sin of angle in quad II, find cos",
+   "Trig 3.1.3 Given sin of angle in quad III, find cos",
+   "Trig 3.1.4 Given sin of angle in quad IV, find cos",
+   "Trig 3.1.5 Given cos of angle in quad I, find sin",
+   "Trig 3.1.6 Given cos of angle in quad II, find sin",
+   "Trig 3.1.7 Given cos of angle in quad III, find sin",
+   "Trig 3.1.8 Given cos of angle in quad IV, find sin",
+   "Trig 3.1.9 Given cos theta and range of theta Q4, find sin"
+  ],
+  "LA - Trig 3.1 (II) Triangle trig / Sin, cos, & tan in a right triangle": [
+   "Trig 3.1.17 Given tan theta and Quad I, find sin and cos",
+   "Trig 3.1.18 Given tan theta and Quad II, find sin and cos",
+   "Trig 3.1.19 Given tan theta and Quad III, find sin and cos",
+   "Trig 3.1.20 Given tan theta and Quad IV find sin and cos",
+   "Trig 3.1.21 Given tan theta and range Q3, find sin and cos"
+  ],
+  "LA - Prob 2.1 - Random variables / Expectation": [
+   "Prob 2.1.1 Expected value of raffle winnings"
+  ],
+  "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III": [
+   "Trig 3.1.22 Right triangle; find A, B, b given a and hypotenuse",
+   "Trig 3.1.23 Right triangle; find A, B, c given a and b",
+   "Trig 3.1.24 Right triangle; find A, B, a given b and hypotenuse",
+   "Trig 3.1.25 Right triangle; find a, b, B given angle A and hypotenuse",
+   "Trig 3.1.26 Right triangle; find a, c, B given angle A and side b",
+   "Trig 3.1.27 Right triangle; find b, c, B given angle A and side a",
+   "Trig 3.1.28 Right triangle; find b, c, A given angle B and side a",
+   "Trig 3.1.29 Right triangle; find a, c, A given angle B and side b",
+   "Trig 3.1.30 Right triangle; Find a, b, A given angle B and hypotenuse"
+  ],
+  "LA - Trig 2.7 (II) Trig fns / Trig fns of special angles": [
+   "Trig 2.7.14 Given cos theta and range Q4, find all other ratios",
+   "Trig 2.7.15 Given cos theta and range Q2, find other ratios",
+   "Trig 2.7.16 Given cos theta and range Q3, find other ratios",
+   "Trig 2.7.17 Given cos theta and range Q1, find other ratios",
+   "Trig 2.7.18 Given sin theta and range Q1, find other ratios",
+   "Trig 2.7.19 Given sin theta and range Q2, find other ratios",
+   "Trig 2.7.20 Given sin theta and range Q3, find other ratios",
+   "Trig 2.7.21 Given sin theta and range Q4, find other ratios"
+  ],
+  "LA - Trig 4.2 (II) Analytic trig  / Addition & subtraction formulas": [
+   "Trig 4.2.10 Determine tan(A + B) given sin(A), sin(B)",
+   "Trig 4.2.11 Multiple choice; applying trigonometric formulas (version 1)",
+   "Trig 4.2.12 Multiple choice; applying trigonometric formulas (version 2)",
+   "Trig 4.2.9 Determine tan(A- B) given tan(A), tan(B)"
+  ],
+  "LA - Trig 4.2 (IV) Analytic trig  / Addition & subtraction formulas": [
+   "Trig 4.2.21 Determine tan(arctan(A)- arctan(B))",
+   "Trig 4.2.22 Determine tan(arcsin(A) + arcsin(B))"
+  ],
+  "LA - Trig 4.2 (III) Analytic trig  / Addition & subtraction formulas": [
+   "Trig 4.2.13 Determine sin (arccos(A) + arccos(B))",
+   "Trig 4.2.14 Determine sin(arccos(A)- arccos(B))",
+   "Trig 4.2.15 Determine cos(arcsin(A)- arccos(B))",
+   "Trig 4.2.16 Determine cos(arccos(A) + arcsin(B))",
+   "Trig 4.2.17 Determine sin(arctan(A) + arccos(B))",
+   "Trig 4.2.18 Determine sin(arcsin(A)- arctan(B))",
+   "Trig 4.2.19 Determine cos(arctan(A)- arcsin(B))",
+   "Trig 4.2.20 Determine cos(arccos(A) + arccos(B))"
+  ],
+  "LA - Alg 3.2(II) Exponents & radicals / Properties of rational exponents and radicals": [
+   "Alg 3.2.10 Numerical fraction raised to a rational exponent, 3/2",
+   "Alg 3.2.11 Numerical fraction raised to a negative rational exponent, -1/2",
+   "Alg 3.2.12 Numerical fraction raised to rational exponent, 1/3",
+   "Alg 3.2.13 Numerical fraction raised to rational exponent, 2/3",
+   "Alg 3.2.14 Numerical fraction raised to a negative rational exponent, -1/3",
+   "Alg 3.2.9 Numerical fraction raised to rational exponent, 1/2"
+  ],
+  "LA - Trig 3.5 (II) Triangle trig / Law of sines or law of cosines (SSA)": [
+   "Trig 3.5.7 SSA triangle determine number of solutions and solve (version 1)",
+   "Trig 3.5.8 SSA triangle determine number of solutions and solve (version 2)",
+   "Trig 3.5.9 SSA triangle determine number of solutions and solve (version 3)"
+  ],
+  "LA - Prob 1.2 - Sample space / Probability: direct computation, inclusion/exclusion": [
+   "Prob 1.2.1 Probability of picking all yellow marbles out of a bag",
+   "Prob 1.2.2 Probability of picking at least one blue ping-pong ball"
+  ],
+  "LA - Trig 2.7 (III) Trig fns / Trig fns of special angles": [
+   "Trig 2.7.22 Multiple choice; tan of angle in degrees",
+   "Trig 2.7.23 Multiple choice; tan of angle in radians",
+   "Trig 2.7.24 Tan any angle degrees",
+   "Trig 2.7.25 Tan any angle radians"
+  ],
+  "Alg 13.3 - Systems of eqs & inequalities / Inequalities": []
+ }
+}
