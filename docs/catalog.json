@@ -975,7 +975,77 @@
       {
        "label": "Select 4",
        "choose": 4,
-       "pool": []
+       "pool": [
+        {
+         "id": "tLq4ftsB1RaPkmXVoRKSF4",
+         "code": "Alg 17.2.1"
+        },
+        {
+         "id": "jqkrGVJPWq9t9gMQezR1hR",
+         "code": "Alg 17.2.2"
+        },
+        {
+         "id": "9tZVRD8rbGqvk3cRiVBark",
+         "code": "Alg 17.2.3"
+        },
+        {
+         "id": "eDAa89zPXc2k8BtiJV1f9i",
+         "code": "Alg 17.2.4"
+        },
+        {
+         "id": "6ZFR5o9rVKH9LQnjfHGeEH",
+         "code": "Alg 17.2.5"
+        },
+        {
+         "id": "uFd8P2QUoJ5LYBPFqpHpwa",
+         "code": "Alg 17.2.6"
+        },
+        {
+         "id": "ppHfBdRA7qkHaHZPxhX6aT",
+         "code": "Alg 17.2.7"
+        },
+        {
+         "id": "852mBx5zJ35qH8pkwBW9kt",
+         "code": "Alg 17.2.8"
+        },
+        {
+         "id": "pDVUkyFKFzhbeUqERJg8G6",
+         "code": "Alg 17.2.9"
+        },
+        {
+         "id": "bQvSowMT1PDYPB2EAPifMF",
+         "code": "Alg 17.2.10"
+        },
+        {
+         "id": "v5V4yJ4VDN4qsMktGbX18t",
+         "code": "Alg 17.2.11"
+        },
+        {
+         "id": "egiZ5pbkxNcfs9CkHNStba",
+         "code": "Alg 17.2.12"
+        },
+        {
+         "id": "8uEerVixsZEp2FpURtGPqe",
+         "code": "Alg 17.2.13"
+        },
+        {
+         "id": "mKF1aQGCNV381st9UpTpkX",
+         "code": "Alg 17.2.14"
+        },
+        {
+         "id": "8zNnKCYTNHteggsqonaJhH",
+         "code": "Alg 17.2.15"
+        },
+        {
+         "id": "74vuGkqLk51sg28KsXagvB",
+         "code": "Alg 17.2.16"
+        },
+        {
+         "id": "4FvBNn1EsHz94nysqJ11iP",
+         "code": "Alg 17.2.17"
+        }
+       ],
+       "section": "Alg 17.2"
       },
       {
        "label": "5",
@@ -4773,7 +4843,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4794,7 +4870,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4815,7 +4897,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4836,7 +4924,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4857,7 +4951,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4880,7 +4980,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4903,7 +5009,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4926,7 +5038,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4947,7 +5065,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4968,7 +5092,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4989,7 +5119,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -5010,7 +5146,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -5033,7 +5175,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -5054,7 +5202,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -5075,7 +5229,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -5096,7 +5256,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -5117,7 +5283,13 @@
     "17.2b Laws of Logs and Exponents Quiz",
     "LA - 17.2b Laws of Logs and Exponents Quiz"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031_main",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
