@@ -1172,6 +1172,1613 @@
      ]
     }
    ]
+  },
+  "MA1051": {
+   "title": "MA 1051 Assignments",
+   "assignments": [
+    {
+     "group": "Week 1 Module 1",
+     "assignment": "HW 1.10 The Distance Formula",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "muH16JhfdPjeKSUK2v8o8T",
+         "code": "Alg 4.2.2"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "r7uyE5MgMShT1MhEcBDPtp",
+         "code": "Alg 4.2.3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 1 Module 1",
+     "assignment": "HW 1.2 Factoring",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "dfEqgL5sV944PMEQ9rPyrp",
+         "code": "Alg 5.4.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "khQxLojobrDW6wU5xqQmUR",
+         "code": "Alg 5.4.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "grAfh69iTAoDV74q4HRTfZ",
+         "code": "Alg 5.3.8"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "9qj1Lzma9d9dhpY7L54ATt",
+         "code": "Alg 5.3.2"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "gCbFa3Eg1K1XCRkhHLfJ6g",
+         "code": "Alg 5.3.9"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "s52o3DhP1otgWsGW9SDQo6",
+         "code": "Alg 5.2.1"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tmTbJ7ahN1iiH61PvQGA6x",
+         "code": "Alg 5.2.6"
+        }
+       ]
+      },
+      {
+       "label": "8",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "egiBNVGYqYvXHfoM6dLV48",
+         "code": "Alg 5.4.1c"
+        }
+       ]
+      },
+      {
+       "label": "9",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8Vbsq44XRxa7QzVsriidBT",
+         "code": "Alg 5.4.2a"
+        }
+       ]
+      },
+      {
+       "label": "10",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "4vzkt6fpYFN866xvnAEEAM",
+         "code": "Alg 5.3.8b"
+        }
+       ]
+      },
+      {
+       "label": "11",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "v2HMXgdmP6base2qPXrwEv",
+         "code": "Alg 5.3.2a"
+        }
+       ]
+      },
+      {
+       "label": "12",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "95K3E8GDgamiGh1cqaSYVF",
+         "code": "Alg 5.3.9b"
+        }
+       ]
+      },
+      {
+       "label": "13",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "vmVYCQrjNZt3Mti2Jfruur",
+         "code": "Alg 5.2.1b"
+        }
+       ]
+      },
+      {
+       "label": "14",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "iiFqvyVskbHWv9ZhoVdkoi",
+         "code": "Alg 5.2.6a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 1 Module 1",
+     "assignment": "HW 2.2 Sequences",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "hJJhEjLZG6mtP7jetthKw2",
+         "code": "Alg 18.1.4"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "cuva2wQFkyY57Xb77a8zTg",
+         "code": "Alg 18.1.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 1 Module 1",
+     "assignment": "HW 4.1 Solving Equations",
+     "slots": [
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "mphcb7x6JRF9NRAi1BfMaK",
+         "code": "Alg 8.8.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "HW 2.3 Arithmetic Sequences",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ja4mxgDKZFEReiuaL8acFP",
+         "code": "Alg 18.2.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "7cBdTGJBmHAaf78ccEVu2X",
+         "code": "Alg 18.2.6"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tPen4RDExBc7aXasrtBLCa",
+         "code": "Alg 18.2.7"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "HW 2.4 Advanced Geometric Sequences",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ffRSzJ9JJc5L9adVcG8mmr",
+         "code": "Alg 18.5.5"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "t1wJGmQsor1XXiKfAhkyHF",
+         "code": "Alg 18.5.6"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "gjHeRqZ2SUXyVWFxwsVFPx",
+         "code": "Alg 18.5.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "HW 1.8 Advanced Laws of Exponents",
+     "slots": [
+      {
+       "label": "select 2 from this pool",
+       "choose": 2,
+       "pool": [
+        {
+         "id": "p8cM4LXzK6aR2jnf7y6uPc",
+         "code": "Alg 3.2.9"
+        },
+        {
+         "id": "u3kgBZHC67ke8cd1fEaiCn",
+         "code": "Alg 3.2.10"
+        },
+        {
+         "id": "3ioLqkV8FzkkWXbAK5RsRx",
+         "code": "Alg 3.2.11"
+        },
+        {
+         "id": "1RY3p3iADcLKm46opvUMXg",
+         "code": "Alg 3.2.12"
+        },
+        {
+         "id": "7LJDU2UVz6wtN25ZYdrUnP",
+         "code": "Alg 3.2.13"
+        },
+        {
+         "id": "nwbB5Pyz7sbS8MG2dhcHFp",
+         "code": "Alg 3.2.14"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "HW 4.2 Rates of Change",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "vg7MvbftSA7h3RYjoLgALi",
+         "code": "Alg 8.11.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "Quiz 1 Rates of Change",
+     "slots": [
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "vg7MvbftSA7h3RYjoLgALi",
+         "code": "Alg 8.11.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "Quiz 2a Factoring",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "dfEqgL5sV944PMEQ9rPyrp",
+         "code": "Alg 5.4.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "gCbFa3Eg1K1XCRkhHLfJ6g",
+         "code": "Alg 5.3.9"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "vmVYCQrjNZt3Mti2Jfruur",
+         "code": "Alg 5.2.1b"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "Quiz 2b Factoring",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "grAfh69iTAoDV74q4HRTfZ",
+         "code": "Alg 5.3.8"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tmTbJ7ahN1iiH61PvQGA6x",
+         "code": "Alg 5.2.6"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "egiBNVGYqYvXHfoM6dLV48",
+         "code": "Alg 5.4.1c"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "Quiz 2c Factoring",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "s52o3DhP1otgWsGW9SDQo6",
+         "code": "Alg 5.2.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8Vbsq44XRxa7QzVsriidBT",
+         "code": "Alg 5.4.2a"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "grAfh69iTAoDV74q4HRTfZ",
+         "code": "Alg 5.3.8"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "Quiz 2d Factoring",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "9qj1Lzma9d9dhpY7L54ATt",
+         "code": "Alg 5.3.2"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "iiFqvyVskbHWv9ZhoVdkoi",
+         "code": "Alg 5.2.6a"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "khQxLojobrDW6wU5xqQmUR",
+         "code": "Alg 5.4.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 3 Module 3",
+     "assignment": "HW 4.10 Equations of Lines",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "6u5uxVun67BGWNKQUGrp3i",
+         "code": "Alg 8.3.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "opRdpYiUbYbYs4UsSqdZBp",
+         "code": "Alg 8.10.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "e2WhJPpLQac6oyp6uPwqnF",
+         "code": "Alg 8.3.3"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "bfJEYH7z21Vhsiqv7XaX3z",
+         "code": "Alg 8.3.4"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "fWxHRqT8hW14ct6xnRp3AD",
+         "code": "Alg 8.7.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 3 Module 3",
+     "assignment": "Quiz 3 Solving Linear Equations",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "mphcb7x6JRF9NRAi1BfMaK",
+         "code": "Alg 8.8.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 4 Module 4",
+     "assignment": "HW 4.8 Parallel and Perpendicular Lines",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "cJ298Pvb226GkfiUNJUk3a",
+         "code": "Alg 8.2.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "2a67GzSfinvZd9C73k3vYD",
+         "code": "Alg 8.2.3"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "7HXNBNC1sQTN3mHNfFvBDB",
+         "code": "Alg 8.2.2"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "dXGmyREymk1AaPEMExUgiB",
+         "code": "Alg 8.3.6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 4 Module 4",
+     "assignment": "HW 1.3 Reducing Fractions",
+     "slots": [
+      {
+       "label": "select 2 from pool Alg 10.6*",
+       "choose": 2,
+       "pool": [
+        {
+         "id": "7ApDK6KKaPSr1hk9kTBdHF",
+         "code": "Alg 10.6.3"
+        },
+        {
+         "id": "kAFacnNVXGtLeGvvjc8r4P",
+         "code": "Alg 10.6.6"
+        },
+        {
+         "id": "3QZcEsSwJ3f4WjkFZn6rJH",
+         "code": "Alg 10.6.7"
+        },
+        {
+         "id": "4zuqxcFhNkh5o4xAg6TYE6",
+         "code": "Alg 10.6.11"
+        },
+        {
+         "id": "cwSFJdQAEfjYobpC8HeUua",
+         "code": "Alg 10.6.12"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 4 Module 4",
+     "assignment": "Quiz 4 Slope-Intercept Form",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "e2WhJPpLQac6oyp6uPwqnF",
+         "code": "Alg 8.3.3"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "pJc7TiF7Wutqakbej476dv",
+         "code": "Alg 8.3.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 5 Module 5",
+     "assignment": "HW 1.5 Adding Fractions",
+     "slots": [
+      {
+       "label": "select 4 from this pool",
+       "choose": 4,
+       "pool": [
+        {
+         "id": "gB7ZRTX1LXPp6GtwhYPpxg",
+         "code": "Alg 10.5.1"
+        },
+        {
+         "id": "4V3BdhrmarEEHob2NTxrqM",
+         "code": "Alg 10.5.2"
+        },
+        {
+         "id": "e63QxtAjYv1RJKSqhU1zjR",
+         "code": "Alg 10.5.3"
+        },
+        {
+         "id": "djRRbypvijAtFRSGLkcL7V",
+         "code": "Alg 10.5.4"
+        },
+        {
+         "id": "8VSeEvTLjzSqQ6i1qFnSQa",
+         "code": "Alg 10.5.5"
+        },
+        {
+         "id": "guHNpjC6B9Von5uEezZLua",
+         "code": "Alg 10.5.6"
+        },
+        {
+         "id": "2DUkRU1aBhkPUU9tShALP4",
+         "code": "Alg 10.5.7"
+        },
+        {
+         "id": "aQ6zJvKKXLEF8Q3puWBeGM",
+         "code": "Alg 10.5.8"
+        },
+        {
+         "id": "3fnTQe6a3YfYSwt1GqiNV8",
+         "code": "Alg 10.5.9"
+        },
+        {
+         "id": "r7yE6Ajd1p5LdaBEuymJXK",
+         "code": "Alg 10.5.10"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 6 Module 6",
+     "assignment": "HW 3.4 Advanced Inverse Functions",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1N3pZpYnekFLi6GWRy2JFB",
+         "code": "Alg 16.2.4"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "319pQrA6wzRHqjAwCWo9M8",
+         "code": "Alg 16.2.5"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ciD9SHcMW8f3yfrTTKhA1i",
+         "code": "Alg 16.2.6"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "cBvMyQxo7Yw6sPKj8XY2uv",
+         "code": "Alg 16.2.7"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 6 Module 6",
+     "assignment": "Quiz 5 Reducing Fractions",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "678FAK8sHTrdCdbNU672EH",
+         "code": "Alg 10.6.8"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 6 Module 6",
+     "assignment": "Quiz 6 Adding Fractions",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "gB7ZRTX1LXPp6GtwhYPpxg",
+         "code": "Alg 10.5.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 7 Module 7",
+     "assignment": "HW 3.3 Advanced Domain and Range",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "2LnKNnoUYWEfdzbYWs7Mqn",
+         "code": "Alg 6.4.12"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "3wtdZ9JWWEFP5yDaiL1zkp",
+         "code": "Alg 6.4.13"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "2fkeiWnYwddpGZUCaZeK4X",
+         "code": "Alg 6.4.14"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "riF1XFuoW9j2ahCbwgkXtF",
+         "code": "Alg 6.4.15"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "cErP8Gn3NfmEpg4Z2faNBt",
+         "code": "Alg 6.4.2"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "t8oKZzq7m3b75FvWZVMAyH",
+         "code": "Alg 6.4.3"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qqZDT9zRWQQmAn2USkHBwr",
+         "code": "Alg 6.4.4"
+        }
+       ]
+      },
+      {
+       "label": "8",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8Rp6DyqMxr45ijr2RQ6Bxg",
+         "code": "Alg 6.4.5"
+        }
+       ]
+      },
+      {
+       "label": "9",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "rypeiFuZGC8HtgZvPWS4Sr",
+         "code": "Alg 6.4.6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 7 Module 7",
+     "assignment": "HW 3.7 Function Composition",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "bAGzWaSqbjLiKQCvZVbpf2",
+         "code": "Alg 6.6.5"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "oeUnroCvHQdDJYqgVLb7t4",
+         "code": "Alg 6.6.3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 7 Module 7",
+     "assignment": "HW 3.7 Advanced Function Composition",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "aLo9xZ7zUTyxsa9TNGPQ1i",
+         "code": "Alg 6.6.2"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "bAGzWaSqbjLiKQCvZVbpf2",
+         "code": "Alg 6.6.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 7 Module 7",
+     "assignment": "HW 7.1 Systems of Equations",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "q28v7quLYxewWrPbxFafZg",
+         "code": "Alg 13.1.3"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qqT1zCFqx1XgPNZH7AVs3D",
+         "code": "Alg 13.1.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 7 Module 7",
+     "assignment": "Quiz 10 Advanced Domain and Range",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ikfPpMo1ZPwL9v7GFKKojV",
+         "code": "Alg 6.4.11"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8Rp6DyqMxr45ijr2RQ6Bxg",
+         "code": "Alg 6.4.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 9 Module 9",
+     "assignment": "HW 5.3 Parabolas",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "pYtmxKUcTVLVmfAgJo67eX",
+         "code": "Alg 19.1.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tWNhSQeQBpuEZDwy5qhPx8",
+         "code": "Alg 9.8.3"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tgJU4djXX55aJUFDqgMzPF",
+         "code": "Alg 9.8.4"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "fpjeUYSWZz2DnbUszKpRAH",
+         "code": "Alg 9.8.5"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "vemaMkixX5Yhb9aSJLdupB",
+         "code": "Alg 9.8.6"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "9TjBdDWAGG4a4MB689a4mM",
+         "code": "Alg 9.6.1"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "frXUJm4gHYtUNmJKgpjgcP",
+         "code": "Alg 9.6.2"
+        }
+       ]
+      },
+      {
+       "label": "8",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "w8bM2ZcwmTc2RUwy9SuJ8K",
+         "code": "Alg 9.6.3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 10 Module 10",
+     "assignment": "HW 5.5 Advanced Root Form of a Parabola",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "kYMxGWbHmyYCoQvmwJ8gLv",
+         "code": "Alg 9.8.8"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "az8b3fJitUNgJ5oS5dW7eP",
+         "code": "Alg 9.6.4"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "dzC14KkUTLYMuiguz4e6ZT",
+         "code": "Alg 9.6.5"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "86AUik7QSrz5chsnkVnqex",
+         "code": "Alg 9.6.6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 10 Module 10",
+     "assignment": "HW 5.6 Maximum / Minimum of a Function",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "eiyHtUihvAAFj2Q1rBzaFp",
+         "code": "Alg 9.10.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "kULAKQjEvxM9NCjpdz38qv",
+         "code": "Alg 9.10.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 10 Module 10",
+     "assignment": "HW 5.7 Completing the Square",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "4CPbwFZr39sYkfV2fALpun",
+         "code": "Alg 9.2.2"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "q844Pcioo8oNmZwRdAgjbD",
+         "code": "Alg 19.2.8"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 10 Module 10",
+     "assignment": "HW 5.7 Advanced Completing the Square",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "4CPbwFZr39sYkfV2fALpun",
+         "code": "Alg 9.2.2"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "frXUJm4gHYtUNmJKgpjgcP",
+         "code": "Alg 9.6.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 10 Module 10",
+     "assignment": "Quiz 7 Vertex Form of a Parabola",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "hGFJcxUoz26o3s8Tm2Bon8",
+         "code": "Alg 19.1.3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 10 Module 10",
+     "assignment": "HW 5.6 Advanced Optimization Using Parabolas",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qzxXvW2a83wpqeCE7be4YD",
+         "code": "Alg 9.10.3"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "uFLuUmCoiEAV2XpWkYJVTX",
+         "code": "Alg 9.10.4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 10 Module 10",
+     "assignment": "HW 5.9 Equation of a Circle",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "uJz5jo2bAX3uMNtCfgjvLv",
+         "code": "Alg 19.2.3"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1gje8UhZG1q38BDL4NFp3z",
+         "code": "Alg 19.2.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 11 Module 11",
+     "assignment": "HW 6.1 Logarithms",
+     "slots": [
+      {
+       "label": "select 3 from this pool",
+       "choose": 3,
+       "pool": [
+        {
+         "id": "tLq4ftsB1RaPkmXVoRKSF4",
+         "code": "Alg 17.2.1"
+        },
+        {
+         "id": "uFd8P2QUoJ5LYBPFqpHpwa",
+         "code": "Alg 17.2.6"
+        },
+        {
+         "id": "ppHfBdRA7qkHaHZPxhX6aT",
+         "code": "Alg 17.2.7"
+        },
+        {
+         "id": "852mBx5zJ35qH8pkwBW9kt",
+         "code": "Alg 17.2.8"
+        },
+        {
+         "id": "8uEerVixsZEp2FpURtGPqe",
+         "code": "Alg 17.2.13"
+        },
+        {
+         "id": "uAcQWeiKUZNpfq1mD1jvVB",
+         "code": "Alg 17.4.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 11 Module 11",
+     "assignment": "Quiz 8 Negative and Fractional Exponents",
+     "slots": [
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "nAWQbYU5B5chjrzPeu6j8B",
+         "code": "Alg 17.1.2"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ijvXF7oJv8dUG4TDD7H6PF",
+         "code": "Alg 17.1.5"
+        }
+       ]
+      },
+      {
+       "label": "9",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "gxaGjtDmUggpFfNHAnG6D4",
+         "code": "Alg 17.1.9"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 12 Module 12",
+     "assignment": "HW 6.3 Advanced Logarithms",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "pDVUkyFKFzhbeUqERJg8G6",
+         "code": "Alg 17.2.9"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "bQvSowMT1PDYPB2EAPifMF",
+         "code": "Alg 17.2.10"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "di1we4H8C8RqyGug7nk7qr",
+         "code": "Alg 17.4.4"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "9tZVRD8rbGqvk3cRiVBark",
+         "code": "Alg 17.2.3"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "eDAa89zPXc2k8BtiJV1f9i",
+         "code": "Alg 17.2.4"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "6ZFR5o9rVKH9LQnjfHGeEH",
+         "code": "Alg 17.2.5"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "eXWZxne8JkWiyAtJtFSGui",
+         "code": "Alg 17.1.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 12 Module 12",
+     "assignment": "HW 6.4 Compounding Interest",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "m5Hf25JNRqjhX57uEmVEXk",
+         "code": "Alg 17.10.2"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "7BFnm3scG2B4vvx4wZBv1e",
+         "code": "Alg 17.10.3"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "uPBcNX25RZRcE6xqSohkAH",
+         "code": "Alg 17.10.4"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "vruF7rS2YnbkXBuZwPreuD",
+         "code": "Alg 17.10.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 12 Module 12",
+     "assignment": "HW 6.5 Radioactive Decay",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "f16Z5LkUwvJrVbx5uHFVoi",
+         "code": "Alg 17.8.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ix3UZUyijpCqyg2PxjptBp",
+         "code": "Alg 17.8.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "jY1T73y4uKutRFXggys7h2",
+         "code": "Alg 17.8.3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 12 Module 12",
+     "assignment": "HW 6.6 Advanced Newton's Law of Cooling",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qDHtVEbNNcuE8WxyyicvYv",
+         "code": "Alg 17.9.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 13 Module 13",
+     "assignment": "Quiz 9 Advanced Completing the Square",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "q844Pcioo8oNmZwRdAgjbD",
+         "code": "Alg 19.2.8"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 13 Module 13",
+     "assignment": "Quiz 10 Advanced Domain and Range",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ikfPpMo1ZPwL9v7GFKKojV",
+         "code": "Alg 6.4.11"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8Rp6DyqMxr45ijr2RQ6Bxg",
+         "code": "Alg 6.4.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 13 Module 13",
+     "assignment": "Quiz 11 Advanced Properties of Logs and Exponents",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "4FvBNn1EsHz94nysqJ11iP",
+         "code": "Alg 17.2.17"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 13 Module 13",
+     "assignment": "Quiz 12 Advanced 2x2 System of Linear Equations",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ha3yt4LUBhz4VSBUNooHk8",
+         "code": "Alg 13.1.6"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  },
  "problems": [
@@ -1707,6 +3314,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.8 Laws of Exponents",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.8 Advanced Laws of Exponents",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -1734,6 +3346,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.8 Laws of Exponents",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.8 Advanced Laws of Exponents",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -1761,6 +3378,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.8 Laws of Exponents",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.8 Advanced Laws of Exponents",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -1788,6 +3410,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.8 Laws of Exponents",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.8 Advanced Laws of Exponents",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -1815,6 +3442,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.8 Laws of Exponents",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.8 Advanced Laws of Exponents",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -1837,7 +3469,13 @@
     "Alg 3.2(II) Exponents & radicals / Properties of rational exponents and radicals",
     "LA - Alg 3.2(II) Exponents & radicals / Properties of rational exponents and radicals"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.8 Advanced Laws of Exponents",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -1879,7 +3517,13 @@
     "Alg 4.2 - Cartesian coordinates / Midpoint and distance formulas",
     "LA - Alg 4.2 - Cartesian coordinates / Midpoint and distance formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.10 The Distance Formula",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -1900,7 +3544,13 @@
     "Alg 4.2 - Cartesian coordinates / Midpoint and distance formulas",
     "LA - Alg 4.2 - Cartesian coordinates / Midpoint and distance formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.10 The Distance Formula",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -1963,7 +3613,18 @@
     "Alg 5.2 - Factoring / Factoring by grouping",
     "LA - Alg 5.2 - Factoring / Factoring by grouping"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2c Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -1984,7 +3645,18 @@
     "Alg 5.2 - Factoring / Factoring by grouping",
     "LA - Alg 5.2 - Factoring / Factoring by grouping"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2a Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2005,7 +3677,18 @@
     "Alg 5.2 - Factoring / Factoring by grouping",
     "LA - Alg 5.2 - Factoring / Factoring by grouping"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2b Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2026,7 +3709,18 @@
     "Alg 5.2 - Factoring / Factoring by grouping",
     "LA - Alg 5.2 - Factoring / Factoring by grouping"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2d Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2068,7 +3762,18 @@
     "Alg 5.3 - Factoring / Factoring trinomials",
     "LA - Alg 5.3 - Factoring / Factoring trinomials"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2d Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2089,7 +3794,13 @@
     "Alg 5.3 - Factoring / Factoring trinomials",
     "LA - Alg 5.3 - Factoring / Factoring trinomials"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2110,7 +3821,23 @@
     "Alg 5.3 - Factoring / Factoring trinomials",
     "LA - Alg 5.3 - Factoring / Factoring trinomials"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2b Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2c Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2131,7 +3858,13 @@
     "Alg 5.3 - Factoring / Factoring trinomials",
     "LA - Alg 5.3 - Factoring / Factoring trinomials"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2152,7 +3885,18 @@
     "Alg 5.3 - Factoring / Factoring trinomials",
     "LA - Alg 5.3 - Factoring / Factoring trinomials"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2a Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2173,7 +3917,13 @@
     "Alg 5.3 - Factoring / Factoring trinomials",
     "LA - Alg 5.3 - Factoring / Factoring trinomials"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2194,7 +3944,18 @@
     "Alg 5.4 - Factoring / Factoring: special forms",
     "LA - Alg 5.4 - Factoring / Factoring: special forms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2a Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2215,7 +3976,18 @@
     "Alg 5.4 - Factoring / Factoring: special forms",
     "LA - Alg 5.4 - Factoring / Factoring: special forms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2b Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2236,7 +4008,18 @@
     "Alg 5.4 - Factoring / Factoring: special forms",
     "LA - Alg 5.4 - Factoring / Factoring: special forms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2d Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2257,7 +4040,18 @@
     "Alg 5.4 - Factoring / Factoring: special forms",
     "LA - Alg 5.4 - Factoring / Factoring: special forms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.2 Factoring",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 2c Factoring",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2446,7 +4240,13 @@
     "Alg 6.4 - Functions / Domain and range",
     "LA - Alg 6.4 - Functions / Domain and range"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.3 Advanced Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2467,7 +4267,13 @@
     "Alg 6.4 - Functions / Domain and range",
     "LA - Alg 6.4 - Functions / Domain and range"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.3 Advanced Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2488,7 +4294,13 @@
     "Alg 6.4 - Functions / Domain and range",
     "LA - Alg 6.4 - Functions / Domain and range"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.3 Advanced Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2509,7 +4321,18 @@
     "Alg 6.4 - Functions / Domain and range",
     "LA - Alg 6.4 - Functions / Domain and range"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.3 Advanced Domain and Range",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 10 Advanced Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2530,7 +4353,13 @@
     "Alg 6.4 - Functions / Domain and range",
     "LA - Alg 6.4 - Functions / Domain and range"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.3 Advanced Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2635,7 +4464,13 @@
     "Alg 6.4 - Functions / Domain and range",
     "LA - Alg 6.4 - Functions / Domain and range"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 10 Advanced Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2656,7 +4491,13 @@
     "Alg 6.4 - Functions / Domain and range",
     "LA - Alg 6.4 - Functions / Domain and range"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.3 Advanced Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2677,7 +4518,13 @@
     "Alg 6.4 - Functions / Domain and range",
     "LA - Alg 6.4 - Functions / Domain and range"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.3 Advanced Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2698,7 +4545,13 @@
     "Alg 6.4 - Functions / Domain and range",
     "LA - Alg 6.4 - Functions / Domain and range"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.3 Advanced Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2719,7 +4572,13 @@
     "Alg 6.4 - Functions / Domain and range",
     "LA - Alg 6.4 - Functions / Domain and range"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.3 Advanced Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2740,7 +4599,13 @@
     "Alg 6.6 - Functions / Compositions and combinations of functions",
     "LA - Alg 6.6 - Functions / Compositions and combinations of functions"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.7 Advanced Function Composition",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2761,7 +4626,13 @@
     "Alg 6.6 - Functions / Compositions and combinations of functions",
     "LA - Alg 6.6 - Functions / Compositions and combinations of functions"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.7 Function Composition",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2782,7 +4653,18 @@
     "Alg 6.6 - Functions / Compositions and combinations of functions",
     "LA - Alg 6.6 - Functions / Compositions and combinations of functions"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.7 Function Composition",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.7 Advanced Function Composition",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2974,7 +4856,13 @@
     "Alg 8.2 - Linear eqs & fns / Parallel and perpendicular lines",
     "LA - Alg 8.2 - Linear eqs & fns / Parallel and perpendicular lines"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 4.8 Parallel and Perpendicular Lines",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -2995,7 +4883,13 @@
     "Alg 8.2 - Linear eqs & fns / Parallel and perpendicular lines",
     "LA - Alg 8.2 - Linear eqs & fns / Parallel and perpendicular lines"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 4.8 Parallel and Perpendicular Lines",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3016,7 +4910,13 @@
     "Alg 8.2 - Linear eqs & fns / Parallel and perpendicular lines",
     "LA - Alg 8.2 - Linear eqs & fns / Parallel and perpendicular lines"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 4.8 Parallel and Perpendicular Lines",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3042,6 +4942,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 4.10 Equations of Lines",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 4.10 Equations of Lines",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -3064,7 +4969,13 @@
     "Alg 8.3 - Linear eqs & fns / Equations of lines: slope-intercept form",
     "LA - Alg 8.3 - Linear eqs & fns / Equations of lines: slope-intercept form"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 4 Slope-Intercept Form",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3089,6 +5000,16 @@
     {
      "offering": "MA1031_main",
      "assignment": "HW 4.10 Equations of Lines",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 4.10 Equations of Lines",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 4 Slope-Intercept Form",
      "random": false
     }
    ],
@@ -3115,6 +5036,11 @@
    "usedIn": [
     {
      "offering": "MA1031_main",
+     "assignment": "HW 4.10 Equations of Lines",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
      "assignment": "HW 4.10 Equations of Lines",
      "random": false
     }
@@ -3166,7 +5092,13 @@
     "Alg 8.3 - Linear eqs & fns / Equations of lines: slope-intercept form",
     "LA - Alg 8.3 - Linear eqs & fns / Equations of lines: slope-intercept form"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 4.8 Parallel and Perpendicular Lines",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3218,6 +5150,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 4.10 Equations of Lines",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 4.10 Equations of Lines",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -3244,6 +5181,16 @@
     {
      "offering": "MA1031_main",
      "assignment": "HW 4.1 Solving Equations",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 4.1 Solving Equations",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 3 Solving Linear Equations",
      "random": false
     }
    ],
@@ -3308,6 +5255,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 4.10 Equations of Lines",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 4.10 Equations of Lines",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -3340,6 +5292,16 @@
      "offering": "MA1031_main",
      "assignment": "HW 4.2 Rates of Change",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 4.2 Rates of Change",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 1 Rates of Change",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -3362,7 +5324,18 @@
     "Alg 9.2 - Quadratic eqs & fns / Completing the square",
     "LA - Alg 9.2 - Quadratic eqs & fns / Completing the square"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.7 Completing the Square",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.7 Advanced Completing the Square",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3383,7 +5356,13 @@
     "Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general",
     "LA - Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.3 Parabolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3404,7 +5383,18 @@
     "Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general",
     "LA - Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.3 Parabolas",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.7 Advanced Completing the Square",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3425,7 +5415,13 @@
     "Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general",
     "LA - Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.3 Parabolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3446,7 +5442,13 @@
     "Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general",
     "LA - Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.5 Advanced Root Form of a Parabola",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3467,7 +5469,13 @@
     "Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general",
     "LA - Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.5 Advanced Root Form of a Parabola",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3488,7 +5496,13 @@
     "Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general",
     "LA - Alg 9.6 - Quadratic eqs & fns / Forms: vertex, factored, general"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.5 Advanced Root Form of a Parabola",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3509,7 +5523,13 @@
     "Alg 9.8 - Quadratic eqs & fns / Graphs",
     "LA - Alg 9.8 - Quadratic eqs & fns / Graphs"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.3 Parabolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3530,7 +5550,13 @@
     "Alg 9.8 - Quadratic eqs & fns / Graphs",
     "LA - Alg 9.8 - Quadratic eqs & fns / Graphs"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.3 Parabolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3551,7 +5577,13 @@
     "Alg 9.8 - Quadratic eqs & fns / Graphs",
     "LA - Alg 9.8 - Quadratic eqs & fns / Graphs"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.3 Parabolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3572,7 +5604,13 @@
     "Alg 9.8 - Quadratic eqs & fns / Graphs",
     "LA - Alg 9.8 - Quadratic eqs & fns / Graphs"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.3 Parabolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3593,7 +5631,13 @@
     "Alg 9.8 - Quadratic eqs & fns / Graphs",
     "LA - Alg 9.8 - Quadratic eqs & fns / Graphs"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.5 Advanced Root Form of a Parabola",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3614,7 +5658,13 @@
     "Alg 9.10 - Quadratic eqs & fns / Optimization using parabolas",
     "LA - Alg 9.10 - Quadratic eqs & fns / Optimization using parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.6 Maximum / Minimum of a Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3635,7 +5685,13 @@
     "Alg 9.10 - Quadratic eqs & fns / Optimization using parabolas",
     "LA - Alg 9.10 - Quadratic eqs & fns / Optimization using parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.6 Maximum / Minimum of a Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3656,7 +5712,13 @@
     "Alg 9.10 - Quadratic eqs & fns / Optimization using parabolas",
     "LA - Alg 9.10 - Quadratic eqs & fns / Optimization using parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.6 Advanced Optimization Using Parabolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3677,7 +5739,13 @@
     "Alg 9.10 - Quadratic eqs & fns / Optimization using parabolas",
     "LA - Alg 9.10 - Quadratic eqs & fns / Optimization using parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.6 Advanced Optimization Using Parabolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -3775,6 +5843,16 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.5 Adding Fractions",
+     "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 6 Adding Fractions",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -3800,6 +5878,11 @@
    "usedIn": [
     {
      "offering": "MA1031_main",
+     "assignment": "HW 1.5 Adding Fractions",
+     "random": true
+    },
+    {
+     "offering": "MA1051",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     }
@@ -3829,6 +5912,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.5 Adding Fractions",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -3854,6 +5942,11 @@
    "usedIn": [
     {
      "offering": "MA1031_main",
+     "assignment": "HW 1.5 Adding Fractions",
+     "random": true
+    },
+    {
+     "offering": "MA1051",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     }
@@ -3883,6 +5976,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.5 Adding Fractions",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -3908,6 +6006,11 @@
    "usedIn": [
     {
      "offering": "MA1031_main",
+     "assignment": "HW 1.5 Adding Fractions",
+     "random": true
+    },
+    {
+     "offering": "MA1051",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     }
@@ -3937,6 +6040,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.5 Adding Fractions",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -3964,6 +6072,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.5 Adding Fractions",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -3989,6 +6102,11 @@
    "usedIn": [
     {
      "offering": "MA1031_main",
+     "assignment": "HW 1.5 Adding Fractions",
+     "random": true
+    },
+    {
+     "offering": "MA1051",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     }
@@ -4023,6 +6141,11 @@
      "offering": "MA1031_main",
      "assignment": "Quiz 3 Polynomials and Fractions",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.5 Adding Fractions",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -4095,6 +6218,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.3 Reducing Fractions",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.3 Reducing Fractions",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -4166,6 +6294,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.3 Reducing Fractions",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.3 Reducing Fractions",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -4195,6 +6328,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.3 Reducing Fractions",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.3 Reducing Fractions",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -4217,7 +6355,13 @@
     "Alg 10.6 - Polynomial & rational exprs / Simplify rational expressions",
     "LA - Alg 10.6 - Polynomial & rational exprs / Simplify rational expressions"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 5 Reducing Fractions",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4287,6 +6431,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.3 Reducing Fractions",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.3 Reducing Fractions",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -4316,6 +6465,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 1.3 Reducing Fractions",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 1.3 Reducing Fractions",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -4369,6 +6523,11 @@
      "offering": "MA1031_main",
      "assignment": "Quiz 8 Intersections of Lines",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 7.1 Systems of Equations",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -4396,6 +6555,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 7.1 Systems of Equations",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 7.1 Systems of Equations",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -4418,7 +6582,13 @@
     "Alg 13.1 - Systems of eqs & inequalities / Linear systems",
     "LA - Alg 13.1 - Systems of eqs & inequalities / Linear systems"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 12 Advanced 2x2 System of Linear Equations",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4568,7 +6738,13 @@
     "Alg 16.2 - Inverse fns / Finding the inverse function",
     "LA - Alg 16.2 - Inverse fns / Finding the inverse function"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.4 Advanced Inverse Functions",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4589,7 +6765,13 @@
     "Alg 16.2 - Inverse fns / Finding the inverse function",
     "LA - Alg 16.2 - Inverse fns / Finding the inverse function"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.4 Advanced Inverse Functions",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4610,7 +6792,13 @@
     "Alg 16.2 - Inverse fns / Finding the inverse function",
     "LA - Alg 16.2 - Inverse fns / Finding the inverse function"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.4 Advanced Inverse Functions",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4631,7 +6819,13 @@
     "Alg 16.2 - Inverse fns / Finding the inverse function",
     "LA - Alg 16.2 - Inverse fns / Finding the inverse function"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 3.4 Advanced Inverse Functions",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4652,7 +6846,13 @@
     "Alg 17.1 - Exp & log fns / Exponential functions",
     "LA - Alg 17.1 - Exp & log fns / Exponential functions"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.3 Advanced Logarithms",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4673,7 +6873,13 @@
     "Alg 17.1 - Exp & log fns / Exponential functions",
     "LA - Alg 17.1 - Exp & log fns / Exponential functions"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 8 Negative and Fractional Exponents",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4736,7 +6942,13 @@
     "Alg 17.1 - Exp & log fns / Exponential functions",
     "LA - Alg 17.1 - Exp & log fns / Exponential functions"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 8 Negative and Fractional Exponents",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4820,7 +7032,13 @@
     "Alg 17.1 - Exp & log fns / Exponential functions",
     "LA - Alg 17.1 - Exp & log fns / Exponential functions"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 8 Negative and Fractional Exponents",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -4847,6 +7065,11 @@
     {
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.1 Logarithms",
      "random": true
     }
    ],
@@ -4902,6 +7125,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.3 Advanced Logarithms",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -4929,6 +7157,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.3 Advanced Logarithms",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -4956,6 +7189,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.3 Advanced Logarithms",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -4984,6 +7222,11 @@
     {
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.1 Logarithms",
      "random": true
     }
    ],
@@ -5014,6 +7257,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.1 Logarithms",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -5043,6 +7291,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.1 Logarithms",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -5070,6 +7323,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.3 Advanced Logarithms",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -5097,6 +7355,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.3 Advanced Logarithms",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -5179,6 +7442,11 @@
     {
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.1 Logarithms",
      "random": true
     }
    ],
@@ -5288,6 +7556,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
      "random": true
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 11 Advanced Properties of Logs and Exponents",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -5352,7 +7625,13 @@
     "Alg 17.4 - Exp & log fns / Exponential and logarithmic equations",
     "LA - Alg 17.4 - Exp & log fns / Exponential and logarithmic equations"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.3 Advanced Logarithms",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -5380,6 +7659,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.1 The Logarithm Function",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.1 Logarithms",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -5471,6 +7755,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.5 Radioactive Decay",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.5 Radioactive Decay",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -5496,6 +7785,11 @@
    "usedIn": [
     {
      "offering": "MA1031_main",
+     "assignment": "HW 6.5 Radioactive Decay",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
      "assignment": "HW 6.5 Radioactive Decay",
      "random": false
     }
@@ -5525,6 +7819,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.5 Radioactive Decay",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.5 Radioactive Decay",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -5551,6 +7850,11 @@
     {
      "offering": "MA1031_main",
      "assignment": "HW 6.6 Newton's Law of Cooling",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.6 Advanced Newton's Law of Cooling",
      "random": false
     }
    ],
@@ -5660,6 +7964,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.4 Compounding Interest",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.4 Compounding Interest",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -5685,6 +7994,11 @@
    "usedIn": [
     {
      "offering": "MA1031_main",
+     "assignment": "HW 6.4 Compounding Interest",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
      "assignment": "HW 6.4 Compounding Interest",
      "random": false
     }
@@ -5714,6 +8028,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.4 Compounding Interest",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.4 Compounding Interest",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -5741,6 +8060,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 6.4 Compounding Interest",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 6.4 Compounding Interest",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -5765,6 +8089,11 @@
    "usedIn": [
     {
      "offering": "MA1031_main",
+     "assignment": "HW 2.2 Sequences",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
      "assignment": "HW 2.2 Sequences",
      "random": false
     }
@@ -5859,6 +8188,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 2.2 Sequences",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 2.2 Sequences",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -5946,6 +8280,11 @@
    "usedIn": [
     {
      "offering": "MA1031_main",
+     "assignment": "HW 2.3 Arithmetic Sequences",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
      "assignment": "HW 2.3 Arithmetic Sequences",
      "random": false
     }
@@ -6074,6 +8413,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 2.3 Arithmetic Sequences",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 2.3 Arithmetic Sequences",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -6099,6 +8443,11 @@
    "usedIn": [
     {
      "offering": "MA1031_main",
+     "assignment": "HW 2.3 Arithmetic Sequences",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
      "assignment": "HW 2.3 Arithmetic Sequences",
      "random": false
     }
@@ -6365,6 +8714,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 2.4 Geometric Sequences",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 2.4 Advanced Geometric Sequences",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -6392,6 +8746,11 @@
      "offering": "MA1031_main",
      "assignment": "HW 2.4 Geometric Sequences",
      "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 2.4 Advanced Geometric Sequences",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -6418,6 +8777,11 @@
     {
      "offering": "MA1031_main",
      "assignment": "HW 2.4 Geometric Sequences",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "HW 2.4 Advanced Geometric Sequences",
      "random": false
     }
    ],
@@ -6468,7 +8832,13 @@
     "Alg 19.1 - Conic sections / Parabolas",
     "LA - Alg 19.1 - Conic sections / Parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.3 Parabolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -6510,7 +8880,13 @@
     "Alg 19.1 - Conic sections / Parabolas",
     "LA - Alg 19.1 - Conic sections / Parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 7 Vertex Form of a Parabola",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -6636,7 +9012,13 @@
     "Alg 19.2 - Conic sections / Circles",
     "LA - Alg 19.2 - Conic sections / Circles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.9 Equation of a Circle",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -6657,7 +9039,13 @@
     "Alg 19.2 - Conic sections / Circles",
     "LA - Alg 19.2 - Conic sections / Circles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.9 Equation of a Circle",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -6699,7 +9087,18 @@
     "Alg 19.2 - Conic sections / Circles",
     "LA - Alg 19.2 - Conic sections / Circles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1051",
+     "assignment": "HW 5.7 Completing the Square",
+     "random": false
+    },
+    {
+     "offering": "MA1051",
+     "assignment": "Quiz 9 Advanced Completing the Square",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
