@@ -975,7 +975,77 @@
       {
        "label": "Select 4",
        "choose": 4,
-       "pool": []
+       "pool": [
+        {
+         "id": "tLq4ftsB1RaPkmXVoRKSF4",
+         "code": "Alg 17.2.1"
+        },
+        {
+         "id": "jqkrGVJPWq9t9gMQezR1hR",
+         "code": "Alg 17.2.2"
+        },
+        {
+         "id": "9tZVRD8rbGqvk3cRiVBark",
+         "code": "Alg 17.2.3"
+        },
+        {
+         "id": "eDAa89zPXc2k8BtiJV1f9i",
+         "code": "Alg 17.2.4"
+        },
+        {
+         "id": "6ZFR5o9rVKH9LQnjfHGeEH",
+         "code": "Alg 17.2.5"
+        },
+        {
+         "id": "uFd8P2QUoJ5LYBPFqpHpwa",
+         "code": "Alg 17.2.6"
+        },
+        {
+         "id": "ppHfBdRA7qkHaHZPxhX6aT",
+         "code": "Alg 17.2.7"
+        },
+        {
+         "id": "852mBx5zJ35qH8pkwBW9kt",
+         "code": "Alg 17.2.8"
+        },
+        {
+         "id": "pDVUkyFKFzhbeUqERJg8G6",
+         "code": "Alg 17.2.9"
+        },
+        {
+         "id": "bQvSowMT1PDYPB2EAPifMF",
+         "code": "Alg 17.2.10"
+        },
+        {
+         "id": "v5V4yJ4VDN4qsMktGbX18t",
+         "code": "Alg 17.2.11"
+        },
+        {
+         "id": "egiZ5pbkxNcfs9CkHNStba",
+         "code": "Alg 17.2.12"
+        },
+        {
+         "id": "8uEerVixsZEp2FpURtGPqe",
+         "code": "Alg 17.2.13"
+        },
+        {
+         "id": "mKF1aQGCNV381st9UpTpkX",
+         "code": "Alg 17.2.14"
+        },
+        {
+         "id": "8zNnKCYTNHteggsqonaJhH",
+         "code": "Alg 17.2.15"
+        },
+        {
+         "id": "74vuGkqLk51sg28KsXagvB",
+         "code": "Alg 17.2.16"
+        },
+        {
+         "id": "4FvBNn1EsHz94nysqJ11iP",
+         "code": "Alg 17.2.17"
+        }
+       ],
+       "section": "Alg 17.2"
       },
       {
        "label": "5",
@@ -2718,12 +2788,44 @@
      "assignment": "HW 1.1 Solving Right Triangles",
      "slots": [
       {
-       "label": "4 selected from this pool",
-       "choose": 1,
+       "label": "Select 4",
+       "choose": 4,
        "pool": [
         {
          "id": "sMDHyEVnfh6yZbYpSv2BRK",
          "code": "Trig 3.1.22"
+        },
+        {
+         "id": "7LLahMbhCLLkGDz8dDRgCM",
+         "code": "Trig 3.1.23"
+        },
+        {
+         "id": "kHvYkwvm3qgXBY3XeCMwhH",
+         "code": "Trig 3.1.24"
+        },
+        {
+         "id": "dRx7SmtPRQMwWPns4rkuPK",
+         "code": "Trig 3.1.25"
+        },
+        {
+         "id": "iv6o1kjKrZCjnysctqttwZ",
+         "code": "Trig 3.1.26"
+        },
+        {
+         "id": "p8RofXhZT5E52Za1bYsM3i",
+         "code": "Trig 3.1.27"
+        },
+        {
+         "id": "9zAfrf3BU9Zzec7nqjPezB",
+         "code": "Trig 3.1.28"
+        },
+        {
+         "id": "rmM6PwZzyiUhGTUDuGUdQZ",
+         "code": "Trig 3.1.29"
+        },
+        {
+         "id": "cgTAb7mMWwsxbKSQ2y2jPT",
+         "code": "Trig 3.1.30"
         }
        ]
       }
@@ -3044,22 +3146,62 @@
      "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
      "slots": [
       {
-       "label": "2 selected from this pool",
-       "choose": 1,
+       "label": "Select 2",
+       "choose": 2,
        "pool": [
         {
          "id": "uJVV1aaygnKoD5LQUbMSUR",
          "code": "Trig 3.1.20"
+        },
+        {
+         "id": "7DyQ5zn8bGoTRbq2ZaZqur",
+         "code": "Trig 3.1.17"
+        },
+        {
+         "id": "dZCGC5BV36wRjsV1MHyhd2",
+         "code": "Trig 3.1.18"
+        },
+        {
+         "id": "xoJrhzzAEaZpSUC6Dqy91H",
+         "code": "Trig 3.1.19"
         }
        ]
       },
       {
-       "label": "2 selected from this pool",
-       "choose": 1,
+       "label": "Select 2",
+       "choose": 2,
        "pool": [
         {
          "id": "tMcYk43mLpB3aUqNTCfTaB",
          "code": "Trig 2.7.14"
+        },
+        {
+         "id": "u2vzrD24ktipwjkSa3ZEC2",
+         "code": "Trig 2.7.15"
+        },
+        {
+         "id": "iZGNgUMMY3YusENhLb5GU2",
+         "code": "Trig 2.7.16"
+        },
+        {
+         "id": "fmUXJ98PwbFATLye7SAC3V",
+         "code": "Trig 2.7.17"
+        },
+        {
+         "id": "42wc9a5KDk6N8M76SPquFT",
+         "code": "Trig 2.7.18"
+        },
+        {
+         "id": "f1DLeet8wMo7nTox1eFaRB",
+         "code": "Trig 2.7.19"
+        },
+        {
+         "id": "isPmmpNU167G3KEERrc2NR",
+         "code": "Trig 2.7.20"
+        },
+        {
+         "id": "5U7tbemRzhtJYVAmRVwWB4",
+         "code": "Trig 2.7.21"
         }
        ]
       }
@@ -3968,12 +4110,40 @@
      "assignment": "HW 3.5A Angle Sum Formulas",
      "slots": [
       {
-       "label": "4 selected from this pool",
-       "choose": 1,
+       "label": "Select 4",
+       "choose": 4,
        "pool": [
         {
          "id": "tKxW21anSXop8VVcAuKSax",
          "code": "Trig 4.2.1"
+        },
+        {
+         "id": "h9SDwQUnK6HGSKf2RKHdHX",
+         "code": "Trig 4.2.2"
+        },
+        {
+         "id": "ebLMzdn19wj6MU8noHhRY6",
+         "code": "Trig 4.2.3"
+        },
+        {
+         "id": "xxYq2VQGvEMEB7F2EQJEda",
+         "code": "Trig 4.2.4"
+        },
+        {
+         "id": "gbGTy5ZR2rfxizCXsifpzT",
+         "code": "Trig 4.2.5"
+        },
+        {
+         "id": "8CmymeKtseT4BS9XBB52Ji",
+         "code": "Trig 4.2.6"
+        },
+        {
+         "id": "wG37LTs46pZy1KbrcxzpmM",
+         "code": "Trig 4.2.7"
+        },
+        {
+         "id": "nhVWKShApsAUVnta5U3kvt",
+         "code": "Trig 4.2.8"
         }
        ]
       }
@@ -4066,12 +4236,16 @@
      "assignment": "HW 3.6B Trig Function of Inverse Function",
      "slots": [
       {
-       "label": "2 selected from this pool",
-       "choose": 1,
+       "label": "Select 2",
+       "choose": 2,
        "pool": [
         {
          "id": "scEgNmseU59bNvVjxnx2uD",
          "code": "Trig 4.2.21"
+        },
+        {
+         "id": "ohcfaEC2LQb28HuyCVtSLz",
+         "code": "Trig 4.2.22"
         }
        ]
       }
@@ -4092,12 +4266,60 @@
        ]
       },
       {
-       "label": "5 selected from this pool",
-       "choose": 1,
+       "label": "Select 5",
+       "choose": 5,
        "pool": [
         {
          "id": "253fyZTQA5CB7DVji9MAfe",
          "code": "Trig 4.1.1"
+        },
+        {
+         "id": "1oTiEoa8yksxNQq4CtrVnt",
+         "code": "Trig 4.1.3"
+        },
+        {
+         "id": "hTYWkpi4cjLdjAHciMMp6k",
+         "code": "Trig 4.1.4"
+        },
+        {
+         "id": "iGF47q7YV3rSjoppskS7Yz",
+         "code": "Trig 4.1.5"
+        },
+        {
+         "id": "xuBCkEqnQZowyZYyiUgXtp",
+         "code": "Trig 4.1.6"
+        },
+        {
+         "id": "w561RcbiFFkw47iD6T95fv",
+         "code": "Trig 4.1.7"
+        },
+        {
+         "id": "k69TFdd7V4jCryX7vgBpfZ",
+         "code": "Trig 4.1.8"
+        },
+        {
+         "id": "95jU7NeGjNwky2gqeEFtjR",
+         "code": "Trig 4.1.9"
+        },
+        {
+         "id": "gxFfAJS8ovoLd4inmJ3rNa",
+         "code": "Trig 4.1.10"
+        },
+        {
+         "id": "2Eph3cEgPaU48ujubhQpjr",
+         "code": "Trig 4.1.11"
+        },
+        {
+         "id": "k3jYr1kgZrUCohg7RepqTT",
+         "code": "Trig 4.1.12"
+        },
+        {
+         "id": "2M87siGwf7mn2Cys9p7L1r",
+         "code": "Trig 4.1.13"
+        },
+        {
+         "id": "eoUJ5c7WyshpRP2M9n48NZ",
+         "code": "Trig 4.1.14"
         }
        ]
       }
@@ -4314,7 +4536,7 @@
      "assignment": "HW 4.3 SSA Triangles",
      "slots": [
       {
-       "label": "select 2 from this pool",
+       "label": "Select 2",
        "choose": 2,
        "pool": [
         {
@@ -9481,6 +9703,11 @@
    ],
    "usedIn": [
     {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
+    {
      "offering": "MA1051",
      "assignment": "HW 6.1 Logarithms",
      "random": true
@@ -9506,7 +9733,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9528,6 +9761,11 @@
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
    "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
     {
      "offering": "MA1051",
      "assignment": "HW 6.3 Advanced Logarithms",
@@ -9556,6 +9794,11 @@
    ],
    "usedIn": [
     {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
+    {
      "offering": "MA1051",
      "assignment": "HW 6.3 Advanced Logarithms",
      "random": false
@@ -9582,6 +9825,11 @@
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
    "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
     {
      "offering": "MA1051",
      "assignment": "HW 6.3 Advanced Logarithms",
@@ -9612,6 +9860,11 @@
    ],
    "usedIn": [
     {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
+    {
      "offering": "MA1051",
      "assignment": "HW 6.1 Logarithms",
      "random": true
@@ -9640,6 +9893,11 @@
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
    "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
     {
      "offering": "MA1051",
      "assignment": "HW 6.1 Logarithms",
@@ -9670,6 +9928,11 @@
    ],
    "usedIn": [
     {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
+    {
      "offering": "MA1051",
      "assignment": "HW 6.1 Logarithms",
      "random": true
@@ -9696,6 +9959,11 @@
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
    "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
     {
      "offering": "MA1051",
      "assignment": "HW 6.3 Advanced Logarithms",
@@ -9724,6 +9992,11 @@
    ],
    "usedIn": [
     {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
+    {
      "offering": "MA1051",
      "assignment": "HW 6.3 Advanced Logarithms",
      "random": false
@@ -9749,7 +10022,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9770,7 +10049,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9794,6 +10079,11 @@
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
    "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
     {
      "offering": "MA1051",
      "assignment": "HW 6.1 Logarithms",
@@ -9820,7 +10110,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9841,7 +10137,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9862,7 +10164,13 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9884,6 +10192,11 @@
     "LA - 17.2b Laws of Logs and Exponents Quiz"
    ],
    "usedIn": [
+    {
+     "offering": "MA1031",
+     "assignment": "HW 6.1 The Logarithm Function",
+     "random": true
+    },
     {
      "offering": "MA1051",
      "assignment": "Quiz 11 Advanced Properties of Logs and Exponents",
@@ -13217,7 +13530,7 @@
     {
      "offering": "MA1151",
      "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
-     "random": false
+     "random": true
     }
    ],
    "accessibility": "",
@@ -13240,7 +13553,13 @@
     "Trig 2.7 (II) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (II) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13261,7 +13580,13 @@
     "Trig 2.7 (II) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (II) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13282,7 +13607,13 @@
     "Trig 2.7 (II) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (II) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13304,6 +13635,11 @@
     "LA - Trig 2.7 (II) Trig fns / Trig fns of special angles"
    ],
    "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": true
+    },
     {
      "offering": "MA1151",
      "assignment": "Quiz 3 Trig Functions and Large Angles",
@@ -13330,7 +13666,13 @@
     "Trig 2.7 (II) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (II) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13351,7 +13693,13 @@
     "Trig 2.7 (II) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (II) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13372,7 +13720,13 @@
     "Trig 2.7 (II) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (II) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -14515,7 +14869,13 @@
     "Trig 3.1 (II) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (II) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -14536,7 +14896,13 @@
     "Trig 3.1 (II) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (II) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -14557,7 +14923,13 @@
     "Trig 3.1 (II) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (II) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -14582,7 +14954,7 @@
     {
      "offering": "MA1151",
      "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
-     "random": false
+     "random": true
     }
    ],
    "accessibility": "",
@@ -14630,7 +15002,7 @@
     {
      "offering": "MA1151",
      "assignment": "HW 1.1 Solving Right Triangles",
-     "random": false
+     "random": true
     }
    ],
    "accessibility": "",
@@ -14654,6 +15026,11 @@
     "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III"
    ],
    "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.1 Solving Right Triangles",
+     "random": true
+    },
     {
      "offering": "MA1151",
      "assignment": "Quiz 1 Solving Right Triangles",
@@ -14680,7 +15057,13 @@
     "Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III",
     "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.1 Solving Right Triangles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -14702,6 +15085,11 @@
     "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III"
    ],
    "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.1 Solving Right Triangles",
+     "random": true
+    },
     {
      "offering": "MA1151",
      "assignment": "Quiz 1 Solving Right Triangles",
@@ -14728,7 +15116,13 @@
     "Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III",
     "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.1 Solving Right Triangles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -14749,7 +15143,13 @@
     "Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III",
     "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.1 Solving Right Triangles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -14770,7 +15170,13 @@
     "Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III",
     "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.1 Solving Right Triangles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -14791,7 +15197,13 @@
     "Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III",
     "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.1 Solving Right Triangles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -14812,7 +15224,13 @@
     "Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III",
     "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.1 Solving Right Triangles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15348,7 +15766,7 @@
     {
      "offering": "MA1151",
      "assignment": "HW 3.7A Double Angles and Half Angles",
-     "random": false
+     "random": true
     }
    ],
    "accessibility": "",
@@ -15376,6 +15794,11 @@
      "offering": "MA1151",
      "assignment": "HW 3.7A Double Angles and Half Angles",
      "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
     }
    ],
    "accessibility": "",
@@ -15398,7 +15821,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15420,6 +15849,11 @@
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
    "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
+    },
     {
      "offering": "MA1151",
      "assignment": "HW 3.7B Half Angles",
@@ -15449,6 +15883,11 @@
    "usedIn": [
     {
      "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
+    },
+    {
+     "offering": "MA1151",
      "assignment": "HW 3.7B Half Angles",
      "random": false
     }
@@ -15476,6 +15915,11 @@
    "usedIn": [
     {
      "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
+    },
+    {
+     "offering": "MA1151",
      "assignment": "Quiz 5 Angle Formulas",
      "random": false
     }
@@ -15500,7 +15944,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15521,7 +15971,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15542,7 +15998,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15563,7 +16025,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15584,7 +16052,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15605,7 +16079,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15626,7 +16106,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15651,7 +16137,7 @@
     {
      "offering": "MA1151",
      "assignment": "HW 3.5A Angle Sum Formulas",
-     "random": false
+     "random": true
     },
     {
      "offering": "MA1151",
@@ -15679,7 +16165,13 @@
     "Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.5A Angle Sum Formulas",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15700,7 +16192,13 @@
     "Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.5A Angle Sum Formulas",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15721,7 +16219,13 @@
     "Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.5A Angle Sum Formulas",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15742,7 +16246,13 @@
     "Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.5A Angle Sum Formulas",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15763,7 +16273,13 @@
     "Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.5A Angle Sum Formulas",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15784,7 +16300,13 @@
     "Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.5A Angle Sum Formulas",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15805,7 +16327,13 @@
     "Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.5A Angle Sum Formulas",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -15988,7 +16516,13 @@
     "Trig 4.2 (IV) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (IV) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.6B Trig Function of Inverse Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
