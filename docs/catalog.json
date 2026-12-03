@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02",
+ "built": "2026-12-03",
  "leapSnapshot": "All Banks 10-28-2026 (2).json",
  "courses": [
   "Algebra",
@@ -7,7 +7,7 @@
   "Probability"
  ],
  "offerings": {
-  "MA1031_main": {
+  "MA1031": {
    "title": "MA 1031 Assignments",
    "assignments": [
     {
@@ -957,7 +957,7 @@
      "assignment": "Quiz 8 Intersections of Lines",
      "slots": [
       {
-       "label": "2",
+       "label": "1",
        "choose": 1,
        "pool": [
         {
@@ -975,77 +975,7 @@
       {
        "label": "Select 4",
        "choose": 4,
-       "pool": [
-        {
-         "id": "tLq4ftsB1RaPkmXVoRKSF4",
-         "code": "Alg 17.2.1"
-        },
-        {
-         "id": "jqkrGVJPWq9t9gMQezR1hR",
-         "code": "Alg 17.2.2"
-        },
-        {
-         "id": "9tZVRD8rbGqvk3cRiVBark",
-         "code": "Alg 17.2.3"
-        },
-        {
-         "id": "eDAa89zPXc2k8BtiJV1f9i",
-         "code": "Alg 17.2.4"
-        },
-        {
-         "id": "6ZFR5o9rVKH9LQnjfHGeEH",
-         "code": "Alg 17.2.5"
-        },
-        {
-         "id": "uFd8P2QUoJ5LYBPFqpHpwa",
-         "code": "Alg 17.2.6"
-        },
-        {
-         "id": "ppHfBdRA7qkHaHZPxhX6aT",
-         "code": "Alg 17.2.7"
-        },
-        {
-         "id": "852mBx5zJ35qH8pkwBW9kt",
-         "code": "Alg 17.2.8"
-        },
-        {
-         "id": "pDVUkyFKFzhbeUqERJg8G6",
-         "code": "Alg 17.2.9"
-        },
-        {
-         "id": "bQvSowMT1PDYPB2EAPifMF",
-         "code": "Alg 17.2.10"
-        },
-        {
-         "id": "v5V4yJ4VDN4qsMktGbX18t",
-         "code": "Alg 17.2.11"
-        },
-        {
-         "id": "egiZ5pbkxNcfs9CkHNStba",
-         "code": "Alg 17.2.12"
-        },
-        {
-         "id": "8uEerVixsZEp2FpURtGPqe",
-         "code": "Alg 17.2.13"
-        },
-        {
-         "id": "mKF1aQGCNV381st9UpTpkX",
-         "code": "Alg 17.2.14"
-        },
-        {
-         "id": "8zNnKCYTNHteggsqonaJhH",
-         "code": "Alg 17.2.15"
-        },
-        {
-         "id": "74vuGkqLk51sg28KsXagvB",
-         "code": "Alg 17.2.16"
-        },
-        {
-         "id": "4FvBNn1EsHz94nysqJ11iP",
-         "code": "Alg 17.2.17"
-        }
-       ],
-       "section": "Alg 17.2"
+       "pool": []
       },
       {
        "label": "5",
@@ -2779,6 +2709,2456 @@
      ]
     }
    ]
+  },
+  "MA1151": {
+   "title": "MA 1151 Assignments",
+   "assignments": [
+    {
+     "group": "Week 1 Module 1",
+     "assignment": "HW 1.1 Solving Right Triangles",
+     "slots": [
+      {
+       "label": "4 selected from this pool",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "sMDHyEVnfh6yZbYpSv2BRK",
+         "code": "Trig 3.1.22"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 1 Module 1",
+     "assignment": "Quiz 1 Solving Right Triangles",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "7LLahMbhCLLkGDz8dDRgCM",
+         "code": "Trig 3.1.23"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "dRx7SmtPRQMwWPns4rkuPK",
+         "code": "Trig 3.1.25"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "HW 1.5A Large and Negative Angles",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1WmqamV7qiiX91ifHATLjM",
+         "code": "Trig 2.7.6"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qbqQ6A97mGKgSVgT4GFatg",
+         "code": "Trig 2.7.5"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1WmqamV7qiiX91ifHATLjM",
+         "code": "Trig 2.7.6"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "eQMTj8b3Wz8cMHqxf18AU2",
+         "code": "Trig 2.7.8"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qbqQ6A97mGKgSVgT4GFatg",
+         "code": "Trig 2.7.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "HW 1.5B Large and Negative Angles",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8oQgAxYVnVktmxp2TmB1dr",
+         "code": "Trig 2.7.7"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1WmqamV7qiiX91ifHATLjM",
+         "code": "Trig 2.7.6"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8oQgAxYVnVktmxp2TmB1dr",
+         "code": "Trig 2.7.7"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "eQMTj8b3Wz8cMHqxf18AU2",
+         "code": "Trig 2.7.8"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qbqQ6A97mGKgSVgT4GFatg",
+         "code": "Trig 2.7.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "HW 1.6A Find Sin or Cos",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "m2odFditLBiXzzBo8g3td6",
+         "code": "Trig 3.1.6"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "dhQbaTsPuSzbrt9V12Pp2c",
+         "code": "Trig 3.1.1"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qjgP4ykGcKy3PUseirNfzp",
+         "code": "Trig 3.1.4"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "6xEatNZxNz8tXLYu8pLFFF",
+         "code": "Trig 3.1.7"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8ksr2MnLJqe4hJXwEj8bvX",
+         "code": "Trig 3.1.10"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "3uQ4nNKopUSyiaoz4gf3zF",
+         "code": "Trig 3.1.11"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "5pTVJMBqEi3JU3VJDuBBQ6",
+         "code": "Trig 3.1.13"
+        }
+       ]
+      },
+      {
+       "label": "8",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "3v6pQTF5BvPKeeAC1pi5uH",
+         "code": "Trig 3.1.16"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "HW 1.6B Find Sin or Cos",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "j95nYoPmvXTCZBb56gAj28",
+         "code": "Trig 3.1.14"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "fgbqHJ7wMAP274JXvTgED8",
+         "code": "Trig 3.1.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "av3fsrWsc1iSYLN6M9W9TK",
+         "code": "Trig 3.1.3"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "7jYKvqEc2nyLY7e4jxTCcT",
+         "code": "Trig 3.1.5"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "4bkEDuHFBfRj6tNaZ7vEV8",
+         "code": "Trig 3.1.8"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "vKGHnUGPtjcgJhd7FRdB2T",
+         "code": "Trig 3.1.9"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "5GVcraqeu2u9QKa9LRe8Lv",
+         "code": "Trig 3.1.12"
+        }
+       ]
+      },
+      {
+       "label": "8",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "x43ZP1b54zbgteTQ7hTdW6",
+         "code": "Trig 3.1.15"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "slots": [
+      {
+       "label": "2 selected from this pool",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "uJVV1aaygnKoD5LQUbMSUR",
+         "code": "Trig 3.1.20"
+        }
+       ]
+      },
+      {
+       "label": "2 selected from this pool",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tMcYk43mLpB3aUqNTCfTaB",
+         "code": "Trig 2.7.14"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "HW 1.7B Given one Ratio, Find Remaining Ratios",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "nGrdFTmkFQzSkRfs2czch6",
+         "code": "Trig 2.7.11"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "og8GFXeKfxt3GUS32WE5ax",
+         "code": "Trig 2.7.12"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ojThVe6SPu1EJvHAfrsQZx",
+         "code": "Trig 2.7.13"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 2 Module 2",
+     "assignment": "Quiz 2  Unit Circle Memorization",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "aWgAjjthcwKZp9Eiqc33mr",
+         "code": "Trig 2.7.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "xg15yuk2ShdQgG23Q89N5r",
+         "code": "Trig 2.7.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "13mmyHfMouBp6KMWCRnqwD",
+         "code": "Trig 2.7.3"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "x1LzAedjGTyMAMkYUvpXwZ",
+         "code": "Trig 2.7.4"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "aWgAjjthcwKZp9Eiqc33mr",
+         "code": "Trig 2.7.1"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "xg15yuk2ShdQgG23Q89N5r",
+         "code": "Trig 2.7.2"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "13mmyHfMouBp6KMWCRnqwD",
+         "code": "Trig 2.7.3"
+        }
+       ]
+      },
+      {
+       "label": "8",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "x1LzAedjGTyMAMkYUvpXwZ",
+         "code": "Trig 2.7.4"
+        }
+       ]
+      },
+      {
+       "label": "9",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "aWgAjjthcwKZp9Eiqc33mr",
+         "code": "Trig 2.7.1"
+        }
+       ]
+      },
+      {
+       "label": "10",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "xg15yuk2ShdQgG23Q89N5r",
+         "code": "Trig 2.7.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 3 Module 3",
+     "assignment": "HW 2.2 Amplitude and Vertical Shift",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "cTjofYtRBX34e5TNvztqkk",
+         "code": "Trig 2.10.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tfkhAGB7JfqZBySxNo6s9a",
+         "code": "Trig 2.10.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "bNMwL93nf2LYasc7BEWNLa",
+         "code": "Trig 2.10.3"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "3aTShKCpDa4x8wNTgGSx72",
+         "code": "Trig 2.10.4"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1sceU4xo73wNUbyPWXDgbi",
+         "code": "Trig 2.10.5"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "5rmkFdCf5BFU9n7v1Roric",
+         "code": "Trig 2.10.6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 3 Module 3",
+     "assignment": "HW 2.3A Wavelength",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "xcdJdeH69YWCFVcTVqiM2k",
+         "code": "Trig 2.10.7"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "nFiuDPAtW1992LQYXfALHx",
+         "code": "Trig 2.10.8"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tJDLu19XZeTpRoVzJ5drSR",
+         "code": "Trig 2.10.9"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qHg3NdTE9kTTG6uMSWnjDp",
+         "code": "Trig 2.10.10"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "xopeHjRiud9VEzz1W3sVy6",
+         "code": "Trig 2.10.11"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 3 Module 3",
+     "assignment": "HW 2.3B Wavelength",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1uUJAHFqqdYqHF715cfQ9Z",
+         "code": "Trig 2.10.12"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "5NLZUdY8SBeN8yXJcTmQp4",
+         "code": "Trig 2.10.13a"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "hqUetKABJ5AWr8YeYUAFPX",
+         "code": "Trig 2.10.14b"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "nAALjQw7NnKVRiGt5iGQAD",
+         "code": "Trig 2.10.15"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "kXte8c1jcq8ihQpB3Kjc3H",
+         "code": "Trig 2.10.16"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 3 Module 3",
+     "assignment": "HW 2.5 Phase Shift",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "eZSRQdKC8GVynRuk2rwjUZ",
+         "code": "Trig 2.10.17a"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "oQ9jgoNG1afpvnASRcVfxk",
+         "code": "Trig 2.10.17b"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "rnRjn7QFw21gP3Uzr6HAU2",
+         "code": "Trig 2.10.17c"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "7Y8YULF4Bwy7ZaM2VUi54B",
+         "code": "Trig 2.10.17d"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 3 Module 3",
+     "assignment": "Quiz 3 Trig Functions and Large Angles",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8oQgAxYVnVktmxp2TmB1dr",
+         "code": "Trig 2.7.7"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "eQMTj8b3Wz8cMHqxf18AU2",
+         "code": "Trig 2.7.8"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qbqQ6A97mGKgSVgT4GFatg",
+         "code": "Trig 2.7.5"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1WmqamV7qiiX91ifHATLjM",
+         "code": "Trig 2.7.6"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "42wc9a5KDk6N8M76SPquFT",
+         "code": "Trig 2.7.18"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 4 Module 4",
+     "assignment": "HW 3.1A Arcsin and Arccos",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "2aYMbkNUBSnrDEvSbhWc9v",
+         "code": "Trig 2.5.11"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8fPNhJuoDndKUY63mHzf5i",
+         "code": "Trig 2.5.12"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "2aYMbkNUBSnrDEvSbhWc9v",
+         "code": "Trig 2.5.11"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8fPNhJuoDndKUY63mHzf5i",
+         "code": "Trig 2.5.12"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "nHAVCzpq2EkibPUVBjBj52",
+         "code": "Trig 2.5.13"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "dg4wXERSeF4ZXAWQ42XvXp",
+         "code": "Trig 2.5.14"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "nHAVCzpq2EkibPUVBjBj52",
+         "code": "Trig 2.5.13"
+        }
+       ]
+      },
+      {
+       "label": "8",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "dg4wXERSeF4ZXAWQ42XvXp",
+         "code": "Trig 2.5.14"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 4 Module 4",
+     "assignment": "HW 3.1B Arcsin and Arccos",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "bhGw5wfTweCZK9AnTS7fLa",
+         "code": "Trig 2.5.7"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "rZTZocPYqoqX4UjtiGXaN2",
+         "code": "Trig 2.5.8"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "bhGw5wfTweCZK9AnTS7fLa",
+         "code": "Trig 2.5.7"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "rZTZocPYqoqX4UjtiGXaN2",
+         "code": "Trig 2.5.8"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qF6xE6jqTzEYJUxpfejkwi",
+         "code": "Trig 2.5.9"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "nFH1Ay9uDzUjarQ3i2gXs2",
+         "code": "Trig 2.5.10"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qF6xE6jqTzEYJUxpfejkwi",
+         "code": "Trig 2.5.9"
+        }
+       ]
+      },
+      {
+       "label": "8",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "nFH1Ay9uDzUjarQ3i2gXs2",
+         "code": "Trig 2.5.10"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 4 Module 4",
+     "assignment": "HW 3.2A Values of Tan",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "by1HGYsu9pt5RtDgewmY9r",
+         "code": "Trig 2.7.22"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "by1HGYsu9pt5RtDgewmY9r",
+         "code": "Trig 2.7.22"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "mWUaUKM4BU3fqu4nDAN7BT",
+         "code": "Trig 2.7.23"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "mWUaUKM4BU3fqu4nDAN7BT",
+         "code": "Trig 2.7.23"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "mWUaUKM4BU3fqu4nDAN7BT",
+         "code": "Trig 2.7.23"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "6SvNqsDha6PLMH4A3GbMSR",
+         "code": "Trig 2.7.24"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "oNULMrvHnLRQ6Xqi2xLJma",
+         "code": "Trig 2.7.25"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 4 Module 4",
+     "assignment": "HW 3.2B Values of Arctan",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "3cKGuzSKG9G5EGcUffhtrk",
+         "code": "Trig 2.5.15"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "3cKGuzSKG9G5EGcUffhtrk",
+         "code": "Trig 2.5.15"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "3cKGuzSKG9G5EGcUffhtrk",
+         "code": "Trig 2.5.15"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "3cKGuzSKG9G5EGcUffhtrk",
+         "code": "Trig 2.5.15"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "3cKGuzSKG9G5EGcUffhtrk",
+         "code": "Trig 2.5.15"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 4 Module 4",
+     "assignment": "HW 3.3 Domain and Range",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "jXVHoQ3vZLf6xNL1gvf93V",
+         "code": "Trig 2.2.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "inPqc26ndfwgBStBS6viN2",
+         "code": "Trig 2.2.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "45PCXaFEXdFv42hPbKrVja",
+         "code": "Trig 2.5.1"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "pzW8WzSxVgb8veTvqi9sHF",
+         "code": "Trig 2.5.2"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "r64w7o5LerTqn4tx2GkaSZ",
+         "code": "Trig 2.5.3"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "78ZimqeP118qtQPk5tg4UM",
+         "code": "Trig 2.2.3"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "6dPDuykdgVyqCA7se8vGFt",
+         "code": "Trig 2.2.4"
+        }
+       ]
+      },
+      {
+       "label": "8",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "4gqA4fQptzMKPGLJaW3nMT",
+         "code": "Trig 2.3.1"
+        }
+       ]
+      },
+      {
+       "label": "9",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "vCTsFVvJBKh1P2U2CYD9wV",
+         "code": "Trig 2.5.4"
+        }
+       ]
+      },
+      {
+       "label": "10",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "2NiVNTpmxv7W4kYrhEYac8",
+         "code": "Trig 2.5.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 5 Module 5",
+     "assignment": "HW 3.4 Trig Function of Inverse Function",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "5NgX7nTxy48wtjRdPd8z8X",
+         "code": "Trig 2.6.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "6bBWJ1Bixg6HVeNjnHLicX",
+         "code": "Trig 2.6.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "x6XsX8LovhfTVgUvtopf1r",
+         "code": "Trig 2.6.3"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "r69Vsdok9BNxtEVMuBbWqz",
+         "code": "Trig 2.6.4"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "4pDeYX2sULQFP3YJazy9we",
+         "code": "Trig 2.6.5"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "9DPQSwGwm1pbWS75kRYqBK",
+         "code": "Trig 2.6.6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 5 Module 5",
+     "assignment": "HW 3.5A Angle Sum Formulas",
+     "slots": [
+      {
+       "label": "4 selected from this pool",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tKxW21anSXop8VVcAuKSax",
+         "code": "Trig 4.2.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 5 Module 5",
+     "assignment": "HW 3.5B Angle Sum Formulas",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "5aR1cxxApcPGbqpgbneRkF",
+         "code": "Trig 4.2.9"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1oKrdSPEPUg4RKYnPNab9i",
+         "code": "Trig 4.2.10"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "5aR1cxxApcPGbqpgbneRkF",
+         "code": "Trig 4.2.9"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1oKrdSPEPUg4RKYnPNab9i",
+         "code": "Trig 4.2.10"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 6 Module 6",
+     "assignment": "HW 3.6A Trig Function of Inverse Function",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1hc2WkEKS34obrkgHsz8qn",
+         "code": "Trig 4.2.15"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tFv9GxtTR55gjzU9X7JzCe",
+         "code": "Trig 4.2.13"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "shwReqHcgvWAhebULRm2MB",
+         "code": "Trig 4.2.19"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 6 Module 6",
+     "assignment": "HW 3.6B Trig Function of Inverse Function",
+     "slots": [
+      {
+       "label": "2 selected from this pool",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "scEgNmseU59bNvVjxnx2uD",
+         "code": "Trig 4.2.21"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 6 Module 6",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1oTiEoa8yksxNQq4CtrVnt",
+         "code": "Trig 4.1.3"
+        }
+       ]
+      },
+      {
+       "label": "5 selected from this pool",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "253fyZTQA5CB7DVji9MAfe",
+         "code": "Trig 4.1.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 6 Module 6",
+     "assignment": "HW 3.7B Half Angles",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "iGF47q7YV3rSjoppskS7Yz",
+         "code": "Trig 4.1.5"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "xuBCkEqnQZowyZYyiUgXtp",
+         "code": "Trig 4.1.6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 6 Module 6",
+     "assignment": "Quiz 5 Angle Formulas",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tKxW21anSXop8VVcAuKSax",
+         "code": "Trig 4.2.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "w561RcbiFFkw47iD6T95fv",
+         "code": "Trig 4.1.7"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 7 Module 7",
+     "assignment": "HW 3.8 Solving Trig Equations with Argument Theta",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "9Th3DLyXZng73oQHD4Q9e8",
+         "code": "Trig 4.5.4"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ahd9yZ7bphRaagGQqeC1JV",
+         "code": "Trig 4.5.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 7 Module 7",
+     "assignment": "HW 3.9 Solving Trig Equations with Argument nTheta",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "j5NeN4v49FndcLc1viA4rk",
+         "code": "Trig 4.5.7"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "cfavCnRCsfVzsakgNrrD7z",
+         "code": "Trig 4.5.12"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 9 Module 9",
+     "assignment": "HW 4.1 Solving AAS and ASA Triangles",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ssS12m37nm6pSA8gcx9qX4",
+         "code": "Trig 3.3.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "oCDEuXBgDpTreUAKmmnCpt",
+         "code": "Trig 3.3.3"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "wLFdcrdsFye72MLQQncXHt",
+         "code": "Trig 3.3.5"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "wp2b1YyZ9xwevKyxDpRyzX",
+         "code": "Trig 3.3.7"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 9 Module 9",
+     "assignment": "HW 4.2 Solving SAS and SSS Triangles",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "oWyN7qUhk3tTbg9vUSXe9e",
+         "code": "Trig 3.4.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "emyccB43QPYdz7JbV7RQmZ",
+         "code": "Trig 3.4.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qb7BxnJbC7Ng3XfR88sYtc",
+         "code": "Trig 3.4.3"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "vHd1mhBL9ThMAu7TmCaGTk",
+         "code": "Trig 3.4.4"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "48Fvx3rsGnsRejrEQYP96g",
+         "code": "Trig 3.4.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 9 Module 9",
+     "assignment": "HW 4.3 SSA Triangles",
+     "slots": [
+      {
+       "label": "select 2 from this pool",
+       "choose": 2,
+       "pool": [
+        {
+         "id": "vDjBLW3cy9L4BWDcLsjvnB",
+         "code": "Trig 3.5.1"
+        },
+        {
+         "id": "cMLRxJNrU78i6aCLDLWYsn",
+         "code": "Trig 3.5.7"
+        },
+        {
+         "id": "9hMmu1K6aeMcjVDoXegAUi",
+         "code": "Trig 3.5.8"
+        },
+        {
+         "id": "2zCTazPq69DN16zhayHt96",
+         "code": "Trig 3.5.9"
+        }
+       ],
+       "section": "Trig 3.5"
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "cMLRxJNrU78i6aCLDLWYsn",
+         "code": "Trig 3.5.7"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "9hMmu1K6aeMcjVDoXegAUi",
+         "code": "Trig 3.5.8"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "2zCTazPq69DN16zhayHt96",
+         "code": "Trig 3.5.9"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 10 Module 10",
+     "assignment": "HW 4.4 Area of Triangles",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "eRdhbuD6a4QVCxfpnyhfYz",
+         "code": "Trig 3.7.3"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "e5akzTNV5FrFFKbtRb3Qov",
+         "code": "Trig 3.7.1"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "7vAaJzVVgft9d5TbM4TRo2",
+         "code": "Trig 3.7.2"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "raZoPHK9gbYTjhzohEDBQV",
+         "code": "Trig 3.7.4"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "syFwJWnRgd1aHuXKTe4d1i",
+         "code": "Trig 3.7.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 10 Module 10",
+     "assignment": "Quiz 6 Solving Non-Right Triangles",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "oCDEuXBgDpTreUAKmmnCpt",
+         "code": "Trig 3.3.3"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "emyccB43QPYdz7JbV7RQmZ",
+         "code": "Trig 3.4.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 11 Module 11",
+     "assignment": "HW 5.1 Convert Coordinates",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "dCVKvW154YAonSYoSYj3rF",
+         "code": "Trig 5.1.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "gnXB2AmecPb9HqLHakYcER",
+         "code": "Trig 5.1.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 11 Module 11",
+     "assignment": "HW 5.3 Vector Operations",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "7gE5djQYBW9GVjtcGjkPaK",
+         "code": "Trig 5.4.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "4qBSxRbRQZK1ugchhNig9V",
+         "code": "Trig 5.4.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "eMHscGVcm1Kr1Gesx6JVSz",
+         "code": "Trig 5.4.3"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "pWqmUdzjeNjeuWhw3Tz3EM",
+         "code": "Trig 5.4.4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 11 Module 11",
+     "assignment": "HW 5.4 Add Vectors in Polar Coordinates",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "iG5VgNuhe4Rmtb4nWonGCZ",
+         "code": "Trig 5.4.8"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tY1cknCktDWZXCap3LUeUM",
+         "code": "Trig 5.4.9"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "96xQZqBUukDcVncMMXts9H",
+         "code": "Trig 5.4.10"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "gEUaSD8LmWbK3YzsB4zfnX",
+         "code": "Trig 5.4.11"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 11 Module 11",
+     "assignment": "Quiz 7 Add Vectors",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "iG5VgNuhe4Rmtb4nWonGCZ",
+         "code": "Trig 5.4.8"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 12 Module 12",
+     "assignment": "HW 6.1 Equations of Circles",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1gje8UhZG1q38BDL4NFp3z",
+         "code": "Alg 19.2.2"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "uJz5jo2bAX3uMNtCfgjvLv",
+         "code": "Alg 19.2.3"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "uu9W4nGfk6pjND7hcJbkyM",
+         "code": "Alg 19.2.4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 12 Module 12",
+     "assignment": "HW 6.2 Equations of Ellipses",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "eWqZnWqXLxzpVR1yVmwkkx",
+         "code": "Alg 19.3.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "txKVvzyCwoLZGYkLymJwE6",
+         "code": "Alg 19.3.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "5eCirrfkMSL1muF5EgAE2p",
+         "code": "Alg 19.3.3"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "m54DRZpKb3L6AJsAv4uUha",
+         "code": "Alg 19.3.4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 12 Module 12",
+     "assignment": "HW 6.3 Equations of Parabolas",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "pYtmxKUcTVLVmfAgJo67eX",
+         "code": "Alg 19.1.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "3z4Rz222GX2XaFxcY14R3r",
+         "code": "Alg 19.1.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "hGFJcxUoz26o3s8Tm2Bon8",
+         "code": "Alg 19.1.3"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "7c8nWnMHPU6h93tRfWeZjH",
+         "code": "Alg 19.1.4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 12 Module 12",
+     "assignment": "HW 6.4 Equations of Hyperbolas",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "uRuVBPts1UuAd7mvp2ywaX",
+         "code": "Alg 19.4.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "3icFcRhjZTdBa2WG9zhg7z",
+         "code": "Alg 19.4.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 12 Module 12",
+     "assignment": "HW 6.5 Completing the Square",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "o9z4eYsCCV9JY7tDdeDQ3v",
+         "code": "Alg 19.1.5"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "8AwnSb55Uhsm5AfyZ465FK",
+         "code": "Alg 19.1.6"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "wUZUbziwmLN9WtPfa5p3ui",
+         "code": "Alg 19.1.7"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "w79pmLQ95Dq41ffk9GSBLV",
+         "code": "Alg 19.1.8"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 12 Module 12",
+     "assignment": "Quiz 8 Conic Sections",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "hGFJcxUoz26o3s8Tm2Bon8",
+         "code": "Alg 19.1.3"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "7c8nWnMHPU6h93tRfWeZjH",
+         "code": "Alg 19.1.4"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "txKVvzyCwoLZGYkLymJwE6",
+         "code": "Alg 19.3.2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 13 Module 13",
+     "assignment": "HW 7.1 2x2 Systems of Equations",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "1pdhWzSyhowfgbTyQH928x",
+         "code": "Alg 13.1.7"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "e52BoLR4TnGcn19GPiqm1H",
+         "code": "Alg 13.1.8"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "pCdKWx6BzGsAGZBSbyBkYn",
+         "code": "Alg 13.1.9"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "q28v7quLYxewWrPbxFafZg",
+         "code": "Alg 13.1.3"
+        }
+       ]
+      },
+      {
+       "label": "5",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "q28v7quLYxewWrPbxFafZg",
+         "code": "Alg 13.1.3"
+        }
+       ]
+      },
+      {
+       "label": "6",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qqT1zCFqx1XgPNZH7AVs3D",
+         "code": "Alg 13.1.5"
+        }
+       ]
+      },
+      {
+       "label": "7",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "ha3yt4LUBhz4VSBUNooHk8",
+         "code": "Alg 13.1.6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 13 Module 13",
+     "assignment": "HW 7.2 Solving 3x3 Systems",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "e4LyoFU1hYfXhX5gTrP74t",
+         "code": "Alg 13.1.10"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 13 Module 13",
+     "assignment": "HW 7.3 Nonlinear Systems",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "pNmAmihkge8HSuSeZBqXcx",
+         "code": "Alg 19.5.3"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "cCN3HwR8RcvA3k3UdQg86T",
+         "code": "Alg 19.5.4"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "paq2zW8rhNh1fbW3BZLdJD",
+         "code": "Alg 19.5.5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 15 Module 15",
+     "assignment": "HW 8.1 Sequence Formulas",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "hJJhEjLZG6mtP7jetthKw2",
+         "code": "Alg 18.1.4"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "aJ1cChbzRnqVzwD2ST8AZP",
+         "code": "Alg 18.1.5"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "b6KXuvDNie6bEnVpbVT9jM",
+         "code": "Alg 18.1.3"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "cAnpGsKy4RJeRouHAuD8at",
+         "code": "Alg 18.1.7"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 15 Module 15",
+     "assignment": "HW 8.2 Sigma Notation",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "qad5s5rvDSMdmLVnF3jNE6",
+         "code": "Alg 18.4.3"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "gYb3sc3szePDXQaJfktmtk",
+         "code": "Alg 18.4.4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 15 Module 15",
+     "assignment": "HW 8.3 Arithmetic Sequences and Series",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "7cBdTGJBmHAaf78ccEVu2X",
+         "code": "Alg 18.2.6"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "tPen4RDExBc7aXasrtBLCa",
+         "code": "Alg 18.2.7"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "peQYYwMfFoU3cpasRxk7vX",
+         "code": "Alg 18.4.5"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "11dX3bxg5b6UJEeGkiXdgc",
+         "code": "Alg 18.4.6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 15 Module 15",
+     "assignment": "HW 8.4 Geometric Series",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "oGTM3To2c7buuWtpyzhv6B",
+         "code": "Alg 18.4.8"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "oGTM3To2c7buuWtpyzhv6B",
+         "code": "Alg 18.4.8"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "oGTM3To2c7buuWtpyzhv6B",
+         "code": "Alg 18.4.8"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "cEZrcrTMZtr8jK3qzsrZwR",
+         "code": "Alg 18.4.9"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "group": "Week 15 Module 15",
+     "assignment": "HW 8.5 Binomial Theorem",
+     "slots": [
+      {
+       "label": "1",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "fByMhtVBkPVyKFzGLptCWV",
+         "code": "Alg 18.3.1"
+        }
+       ]
+      },
+      {
+       "label": "2",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "gnXrS7mV1VZnZMzP7rVRg8",
+         "code": "Alg 18.3.2"
+        }
+       ]
+      },
+      {
+       "label": "3",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "5kgGXJn7m9hzVcc3KwUMe4",
+         "code": "Alg 18.3.3"
+        }
+       ]
+      },
+      {
+       "label": "4",
+       "choose": 1,
+       "pool": [
+        {
+         "id": "6cDis7YUqBcw1pufUUXVrT",
+         "code": "Alg 18.3.4"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  },
  "problems": [
@@ -2948,7 +5328,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.1 Solving Equations",
      "random": false
     }
@@ -2975,7 +5355,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 3 Polynomials and Fractions",
      "random": false
     }
@@ -3002,7 +5382,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.1 Solving Equations",
      "random": false
     }
@@ -3029,7 +5409,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.1 Solving Equations",
      "random": false
     }
@@ -3056,7 +5436,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.1 Solving Equations",
      "random": false
     }
@@ -3311,7 +5691,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.8 Laws of Exponents",
      "random": false
     },
@@ -3343,7 +5723,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.8 Laws of Exponents",
      "random": false
     },
@@ -3375,7 +5755,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.8 Laws of Exponents",
      "random": false
     },
@@ -3407,7 +5787,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.8 Laws of Exponents",
      "random": false
     },
@@ -3439,7 +5819,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.8 Laws of Exponents",
      "random": false
     },
@@ -4750,7 +7130,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.2 Rates of Change",
      "random": false
     }
@@ -4777,7 +7157,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.2 Rates of Change",
      "random": false
     }
@@ -4804,7 +7184,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.2 Rates of Change",
      "random": false
     }
@@ -4831,7 +7211,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.2 Rates of Change",
      "random": false
     }
@@ -4939,7 +7319,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.10 Equations of Lines",
      "random": false
     },
@@ -4998,7 +7378,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.10 Equations of Lines",
      "random": false
     },
@@ -5035,7 +7415,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.10 Equations of Lines",
      "random": false
     },
@@ -5067,7 +7447,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 7 Equations of Lines",
      "random": false
     }
@@ -5120,7 +7500,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 7 Equations of Lines",
      "random": false
     }
@@ -5147,7 +7527,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.10 Equations of Lines",
      "random": false
     },
@@ -5179,7 +7559,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.1 Solving Equations",
      "random": false
     },
@@ -5252,7 +7632,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.10 Equations of Lines",
      "random": false
     },
@@ -5284,12 +7664,12 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 1 Linear Growth",
      "random": false
     },
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 4.2 Rates of Change",
      "random": false
     },
@@ -5840,7 +8220,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     },
@@ -5877,7 +8257,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     },
@@ -5909,7 +8289,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     },
@@ -5941,7 +8321,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     },
@@ -5973,7 +8353,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     },
@@ -6005,7 +8385,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     },
@@ -6037,7 +8417,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     },
@@ -6069,7 +8449,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     },
@@ -6101,7 +8481,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     },
@@ -6133,12 +8513,12 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.5 Adding Fractions",
      "random": true
     },
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 3 Polynomials and Fractions",
      "random": false
     },
@@ -6215,7 +8595,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.3 Reducing Fractions",
      "random": false
     },
@@ -6291,7 +8671,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.3 Reducing Fractions",
      "random": false
     },
@@ -6325,7 +8705,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.3 Reducing Fractions",
      "random": false
     },
@@ -6428,7 +8808,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.3 Reducing Fractions",
      "random": false
     },
@@ -6462,7 +8842,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 1.3 Reducing Fractions",
      "random": false
     },
@@ -6515,18 +8895,23 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 7.1 Systems of Equations",
      "random": false
     },
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 8 Intersections of Lines",
      "random": false
     },
     {
      "offering": "MA1051",
      "assignment": "HW 7.1 Systems of Equations",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 7.1 2x2 Systems of Equations",
      "random": false
     }
    ],
@@ -6552,13 +8937,18 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 7.1 Systems of Equations",
      "random": false
     },
     {
      "offering": "MA1051",
      "assignment": "HW 7.1 Systems of Equations",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 7.1 2x2 Systems of Equations",
      "random": false
     }
    ],
@@ -6587,6 +8977,11 @@
      "offering": "MA1051",
      "assignment": "Quiz 12 Advanced 2x2 System of Linear Equations",
      "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 7.1 2x2 Systems of Equations",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -6611,8 +9006,13 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 7.1 Systems of Equations",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 7.1 2x2 Systems of Equations",
      "random": false
     }
    ],
@@ -6636,7 +9036,13 @@
     "Alg 13.1 - Systems of eqs & inequalities / Linear systems",
     "LA - Alg 13.1 - Systems of eqs & inequalities / Linear systems"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 7.1 2x2 Systems of Equations",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -6657,7 +9063,13 @@
     "Alg 13.1 - Systems of eqs & inequalities / Linear systems",
     "LA - Alg 13.1 - Systems of eqs & inequalities / Linear systems"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 7.1 2x2 Systems of Equations",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -6678,7 +9090,13 @@
     "Alg 13.1 - Systems of eqs & inequalities / Linear systems",
     "LA - Alg 13.1 - Systems of eqs & inequalities / Linear systems"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 7.2 Solving 3x3 Systems",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -7063,11 +9481,6 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    },
-    {
      "offering": "MA1051",
      "assignment": "HW 6.1 Logarithms",
      "random": true
@@ -7093,13 +9506,7 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    }
-   ],
+   "usedIn": [],
    "accessibility": "",
    "notes": ""
   },
@@ -7121,11 +9528,6 @@
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
    "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    },
     {
      "offering": "MA1051",
      "assignment": "HW 6.3 Advanced Logarithms",
@@ -7154,11 +9556,6 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    },
-    {
      "offering": "MA1051",
      "assignment": "HW 6.3 Advanced Logarithms",
      "random": false
@@ -7185,11 +9582,6 @@
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
    "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    },
     {
      "offering": "MA1051",
      "assignment": "HW 6.3 Advanced Logarithms",
@@ -7220,11 +9612,6 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    },
-    {
      "offering": "MA1051",
      "assignment": "HW 6.1 Logarithms",
      "random": true
@@ -7253,11 +9640,6 @@
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
    "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    },
     {
      "offering": "MA1051",
      "assignment": "HW 6.1 Logarithms",
@@ -7288,11 +9670,6 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    },
-    {
      "offering": "MA1051",
      "assignment": "HW 6.1 Logarithms",
      "random": true
@@ -7319,11 +9696,6 @@
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
    "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    },
     {
      "offering": "MA1051",
      "assignment": "HW 6.3 Advanced Logarithms",
@@ -7352,11 +9724,6 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    },
-    {
      "offering": "MA1051",
      "assignment": "HW 6.3 Advanced Logarithms",
      "random": false
@@ -7382,13 +9749,7 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    }
-   ],
+   "usedIn": [],
    "accessibility": "",
    "notes": ""
   },
@@ -7409,13 +9770,7 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    }
-   ],
+   "usedIn": [],
    "accessibility": "",
    "notes": ""
   },
@@ -7439,11 +9794,6 @@
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
    "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    },
     {
      "offering": "MA1051",
      "assignment": "HW 6.1 Logarithms",
@@ -7470,13 +9820,7 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    }
-   ],
+   "usedIn": [],
    "accessibility": "",
    "notes": ""
   },
@@ -7497,13 +9841,7 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    }
-   ],
+   "usedIn": [],
    "accessibility": "",
    "notes": ""
   },
@@ -7524,13 +9862,7 @@
     "Alg 17.2 - Exp & log fns / Properties of logarithms",
     "LA - Alg 17.2 - Exp & log fns / Properties of logarithms"
    ],
-   "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    }
-   ],
+   "usedIn": [],
    "accessibility": "",
    "notes": ""
   },
@@ -7552,11 +9884,6 @@
     "LA - 17.2b Laws of Logs and Exponents Quiz"
    ],
    "usedIn": [
-    {
-     "offering": "MA1031_main",
-     "assignment": "HW 6.1 The Logarithm Function",
-     "random": true
-    },
     {
      "offering": "MA1051",
      "assignment": "Quiz 11 Advanced Properties of Logs and Exponents",
@@ -7656,7 +9983,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.1 The Logarithm Function",
      "random": false
     },
@@ -7688,12 +10015,12 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.5 Radioactive Decay",
      "random": false
     },
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.6 Newton's Law of Cooling",
      "random": false
     }
@@ -7720,12 +10047,12 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.5 Radioactive Decay",
      "random": false
     },
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.6 Newton's Law of Cooling",
      "random": false
     }
@@ -7752,7 +10079,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.5 Radioactive Decay",
      "random": false
     },
@@ -7784,7 +10111,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.5 Radioactive Decay",
      "random": false
     },
@@ -7816,7 +10143,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.5 Radioactive Decay",
      "random": false
     },
@@ -7848,7 +10175,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.6 Newton's Law of Cooling",
      "random": false
     },
@@ -7880,7 +10207,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.6 Newton's Law of Cooling",
      "random": false
     }
@@ -7907,7 +10234,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.6 Newton's Law of Cooling",
      "random": false
     }
@@ -7934,7 +10261,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.4 Compounding Interest",
      "random": false
     }
@@ -7961,7 +10288,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.4 Compounding Interest",
      "random": false
     },
@@ -7993,7 +10320,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.4 Compounding Interest",
      "random": false
     },
@@ -8025,7 +10352,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.4 Compounding Interest",
      "random": false
     },
@@ -8057,7 +10384,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 6.4 Compounding Interest",
      "random": false
     },
@@ -8088,7 +10415,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.2 Sequences",
      "random": false
     },
@@ -8139,8 +10466,13 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.2 Sequences",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.1 Sequence Formulas",
      "random": false
     }
    ],
@@ -8185,13 +10517,18 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.2 Sequences",
      "random": false
     },
     {
      "offering": "MA1051",
      "assignment": "HW 2.2 Sequences",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.1 Sequence Formulas",
      "random": false
     }
    ],
@@ -8235,7 +10572,13 @@
     "Alg 18.1 - Sequences & series / Notation",
     "LA - Alg 18.1 - Sequences & series / Notation"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.1 Sequence Formulas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8256,7 +10599,13 @@
     "Alg 18.1 - Sequences & series / Notation",
     "LA - Alg 18.1 - Sequences & series / Notation"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.1 Sequence Formulas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8279,7 +10628,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.3 Arithmetic Sequences",
      "random": false
     },
@@ -8329,7 +10678,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.3 Arithmetic Sequences",
      "random": false
     }
@@ -8356,7 +10705,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.3 Arithmetic Sequences",
      "random": false
     }
@@ -8383,7 +10732,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.2 Sequences",
      "random": false
     }
@@ -8410,13 +10759,18 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.3 Arithmetic Sequences",
      "random": false
     },
     {
      "offering": "MA1051",
      "assignment": "HW 2.3 Arithmetic Sequences",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.3 Arithmetic Sequences and Series",
      "random": false
     }
    ],
@@ -8442,13 +10796,18 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.3 Arithmetic Sequences",
      "random": false
     },
     {
      "offering": "MA1051",
      "assignment": "HW 2.3 Arithmetic Sequences",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.3 Arithmetic Sequences and Series",
      "random": false
     }
    ],
@@ -8474,7 +10833,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.2 Sequences",
      "random": false
     }
@@ -8499,7 +10858,13 @@
     "Alg 18.3 - Sequences & series / Binomial theorem",
     "LA - Alg 18.3 - Sequences & series / Binomial theorem"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.5 Binomial Theorem",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8520,7 +10885,13 @@
     "Alg 18.3 - Sequences & series / Binomial theorem",
     "LA - Alg 18.3 - Sequences & series / Binomial theorem"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.5 Binomial Theorem",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8541,7 +10912,13 @@
     "Alg 18.3 - Sequences & series / Binomial theorem",
     "LA - Alg 18.3 - Sequences & series / Binomial theorem"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.5 Binomial Theorem",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8562,7 +10939,13 @@
     "Alg 18.3 - Sequences & series / Binomial theorem",
     "LA - Alg 18.3 - Sequences & series / Binomial theorem"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.5 Binomial Theorem",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8583,7 +10966,13 @@
     "Alg 18.4 - Sequences & series / Summation formulas",
     "LA - Alg 18.4 - Sequences & series / Summation formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.2 Sigma Notation",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8604,7 +10993,13 @@
     "Alg 18.4 - Sequences & series / Summation formulas",
     "LA - Alg 18.4 - Sequences & series / Summation formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.2 Sigma Notation",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8625,7 +11020,13 @@
     "Alg 18.4 - Sequences & series / Summation formulas",
     "LA - Alg 18.4 - Sequences & series / Summation formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.3 Arithmetic Sequences and Series",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8646,7 +11047,13 @@
     "Alg 18.4 - Sequences & series / Summation formulas",
     "LA - Alg 18.4 - Sequences & series / Summation formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.3 Arithmetic Sequences and Series",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8667,7 +11074,13 @@
     "Alg 18.4 - Sequences & series / Summation formulas",
     "LA - Alg 18.4 - Sequences & series / Summation formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.4 Geometric Series",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8688,7 +11101,13 @@
     "Alg 18.4 - Sequences & series / Summation formulas",
     "LA - Alg 18.4 - Sequences & series / Summation formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 8.4 Geometric Series",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8711,7 +11130,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.4 Geometric Sequences",
      "random": false
     },
@@ -8743,7 +11162,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.4 Geometric Sequences",
      "random": false
     },
@@ -8775,7 +11194,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW 2.4 Geometric Sequences",
      "random": false
     },
@@ -8807,7 +11226,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 2 Exponential Growth",
      "random": false
     }
@@ -8837,6 +11256,11 @@
      "offering": "MA1051",
      "assignment": "HW 5.3 Parabolas",
      "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.3 Equations of Parabolas",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -8859,7 +11283,13 @@
     "Alg 19.1 - Conic sections / Parabolas",
     "LA - Alg 19.1 - Conic sections / Parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.3 Equations of Parabolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8885,6 +11315,16 @@
      "offering": "MA1051",
      "assignment": "Quiz 7 Vertex Form of a Parabola",
      "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.3 Equations of Parabolas",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 8 Conic Sections",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -8907,7 +11347,18 @@
     "Alg 19.1 - Conic sections / Parabolas",
     "LA - Alg 19.1 - Conic sections / Parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.3 Equations of Parabolas",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 8 Conic Sections",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8928,7 +11379,13 @@
     "Alg 19.1 - Conic sections / Parabolas",
     "LA - Alg 19.1 - Conic sections / Parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.5 Completing the Square",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8949,7 +11406,13 @@
     "Alg 19.1 - Conic sections / Parabolas",
     "LA - Alg 19.1 - Conic sections / Parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.5 Completing the Square",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8970,7 +11433,13 @@
     "Alg 19.1 - Conic sections / Parabolas",
     "LA - Alg 19.1 - Conic sections / Parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.5 Completing the Square",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -8991,7 +11460,13 @@
     "Alg 19.1 - Conic sections / Parabolas",
     "LA - Alg 19.1 - Conic sections / Parabolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.5 Completing the Square",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9016,6 +11491,11 @@
     {
      "offering": "MA1051",
      "assignment": "HW 5.9 Equation of a Circle",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.1 Equations of Circles",
      "random": false
     }
    ],
@@ -9044,6 +11524,11 @@
      "offering": "MA1051",
      "assignment": "HW 5.9 Equation of a Circle",
      "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.1 Equations of Circles",
+     "random": false
     }
    ],
    "accessibility": "",
@@ -9066,7 +11551,13 @@
     "Alg 19.2 - Conic sections / Circles",
     "LA - Alg 19.2 - Conic sections / Circles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.1 Equations of Circles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9119,7 +11610,13 @@
     "Alg 19.3 - Conic sections / Ellipses",
     "LA - Alg 19.3 - Conic sections / Ellipses"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.2 Equations of Ellipses",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9140,7 +11637,18 @@
     "Alg 19.3 - Conic sections / Ellipses",
     "LA - Alg 19.3 - Conic sections / Ellipses"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.2 Equations of Ellipses",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 8 Conic Sections",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9161,7 +11669,13 @@
     "Alg 19.3 - Conic sections / Ellipses",
     "LA - Alg 19.3 - Conic sections / Ellipses"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.2 Equations of Ellipses",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9182,7 +11696,13 @@
     "Alg 19.3 - Conic sections / Ellipses",
     "LA - Alg 19.3 - Conic sections / Ellipses"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.2 Equations of Ellipses",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9203,7 +11723,13 @@
     "Alg 19.4 - Conic sections / Hyperbolas",
     "LA - Alg 19.4 - Conic sections / Hyperbolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.4 Equations of Hyperbolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9224,7 +11750,13 @@
     "Alg 19.4 - Conic sections / Hyperbolas",
     "LA - Alg 19.4 - Conic sections / Hyperbolas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 6.4 Equations of Hyperbolas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9245,7 +11777,13 @@
     "Alg 19.5 - Conic sections / Intersections of conics",
     "LA - Alg 19.5 - Conic sections / Intersections of conics"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 7.3 Nonlinear Systems",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9266,7 +11804,13 @@
     "Alg 19.5 - Conic sections / Intersections of conics",
     "LA - Alg 19.5 - Conic sections / Intersections of conics"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 7.3 Nonlinear Systems",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9287,7 +11831,13 @@
     "Alg 19.5 - Conic sections / Intersections of conics",
     "LA - Alg 19.5 - Conic sections / Intersections of conics"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 7.3 Nonlinear Systems",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9656,7 +12206,13 @@
     "Trig 2.2 - Trig fns / Sin & cos fns - definitions, graphs & properties",
     "LA - Trig 2.2 - Trig fns / Sin & cos fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.3 Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9677,7 +12233,13 @@
     "Trig 2.2 - Trig fns / Sin & cos fns - definitions, graphs & properties",
     "LA - Trig 2.2 - Trig fns / Sin & cos fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.3 Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9698,7 +12260,13 @@
     "Trig 2.2 - Trig fns / Sin & cos fns - definitions, graphs & properties",
     "LA - Trig 2.2 - Trig fns / Sin & cos fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.3 Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9719,7 +12287,13 @@
     "Trig 2.2 - Trig fns / Sin & cos fns - definitions, graphs & properties",
     "LA - Trig 2.2 - Trig fns / Sin & cos fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.3 Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9740,7 +12314,13 @@
     "Trig 2.3 - Trig fns / Tan & cot fns - definitions, graphs & properties",
     "LA - Trig 2.3 - Trig fns / Tan & cot fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.3 Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9761,7 +12341,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.3 Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9782,7 +12368,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.3 Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9803,7 +12395,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.3 Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9824,7 +12422,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.3 Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9845,7 +12449,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.3 Domain and Range",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9866,7 +12476,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.1B Arcsin and Arccos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9887,7 +12503,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.1B Arcsin and Arccos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9908,7 +12530,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.1B Arcsin and Arccos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9929,7 +12557,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.1B Arcsin and Arccos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9950,7 +12584,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.1A Arcsin and Arccos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9971,7 +12611,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.1A Arcsin and Arccos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -9992,7 +12638,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.1A Arcsin and Arccos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10013,7 +12665,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.1A Arcsin and Arccos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10034,7 +12692,13 @@
     "Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties",
     "LA - Trig 2.5 - Trig fns / Inverse trig fns - definitions, graphs & properties"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.2B Values of Arctan",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10055,7 +12719,13 @@
     "Trig 2.6 - Trig fns / Combinations and compositions of fns",
     "LA - Trig 2.6 - Trig fns / Combinations and compositions of fns"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.4 Trig Function of Inverse Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10076,7 +12746,13 @@
     "Trig 2.6 - Trig fns / Combinations and compositions of fns",
     "LA - Trig 2.6 - Trig fns / Combinations and compositions of fns"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.4 Trig Function of Inverse Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10097,7 +12773,13 @@
     "Trig 2.6 - Trig fns / Combinations and compositions of fns",
     "LA - Trig 2.6 - Trig fns / Combinations and compositions of fns"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.4 Trig Function of Inverse Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10118,7 +12800,13 @@
     "Trig 2.6 - Trig fns / Combinations and compositions of fns",
     "LA - Trig 2.6 - Trig fns / Combinations and compositions of fns"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.4 Trig Function of Inverse Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10139,7 +12827,13 @@
     "Trig 2.6 - Trig fns / Combinations and compositions of fns",
     "LA - Trig 2.6 - Trig fns / Combinations and compositions of fns"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.4 Trig Function of Inverse Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10160,7 +12854,13 @@
     "Trig 2.6 - Trig fns / Combinations and compositions of fns",
     "LA - Trig 2.6 - Trig fns / Combinations and compositions of fns"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.4 Trig Function of Inverse Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10181,7 +12881,13 @@
     "Trig 2.7 (I) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 2  Unit Circle Memorization",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10202,7 +12908,13 @@
     "Trig 2.7 (I) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 2  Unit Circle Memorization",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10223,7 +12935,13 @@
     "Trig 2.7 (I) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 2  Unit Circle Memorization",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10244,7 +12962,13 @@
     "Trig 2.7 (I) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 2  Unit Circle Memorization",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10265,7 +12989,23 @@
     "Trig 2.7 (I) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.5A Large and Negative Angles",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.5B Large and Negative Angles",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 3 Trig Functions and Large Angles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10286,7 +13026,23 @@
     "Trig 2.7 (I) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.5A Large and Negative Angles",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.5B Large and Negative Angles",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 3 Trig Functions and Large Angles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10307,7 +13063,18 @@
     "Trig 2.7 (I) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.5B Large and Negative Angles",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 3 Trig Functions and Large Angles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10328,7 +13095,23 @@
     "Trig 2.7 (I) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.5A Large and Negative Angles",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.5B Large and Negative Angles",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 3 Trig Functions and Large Angles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10349,7 +13132,13 @@
     "Trig 2.7 (I) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7B Given one Ratio, Find Remaining Ratios",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10370,7 +13159,13 @@
     "Trig 2.7 (I) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7B Given one Ratio, Find Remaining Ratios",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10391,7 +13186,13 @@
     "Trig 2.7 (I) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (I) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7B Given one Ratio, Find Remaining Ratios",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10412,7 +13213,13 @@
     "Trig 2.7 (II) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (II) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10496,7 +13303,13 @@
     "Trig 2.7 (II) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (II) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 3 Trig Functions and Large Angles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10580,7 +13393,13 @@
     "Trig 2.7 (III) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (III) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.2A Values of Tan",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10601,7 +13420,13 @@
     "Trig 2.7 (III) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (III) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.2A Values of Tan",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10622,7 +13447,13 @@
     "Trig 2.7 (III) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (III) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.2A Values of Tan",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10643,7 +13474,13 @@
     "Trig 2.7 (III) Trig fns / Trig fns of special angles",
     "LA - Trig 2.7 (III) Trig fns / Trig fns of special angles"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.2A Values of Tan",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10664,7 +13501,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.2 Amplitude and Vertical Shift",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10685,7 +13528,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.2 Amplitude and Vertical Shift",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10706,7 +13555,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.2 Amplitude and Vertical Shift",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10727,7 +13582,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.2 Amplitude and Vertical Shift",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10748,7 +13609,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.2 Amplitude and Vertical Shift",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10769,7 +13636,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.2 Amplitude and Vertical Shift",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10790,7 +13663,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.3A Wavelength",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10811,7 +13690,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.3A Wavelength",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10832,7 +13717,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.3A Wavelength",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10853,7 +13744,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.3A Wavelength",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10874,7 +13771,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.3A Wavelength",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10895,7 +13798,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.3B Wavelength",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10916,7 +13825,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.3B Wavelength",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -10979,7 +13894,13 @@
     "Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (I) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.3B Wavelength",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11000,7 +13921,13 @@
     "Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.3B Wavelength",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11021,7 +13948,13 @@
     "Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.3B Wavelength",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11042,7 +13975,13 @@
     "Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.5 Phase Shift",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11063,7 +14002,13 @@
     "Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.5 Phase Shift",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11084,7 +14029,13 @@
     "Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.5 Phase Shift",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11105,7 +14056,13 @@
     "Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves",
     "LA - Trig 2.10 (II) Trig fns / Graphs of sinusoidal waves"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 2.5 Phase Shift",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11126,7 +14083,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6A Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11147,7 +14110,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6B Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11168,7 +14137,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6B Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11189,7 +14164,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6A Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11210,7 +14191,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6B Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11231,7 +14218,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6A Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11252,7 +14245,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6A Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11273,7 +14272,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6B Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11294,7 +14299,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6B Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11315,7 +14326,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6A Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11336,7 +14353,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6A Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11357,7 +14380,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6B Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11378,7 +14407,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6A Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11399,7 +14434,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6B Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11420,7 +14461,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6B Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11441,7 +14488,13 @@
     "Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (I) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.6A Find Sin or Cos",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11525,7 +14578,13 @@
     "Trig 3.1 (II) Triangle trig / Sin, cos, & tan in a right triangle",
     "LA - Trig 3.1 (II) Triangle trig / Sin, cos, & tan in a right triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11567,7 +14626,13 @@
     "Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III",
     "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 1.1 Solving Right Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11588,7 +14653,13 @@
     "Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III",
     "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 1 Solving Right Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11630,7 +14701,13 @@
     "Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III",
     "LA - Trig 3.1 (III) Triangle trig / Sin, cos, & tan in a right triangle III"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 1 Solving Right Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11756,7 +14833,13 @@
     "Trig 3.3 - Triangle trig / Law of sines (ASA)",
     "LA - Trig 3.3 - Triangle trig / Law of sines (ASA)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.1 Solving AAS and ASA Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11777,7 +14860,18 @@
     "Trig 3.3 - Triangle trig / Law of sines (ASA)",
     "LA - Trig 3.3 - Triangle trig / Law of sines (ASA)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.1 Solving AAS and ASA Triangles",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 6 Solving Non-Right Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11798,7 +14892,13 @@
     "Trig 3.3 - Triangle trig / Law of sines (ASA)",
     "LA - Trig 3.3 - Triangle trig / Law of sines (ASA)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.1 Solving AAS and ASA Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11819,7 +14919,13 @@
     "Trig 3.3 - Triangle trig / Law of sines (ASA)",
     "LA - Trig 3.3 - Triangle trig / Law of sines (ASA)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.1 Solving AAS and ASA Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11840,7 +14946,13 @@
     "Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)",
     "LA - Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.2 Solving SAS and SSS Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11861,7 +14973,18 @@
     "Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)",
     "LA - Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.2 Solving SAS and SSS Triangles",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 6 Solving Non-Right Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11882,7 +15005,13 @@
     "Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)",
     "LA - Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.2 Solving SAS and SSS Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11903,7 +15032,13 @@
     "Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)",
     "LA - Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.2 Solving SAS and SSS Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11924,7 +15059,13 @@
     "Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)",
     "LA - Trig 3.4 - Triangle trig / Law of cosines (SAS, SSS)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.2 Solving SAS and SSS Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11945,7 +15086,13 @@
     "Trig 3.5 - Triangle trig / Law of sines or law of cosines (SSA)",
     "LA - Trig 3.5 - Triangle trig / Law of sines or law of cosines (SSA)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.3 SSA Triangles",
+     "random": true
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11966,7 +15113,18 @@
     "Trig 3.5 (II) Triangle trig / Law of sines or law of cosines (SSA)",
     "LA - Trig 3.5 (II) Triangle trig / Law of sines or law of cosines (SSA)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.3 SSA Triangles",
+     "random": true
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.3 SSA Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -11987,7 +15145,18 @@
     "Trig 3.5 (II) Triangle trig / Law of sines or law of cosines (SSA)",
     "LA - Trig 3.5 (II) Triangle trig / Law of sines or law of cosines (SSA)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.3 SSA Triangles",
+     "random": true
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.3 SSA Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12008,7 +15177,18 @@
     "Trig 3.5 (II) Triangle trig / Law of sines or law of cosines (SSA)",
     "LA - Trig 3.5 (II) Triangle trig / Law of sines or law of cosines (SSA)"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.3 SSA Triangles",
+     "random": true
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.3 SSA Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12029,7 +15209,13 @@
     "Trig 3.7 - Triangle trig / Area of a triangle",
     "LA - Trig 3.7 - Triangle trig / Area of a triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.4 Area of Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12050,7 +15236,13 @@
     "Trig 3.7 - Triangle trig / Area of a triangle",
     "LA - Trig 3.7 - Triangle trig / Area of a triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.4 Area of Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12071,7 +15263,13 @@
     "Trig 3.7 - Triangle trig / Area of a triangle",
     "LA - Trig 3.7 - Triangle trig / Area of a triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.4 Area of Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12092,7 +15290,13 @@
     "Trig 3.7 - Triangle trig / Area of a triangle",
     "LA - Trig 3.7 - Triangle trig / Area of a triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.4 Area of Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12113,7 +15317,13 @@
     "Trig 3.7 - Triangle trig / Area of a triangle",
     "LA - Trig 3.7 - Triangle trig / Area of a triangle"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 4.4 Area of Triangles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12134,7 +15344,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12155,7 +15371,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7A Double Angles and Half Angles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12197,7 +15419,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7B Half Angles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12218,7 +15446,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.7B Half Angles",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12239,7 +15473,13 @@
     "Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas",
     "LA - Trig 4.1 - Analytic trig  / Double-angle & half-angle formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 5 Angle Formulas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12407,7 +15647,18 @@
     "Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (I) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.5A Angle Sum Formulas",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 5 Angle Formulas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12575,7 +15826,13 @@
     "Trig 4.2 (II) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (II) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.5B Angle Sum Formulas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12596,7 +15853,13 @@
     "Trig 4.2 (II) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (II) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.5B Angle Sum Formulas",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12617,7 +15880,13 @@
     "Trig 4.2 (III) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (III) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.6A Trig Function of Inverse Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12638,7 +15907,13 @@
     "Trig 4.2 (III) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (III) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.6A Trig Function of Inverse Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12659,7 +15934,13 @@
     "Trig 4.2 (III) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (III) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.6A Trig Function of Inverse Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -12680,7 +15961,13 @@
     "Trig 4.2 (IV) Analytic trig  / Addition & subtraction formulas",
     "LA - Trig 4.2 (IV) Analytic trig  / Addition & subtraction formulas"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.6B Trig Function of Inverse Function",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13058,7 +16345,13 @@
     "Trig 4.5 - Analytic trig  / Solving trig equations exactly",
     "LA - Trig 4.5 - Analytic trig  / Solving trig equations exactly"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.8 Solving Trig Equations with Argument Theta",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13079,7 +16372,13 @@
     "Trig 4.5 - Analytic trig  / Solving trig equations exactly",
     "LA - Trig 4.5 - Analytic trig  / Solving trig equations exactly"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.8 Solving Trig Equations with Argument Theta",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13121,7 +16420,13 @@
     "Trig 4.5 - Analytic trig  / Solving trig equations exactly",
     "LA - Trig 4.5 - Analytic trig  / Solving trig equations exactly"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.9 Solving Trig Equations with Argument nTheta",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13142,7 +16447,13 @@
     "Trig 4.5 - Analytic trig  / Solving trig equations exactly",
     "LA - Trig 4.5 - Analytic trig  / Solving trig equations exactly"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 3.9 Solving Trig Equations with Argument nTheta",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13163,7 +16474,13 @@
     "Trig 5.1 - Polar coords & vectors / Polar and rectangular coordinates",
     "LA - Trig 5.1 - Polar coords & vectors / Polar and rectangular coordinates"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 5.1 Convert Coordinates",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13184,7 +16501,13 @@
     "Trig 5.1 - Polar coords & vectors / Polar and rectangular coordinates",
     "LA - Trig 5.1 - Polar coords & vectors / Polar and rectangular coordinates"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 5.1 Convert Coordinates",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13205,7 +16528,13 @@
     "Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic",
     "LA - Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 5.3 Vector Operations",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13226,7 +16555,13 @@
     "Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic",
     "LA - Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 5.3 Vector Operations",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13247,7 +16582,13 @@
     "Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic",
     "LA - Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 5.3 Vector Operations",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13268,7 +16609,13 @@
     "Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic",
     "LA - Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 5.3 Vector Operations",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13289,7 +16636,18 @@
     "Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic",
     "LA - Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 5.4 Add Vectors in Polar Coordinates",
+     "random": false
+    },
+    {
+     "offering": "MA1151",
+     "assignment": "Quiz 7 Add Vectors",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13310,7 +16668,13 @@
     "Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic",
     "LA - Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 5.4 Add Vectors in Polar Coordinates",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13331,7 +16695,13 @@
     "Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic",
     "LA - Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 5.4 Add Vectors in Polar Coordinates",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13352,7 +16722,13 @@
     "Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic",
     "LA - Trig 5.4 - Polar coords & vectors / Vector notation & arithmetic"
    ],
-   "usedIn": [],
+   "usedIn": [
+    {
+     "offering": "MA1151",
+     "assignment": "HW 5.4 Add Vectors in Polar Coordinates",
+     "random": false
+    }
+   ],
    "accessibility": "",
    "notes": ""
   },
@@ -13501,12 +16877,12 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P1.5 Permutations / Combinations",
      "random": false
     },
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 4 Permutations / Combinations",
      "random": false
     }
@@ -13533,7 +16909,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P1.5 Permutations / Combinations",
      "random": false
     }
@@ -13560,7 +16936,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P1.5 Permutations / Combinations",
      "random": false
     }
@@ -13587,7 +16963,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 4 Permutations / Combinations",
      "random": false
     }
@@ -13635,7 +17011,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P1.5 Permutations / Combinations",
      "random": false
     }
@@ -13662,7 +17038,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P1.5 Permutations / Combinations",
      "random": false
     }
@@ -13689,7 +17065,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 6 General Probability",
      "random": false
     }
@@ -13736,7 +17112,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 6 General Probability",
      "random": false
     }
@@ -13763,7 +17139,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P2.6 Probability",
      "random": false
     }
@@ -13790,7 +17166,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P2.6 Probability",
      "random": false
     }
@@ -13817,7 +17193,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P2.6 Probability",
      "random": false
     }
@@ -13844,7 +17220,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P2.6 Probability",
      "random": false
     }
@@ -13871,7 +17247,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P2.8 Bell Curve and Bayes' Rule",
      "random": false
     }
@@ -13898,12 +17274,12 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P2.6 Probability",
      "random": false
     },
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 5 Expected Value and Binomial Probabilities",
      "random": false
     }
@@ -13930,7 +17306,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "Quiz 5 Expected Value and Binomial Probabilities",
      "random": false
     }
@@ -13957,7 +17333,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P2.8 Bell Curve and Bayes' Rule",
      "random": false
     }
@@ -13984,7 +17360,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P2.8 Bell Curve and Bayes' Rule",
      "random": false
     }
@@ -14011,7 +17387,7 @@
    ],
    "usedIn": [
     {
-     "offering": "MA1031_main",
+     "offering": "MA1031",
      "assignment": "HW P2.8 Bell Curve and Bayes' Rule",
      "random": false
     }
