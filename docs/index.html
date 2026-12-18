@@ -86,7 +86,7 @@
   <section role="tabpanel" id="view-start" aria-labelledby="tab-start">
     <div class="start">
       <p class="lead">Ready-made homework and quizzes for LEAP, written in DoenetML and kept up to date by the
-        UMN PreCalculus team. You don't need to know DoenetML or GitHub to use them.</p>
+        LEAP Instructional Design team. You don't need to know DoenetML or GitHub to use them.</p>
       <div class="filters">
         <label>Your course <select id="start-offering"></select></label>
       </div>
@@ -150,7 +150,11 @@
     </div>
   </section>
 </main>
-<footer id="footer"></footer>
+<footer>
+  <p>Questions, or a course to add? Contact the LEAP Instructional Design team:
+    <a href="mailto:mae00002@umn.edu">mae00002@umn.edu</a></p>
+  <p class="maint" id="footer"></p>
+</footer>
 
 <script>
 (async function () {
@@ -378,13 +382,15 @@
         <li>Go back to the courses page and create your course with <strong>Add Course</strong>. Then click
           <strong>Assignments</strong> next to it.</li>
         <li>Click <strong>Add Assignment</strong>, name it after one of the assignments listed below, and choose
-          its settings, such as the due date and whether students get multiple attempts.
+          its settings, such as the due date. (“Allow multiple attempts per question” gives students a button
+          to get a new version of a problem; it doesn't limit how many times they can answer one.)
           ${shot("leap-add-assignment", "The Add Assignment panel: name, due date, and settings such as one question at a time and multiple attempts")}</li>
         <li>Click <strong>Build</strong> next to the new assignment, then <strong>Item Bank</strong>. Search for the
           bank by name (typing <strong>${esc(course)} - </strong> and the start of the assignment name is enough) and open it.
           ${shot("leap-pick-bank", "The Item Banks panel in the Assignment Builder, searching for MA1155 - Q and listing the quiz banks")}</li>
         <li>Click <strong>Add</strong> next to each question.${pools ? ` For a “pick at random” bank, click
-          <strong>Add Random Question</strong> instead, once for each problem LEAP should pick.` : ""}
+          <strong>Add Random Question</strong> instead and enter how many problems LEAP should pick:
+          the number after “choose” in the bank's name.` : ""}
           ${shot("leap-add-questions", "A bank opened in the Assignment Builder: an Add Random Question button, and an Add button next to each question")}</li>
         <li>Click <strong>Preview</strong> to try the assignment as a student would, then <strong>Publish</strong>.
           Every problem has many versions, so each student sees different numbers.
@@ -399,8 +405,8 @@
         click <strong>Preview</strong> next to any problem to try it on doenet.org, no sign-in needed.</p>
 
       <h2>Your course isn't listed?</h2>
-      <p>Send your assignment list (assignment names and the problems each one uses) to the PreCalculus library
-        maintainers, and we'll add it here.</p>`;
+      <p>Send your assignment list (assignment names and the problems each one uses) to the LEAP Instructional
+        Design team at <a href="mailto:mae00002@umn.edu">mae00002@umn.edu</a>, and we'll add it here.</p>`;
     for (const id of ["see-assignments", "see-assignments-2"]) {
       $(id).addEventListener("click", (e) => { e.preventDefault(); select($("tab-assignments")); $("tab-assignments").focus(); });
     }
