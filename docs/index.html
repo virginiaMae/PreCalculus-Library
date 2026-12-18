@@ -284,10 +284,11 @@
   $("footer").textContent = `LEAP bank snapshot: ${data.leapSnapshot || "none"}.`;
 
   for (const c of data.courses) $("course").add(new Option(c, c));
+  const offeringLabel = (o) => data.offerings[o].name ? `${o} · ${data.offerings[o].name}` : o;
   for (const o of offerings) {
-    $("used").add(new Option(o, o));
-    $("offering").add(new Option(o, o));
-    $("start-offering").add(new Option(o, o));
+    $("used").add(new Option(offeringLabel(o), o));
+    $("offering").add(new Option(offeringLabel(o), o));
+    $("start-offering").add(new Option(offeringLabel(o), o));
   }
 
   // ---- tabs ----

@@ -102,6 +102,7 @@ python3 scripts/build_catalog.py --leap-export "../LEAP/All Banks <date>.json"
 
 ## `course-descriptions.csv`
 
-One row per course offering (`offering,description`), shown next to the
-course picker on the "Start here" tab. The build adds a row for each new
+One row per course offering (`offering, name, description`). The name is shown
+in the course menus ("MA1155 · Intensive PreCalculus") and the description
+next to the course picker on the "Start here" tab. The build adds a row for each new
 offering and never changes descriptions you've written.

@@ -289,22 +289,26 @@ def build_leap_exports(offerings, library, leap_titles):
 
 
 def apply_descriptions(offerings):
-    """catalog/course-descriptions.csv (offering,description): keep what's written, add a row per new offering."""
-    rows = []
+    """catalog/course-descriptions.csv (offering,name,description): keep what's written, add a row per new
+    offering. Spaces after commas are fine."""
+    fields, rows = ["offering", "name", "description"], []
     if os.path.exists(DESCRIPTIONS_PATH):
         with open(DESCRIPTIONS_PATH, "r", encoding="utf-8-sig", newline="") as f:
-            rows = [{"offering": (r.get("offering") or "").strip(), "description": (r.get("description") or "").strip()}
-                    for r in csv.DictReader(f)]
-    known = {r["offering"] for r in rows}
-    new = [{"offering": k, "description": ""} for k in offerings if k not in known]
+            reader = csv.DictReader(f, skipinitialspace=True)
+            reader.fieldnames = [(h or "").strip().lower() for h in reader.fieldnames or []]
+            fields += [h for h in reader.fieldnames if h and h not in fields]
+            rows = [{k: (v or "").strip() for k, v in r.items() if k} for r in reader]
+    known = {r.get("offering") for r in rows}
+    new = [{"offering": k} for k in offerings if k not in known]
     if new or not os.path.exists(DESCRIPTIONS_PATH):
         with open(DESCRIPTIONS_PATH, "w", encoding="utf-8", newline="") as f:
-            writer = csv.DictWriter(f, fieldnames=["offering", "description"])
+            writer = csv.DictWriter(f, fieldnames=fields, restval="")
             writer.writeheader()
             writer.writerows(rows + new)
-    by_key = {r["offering"]: r["description"] for r in rows}
+    by_key = {r.get("offering"): r for r in rows}
     for k, o in offerings.items():
-        o["description"] = by_key.get(k, "")
+        o["name"] = by_key.get(k, {}).get("name", "")
+        o["description"] = by_key.get(k, {}).get("description", "")
 
 
 def read_notes():

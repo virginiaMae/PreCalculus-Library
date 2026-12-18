@@ -1172,7 +1172,8 @@
      ]
     }
    ],
-   "description": "",
+   "name": "College Algebra and Probability",
+   "description": "Graphs of equations and functions, transformations of graphs; linear, quadratic, polynomial, and rational functions, with applications; inverses and compositions of functions; exponential and logarithmic functions with applications; basic probability rules, conditional probabilities, binomial probabilities.",
    "csv": "assignments/MA1031.csv",
    "leap": {
     "file": "leap/MA1031-leap-banks.json",
@@ -2969,7 +2970,8 @@
      ]
     }
    ],
-   "description": "",
+   "name": "PreCalculus I",
+   "description": "Graphs of equations and functions, transformations of graphs; linear, quadratic, polynomial, and rational functions with applications; zeroes of polynomials; inverses and compositions of functions; exponential and logarithmic functions with applications; coverage beyond that found in the usual 3 years of high school math.",
    "csv": "assignments/MA1051.csv",
    "leap": {
     "file": "leap/MA1051-leap-banks.json",
@@ -5894,7 +5896,8 @@
      ]
     }
    ],
-   "description": "",
+   "name": "PreCalculus II",
+   "description": "Properties of trigonometric functions and their inverses, including graphs and identities, with applications; polar coordinates, equations, graphs; complex numbers, complex plane, DeMoivre's Theorem; conic sections; systems of linear equations and inequalities, with applications; arithmetic and geometric sequences and series.",
    "csv": "assignments/MA1151.csv",
    "leap": {
     "file": "leap/MA1151-leap-banks.json",
@@ -10014,7 +10017,8 @@
      ]
     }
    ],
-   "description": "",
+   "name": "Intensive PreCalculus",
+   "description": "Graphs of equations and functions; polynomial and rational functions; inverses and composition of functions; exponentials and logarithms; trig functions, graphs, identities; polar coordinates; complex numbers; systems of linear equations; arithmetic, geometric sequences, series; applications.",
    "csv": "assignments/MA1155.csv",
    "leap": {
     "file": "leap/MA1155-leap-banks.json",
