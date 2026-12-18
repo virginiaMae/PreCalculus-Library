@@ -61,6 +61,9 @@
     padding: 10px 18px; border-radius: 8px; margin: 6px 0; }
   a.button:focus-visible, a.button:hover { outline: 3px solid var(--chip); }
   .callout { background: var(--soft); border-left: 4px solid var(--accent); padding: 10px 14px; border-radius: 4px; margin: 12px 0; }
+  figure.shot { margin: 8px 0 4px; }
+  figure.shot img { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+  figure.shot figcaption { color: var(--muted); font-size: .85rem; }
   .toggle { float: right; font-size: .9rem; color: var(--muted); margin-top: 6px; }
   body:not(.maint) .maint { display: none; }
   .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -331,6 +334,9 @@
   renderAssignments();
 
   // ---- start here ----
+  const shot = (name, alt) => `<details><summary>Show me</summary><figure class="shot">
+    <a href="img/${name}.png"><img src="img/${name}.png" alt="${esc(alt)}" loading="lazy"></a></figure></details>`;
+
   function renderStart() {
     const off = data.offerings[course];
     if (!off) { $("start-body").innerHTML = `<p class="muted">No courses yet.</p>`; return; }
@@ -354,21 +360,37 @@
       <a class="button" href="${esc(L.file)}" download>Download ${esc(course)} for LEAP</a>
       <span class="muted">(${plural(banks.length, "bank")}${L.missing ? ` · ${L.missing} problem${L.missing === 1 ? " is" : "s are"} not in the library yet and left out` : ""})</span>
 
-      <h2>2. Import it into LEAP</h2>
+      <h2>2. Upload it to your LEAP item banks</h2>
       <ol class="steps">
-        <li>Sign in to LEAP with your UMN account and open your course.</li>
-        <li>Go to your <strong>question banks</strong> and choose <strong>Import</strong>.</li>
-        <li>Pick the file you downloaded. LEAP adds the ${plural(banks.length, "bank")} to your account.
-          Each bank's name starts with <strong>${esc(course)}</strong> and ends with the date its problems were last updated.</li>
+        <li>Go to the <a href="https://leap.cse.umn.edu/courses">LEAP courses page</a> (sign in with your UMN
+          account) and click <strong>Item Banks</strong> in the upper right corner.
+          ${shot("leap-courses", "The LEAP Courses page, with the Item Banks button in the upper right corner")}</li>
+        <li>In Item Banks, click <strong>Upload Banks</strong>, select the file you downloaded, then click
+          <strong>Open</strong>. LEAP adds the ${plural(banks.length, "bank")}. Each one's name starts with
+          <strong>${esc(course)}</strong> and ends with the date its problems were last updated.
+          ${shot("leap-item-banks", "The Item Banks page, with the Upload Banks button in the upper right corner")}</li>
       </ol>
-      <div class="callout">Question banks belong to you: nobody else can see or change yours. If you import a newer
+      <div class="callout">Item banks belong to you: nobody else can see or change yours. If you upload a newer
         download later, LEAP adds new banks next to the old ones, so delete the old copies when you're done.</div>
 
-      <h2>3. Make one assignment per assignment name</h2>
-      <p>Create each assignment in LEAP and fill it from the banks listed for it below${pools ? ". For a "
-        + "“pick at random” bank, set the assignment to choose that many questions from it" : ""}. Every
-        problem has many versions, so each student sees different numbers.</p>
-      <details><summary>Show all ${plural(banks.length, "bank")}</summary>
+      <h2>3. Build your assignments</h2>
+      <ol class="steps">
+        <li>Go back to the courses page and create your course with <strong>Add Course</strong>. Then click
+          <strong>Assignments</strong> next to it.</li>
+        <li>Click <strong>Add Assignment</strong>, name it after one of the assignments listed below, and choose
+          its settings, such as the due date and whether students get multiple attempts.
+          ${shot("leap-add-assignment", "The Add Assignment panel: name, due date, and settings such as one question at a time and multiple attempts")}</li>
+        <li>Click <strong>Build</strong> next to the new assignment, then <strong>Item Bank</strong>. Search for the
+          bank by name (typing <strong>${esc(course)} - </strong> and the start of the assignment name is enough) and open it.
+          ${shot("leap-pick-bank", "The Item Banks panel in the Assignment Builder, searching for MA1155 - Q and listing the quiz banks")}</li>
+        <li>Click <strong>Add</strong> next to each question.${pools ? ` For a “pick at random” bank, click
+          <strong>Add Random Question</strong> instead, once for each problem LEAP should pick.` : ""}
+          ${shot("leap-add-questions", "A bank opened in the Assignment Builder: an Add Random Question button, and an Add button next to each question")}</li>
+        <li>Click <strong>Preview</strong> to try the assignment as a student would, then <strong>Publish</strong>.
+          Every problem has many versions, so each student sees different numbers.
+          ${shot("leap-preview", "An assignment in the Assignment Builder, showing a right-triangle problem with its graph and answer boxes")}</li>
+      </ol>
+      <details><summary>Which banks go with which assignment (all ${plural(banks.length, "bank")})</summary>
         <table><thead><tr><th scope="col">Assignment</th><th scope="col">Bank</th><th scope="col">Questions</th></tr></thead>
         <tbody>${rows}</tbody></table></details>
 
