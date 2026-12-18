@@ -28,6 +28,7 @@ import datetime
 import json
 import os
 import re
+import shutil
 import sys
 import urllib.parse
 
@@ -42,6 +43,7 @@ DESCRIPTIONS_PATH = os.path.join(CATALOG_DIR, "course-descriptions.csv")
 ASSIGNMENTS_DIR = os.path.join(CATALOG_DIR, "assignments")
 OUT_PATH = os.path.join(dc.REPO_ROOT, "docs", "catalog.json")
 LEAP_DIR = os.path.join(dc.REPO_ROOT, "docs", "leap")
+CSV_COPY_DIR = os.path.join(dc.REPO_ROOT, "docs", "assignments")  # served copies, for the Contribute tab
 DEFAULT_POINTS = "1.00"
 # LEAP picks a variant number from this list; DoenetML wraps a number past the
 # problem's real count back into range, so a long list is always safe.
@@ -357,6 +359,13 @@ def main():
     report = {}
     offerings = read_assignments(library, by_number, report)
     apply_descriptions(offerings)
+    os.makedirs(CSV_COPY_DIR, exist_ok=True)
+    for fn in os.listdir(CSV_COPY_DIR):
+        if fn.endswith(".csv") and fn[:-4] not in offerings:
+            os.remove(os.path.join(CSV_COPY_DIR, fn))
+    for k, o in offerings.items():
+        shutil.copyfile(os.path.join(ASSIGNMENTS_DIR, k + ".csv"), os.path.join(CSV_COPY_DIR, k + ".csv"))
+        o["csv"] = f"assignments/{k}.csv"
     used_in = collections.defaultdict(list)
     for offering, o in offerings.items():
         for a in o["assignments"]:

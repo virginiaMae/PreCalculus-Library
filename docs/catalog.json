@@ -1173,6 +1173,7 @@
     }
    ],
    "description": "",
+   "csv": "assignments/MA1031.csv",
    "leap": {
     "file": "leap/MA1031-leap-banks.json",
     "banks": [
@@ -2969,6 +2970,7 @@
     }
    ],
    "description": "",
+   "csv": "assignments/MA1051.csv",
    "leap": {
     "file": "leap/MA1051-leap-banks.json",
     "banks": [
@@ -5893,6 +5895,7 @@
     }
    ],
    "description": "",
+   "csv": "assignments/MA1151.csv",
    "leap": {
     "file": "leap/MA1151-leap-banks.json",
     "banks": [
@@ -10012,6 +10015,7 @@
     }
    ],
    "description": "",
+   "csv": "assignments/MA1155.csv",
    "leap": {
     "file": "leap/MA1155-leap-banks.json",
     "banks": [

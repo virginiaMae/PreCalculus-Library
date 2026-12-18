@@ -74,6 +74,18 @@
   figure.shot { margin: 8px 0 4px; }
   figure.shot img { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
   figure.shot figcaption { color: var(--muted); font-size: .85rem; }
+  .contribute { max-width: 960px; }
+  .contribute h2 { font-size: 1.2rem; margin: 24px 0 8px; }
+  .picked { margin: 8px 0 0; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 16px; }
+  .card { border: 1px solid var(--line); border-top: 4px solid var(--maroon); border-radius: 6px; padding: 14px 16px; background: var(--bg); }
+  .card h3 { font-size: 1.05rem; margin: 0 0 2px; }
+  .card .who { color: var(--muted); font-size: .85rem; margin: 0 0 8px; }
+  .card ol { padding-left: 20px; margin: 8px 0; }
+  .card li { margin: 4px 0; }
+  a.button.secondary { background: var(--bg); color: var(--accent); border: 1px solid #b9b6b1; }
+  a.button[aria-disabled=true] { opacity: .5; pointer-events: none; }
+  input#problem-pick { width: 560px; max-width: 90vw; }
   .toggle { font-size: .85rem; white-space: nowrap; }
   .course-pick { display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: flex-start; }
   .course-pick .filters { padding: 0; }
@@ -107,6 +119,7 @@
     <button role="tab" id="tab-start" aria-controls="view-start" aria-selected="true">Start here</button>
     <button role="tab" id="tab-assignments" aria-controls="view-assignments" aria-selected="false" tabindex="-1">Assignments</button>
     <button role="tab" id="tab-problems" aria-controls="view-problems" aria-selected="false" tabindex="-1">All problems</button>
+    <button role="tab" id="tab-contribute" aria-controls="view-contribute" aria-selected="false" tabindex="-1">Contribute</button>
     <button role="tab" id="tab-about" aria-controls="view-about" aria-selected="false" tabindex="-1">About</button>
   </div>
   </div></div>
@@ -159,6 +172,61 @@
       <label>Course offering <select id="offering"></select></label>
     </div>
     <div id="assignments"></div>
+  </section>
+
+  <section role="tabpanel" id="view-contribute" aria-labelledby="tab-contribute" hidden>
+    <div class="contribute">
+      <h2>Help improve the library</h2>
+      <p>Found a typo, a wrong answer, or a problem that misbehaves? Want to change a course's assignments? Pick what fits.
+        If it's about one problem, choose it first; each problem's <strong>Report</strong> link also brings you here.</p>
+      <div class="filters">
+        <label>Which problem? (optional)
+          <input type="text" id="problem-pick" list="problem-list" placeholder="Type a number or title, e.g. Alg 19.2.8" autocomplete="off">
+        </label>
+      </div>
+      <datalist id="problem-list"></datalist>
+      <p class="picked" id="picked" aria-live="polite"></p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Report a typo or simple fix</h3>
+          <p class="who">For everyone · a short Google Form, signed in with your UMN account</p>
+          <p>Tell us the course, assignment and problem, and what needs changing. If you know which version
+            (variant) the student saw, include it: some bugs only show up in some versions. You can attach a
+            screenshot or your edited source code.</p>
+          <a class="button" id="form-link" target="_blank" rel="noopener">Open the report form</a>
+          <p class="muted">For a completely broken problem or a technical issue with LEAP, email
+            <a href="mailto:csehelp@umn.edu">csehelp@umn.edu</a> instead (it opens a TDX ticket).</p>
+        </div>
+
+        <div class="card">
+          <h3>Suggest a change to the DoenetML</h3>
+          <p class="who">For DoenetML authors · needs a free GitHub account</p>
+          <ol>
+            <li>Choose the problem above, then click <strong>Edit on GitHub</strong>.</li>
+            <li>GitHub makes your own copy. Edit the DoenetML, but leave the four <code>Doenet-Sync</code> lines at
+              the top alone.</li>
+            <li>Click <strong>Commit changes…</strong>, describe what you changed, and create the
+              <strong>pull request</strong>.</li>
+          </ol>
+          <p>We review it, merge it, and publish it to doenet.org, and it reaches the next LEAP downloads.</p>
+          <a class="button secondary" id="edit-link" target="_blank" rel="noopener" aria-disabled="true">Edit on GitHub</a>
+        </div>
+
+        <div class="card">
+          <h3>Change a course's assignments</h3>
+          <p class="who">For course coordinators</p>
+          <ol>
+            <li>Download your course's assignment list: <span id="csv-links"></span></li>
+            <li>Open it in Excel or Google Sheets and make your changes, keeping the layout (assignment name, then a
+              <code>Problem #, Bank #, Bank Title</code> row, then one row per problem). An optional
+              <code>Points</code> column sets points.</li>
+            <li>Save it as CSV and email it to <a href="mailto:mae00002@umn.edu">mae00002@umn.edu</a>.</li>
+          </ol>
+          <p>Once it's reviewed, the course's LEAP download is rebuilt from it.</p>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section role="tabpanel" id="view-about" aria-labelledby="tab-about" hidden>
@@ -225,9 +293,12 @@
   // ---- tabs ----
   const tabs = [...document.querySelectorAll("[role=tab]")];
   let course = offerings[0] || "";
+  let picked = "";  // problem chosen on the Contribute tab
   const setHash = (tab) => {
     const name = tab.id.slice(4);
-    history.replaceState(null, "", "#" + name + ((name === "start" || name === "assignments") && course ? "/" + course : ""));
+    const extra = (name === "start" || name === "assignments") && course ? "/" + course
+      : name === "contribute" && picked ? "/" + picked : "";
+    history.replaceState(null, "", "#" + name + extra);
   };
   function select(tab) {
     for (const t of tabs) {
@@ -249,11 +320,13 @@
     const [name, off] = decodeURIComponent(location.hash.slice(1)).split("/");
     if (offerings.includes(name)) course = name;
     else if (offerings.includes(off)) course = off;
+    if (name === "contribute" && byId[off]) picked = off;
     $("start-offering").value = $("offering").value = course;
     select(tabs.find((t) => t.id.slice(4) === name) || tabs[0]);
   }
 
   const links = (p) => `<a href="${esc(p.doenet)}" target="_blank" rel="noopener">Preview<span class="visually-hidden"> ${esc(p.code)} (opens in a new tab)</span></a>` +
+    `<a class="report" href="#contribute/${esc(p.id)}" data-id="${esc(p.id)}">Report<span class="visually-hidden"> a problem with ${esc(p.code)}</span></a>` +
     `<a class="maint" href="${esc(p.source)}">Source</a>`;
 
   // ---- maintainer details ----
@@ -446,6 +519,64 @@
     }
   }
   renderStart();
+
+  // ---- contribute ----
+  const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdPKWgaPMXwjL86TNYhYgxFWbClxDXTwmYV4jXFF2B1zNERCQ/viewform";
+  // To fill these in automatically: in the form editor choose "Get pre-filled link", type anything in the
+  // Course, Assignment and Question number fields, copy the link, and put each field's "entry.NNNNNNN" here.
+  const FORM_ENTRY = { course: "", assignment: "", question: "" };
+  const pickLabel = (p) => `${p.code} ${p.title}`;
+  const byLabel = {};
+  $("problem-list").innerHTML = live.filter((p) => p.code).map((p) => {
+    byLabel[pickLabel(p)] = p.id;
+    return `<option value="${esc(pickLabel(p))}"></option>`;
+  }).join("");
+  $("csv-links").innerHTML = offerings.map((o) => `<a href="${esc(data.offerings[o].csv)}" download>${esc(o)}</a>`).join(" · ");
+
+  function renderContribute() {
+    const p = byId[picked];
+    // The course and assignment are filled in only when the problem's use is unambiguous.
+    const uses = p ? p.usedIn.filter((u) => !course || u.offering === course) : [];
+    const offs = [...new Set((uses.length ? uses : p ? p.usedIn : []).map((u) => u.offering))];
+    const fill = p ? {
+      question: pickLabel(p),
+      course: offs.length === 1 ? offs[0] : "",
+      assignment: uses.length === 1 ? uses[0].assignment : "",
+    } : {};
+    const params = Object.entries(fill).filter(([k, v]) => v && FORM_ENTRY[k])
+      .map(([k, v]) => `${FORM_ENTRY[k]}=${encodeURIComponent(v)}`);
+    const form = FORM_URL + (params.length ? "?usp=pp_url&" + params.join("&") : "");
+    $("form-link").href = form;
+    const edit = $("edit-link");
+    if (p) {
+      edit.href = p.source.replace("/blob/main/", "/edit/main/");
+      edit.removeAttribute("aria-disabled");
+      $("picked").innerHTML = `Chosen: <span class="code">${esc(p.code)}</span> ${esc(p.title)} · ` +
+        `<a href="${esc(p.doenet)}" target="_blank" rel="noopener">Preview</a>` +
+        (FORM_ENTRY.question ? "" : ` · <span class="muted">put “${esc(p.code)}” in the form's Question number</span>`);
+    } else {
+      edit.removeAttribute("href");
+      edit.setAttribute("aria-disabled", "true");
+      $("picked").textContent = "";
+    }
+  }
+  $("problem-pick").addEventListener("input", (e) => {
+    const id = byLabel[e.target.value.trim()];
+    if (id || !e.target.value.trim()) { picked = id || ""; renderContribute(); setHash($("tab-contribute")); }
+  });
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a.report");
+    if (!a) return;
+    e.preventDefault();
+    picked = a.dataset.id;
+    $("problem-pick").value = pickLabel(byId[picked]);
+    renderContribute();
+    select($("tab-contribute"));
+    window.scrollTo(0, 0);
+    $("problem-pick").focus();
+  });
+  if (picked) $("problem-pick").value = pickLabel(byId[picked]);
+  renderContribute();
 })();
 </script>
 </body>

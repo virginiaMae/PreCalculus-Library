@@ -1,0 +1,284 @@
+MA 1051 Assignments,,
+,,
+Week 1 Module 1,,
+HW 1.10 The Distance Formula,,
+Problem #,Bank #,Bank Title
+1,Alg 4.2.2,"The distance formula, decimal response"
+2,Alg 4.2.3,Determine midpoint between two given points
+HW 1.2 Factoring,,
+Problem #,Bank #,Bank Title
+1,Alg 5.4.1,"Factor a quadratic; difference of squares, a = 1"
+2,Alg 5.4.2,"Factor a quadratic; difference of squares, a not equal to 1, no GCF"
+3,Alg 5.3.8,Factor a general quadratic with a = 1 - no GCF
+4,Alg 5.3.2,"Factor a quadratic; a not equal to 1, no GCF"
+5,Alg 5.3.9,Factor a quadratic with a not equal to 1 - no GCF - larger a values
+6,Alg 5.2.1,Factor a cubic with grouping
+7,Alg 5.2.6,Factor a cubic by grouping - no GCF - difference of squares factor
+8,Alg 5.4.1c,variant x*int GCF
+9,Alg 5.4.2a,variant-a int GCF
+10,Alg 5.3.8b,variant-b x GCF
+11,Alg 5.3.2a,variant-a int GCF
+12,Alg 5.3.9b,variant-b x GCF
+13,Alg 5.2.1b,variant-b x GCF
+14,Alg 5.2.6a,variant-a int GCF
+HW 2.2 Sequences,,
+Problem #,Bank #,Bank Title
+1,Alg 18.1.4,Given explicit formula for an arithmetic sequence find a_n
+2,Alg 18.1.1,Given recursive formula for an arithmetic sequence find a_n (version 1)
+HW 4.1 Solving Equations,,
+Problem #,Bank #,Bank Title
+2,Alg 8.8.2,Solve linear equation for x
+,,
+,,
+,,
+Week 2 Module 2,,
+HW 2.3 Arithmetic Sequences,,
+Problem #,Bank #,Bank Title
+1,Alg 18.2.1,Given recursive formula for arithmetic sequence determine explicit formula
+2,Alg 18.2.6,Given two terms in an arithmetic sequence compute a_n
+3,Alg 18.2.7,Given two terms in an arithmetic sequence find explicit formula
+HW 2.4 Advanced Geometric Sequences,,
+Problem #,Bank #,Bank Title
+1,Alg 18.5.5,"Given two terms in a geometric sequence, find the common ratio"
+2,Alg 18.5.6,"Given two terms in a geometric sequence, find the nth term"
+3,Alg 18.5.1,"Given 2 points of geometric sequence, find explicit formula"
+HW 1.8 Advanced Laws of Exponents,,
+Problem #,Bank #,Bank Title
+select 2 from this pool,Alg 3.2.9,"Numerical fraction raised to rational exponent, 1/2"
+,Alg 3.2.10,"Numerical fraction raised to a rational exponent, 3/2"
+,Alg 3.2.11,"Numerical fraction raised to a negative rational exponent, -1/2"
+,Alg 3.2.12,"Numerical fraction raised to rational exponent, 1/3"
+,Alg 3.2.13,"Numerical fraction raised to rational exponent, 2/3"
+,Alg 3.2.14,"Numerical fraction raised to a negative rational exponent, -1/3"
+HW 4.2 Rates of Change,,
+Problem #,Bank #,Bank Title
+1,Alg 8.11.1,Population growth of a city
+Quiz 1 Rates of Change,,
+Problem #,Bank #,Bank Title
+2,Alg 8.11.1,Population growth of a city
+Quiz 2a Factoring,,
+Problem #,Bank #,Bank Title
+1,Alg 5.4.1,
+2,Alg 5.3.9,
+3,Alg 5.2.1b,
+Quiz 2b Factoring,,
+Problem #,Bank #,Bank Title
+1,Alg 5.3.8,
+2,Alg 5.2.6,
+3,Alg 5.4.1c,
+Quiz 2c Factoring,,
+Problem #,Bank #,Bank Title
+1,Alg 5.2.1,
+2,Alg 5.4.2a,
+3,Alg 5.3.8,
+Quiz 2d Factoring,,
+Problem #,Bank #,Bank Title
+1,Alg 5.3.2,
+2,Alg 5.2.6a,
+3,Alg 5.4.2,
+,,
+,,
+,,
+Week 3 Module 3,,
+HW 4.10 Equations of Lines,,
+Problem #,Bank #,Bank Title
+1,Alg 8.3.1,Write equation in slope-intercept form given slope and y-intercept
+2,Alg 8.10.2,Find x and y-intercepts (version 1)
+3,Alg 8.3.3,Write equation in slope-intercept form given through-pt and slope
+4,Alg 8.3.4,Write equation in slope-intercept form given two points
+5,Alg 8.7.1,Determine linear function given two function values
+Quiz 3 Solving Linear Equations,,
+Problem #,Bank #,Bank Title
+1,Alg 8.8.2,Solve linear equation for x
+,,
+,,
+Week 4 Module 4,,
+HW 4.8 Parallel and Perpendicular Lines,,
+Problem #,Bank #,Bank Title
+1,Alg 8.2.1,Find value of k that makes two lines parallel
+2,Alg 8.2.3,Alg 8.2.3 Write equation in any form given parallel line and through-pt
+3,Alg 8.2.2,Find value of k that makes two lines perpendicular
+4,Alg 8.3.6,Write equation in slope-intercept form given through-pt and perpendicular line
+HW 1.3 Reducing Fractions,,
+Problem #,Bank #,Bank Title
+select 2 from pool Alg 10.6*,Alg 10.6.3,Factor rational expression; binomial terms cancel
+,Alg 10.6.6,Factor rational expression; GCF of x in denominator
+,Alg 10.6.7,Factor rational expression; denominator is a difference of squares
+,Alg 10.6.11,"Factor rational expression; constant GCF in numerator, all terms positive"
+,Alg 10.6.12,"Factor rational expression; numerator has GCF of x, all positive terms"
+Quiz 4 Slope-Intercept Form,,
+Problem #,Bank #,Bank Title
+1,Alg 8.3.3,Write equation in slope-intercept form given through-pt and slope
+2,Alg 8.3.2,"Alg 8.3.2 Given general form, rewrite equation in slope-intercept form"
+,,
+,,
+Week 5 Module 5,,
+HW 1.5 Adding Fractions,,
+Problem #,Bank #,Bank Title
+select 4 from this pool,Alg 10.5.1,Simplify the difference of two rational expressions
+,Alg 10.5.2,Add two rational expressions; numerators are constants
+,Alg 10.5.3,Subtract two rational expressions; numerators are constants
+,Alg 10.5.4,Add two rational expressions; one numerator is a binomial
+,Alg 10.5.5,Subtract two rational expressions; one numerator is a binomial
+,Alg 10.5.6,Sum a binomial and an algebraic fraction
+,Alg 10.5.7,Difference of a binomial and an algebraic fraction
+,Alg 10.5.8,Add two rational expressions; both contain binomials
+,Alg 10.5.9,Subtract two rational expressions; both contain binomials
+,Alg 10.5.10,"Sum of two fractions, x in numerator and denominator"
+,,
+,,
+Week 6 Module 6,,
+HW 3.4 Advanced Inverse Functions,,
+Problem #,Bank #,Bank Title
+1,Alg 16.2.4,Compute inverse of a linear function
+2,Alg 16.2.5,Compute inverse of a rational function
+3,Alg 16.2.6,Compute inverse of a square root function (version 1)
+4,Alg 16.2.7,Compute inverse of a square root function (version 2)
+Quiz 5 Reducing Fractions,,
+Problem #,Bank #,Bank Title
+1,Alg 10.6.8,"Factor rational expression; constant GCF in numerator, denominator is a difference of squares"
+Quiz 6 Adding Fractions,,
+Problem #,Bank #,Bank Title
+1,Alg 10.5.1,Alg 10.5.1 Simplify the difference of two rational expressions
+,,
+,,
+Week 7 Module 7,,
+HW 3.3 Advanced Domain and Range,,
+Problem #,Bank #,Bank Title
+1,Alg 6.4.12,Domain of a half-circle
+2,Alg 6.4.13,Range of a half-circle
+3,Alg 6.4.14,Domain of a parabola
+4,Alg 6.4.15,Range of a parabola
+5,Alg 6.4.2,Multiple choice; find domain of logarithmic function with square root
+6,Alg 6.4.3,"Domain of rational function, square root in denominator (version 2)"
+7,Alg 6.4.4,"Domain of rational function, square root in denominator (version 3)"
+8,Alg 6.4.5,"Domain of rational function, square root in denominator (version 4)"
+9,Alg 6.4.6,"Domain of rational function, square root in denominator (version 5)"
+HW 3.7 Function Composition,,
+Problem #,Bank #,Bank Title
+1,Alg 6.6.5,Function composition evaluated at given input
+2,Alg 6.6.3,Rearrange a function in terms of a substitution variable
+HW 3.7 Advanced Function Composition,,
+Problem #,Bank #,Bank Title
+1,Alg 6.6.2,Sum of two functions evaluated at distinct inputs
+2,Alg 6.6.5,Function composition evaluated at given input
+HW 7.1 Systems of Equations,,
+Problem #,Bank #,Bank Title
+1,Alg 13.1.3,Alg 13.1.3 Find solution to 2x2 system (version 1)
+2,Alg 13.1.5,Alg 13.1.5 Find solution to 2x2 system (version 3)
+Quiz 10 Advanced Domain and Range,,
+Problem #,Bank #,Bank Title
+1,Alg 6.4.11,Domain of a square root function (version 5)
+2,Alg 6.4.5,"Domain of rational function, square root in denominator (version 4)"
+,,
+,,
+Week 8 Module 8,,
+,,
+,,
+Week 9 Module 9,,
+HW 5.3 Parabolas,,
+Problem #,Bank #,Bank Title
+1,Alg 19.1.1,"Given the graph of a parabola, write equation in vertex form (version 1)"
+2,Alg 9.8.3,"Find axis of symmetry given equation, a = 1"
+3,Alg 9.8.4,"Find axis of symmetry given equation, a not  = 1"
+4,Alg 9.8.5,"Find vertex given equation, a = 1"
+5,Alg 9.8.6,"Find vertex given equation, a not = 1"
+6,Alg 9.6.1,Convert parabola given in vertex form to general form
+7,Alg 9.6.2,Convert parabola in general to vertex form
+8,Alg 9.6.3,Determine vertex from equation in vertex form
+,,
+,,
+,,
+,,
+Week 10 Module 10,,
+HW 5.5 Advanced Root Form of a Parabola,,
+Problem #,Bank #,Bank Title
+1,Alg 9.8.8,"Find y-intercept of a parabola given roots, a = 1"
+2,Alg 9.6.4,"Given roots and a = 1, find coefficients b, c of general form equation"
+3,Alg 9.6.5,Compute factored form given vertex form
+4,Alg 9.6.6,Find vertex of a parabola given factored form
+HW 5.6 Maximum / Minimum of a Function,,
+Problem #,Bank #,Bank Title
+1,Alg 9.10.1,Find the maximum of a quadratic function
+2,Alg 9.10.2,Find the minimum of a quadratic function
+HW 5.7 Completing the Square,,
+Problem #,Bank #,Bank Title
+1,Alg 9.2.2,What is the constant k required to form a perfect square? (version 1)
+2,Alg 19.2.8,Complete the square to find center and radius of a circle
+HW 5.7 Advanced Completing the Square,,
+Problem #,Bank #,Bank Title
+1,Alg 9.2.2,What is the constant k required to form a perfect square? (version 1)
+2,Alg 9.6.2,Convert parabola in general to vertex form
+Quiz 7 Vertex Form of a Parabola,,
+Problem #,Bank #,Bank Title
+1,Alg 19.1.3,"Given the graph of a parabola, write equation in vertex form (version 2)"
+,,
+,,
+,,
+Week 10 Module 10,,
+HW 5.6 Advanced Optimization Using Parabolas,,
+Problem #,Bank #,Bank Title
+1,Alg 9.10.3,"Parabola optimization, ball thrown upward"
+2,Alg 9.10.4,"Parabola optimization, maximize profit"
+HW 5.9 Equation of a Circle,,
+Problem #,Bank #,Bank Title
+1,Alg 19.2.3,"Given the graph of a circle, determine h, k, r"
+2,Alg 19.2.2,"Given equation of a circle in standard form, find center and radius"
+,,
+,,
+Week 11 Module 11,,
+HW 6.1 Logarithms,,
+Problem #,Bank #,Bank Title
+select 3 from this pool,Alg 17.2.1,Evaluate base-10 logarithms
+,Alg 17.2.6,"Log base-10 of a fraction, powers of 10"
+,Alg 17.2.7,Log base-10 of 10^n
+,Alg 17.2.8,Simplify the sum of two logarithms using properties
+,Alg 17.2.13,Log base-10 of a decimal fraction
+,Alg 17.4.5,"Solve for x, given log_10 (x) = -m"
+Quiz 8 Negative and Fractional Exponents,,
+Problem #,Bank #,Bank Title
+2,Alg 17.1.2,Unsightly algebraic expression with several terms raised to the power 0
+5,Alg 17.1.5,"Numerical fraction raised to a rational exponent, 3/2"
+9,Alg 17.1.9,"Numerical fraction raised to a negative rational exponent, -1/3"
+,,
+,,
+Week 12 Module 12,,
+HW 6.3 Advanced Logarithms,,
+Problem #,Bank #,Bank Title
+1,Alg 17.2.9,Simplify a difference of logarithmic terms using properties
+2,Alg 17.2.10,Simplify a fraction times logarithmic term using properties (version 1)
+3,Alg 17.4.4,"Solve for x, given 10^x = a"
+4,Alg 17.2.3,Simplify using properties of logs to solve for x
+5,Alg 17.2.4,Evaluate log of a fraction with arbitrary base
+6,Alg 17.2.5,Equate logarithmic expressions to solve for x
+7,Alg 17.1.1,Unsightly rational expression raised to the power 0
+HW 6.4 Compounding Interest,,
+Problem #,Bank #,Bank Title
+1,Alg 17.10.2,"Solve for A given P,r,t"
+2,Alg 17.10.3,"Solve for t given A, P, r"
+3,Alg 17.10.4,"Solve for P given A, r, t"
+4,Alg 17.10.5,"Solve for r, given A, P, t"
+HW 6.5 Radioactive Decay,,
+Problem #,Bank #,Bank Title
+1,Alg 17.8.1,"Radioactive decay, determine final amount after t years"
+2,Alg 17.8.2,"Radioactive decay, determine half-life"
+3,Alg 17.8.3,"Radioactive decay, determine time to final amount"
+HW 6.6 Advanced Newton's Law of Cooling,,
+Problem #,Bank #,Bank Title
+1,Alg 17.9.1,"Newton's law of cooling, how long to reach given temp"
+,,
+,,
+Week 13 Module 13,,
+Quiz 9 Advanced Completing the Square,,
+Problem #,Bank #,Bank Title
+1,Alg 19.2.8,Simplify product with one term raised to negative exponent
+Quiz 10 Advanced Domain and Range,,
+Problem #,Bank #,Bank Title
+1,Alg 6.4.11,Domain of a square root function (version 5)
+2,Alg 6.4.5,"Domain of rational function, square root in denominator (version 4)"
+Quiz 11 Advanced Properties of Logs and Exponents,,
+Problem #,Bank #,Bank Title
+1,Alg 17.2.17,Laws of Exponents and Logarithms quiz
+Quiz 12 Advanced 2x2 System of Linear Equations,,
+Problem #,Bank #,Bank Title
+1,Alg 13.1.6,Find solution to 2x2 system (version 4)
