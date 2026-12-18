@@ -136,6 +136,7 @@
           <p id="course-desc"></p>
         </div>
       </div>
+      <p class="muted" id="course-meta"></p>
       <h3>Your course isn't listed?</h3>
       <p>Send your assignment list (assignment names and the problems each one uses) to the LEAP Instructional
         Design team at <a href="mailto:mae00002@umn.edu">mae00002@umn.edu</a>, and we'll add it here.</p>
@@ -469,10 +470,10 @@
       rows += `<tr><td>${esc(b.assignment)}</td><td>${esc(b.bank)}</td>
         <td>${b.choose ? `Pick <strong>${b.choose}</strong> at random from its ${b.questions}` : `Use all ${b.questions}`}</td></tr>`;
     }
-    $("start-body").innerHTML = `
-      <p class="muted">${esc(off.title)} · ${plural(off.assignments.length, "assignment")} ·
+    $("course-meta").innerHTML = `${esc(off.title)} · ${plural(off.assignments.length, "assignment")} ·
         <a href="#assignments/${encodeURIComponent(course)}" id="see-assignments">see every problem</a> ·
-        link to this page: <a href="${esc(pageLink)}">${esc(pageLink)}</a></p>
+        link to this page: <a href="${esc(pageLink)}">${esc(pageLink)}</a>`;
+    $("start-body").innerHTML = `
 
       <h2>1. Download your course</h2>
       <p>One file holds every problem this course's assignments use, sorted into LEAP question banks:
