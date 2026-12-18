@@ -11,6 +11,7 @@ rebuilt rather than edited:
   catalog/assignments/*.csv               one file per course offering: which
                                           questions each LEAP assignment uses
   catalog/notes.csv                       hand-kept notes, one row per problem
+  catalog/course-descriptions.csv         one description per course offering
 
 Output: docs/catalog.json, read by docs/index.html, and docs/leap/<offering>.json:
 each course offering's assignments as LEAP question banks, ready to import.
@@ -37,6 +38,7 @@ import leap_sync as ls  # noqa: E402
 CATALOG_DIR = os.path.join(dc.REPO_ROOT, "catalog")
 BANKS_PATH = os.path.join(CATALOG_DIR, "leap-banks.json")
 NOTES_PATH = os.path.join(CATALOG_DIR, "notes.csv")
+DESCRIPTIONS_PATH = os.path.join(CATALOG_DIR, "course-descriptions.csv")
 ASSIGNMENTS_DIR = os.path.join(CATALOG_DIR, "assignments")
 OUT_PATH = os.path.join(dc.REPO_ROOT, "docs", "catalog.json")
 LEAP_DIR = os.path.join(dc.REPO_ROOT, "docs", "leap")
@@ -284,6 +286,25 @@ def build_leap_exports(offerings, library, leap_titles):
             os.remove(os.path.join(LEAP_DIR, fn))
 
 
+def apply_descriptions(offerings):
+    """catalog/course-descriptions.csv (offering,description): keep what's written, add a row per new offering."""
+    rows = []
+    if os.path.exists(DESCRIPTIONS_PATH):
+        with open(DESCRIPTIONS_PATH, "r", encoding="utf-8-sig", newline="") as f:
+            rows = [{"offering": (r.get("offering") or "").strip(), "description": (r.get("description") or "").strip()}
+                    for r in csv.DictReader(f)]
+    known = {r["offering"] for r in rows}
+    new = [{"offering": k, "description": ""} for k in offerings if k not in known]
+    if new or not os.path.exists(DESCRIPTIONS_PATH):
+        with open(DESCRIPTIONS_PATH, "w", encoding="utf-8", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=["offering", "description"])
+            writer.writeheader()
+            writer.writerows(rows + new)
+    by_key = {r["offering"]: r["description"] for r in rows}
+    for k, o in offerings.items():
+        o["description"] = by_key.get(k, "")
+
+
 def read_notes():
     if not os.path.exists(NOTES_PATH):
         return []
@@ -335,6 +356,7 @@ def main():
 
     report = {}
     offerings = read_assignments(library, by_number, report)
+    apply_descriptions(offerings)
     used_in = collections.defaultdict(list)
     for offering, o in offerings.items():
         for a in o["assignments"]:

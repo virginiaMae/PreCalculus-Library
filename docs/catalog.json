@@ -1172,6 +1172,7 @@
      ]
     }
    ],
+   "description": "",
    "leap": {
     "file": "leap/MA1031-leap-banks.json",
     "banks": [
@@ -2967,6 +2968,7 @@
      ]
     }
    ],
+   "description": "",
    "leap": {
     "file": "leap/MA1051-leap-banks.json",
     "banks": [
@@ -5890,6 +5892,7 @@
      ]
     }
    ],
+   "description": "",
    "leap": {
     "file": "leap/MA1151-leap-banks.json",
     "banks": [
@@ -10008,6 +10011,7 @@
      ]
     }
    ],
+   "description": "",
    "leap": {
     "file": "leap/MA1155-leap-banks.json",
     "banks": [

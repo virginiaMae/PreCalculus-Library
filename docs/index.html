@@ -3,33 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PreCalculus Library Catalog</title>
+<title>LEAP Library Catalog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap">
 <style>
   :root {
-    --bg: #ffffff; --fg: #1d2330; --muted: #5b6474; --line: #dde1e8; --soft: #f4f6f9;
-    --accent: #1f5fae; --chip: #e8eef8; --warn: #8a4b00; --warn-bg: #fff3e0;
+    --bg: #ffffff; --fg: #222222; --muted: #5a5a5a; --line: #dcdad6; --soft: #f4f3f1;
+    --accent: #1d65a6; --chip: #e7eef6; --warn: #8a4b00; --warn-bg: #fff3e0;
+    --maroon: #7a0019; --gold: #ffcc33; --on-maroon: #ffffff;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #14171c; --fg: #e6e9ee; --muted: #a2aab7; --line: #2d333d; --soft: #1b1f26;
-      --accent: #7fb0f0; --chip: #23314a; --warn: #ffc47a; --warn-bg: #3a2a12;
+      --bg: #161616; --fg: #ececec; --muted: #ababab; --line: #333130; --soft: #1f1e1d;
+      --accent: #7fb3e6; --chip: #22303f; --warn: #ffc47a; --warn-bg: #3a2a12;
+      --maroon: #5c0013;
     }
   }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); }
-  header, main { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
-  header { padding-top: 24px; }
-  h1 { font-size: 1.6rem; margin: 0 0 4px; }
-  .meta { color: var(--muted); margin: 0 0 16px; }
+  body { margin: 0; font: 15px/1.5 "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); }
+  .wrap, main { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+  .masthead { background: var(--maroon); color: var(--on-maroon); }
+  .masthead .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
+  h1 { font-size: 1.7rem; font-weight: 600; margin: 0; letter-spacing: .01em; }
+  .subtitle { margin: 2px 0 0; color: var(--gold); font-size: .95rem; letter-spacing: .04em; font-variant: small-caps; }
+  .pagebar { background: var(--soft); border-bottom: 1px solid var(--line); }
+  .intro { font-size: .88rem; color: var(--muted); max-width: 900px; margin: 0; padding: 14px 0 4px; }
+  .meta { color: var(--muted); font-size: .85rem; margin: 4px 0 0; }
   a { color: var(--accent); }
-  [role=tablist] { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-top: 8px; }
-  [role=tab] { font: inherit; background: none; border: 1px solid transparent; border-bottom: none; padding: 8px 16px;
-    border-radius: 6px 6px 0 0; color: var(--muted); cursor: pointer; margin-bottom: -1px; }
-  [role=tab][aria-selected=true] { color: var(--fg); border-color: var(--line); background: var(--bg); font-weight: 600; }
+  [role=tablist] { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
+  [role=tab] { font: inherit; background: none; border: none; border-bottom: 3px solid transparent; padding: 8px 14px 7px;
+    color: var(--muted); cursor: pointer; margin-bottom: -1px; }
+  [role=tab]:hover { color: var(--fg); }
+  [role=tab][aria-selected=true] { color: var(--fg); border-bottom-color: var(--maroon); font-weight: 600; }
   .filters { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; padding: 16px 0 8px; }
   .filters label { display: flex; flex-direction: column; font-size: .85rem; color: var(--muted); gap: 4px; }
   .filters label.check { flex-direction: row; align-items: center; color: var(--fg); font-size: .95rem; }
-  input[type=search], select { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); }
+  input[type=search], select, textarea, input[type=text], input[type=email] { font: inherit; padding: 6px 8px; border: 1px solid #b9b6b1; border-radius: 4px; background: var(--bg); color: var(--fg); }
   input[type=search] { width: 280px; }
   .count { color: var(--muted); margin: 4px 0 12px; }
   table { width: 100%; border-collapse: collapse; }
@@ -51,45 +61,71 @@
   td.num:first-child { width: 4.5em; white-space: nowrap; }
   .about { max-width: 760px; }
   .about code { background: var(--soft); padding: 1px 4px; border-radius: 4px; }
-  footer { max-width: 1280px; margin: 32px auto; padding: 0 20px; color: var(--muted); font-size: .85rem; }
+  footer { max-width: 1280px; margin: 40px auto 0; padding: 16px 20px 32px; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); }
   .start { max-width: 860px; }
   .start h2 { font-size: 1.2rem; margin: 28px 0 8px; }
   .start ol.steps { padding-left: 22px; }
   .start ol.steps > li { margin: 10px 0; }
   .start .lead { font-size: 1.05rem; }
-  a.button { display: inline-block; background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600;
-    padding: 10px 18px; border-radius: 8px; margin: 6px 0; }
+  a.button { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600;
+    padding: 9px 18px; border-radius: 6px; margin: 6px 0; }
   a.button:focus-visible, a.button:hover { outline: 3px solid var(--chip); }
   .callout { background: var(--soft); border-left: 4px solid var(--accent); padding: 10px 14px; border-radius: 4px; margin: 12px 0; }
   figure.shot { margin: 8px 0 4px; }
   figure.shot img { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
   figure.shot figcaption { color: var(--muted); font-size: .85rem; }
-  .toggle { float: right; font-size: .9rem; color: var(--muted); margin-top: 6px; }
+  .toggle { font-size: .85rem; white-space: nowrap; }
+  .course-pick { display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: flex-start; }
+  .course-pick .filters { padding: 0; }
+  .course-desc { flex: 1 1 320px; border-left: 3px solid var(--line); padding-left: 16px; }
+  .course-desc h3 { font-size: .85rem; color: var(--muted); font-weight: 600; margin: 0 0 4px; }
+  .course-desc p { margin: 0; }
+  .start h3 { font-size: 1rem; margin: 20px 0 4px; }
   body:not(.maint) .maint { display: none; }
   .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
 </head>
 <body>
 <header>
-  <label class="toggle"><input type="checkbox" id="maint"> Show maintainer details</label>
-  <h1>PreCalculus Library Catalog</h1>
-  <p class="meta" id="meta">Loading…</p>
+  <div class="masthead"><div class="wrap">
+    <div>
+      <h1>LEAP Library Catalog</h1>
+      <p class="subtitle">University of Minnesota</p>
+    </div>
+    <label class="toggle"><input type="checkbox" id="maint"> Show maintainer details</label>
+  </div></div>
+  <div class="pagebar"><div class="wrap">
+  <p class="intro" id="intro">This repository hosts the LEAP course content at the University of Minnesota.
+    The LEAP software is proprietary, but the content itself is open source, dual-licensed (as on Doenet.org) under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> or
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>,
+    and was developed using DoenetML, the language developed by Professor Duane Nykamp for the educational website
+    <a href="https://www.doenet.org">Doenet.org</a>. This repository is actively maintained by staff at UMN and was
+    last updated on <span id="updated">…</span>.</p>
+  <p class="meta maint" id="meta">Loading…</p>
   <div role="tablist" aria-label="Views">
     <button role="tab" id="tab-start" aria-controls="view-start" aria-selected="true">Start here</button>
     <button role="tab" id="tab-assignments" aria-controls="view-assignments" aria-selected="false" tabindex="-1">Assignments</button>
     <button role="tab" id="tab-problems" aria-controls="view-problems" aria-selected="false" tabindex="-1">All problems</button>
     <button role="tab" id="tab-about" aria-controls="view-about" aria-selected="false" tabindex="-1">About</button>
   </div>
+  </div></div>
 </header>
 
 <main>
   <section role="tabpanel" id="view-start" aria-labelledby="tab-start">
     <div class="start">
-      <p class="lead">Ready-made homework and quizzes for LEAP, written in DoenetML and kept up to date by the
-        LEAP Instructional Design team. You don't need to know DoenetML or GitHub to use them.</p>
-      <div class="filters">
-        <label>Your course <select id="start-offering"></select></label>
+      <h2>Course Selection</h2>
+      <div class="course-pick">
+        <div class="filters"><label>LEAP Courses at UMN <select id="start-offering"></select></label></div>
+        <div class="course-desc" aria-live="polite">
+          <h3>Course Description</h3>
+          <p id="course-desc"></p>
+        </div>
       </div>
+      <h3>Your course isn't listed?</h3>
+      <p>Send your assignment list (assignment names and the problems each one uses) to the LEAP Instructional
+        Design team at <a href="mailto:mae00002@umn.edu">mae00002@umn.edu</a>, and we'll add it here.</p>
       <div id="start-body"></div>
     </div>
   </section>
@@ -176,6 +212,7 @@
   $("meta").textContent = `${live.length} problems · ${live.filter((p) => p.banks.length).length} in LEAP banks · ` +
     `${live.filter((p) => p.usedIn.length).length} used in ${offerings.length} course offering${offerings.length === 1 ? "" : "s"} · ` +
     `built ${data.built}`;
+  $("updated").textContent = new Date(data.built + "T12:00:00").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
   $("footer").textContent = `LEAP bank snapshot: ${data.leapSnapshot || "none"}.`;
 
   for (const c of data.courses) $("course").add(new Option(c, c));
@@ -345,6 +382,7 @@
     const off = data.offerings[course];
     if (!off) { $("start-body").innerHTML = `<p class="muted">No courses yet.</p>`; return; }
     const L = off.leap, banks = L.banks;
+    $("course-desc").innerHTML = off.description ? esc(off.description) : `<span class="muted">No description yet.</span>`;
     const fixed = banks.filter((b) => !b.choose).length, pools = banks.length - fixed;
     const pageLink = location.href.split("#")[0] + "#" + encodeURIComponent(course);
     let rows = "", group = null;
@@ -402,11 +440,7 @@
 
       <h2>Try a problem first</h2>
       <p>Open the <a href="#assignments/${encodeURIComponent(course)}" id="see-assignments-2">Assignments</a> tab and
-        click <strong>Preview</strong> next to any problem to try it on doenet.org, no sign-in needed.</p>
-
-      <h2>Your course isn't listed?</h2>
-      <p>Send your assignment list (assignment names and the problems each one uses) to the LEAP Instructional
-        Design team at <a href="mailto:mae00002@umn.edu">mae00002@umn.edu</a>, and we'll add it here.</p>`;
+        click <strong>Preview</strong> next to any problem to try it on doenet.org, no sign-in needed.</p>`;
     for (const id of ["see-assignments", "see-assignments-2"]) {
       $(id).addEventListener("click", (e) => { e.preventDefault(); select($("tab-assignments")); $("tab-assignments").focus(); });
     }
