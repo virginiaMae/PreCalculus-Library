@@ -294,6 +294,8 @@
   const tabs = [...document.querySelectorAll("[role=tab]")];
   let course = offerings[0] || "";
   let picked = "";  // problem chosen on the Contribute tab
+  let pickedFrom = "";  // the assignment its Report link was clicked in, if any
+  let courseChosen = false;  // whether the visitor picked a course (vs. the default first one)
   const setHash = (tab) => {
     const name = tab.id.slice(4);
     const extra = (name === "start" || name === "assignments") && course ? "/" + course
@@ -320,13 +322,14 @@
     const [name, off] = decodeURIComponent(location.hash.slice(1)).split("/");
     if (offerings.includes(name)) course = name;
     else if (offerings.includes(off)) course = off;
+    courseChosen = offerings.includes(name) || offerings.includes(off);
     if (name === "contribute" && byId[off]) picked = off;
     $("start-offering").value = $("offering").value = course;
     select(tabs.find((t) => t.id.slice(4) === name) || tabs[0]);
   }
 
-  const links = (p) => `<a href="${esc(p.doenet)}" target="_blank" rel="noopener">Preview<span class="visually-hidden"> ${esc(p.code)} (opens in a new tab)</span></a>` +
-    `<a class="report" href="#contribute/${esc(p.id)}" data-id="${esc(p.id)}">Report<span class="visually-hidden"> a problem with ${esc(p.code)}</span></a>` +
+  const links = (p, assignment = "") => `<a href="${esc(p.doenet)}" target="_blank" rel="noopener">Preview<span class="visually-hidden"> ${esc(p.code)} (opens in a new tab)</span></a>` +
+    `<a class="report" href="#contribute/${esc(p.id)}" data-id="${esc(p.id)}" data-assignment="${esc(assignment)}">Report<span class="visually-hidden"> a problem with ${esc(p.code)}</span></a>` +
     `<a class="maint" href="${esc(p.source)}">Source</a>`;
 
   // ---- maintainer details ----
@@ -402,19 +405,19 @@
     return p ? `<span class="code">${esc(p.code)}</span> ${esc(p.title)}`
       : `${esc(item.code)} <span class="flag">not in the library</span>`;
   };
-  const linkCell = (item) => {
+  const linkCell = (item, a) => {
     const p = byId[item.id];
-    return p ? links(p) : "";
+    return p ? links(p, a ? a.assignment : "") : "";
   };
   const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 
-  function slotRows(slot) {
+  function slotRows(slot, a) {
     const random = slot.choose < slot.pool.length || slot.section;
     if (!random) {
-      return slot.pool.map((item) => `<tr><td class="num">${esc(slot.label)}</td><td>${problemCell(item)}</td><td class="links">${linkCell(item)}</td></tr>`).join("");
+      return slot.pool.map((item) => `<tr><td class="num">${esc(slot.label)}</td><td>${problemCell(item)}</td><td class="links">${linkCell(item, a)}</td></tr>`).join("");
     }
     const from = slot.section ? `all of ${esc(slot.section)} (${slot.pool.length})` : `${slot.pool.length} problems`;
-    const list = slot.pool.map((item) => `<li>${problemCell(item)} <span class="links">${linkCell(item)}</span></li>`).join("");
+    const list = slot.pool.map((item) => `<li>${problemCell(item)} <span class="links">${linkCell(item, a)}</span></li>`).join("");
     return `<tr><td class="num">${esc(slot.label)}</td><td colspan="2">
       <span class="flag">random</span> ${plural(slot.choose, "problem")} chosen from ${from}
       <details><summary>Show the pool</summary><ul class="pool">${list || "<li class=muted>empty</li>"}</ul></details></td></tr>`;
@@ -433,12 +436,13 @@
       const count = a.slots.reduce((n, s) => n + s.choose, 0);
       html += `<h3 class="assignment">${esc(a.assignment)} <span class="muted">(${plural(count, "problem")})</span></h3>
         <table><thead><tr><th scope="col" class="num">#</th><th scope="col">Problem</th><th scope="col">Links</th></tr></thead>
-        <tbody>${a.slots.map(slotRows).join("")}</tbody></table>`;
+        <tbody>${a.slots.map((sl) => slotRows(sl, a)).join("")}</tbody></table>`;
     }
     $("assignments").innerHTML = html;
   }
   function setCourse(o) {
     course = $("offering").value = $("start-offering").value = o;
+    courseChosen = true;
     renderAssignments();
     renderStart();
     setHash(tabs.find((t) => t.getAttribute("aria-selected") === "true"));
@@ -524,7 +528,7 @@
   const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdPKWgaPMXwjL86TNYhYgxFWbClxDXTwmYV4jXFF2B1zNERCQ/viewform";
   // To fill these in automatically: in the form editor choose "Get pre-filled link", type anything in the
   // Course, Assignment and Question number fields, copy the link, and put each field's "entry.NNNNNNN" here.
-  const FORM_ENTRY = { course: "", assignment: "", question: "" };
+  const FORM_ENTRY = { course: "entry.886010753", assignment: "entry.1463925834", question: "entry.366112597" };
   const pickLabel = (p) => `${p.code} ${p.title}`;
   const byLabel = {};
   $("problem-list").innerHTML = live.filter((p) => p.code).map((p) => {
@@ -535,14 +539,20 @@
 
   function renderContribute() {
     const p = byId[picked];
-    // The course and assignment are filled in only when the problem's use is unambiguous.
-    const uses = p ? p.usedIn.filter((u) => !course || u.offering === course) : [];
-    const offs = [...new Set((uses.length ? uses : p ? p.usedIn : []).map((u) => u.offering))];
-    const fill = p ? {
-      question: pickLabel(p),
-      course: offs.length === 1 ? offs[0] : "",
-      assignment: uses.length === 1 ? uses[0].assignment : "",
-    } : {};
+    // Course and assignment: from where Report was clicked (an assignment in the chosen course), else the
+    // chosen course if the problem is used there, else whatever is unambiguous. Left blank otherwise.
+    let fillCourse = "", fillAssignment = "";
+    if (p) {
+      const inCourse = p.usedIn.filter((u) => u.offering === course);
+      const offs = [...new Set(p.usedIn.map((u) => u.offering))];
+      if (pickedFrom && inCourse.some((u) => u.assignment === pickedFrom)) [fillCourse, fillAssignment] = [course, pickedFrom];
+      else if (courseChosen && inCourse.length) [fillCourse, fillAssignment] = [course, inCourse.length === 1 ? inCourse[0].assignment : ""];
+      else if (offs.length === 1) {
+        fillCourse = offs[0];
+        if (p.usedIn.length === 1) fillAssignment = p.usedIn[0].assignment;
+      }
+    }
+    const fill = p ? { question: pickLabel(p), course: fillCourse, assignment: fillAssignment } : {};
     const params = Object.entries(fill).filter(([k, v]) => v && FORM_ENTRY[k])
       .map(([k, v]) => `${FORM_ENTRY[k]}=${encodeURIComponent(v)}`);
     const form = FORM_URL + (params.length ? "?usp=pp_url&" + params.join("&") : "");
@@ -553,7 +563,7 @@
       edit.removeAttribute("aria-disabled");
       $("picked").innerHTML = `Chosen: <span class="code">${esc(p.code)}</span> ${esc(p.title)} · ` +
         `<a href="${esc(p.doenet)}" target="_blank" rel="noopener">Preview</a>` +
-        (FORM_ENTRY.question ? "" : ` · <span class="muted">put “${esc(p.code)}” in the form's Question number</span>`);
+        (fillCourse ? ` · <span class="muted">the form will open with ${esc(fillCourse)}${fillAssignment ? " · " + esc(fillAssignment) : ""} filled in</span>` : "");
     } else {
       edit.removeAttribute("href");
       edit.setAttribute("aria-disabled", "true");
@@ -562,13 +572,14 @@
   }
   $("problem-pick").addEventListener("input", (e) => {
     const id = byLabel[e.target.value.trim()];
-    if (id || !e.target.value.trim()) { picked = id || ""; renderContribute(); setHash($("tab-contribute")); }
+    if (id || !e.target.value.trim()) { picked = id || ""; pickedFrom = ""; renderContribute(); setHash($("tab-contribute")); }
   });
   document.addEventListener("click", (e) => {
     const a = e.target.closest("a.report");
     if (!a) return;
     e.preventDefault();
     picked = a.dataset.id;
+    pickedFrom = a.dataset.assignment || "";
     $("problem-pick").value = pickLabel(byId[picked]);
     renderContribute();
     select($("tab-contribute"));
