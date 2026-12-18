@@ -135,9 +135,13 @@ python3 scripts/leap_sync.py "../LEAP/All Banks 10-22-2026.json" --write   # wri
 
 ## Problem catalog
 
-<https://virginiamae.github.io/PreCalculus-Library/> lists every problem
-with its doenet.org and source links, its LEAP banks, the course assignments
-that use it, and hand-kept notes. GitHub Pages serves it from `docs/`, and
+<https://virginiamae.github.io/PreCalculus-Library/> is the starting point for
+instructors. Its "Start here" tab gives each course offering a LEAP file to
+download (one bank per assignment) and import steps; link straight to a course
+with `#<offering>`, e.g. `…/PreCalculus-Library/#MA1155`. It also lists every
+problem with a doenet.org preview, the course assignments that use it, and
+hand-kept notes; "Show maintainer details" adds source links, versions and
+LEAP banks. GitHub Pages serves it from `docs/`, and
 `scripts/build_catalog.py` regenerates it; never edit `docs/` by hand. Its
 inputs are in `catalog/` (see `catalog/README.md`). To update it:
 

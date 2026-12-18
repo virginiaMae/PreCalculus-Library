@@ -12,7 +12,8 @@ rebuilt rather than edited:
                                           questions each LEAP assignment uses
   catalog/notes.csv                       hand-kept notes, one row per problem
 
-Output: docs/catalog.json, read by docs/index.html.
+Output: docs/catalog.json, read by docs/index.html, and docs/leap/<offering>.json:
+each course offering's assignments as LEAP question banks, ready to import.
 
 Usage:
   python3 scripts/build_catalog.py
@@ -38,6 +39,11 @@ BANKS_PATH = os.path.join(CATALOG_DIR, "leap-banks.json")
 NOTES_PATH = os.path.join(CATALOG_DIR, "notes.csv")
 ASSIGNMENTS_DIR = os.path.join(CATALOG_DIR, "assignments")
 OUT_PATH = os.path.join(dc.REPO_ROOT, "docs", "catalog.json")
+LEAP_DIR = os.path.join(dc.REPO_ROOT, "docs", "leap")
+DEFAULT_POINTS = "1.00"
+# LEAP picks a variant number from this list; DoenetML wraps a number past the
+# problem's real count back into range, so a long list is always safe.
+DEFAULT_VARIANTS = 100
 
 GITHUB_BLOB = "https://github.com/virginiaMae/PreCalculus-Library/blob/main/"
 DOENET_VIEW = "https://www.doenet.org/activityViewer/"
@@ -51,7 +57,7 @@ def natural_key(text):
 
 def clean_title(name, number):
     """'Alg_1.1.3_Apply_the_..._v7' -> 'Apply the ...'"""
-    title = name.replace("_", " ")
+    title = name if " " in name else name.replace("_", " ")  # only file-style names use _ for spaces
     m = ls.NUMBER_RE.match(name)
     if m:
         title = title[m.end():]
@@ -104,12 +110,16 @@ def read_offering(path, library, by_number, report):
         Select 5,Alg 10.5.1,...                  <- random slot: pool starts here
         ,Alg 10.5.2,...                          <-   ...and continues on rows with no Problem #
         Select 4,Alg 17.2,                       <- random slot drawing from a whole section
+
+    An optional "Points" column (found by its header) sets a problem's points;
+    on a "Select N" row it is the default for the whole pool.
     """
     fn = os.path.basename(path)
     with open(path, "r", encoding="utf-8-sig", newline="") as f:
         rows = [[(c or "").strip() for c in r] + ["", "", ""] for r in csv.reader(f)]
     title, group, assignments = "", "", []
     current = slot = None
+    points_col = None
     problem = lambda line, wanted: report.setdefault("Problem not in the library", []).append(f"{fn} line {line}: {wanted}")
 
     for i, cells in enumerate(rows):
@@ -117,8 +127,9 @@ def read_offering(path, library, by_number, report):
         if not any(cells):
             continue
         nxt = next((r for r in rows[i + 1:] if any(r)), [""])
-        if cells[0].lower().startswith("problem"):
-            continue  # header row
+        if cells[0].lower().startswith("problem"):  # header row
+            points_col = next((j for j, c in enumerate(cells) if c.lower() == "points"), None)
+            continue
         if is_heading(cells) and not SELECT_RE.search(cells[0]) and not cells[0].isdigit():
             if nxt[0].lower().startswith("problem"):
                 current = {"group": group, "assignment": cells[0], "slots": []}
@@ -134,12 +145,21 @@ def read_offering(path, library, by_number, report):
             continue
 
         label, code, given = cells[0], cells[1], cells[2]
+        points = None
+        raw = cells[points_col] if points_col is not None and points_col < len(cells) else ""
+        if raw:
+            try:
+                points = f"{float(raw):.2f}"
+            except ValueError:
+                report.setdefault("Points that aren't a number", []).append(f"{fn} line {line}: {raw}")
         pick = SELECT_RE.search(label) or SELECT_RE.search(code)
         number = ls.problem_number(code)
         sec = None if number else SECTION_RE.search(code)
         if pick or sec:  # a random slot: N problems drawn from a pool
             n = int(pick.group(1)) if pick else 1
             slot = {"label": label if SELECT_RE.search(label) or not pick else f"Select {n}", "choose": n, "pool": []}
+            if points:
+                slot["points"] = points
             current["slots"].append(slot)
             if sec and not sec.group(1):
                 report.setdefault("Section needs Alg/Trig/Prob in front", []).append(
@@ -152,6 +172,9 @@ def read_offering(path, library, by_number, report):
                     report.setdefault("Section not in the library", []).append(f"{fn} line {line}: {prefix} {sec.group(2)}")
                 slot["section"] = f"{prefix} {sec.group(2)}"
                 slot["pool"] += [{"id": pid, "code": library[pid]["number"]} for pid in ids]
+                for item in slot["pool"]:
+                    if points:
+                        item["points"] = points
             elif not number:
                 report.setdefault("Random slot with nothing to draw from", []).append(f"{fn} line {line}: {code or label}")
             if not number:
@@ -172,6 +195,8 @@ def read_offering(path, library, by_number, report):
             report.setdefault("Title doesn't match the library (check the number)", []).append(
                 f"{fn} line {line}: {code} '{given}' vs '{clean_title(library[pid]['name'], number)}'")
         entry = {"id": pid, "code": code}
+        if points or (slot is not None and slot.get("points")):
+            entry["points"] = points or slot["points"]
         if slot is not None:
             slot["pool"].append(entry)
         else:
@@ -187,6 +212,76 @@ def read_assignments(library, by_number, report):
             if fn.lower().endswith(".csv"):
                 offerings[fn[:-4]] = read_offering(os.path.join(ASSIGNMENTS_DIR, fn), library, by_number, report)
     return offerings
+
+
+def is_random(slot):
+    return slot["choose"] < len(slot["pool"]) or bool(slot.get("section"))
+
+
+def leap_question(item, library, leap_titles):
+    """One library problem as a LEAP bank question."""
+    p = library[item["id"]]
+    code = p["number"] + ("-LA" if p["la"] else "")
+    cap = p["variant_cap"] or DEFAULT_VARIANTS
+    return {
+        "label": f"{code} {clean_title(leap_titles.get(item['id'], p['name']), p['number'])}",
+        "points": item.get("points") or DEFAULT_POINTS,
+        "variant_indexes": json.dumps(list(range(1, cap + 1)), separators=(",", ":")),
+        "content": p["body"].lstrip("\n"),
+    }
+
+
+STAMP_RE = re.compile(r" \(\d\d-\d\d-\d{4}\)$")
+
+
+def build_leap_exports(offerings, library, leap_titles):
+    """Write docs/leap/<offering>.json: one LEAP bank per assignment, plus one per
+    random slot (its pool), labeled with the course and build date so a later
+    import is easy to tell apart. Adds a summary to each offering as "leap"."""
+    stamp = datetime.date.today().strftime("%m-%d-%Y")
+    os.makedirs(LEAP_DIR, exist_ok=True)
+    written = set()
+    for key, o in offerings.items():
+        banks, summary, seen = [], [], set()
+
+        def add(label, assignment, group, items, choose):
+            questions = [leap_question(i, library, leap_titles) for i in items if i["id"] in library]
+            if not questions:
+                return
+            n, unique = 2, label
+            while unique in seen:
+                unique, n = f"{label} ({n})", n + 1
+            seen.add(unique)
+            banks.append({"label": f"{unique} ({stamp})", "questions": questions})
+            summary.append({"bank": banks[-1]["label"], "assignment": assignment, "group": group,
+                            "questions": len(questions), "choose": choose})
+
+        for a in o["assignments"]:
+            base = f"{key} - {a['assignment']}"
+            fixed = [i for s in a["slots"] if not is_random(s) for i in s["pool"]]
+            pools = [s for s in a["slots"] if is_random(s)]
+            add(base, a["assignment"], a["group"], fixed, None)
+            for k, s in enumerate(pools, 1):
+                tag = f"random pool {k}" if len(pools) > 1 else "random pool"
+                add(f"{base} - {tag} (choose {s['choose']})", a["assignment"], a["group"], s["pool"], s["choose"])
+
+        fn = f"{key}-leap-banks.json"
+        path = os.path.join(LEAP_DIR, fn)
+        # Keep the old file, and its date, unless the banks really changed.
+        old = ls.load_json(path, None)
+        if old is not None and [dict(b, label=STAMP_RE.sub("", b["label"])) for b in old] == \
+                [dict(b, label=STAMP_RE.sub("", b["label"])) for b in banks]:
+            for b, s in zip(old, summary):
+                s["bank"] = b["label"]
+        else:
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(ls.dump_like_leap(banks) + "\n")
+        written.add(fn)
+        missing = sum(1 for a in o["assignments"] for s in a["slots"] for i in s["pool"] if i["id"] not in library)
+        o["leap"] = {"file": "leap/" + fn, "banks": summary, "missing": missing}
+    for fn in os.listdir(LEAP_DIR):  # an offering whose CSV was removed
+        if fn.endswith(".json") and fn not in written:
+            os.remove(os.path.join(LEAP_DIR, fn))
 
 
 def read_notes():
@@ -263,6 +358,7 @@ def main():
     notes_by_id = {n["id"]: n for n in notes}
 
     leap_titles = {e["id"]: label for label, e in leap_map.items() if e.get("id")}
+    build_leap_exports(offerings, library, leap_titles)
     problems = []
     for pid, p in library.items():
         parts = p["path"].split("/")
@@ -308,6 +404,8 @@ def main():
     print(f"Wrote docs/catalog.json: {len(live)} problems (+{len(problems) - len(live)} drafts), "
           f"{sum(1 for p in live if p['banks'])} in LEAP banks, "
           f"{sum(1 for p in live if p['usedIn'])} used in {len(offerings)} course offering(s)")
+    print(f"Wrote docs/leap/: {sum(len(o['leap']['banks']) for o in offerings.values())} LEAP banks "
+          f"for {len(offerings)} course offering(s)")
     if added:
         print(f"catalog/notes.csv: added {added} rows for new problems")
     for heading, lines in report.items():

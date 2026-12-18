@@ -1171,7 +1171,195 @@
       }
      ]
     }
-   ]
+   ],
+   "leap": {
+    "file": "leap/MA1031-leap-banks.json",
+    "banks": [
+     {
+      "bank": "MA1031 - HW 2.2 Sequences (12-18-2026)",
+      "assignment": "HW 2.2 Sequences",
+      "group": "Week 1 Module 1: Intro to Course and Recursions",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 2.3 Arithmetic Sequences (12-18-2026)",
+      "assignment": "HW 2.3 Arithmetic Sequences",
+      "group": "Week 2 Module 2: Sequences",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 1.8 Laws of Exponents (12-18-2026)",
+      "assignment": "HW 1.8 Laws of Exponents",
+      "group": "Week 2 Module 2: Sequences",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 2.4 Geometric Sequences (12-18-2026)",
+      "assignment": "HW 2.4 Geometric Sequences",
+      "group": "Week 2 Module 2: Sequences",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - Quiz 1 Linear Growth (12-18-2026)",
+      "assignment": "Quiz 1 Linear Growth",
+      "group": "Week 2 Module 2: Sequences",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 1.3 Reducing Fractions (12-18-2026)",
+      "assignment": "HW 1.3 Reducing Fractions",
+      "group": "Week 3 Module 3: Polynomials and Fractions",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 1.5 Adding Fractions - random pool (choose 5) (12-18-2026)",
+      "assignment": "HW 1.5 Adding Fractions",
+      "group": "Week 3 Module 3: Polynomials and Fractions",
+      "questions": 10,
+      "choose": 5
+     },
+     {
+      "bank": "MA1031 - Quiz 2 Exponential Growth (12-18-2026)",
+      "assignment": "Quiz 2 Exponential Growth",
+      "group": "Week 3 Module 3: Polynomials and Fractions",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - Quiz 3 Polynomials and Fractions (12-18-2026)",
+      "assignment": "Quiz 3 Polynomials and Fractions",
+      "group": "Week 4 Module 4: Discretely Compounded Interest",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 6.4 Compounding Interest (12-18-2026)",
+      "assignment": "HW 6.4 Compounding Interest",
+      "group": "Week 5 Module 5: Continuously Compounding Interest",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW P1.5 Permutations / Combinations (12-18-2026)",
+      "assignment": "HW P1.5 Permutations / Combinations",
+      "group": "Week 7 Module 7: Counting Techniques",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - Quiz 4 Permutations / Combinations (12-18-2026)",
+      "assignment": "Quiz 4 Permutations / Combinations",
+      "group": "Week 7 Module 7: Counting Techniques",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW P2.6 Probability (12-18-2026)",
+      "assignment": "HW P2.6 Probability",
+      "group": "Week 9 Module 9: Probability I",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - Quiz 5 Expected Value and Binomial Probabilities (12-18-2026)",
+      "assignment": "Quiz 5 Expected Value and Binomial Probabilities",
+      "group": "Week 9 Module 9: Probability I",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW P2.8 Bell Curve and Bayes' Rule (12-18-2026)",
+      "assignment": "HW P2.8 Bell Curve and Bayes' Rule",
+      "group": "Week 10 Module 10: Probability II",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - Quiz 6 General Probability (12-18-2026)",
+      "assignment": "Quiz 6 General Probability",
+      "group": "Week 10 Module 10: Probability II",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 4.1 Solving Equations (12-18-2026)",
+      "assignment": "HW 4.1 Solving Equations",
+      "group": "Week 12 Module 12: Slope and Equations of Lines",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 4.2 Rates of Change (12-18-2026)",
+      "assignment": "HW 4.2 Rates of Change",
+      "group": "Week 12 Module 12: Slope and Equations of Lines",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 4.10 Equations of Lines (12-18-2026)",
+      "assignment": "HW 4.10 Equations of Lines",
+      "group": "Week 12 Module 12: Slope and Equations of Lines",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - Quiz 7 Equations of Lines (12-18-2026)",
+      "assignment": "Quiz 7 Equations of Lines",
+      "group": "Week 12 Module 12: Slope and Equations of Lines",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 7.1 Systems of Equations (12-18-2026)",
+      "assignment": "HW 7.1 Systems of Equations",
+      "group": "Week 13 Module 13: Systems of Equations",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - Quiz 8 Intersections of Lines (12-18-2026)",
+      "assignment": "Quiz 8 Intersections of Lines",
+      "group": "Week 13 Module 13: Systems of Equations",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 6.1 The Logarithm Function (12-18-2026)",
+      "assignment": "HW 6.1 The Logarithm Function",
+      "group": "Extra Assignments for Online Section",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 6.1 The Logarithm Function - random pool (choose 4) (12-18-2026)",
+      "assignment": "HW 6.1 The Logarithm Function",
+      "group": "Extra Assignments for Online Section",
+      "questions": 17,
+      "choose": 4
+     },
+     {
+      "bank": "MA1031 - HW 6.5 Radioactive Decay (12-18-2026)",
+      "assignment": "HW 6.5 Radioactive Decay",
+      "group": "Extra Assignments for Online Section",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1031 - HW 6.6 Newton's Law of Cooling (12-18-2026)",
+      "assignment": "HW 6.6 Newton's Law of Cooling",
+      "group": "Extra Assignments for Online Section",
+      "questions": 5,
+      "choose": null
+     }
+    ],
+    "missing": 0
+   }
   },
   "MA1051": {
    "title": "MA 1051 Assignments",
@@ -2778,7 +2966,328 @@
       }
      ]
     }
-   ]
+   ],
+   "leap": {
+    "file": "leap/MA1051-leap-banks.json",
+    "banks": [
+     {
+      "bank": "MA1051 - HW 1.10 The Distance Formula (12-18-2026)",
+      "assignment": "HW 1.10 The Distance Formula",
+      "group": "Week 1 Module 1",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 1.2 Factoring (12-18-2026)",
+      "assignment": "HW 1.2 Factoring",
+      "group": "Week 1 Module 1",
+      "questions": 14,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 2.2 Sequences (12-18-2026)",
+      "assignment": "HW 2.2 Sequences",
+      "group": "Week 1 Module 1",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 4.1 Solving Equations (12-18-2026)",
+      "assignment": "HW 4.1 Solving Equations",
+      "group": "Week 1 Module 1",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 2.3 Arithmetic Sequences (12-18-2026)",
+      "assignment": "HW 2.3 Arithmetic Sequences",
+      "group": "Week 2 Module 2",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 2.4 Advanced Geometric Sequences (12-18-2026)",
+      "assignment": "HW 2.4 Advanced Geometric Sequences",
+      "group": "Week 2 Module 2",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 1.8 Advanced Laws of Exponents - random pool (choose 2) (12-18-2026)",
+      "assignment": "HW 1.8 Advanced Laws of Exponents",
+      "group": "Week 2 Module 2",
+      "questions": 6,
+      "choose": 2
+     },
+     {
+      "bank": "MA1051 - HW 4.2 Rates of Change (12-18-2026)",
+      "assignment": "HW 4.2 Rates of Change",
+      "group": "Week 2 Module 2",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 1 Rates of Change (12-18-2026)",
+      "assignment": "Quiz 1 Rates of Change",
+      "group": "Week 2 Module 2",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 2a Factoring (12-18-2026)",
+      "assignment": "Quiz 2a Factoring",
+      "group": "Week 2 Module 2",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 2b Factoring (12-18-2026)",
+      "assignment": "Quiz 2b Factoring",
+      "group": "Week 2 Module 2",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 2c Factoring (12-18-2026)",
+      "assignment": "Quiz 2c Factoring",
+      "group": "Week 2 Module 2",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 2d Factoring (12-18-2026)",
+      "assignment": "Quiz 2d Factoring",
+      "group": "Week 2 Module 2",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 4.10 Equations of Lines (12-18-2026)",
+      "assignment": "HW 4.10 Equations of Lines",
+      "group": "Week 3 Module 3",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 3 Solving Linear Equations (12-18-2026)",
+      "assignment": "Quiz 3 Solving Linear Equations",
+      "group": "Week 3 Module 3",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 4.8 Parallel and Perpendicular Lines (12-18-2026)",
+      "assignment": "HW 4.8 Parallel and Perpendicular Lines",
+      "group": "Week 4 Module 4",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 1.3 Reducing Fractions - random pool (choose 2) (12-18-2026)",
+      "assignment": "HW 1.3 Reducing Fractions",
+      "group": "Week 4 Module 4",
+      "questions": 5,
+      "choose": 2
+     },
+     {
+      "bank": "MA1051 - Quiz 4 Slope-Intercept Form (12-18-2026)",
+      "assignment": "Quiz 4 Slope-Intercept Form",
+      "group": "Week 4 Module 4",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 1.5 Adding Fractions - random pool (choose 4) (12-18-2026)",
+      "assignment": "HW 1.5 Adding Fractions",
+      "group": "Week 5 Module 5",
+      "questions": 10,
+      "choose": 4
+     },
+     {
+      "bank": "MA1051 - HW 3.4 Advanced Inverse Functions (12-18-2026)",
+      "assignment": "HW 3.4 Advanced Inverse Functions",
+      "group": "Week 6 Module 6",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 5 Reducing Fractions (12-18-2026)",
+      "assignment": "Quiz 5 Reducing Fractions",
+      "group": "Week 6 Module 6",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 6 Adding Fractions (12-18-2026)",
+      "assignment": "Quiz 6 Adding Fractions",
+      "group": "Week 6 Module 6",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 3.3 Advanced Domain and Range (12-18-2026)",
+      "assignment": "HW 3.3 Advanced Domain and Range",
+      "group": "Week 7 Module 7",
+      "questions": 9,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 3.7 Function Composition (12-18-2026)",
+      "assignment": "HW 3.7 Function Composition",
+      "group": "Week 7 Module 7",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 3.7 Advanced Function Composition (12-18-2026)",
+      "assignment": "HW 3.7 Advanced Function Composition",
+      "group": "Week 7 Module 7",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 7.1 Systems of Equations (12-18-2026)",
+      "assignment": "HW 7.1 Systems of Equations",
+      "group": "Week 7 Module 7",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 10 Advanced Domain and Range (12-18-2026)",
+      "assignment": "Quiz 10 Advanced Domain and Range",
+      "group": "Week 7 Module 7",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 5.3 Parabolas (12-18-2026)",
+      "assignment": "HW 5.3 Parabolas",
+      "group": "Week 9 Module 9",
+      "questions": 8,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 5.5 Advanced Root Form of a Parabola (12-18-2026)",
+      "assignment": "HW 5.5 Advanced Root Form of a Parabola",
+      "group": "Week 10 Module 10",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 5.6 Maximum / Minimum of a Function (12-18-2026)",
+      "assignment": "HW 5.6 Maximum / Minimum of a Function",
+      "group": "Week 10 Module 10",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 5.7 Completing the Square (12-18-2026)",
+      "assignment": "HW 5.7 Completing the Square",
+      "group": "Week 10 Module 10",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 5.7 Advanced Completing the Square (12-18-2026)",
+      "assignment": "HW 5.7 Advanced Completing the Square",
+      "group": "Week 10 Module 10",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 7 Vertex Form of a Parabola (12-18-2026)",
+      "assignment": "Quiz 7 Vertex Form of a Parabola",
+      "group": "Week 10 Module 10",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 5.6 Advanced Optimization Using Parabolas (12-18-2026)",
+      "assignment": "HW 5.6 Advanced Optimization Using Parabolas",
+      "group": "Week 10 Module 10",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 5.9 Equation of a Circle (12-18-2026)",
+      "assignment": "HW 5.9 Equation of a Circle",
+      "group": "Week 10 Module 10",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 6.1 Logarithms - random pool (choose 3) (12-18-2026)",
+      "assignment": "HW 6.1 Logarithms",
+      "group": "Week 11 Module 11",
+      "questions": 6,
+      "choose": 3
+     },
+     {
+      "bank": "MA1051 - Quiz 8 Negative and Fractional Exponents (12-18-2026)",
+      "assignment": "Quiz 8 Negative and Fractional Exponents",
+      "group": "Week 11 Module 11",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 6.3 Advanced Logarithms (12-18-2026)",
+      "assignment": "HW 6.3 Advanced Logarithms",
+      "group": "Week 12 Module 12",
+      "questions": 7,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 6.4 Compounding Interest (12-18-2026)",
+      "assignment": "HW 6.4 Compounding Interest",
+      "group": "Week 12 Module 12",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 6.5 Radioactive Decay (12-18-2026)",
+      "assignment": "HW 6.5 Radioactive Decay",
+      "group": "Week 12 Module 12",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - HW 6.6 Advanced Newton's Law of Cooling (12-18-2026)",
+      "assignment": "HW 6.6 Advanced Newton's Law of Cooling",
+      "group": "Week 12 Module 12",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 9 Advanced Completing the Square (12-18-2026)",
+      "assignment": "Quiz 9 Advanced Completing the Square",
+      "group": "Week 13 Module 13",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 10 Advanced Domain and Range (2) (12-18-2026)",
+      "assignment": "Quiz 10 Advanced Domain and Range",
+      "group": "Week 13 Module 13",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 11 Advanced Properties of Logs and Exponents (12-18-2026)",
+      "assignment": "Quiz 11 Advanced Properties of Logs and Exponents",
+      "group": "Week 13 Module 13",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1051 - Quiz 12 Advanced 2x2 System of Linear Equations (12-18-2026)",
+      "assignment": "Quiz 12 Advanced 2x2 System of Linear Equations",
+      "group": "Week 13 Module 13",
+      "questions": 1,
+      "choose": null
+     }
+    ],
+    "missing": 0
+   }
   },
   "MA1151": {
    "title": "MA 1151 Assignments",
@@ -5380,7 +5889,398 @@
       }
      ]
     }
-   ]
+   ],
+   "leap": {
+    "file": "leap/MA1151-leap-banks.json",
+    "banks": [
+     {
+      "bank": "MA1151 - HW 1.1 Solving Right Triangles - random pool (choose 4) (12-18-2026)",
+      "assignment": "HW 1.1 Solving Right Triangles",
+      "group": "Week 1 Module 1",
+      "questions": 9,
+      "choose": 4
+     },
+     {
+      "bank": "MA1151 - Quiz 1 Solving Right Triangles (12-18-2026)",
+      "assignment": "Quiz 1 Solving Right Triangles",
+      "group": "Week 1 Module 1",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 1.5A Large and Negative Angles (12-18-2026)",
+      "assignment": "HW 1.5A Large and Negative Angles",
+      "group": "Week 2 Module 2",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 1.5B Large and Negative Angles (12-18-2026)",
+      "assignment": "HW 1.5B Large and Negative Angles",
+      "group": "Week 2 Module 2",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 1.6A Find Sin or Cos (12-18-2026)",
+      "assignment": "HW 1.6A Find Sin or Cos",
+      "group": "Week 2 Module 2",
+      "questions": 8,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 1.6B Find Sin or Cos (12-18-2026)",
+      "assignment": "HW 1.6B Find Sin or Cos",
+      "group": "Week 2 Module 2",
+      "questions": 8,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 1.7 Given one Ratio, Find Remaining Ratios - random pool 1 (choose 2) (12-18-2026)",
+      "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+      "group": "Week 2 Module 2",
+      "questions": 4,
+      "choose": 2
+     },
+     {
+      "bank": "MA1151 - HW 1.7 Given one Ratio, Find Remaining Ratios - random pool 2 (choose 2) (12-18-2026)",
+      "assignment": "HW 1.7 Given one Ratio, Find Remaining Ratios",
+      "group": "Week 2 Module 2",
+      "questions": 8,
+      "choose": 2
+     },
+     {
+      "bank": "MA1151 - HW 1.7B Given one Ratio, Find Remaining Ratios (12-18-2026)",
+      "assignment": "HW 1.7B Given one Ratio, Find Remaining Ratios",
+      "group": "Week 2 Module 2",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - Quiz 2  Unit Circle Memorization (12-18-2026)",
+      "assignment": "Quiz 2  Unit Circle Memorization",
+      "group": "Week 2 Module 2",
+      "questions": 10,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 2.2 Amplitude and Vertical Shift (12-18-2026)",
+      "assignment": "HW 2.2 Amplitude and Vertical Shift",
+      "group": "Week 3 Module 3",
+      "questions": 6,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 2.3A Wavelength (12-18-2026)",
+      "assignment": "HW 2.3A Wavelength",
+      "group": "Week 3 Module 3",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 2.3B Wavelength (12-18-2026)",
+      "assignment": "HW 2.3B Wavelength",
+      "group": "Week 3 Module 3",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 2.5 Phase Shift (12-18-2026)",
+      "assignment": "HW 2.5 Phase Shift",
+      "group": "Week 3 Module 3",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - Quiz 3 Trig Functions and Large Angles (12-18-2026)",
+      "assignment": "Quiz 3 Trig Functions and Large Angles",
+      "group": "Week 3 Module 3",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.1A Arcsin and Arccos (12-18-2026)",
+      "assignment": "HW 3.1A Arcsin and Arccos",
+      "group": "Week 4 Module 4",
+      "questions": 8,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.1B Arcsin and Arccos (12-18-2026)",
+      "assignment": "HW 3.1B Arcsin and Arccos",
+      "group": "Week 4 Module 4",
+      "questions": 8,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.2A Values of Tan (12-18-2026)",
+      "assignment": "HW 3.2A Values of Tan",
+      "group": "Week 4 Module 4",
+      "questions": 7,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.2B Values of Arctan (12-18-2026)",
+      "assignment": "HW 3.2B Values of Arctan",
+      "group": "Week 4 Module 4",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.3 Domain and Range (12-18-2026)",
+      "assignment": "HW 3.3 Domain and Range",
+      "group": "Week 4 Module 4",
+      "questions": 10,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.4 Trig Function of Inverse Function (12-18-2026)",
+      "assignment": "HW 3.4 Trig Function of Inverse Function",
+      "group": "Week 5 Module 5",
+      "questions": 6,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.5A Angle Sum Formulas - random pool (choose 4) (12-18-2026)",
+      "assignment": "HW 3.5A Angle Sum Formulas",
+      "group": "Week 5 Module 5",
+      "questions": 8,
+      "choose": 4
+     },
+     {
+      "bank": "MA1151 - HW 3.5B Angle Sum Formulas (12-18-2026)",
+      "assignment": "HW 3.5B Angle Sum Formulas",
+      "group": "Week 5 Module 5",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.6A Trig Function of Inverse Function (12-18-2026)",
+      "assignment": "HW 3.6A Trig Function of Inverse Function",
+      "group": "Week 6 Module 6",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.6B Trig Function of Inverse Function (12-18-2026)",
+      "assignment": "HW 3.6B Trig Function of Inverse Function",
+      "group": "Week 6 Module 6",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.7A Double Angles and Half Angles (12-18-2026)",
+      "assignment": "HW 3.7A Double Angles and Half Angles",
+      "group": "Week 6 Module 6",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.7A Double Angles and Half Angles - random pool (choose 5) (12-18-2026)",
+      "assignment": "HW 3.7A Double Angles and Half Angles",
+      "group": "Week 6 Module 6",
+      "questions": 13,
+      "choose": 5
+     },
+     {
+      "bank": "MA1151 - HW 3.7B Half Angles (12-18-2026)",
+      "assignment": "HW 3.7B Half Angles",
+      "group": "Week 6 Module 6",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - Quiz 5 Angle Formulas (12-18-2026)",
+      "assignment": "Quiz 5 Angle Formulas",
+      "group": "Week 6 Module 6",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.8 Solving Trig Equations with Argument Theta (12-18-2026)",
+      "assignment": "HW 3.8 Solving Trig Equations with Argument Theta",
+      "group": "Week 7 Module 7",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 3.9 Solving Trig Equations with Argument nTheta (12-18-2026)",
+      "assignment": "HW 3.9 Solving Trig Equations with Argument nTheta",
+      "group": "Week 7 Module 7",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 4.1 Solving AAS and ASA Triangles (12-18-2026)",
+      "assignment": "HW 4.1 Solving AAS and ASA Triangles",
+      "group": "Week 9 Module 9",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 4.2 Solving SAS and SSS Triangles (12-18-2026)",
+      "assignment": "HW 4.2 Solving SAS and SSS Triangles",
+      "group": "Week 9 Module 9",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 4.3 SSA Triangles (12-18-2026)",
+      "assignment": "HW 4.3 SSA Triangles",
+      "group": "Week 9 Module 9",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 4.3 SSA Triangles - random pool (choose 2) (12-18-2026)",
+      "assignment": "HW 4.3 SSA Triangles",
+      "group": "Week 9 Module 9",
+      "questions": 4,
+      "choose": 2
+     },
+     {
+      "bank": "MA1151 - HW 4.4 Area of Triangles (12-18-2026)",
+      "assignment": "HW 4.4 Area of Triangles",
+      "group": "Week 10 Module 10",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - Quiz 6 Solving Non-Right Triangles (12-18-2026)",
+      "assignment": "Quiz 6 Solving Non-Right Triangles",
+      "group": "Week 10 Module 10",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 5.1 Convert Coordinates (12-18-2026)",
+      "assignment": "HW 5.1 Convert Coordinates",
+      "group": "Week 11 Module 11",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 5.3 Vector Operations (12-18-2026)",
+      "assignment": "HW 5.3 Vector Operations",
+      "group": "Week 11 Module 11",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 5.4 Add Vectors in Polar Coordinates (12-18-2026)",
+      "assignment": "HW 5.4 Add Vectors in Polar Coordinates",
+      "group": "Week 11 Module 11",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - Quiz 7 Add Vectors (12-18-2026)",
+      "assignment": "Quiz 7 Add Vectors",
+      "group": "Week 11 Module 11",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 6.1 Equations of Circles (12-18-2026)",
+      "assignment": "HW 6.1 Equations of Circles",
+      "group": "Week 12 Module 12",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 6.2 Equations of Ellipses (12-18-2026)",
+      "assignment": "HW 6.2 Equations of Ellipses",
+      "group": "Week 12 Module 12",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 6.3 Equations of Parabolas (12-18-2026)",
+      "assignment": "HW 6.3 Equations of Parabolas",
+      "group": "Week 12 Module 12",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 6.4 Equations of Hyperbolas (12-18-2026)",
+      "assignment": "HW 6.4 Equations of Hyperbolas",
+      "group": "Week 12 Module 12",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 6.5 Completing the Square (12-18-2026)",
+      "assignment": "HW 6.5 Completing the Square",
+      "group": "Week 12 Module 12",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - Quiz 8 Conic Sections (12-18-2026)",
+      "assignment": "Quiz 8 Conic Sections",
+      "group": "Week 12 Module 12",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 7.1 2x2 Systems of Equations (12-18-2026)",
+      "assignment": "HW 7.1 2x2 Systems of Equations",
+      "group": "Week 13 Module 13",
+      "questions": 7,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 7.2 Solving 3x3 Systems (12-18-2026)",
+      "assignment": "HW 7.2 Solving 3x3 Systems",
+      "group": "Week 13 Module 13",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 7.3 Nonlinear Systems (12-18-2026)",
+      "assignment": "HW 7.3 Nonlinear Systems",
+      "group": "Week 13 Module 13",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 8.1 Sequence Formulas (12-18-2026)",
+      "assignment": "HW 8.1 Sequence Formulas",
+      "group": "Week 15 Module 15",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 8.2 Sigma Notation (12-18-2026)",
+      "assignment": "HW 8.2 Sigma Notation",
+      "group": "Week 15 Module 15",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 8.3 Arithmetic Sequences and Series (12-18-2026)",
+      "assignment": "HW 8.3 Arithmetic Sequences and Series",
+      "group": "Week 15 Module 15",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 8.4 Geometric Series (12-18-2026)",
+      "assignment": "HW 8.4 Geometric Series",
+      "group": "Week 15 Module 15",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1151 - HW 8.5 Binomial Theorem (12-18-2026)",
+      "assignment": "HW 8.5 Binomial Theorem",
+      "group": "Week 15 Module 15",
+      "questions": 4,
+      "choose": null
+     }
+    ],
+    "missing": 0
+   }
   },
   "MA1155": {
    "title": "MA 1155 Assignments",
@@ -9107,7 +10007,594 @@
       }
      ]
     }
-   ]
+   ],
+   "leap": {
+    "file": "leap/MA1155-leap-banks.json",
+    "banks": [
+     {
+      "bank": "MA1155 - Trig 1.1 Solving Right Triangles - random pool (choose 4) (12-18-2026)",
+      "assignment": "Trig 1.1 Solving Right Triangles",
+      "group": "Week 1 Module 1",
+      "questions": 9,
+      "choose": 4
+     },
+     {
+      "bank": "MA1155 - Quiz 1 Solving Right Triangles (12-18-2026)",
+      "assignment": "Quiz 1 Solving Right Triangles",
+      "group": "Week 1 Module 1",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 2.2 Sequences (12-18-2026)",
+      "assignment": "Alg 2.2 Sequences",
+      "group": "Week 2 Module 2",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 2.3 Arithmetic Sequences (12-18-2026)",
+      "assignment": "Alg 2.3 Arithmetic Sequences",
+      "group": "Week 2 Module 2",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 4.2 Rates of Change (12-18-2026)",
+      "assignment": "Alg 4.2 Rates of Change",
+      "group": "Week 2 Module 2",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 2.4 Geometric Sequences (12-18-2026)",
+      "assignment": "Alg 2.4 Geometric Sequences",
+      "group": "Week 2 Module 2",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 2 Rates of Change (12-18-2026)",
+      "assignment": "Quiz 2 Rates of Change",
+      "group": "Week 2 Module 2",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 3 Unit Circle Memorization (12-18-2026)",
+      "assignment": "Quiz 3 Unit Circle Memorization",
+      "group": "Week 2 Module 2",
+      "questions": 10,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 1.2 Factoring (12-18-2026)",
+      "assignment": "Alg 1.2 Factoring",
+      "group": "Week 3 Module 3",
+      "questions": 14,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 3.3 Domain and Range (12-18-2026)",
+      "assignment": "Alg 3.3 Domain and Range",
+      "group": "Week 3 Module 3",
+      "questions": 9,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 3.7 Function Composition (12-18-2026)",
+      "assignment": "Alg 3.7 Function Composition",
+      "group": "Week 3 Module 3",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 4a Factoring (12-18-2026)",
+      "assignment": "Quiz 4a Factoring",
+      "group": "Week 3 Module 3",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 4b Factoring (12-18-2026)",
+      "assignment": "Quiz 4b Factoring",
+      "group": "Week 3 Module 3",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 4c Factoring (12-18-2026)",
+      "assignment": "Quiz 4c Factoring",
+      "group": "Week 3 Module 3",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 4d Factoring (12-18-2026)",
+      "assignment": "Quiz 4d Factoring",
+      "group": "Week 3 Module 3",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 3.4 Inverse Functions (12-18-2026)",
+      "assignment": "Alg 3.4 Inverse Functions",
+      "group": "Week 3 Module 3",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 1.6A Find Sin or Cos (12-18-2026)",
+      "assignment": "Trig 1.6A Find Sin or Cos",
+      "group": "Week 4 Module 4",
+      "questions": 8,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 1.6B Find Sin or Cos (12-18-2026)",
+      "assignment": "Trig 1.6B Find Sin or Cos",
+      "group": "Week 4 Module 4",
+      "questions": 8,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 1.5A Large and Negative Angles (12-18-2026)",
+      "assignment": "Trig 1.5A Large and Negative Angles",
+      "group": "Week 4 Module 4",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 1.5B Large and Negative Angles (12-18-2026)",
+      "assignment": "Trig 1.5B Large and Negative Angles",
+      "group": "Week 4 Module 4",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 5 Trig Functions and Large Angles (12-18-2026)",
+      "assignment": "Quiz 5 Trig Functions and Large Angles",
+      "group": "Week 4 Module 4",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 2.2 Amplitude and Vertical Shift (12-18-2026)",
+      "assignment": "Trig 2.2 Amplitude and Vertical Shift",
+      "group": "Week 5 Module 5",
+      "questions": 6,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 2.3A Wavelength (12-18-2026)",
+      "assignment": "Trig 2.3A Wavelength",
+      "group": "Week 5 Module 5",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 2.3B Wavelength (12-18-2026)",
+      "assignment": "Trig 2.3B Wavelength",
+      "group": "Week 5 Module 5",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 2.5 Phase Shift (12-18-2026)",
+      "assignment": "Trig 2.5 Phase Shift",
+      "group": "Week 5 Module 5",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 3.3 Domain and Range (12-18-2026)",
+      "assignment": "Trig 3.3 Domain and Range",
+      "group": "Week 5 Module 5",
+      "questions": 10,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 6 Graphs of Wave Functions (12-18-2026)",
+      "assignment": "Quiz 6 Graphs of Wave Functions",
+      "group": "Week 5 Module 5",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 3.1A Arcsin and Arccos (12-18-2026)",
+      "assignment": "Trig 3.1A Arcsin and Arccos",
+      "group": "Week 6 Module 6",
+      "questions": 8,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 3.1B Arcsin and Arccos (12-18-2026)",
+      "assignment": "Trig 3.1B Arcsin and Arccos",
+      "group": "Week 6 Module 6",
+      "questions": 8,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 3.2A Values of Tan (12-18-2026)",
+      "assignment": "Trig 3.2A Values of Tan",
+      "group": "Week 6 Module 6",
+      "questions": 7,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 3.2B Values of Arctan (12-18-2026)",
+      "assignment": "Trig 3.2B Values of Arctan",
+      "group": "Week 6 Module 6",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 4.10 Equations of Lines (12-18-2026)",
+      "assignment": "Alg 4.10 Equations of Lines",
+      "group": "Week 6 Module 6",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 4.8 Parallel and Perpendicular Lines (12-18-2026)",
+      "assignment": "Alg 4.8 Parallel and Perpendicular Lines",
+      "group": "Week 6 Module 6",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 7.1 Systems of Equations (12-18-2026)",
+      "assignment": "Alg 7.1 Systems of Equations",
+      "group": "Week 6 Module 6",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 7.2 Solving 3x3 Systems (12-18-2026)",
+      "assignment": "Trig 7.2 Solving 3x3 Systems",
+      "group": "Week 6 Module 6",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 7 Slope-Intercept Form (12-18-2026)",
+      "assignment": "Quiz 7 Slope-Intercept Form",
+      "group": "Week 6 Module 6",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 4.1 Solving Equations (12-18-2026)",
+      "assignment": "Alg 4.1 Solving Equations",
+      "group": "Week 6 Module 6",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 1.7A Given one Ratio, Find Remaining Ratios - random pool 1 (choose 2) (12-18-2026)",
+      "assignment": "Trig 1.7A Given one Ratio, Find Remaining Ratios",
+      "group": "Week 6 Module 6",
+      "questions": 4,
+      "choose": 2
+     },
+     {
+      "bank": "MA1155 - Trig 1.7A Given one Ratio, Find Remaining Ratios - random pool 2 (choose 2) (12-18-2026)",
+      "assignment": "Trig 1.7A Given one Ratio, Find Remaining Ratios",
+      "group": "Week 6 Module 6",
+      "questions": 8,
+      "choose": 2
+     },
+     {
+      "bank": "MA1155 - Trig 1.7B Given one Ratio, Find Remaining Ratios (12-18-2026)",
+      "assignment": "Trig 1.7B Given one Ratio, Find Remaining Ratios",
+      "group": "Week 6 Module 6",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 8 Inverse Trig Functions (12-18-2026)",
+      "assignment": "Quiz 8 Inverse Trig Functions",
+      "group": "Week 6 Module 6",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 4.1 Solving AAS and ASA Triangles (12-18-2026)",
+      "assignment": "Trig 4.1 Solving AAS and ASA Triangles",
+      "group": "Week 7 Module 7",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 4.2 Solving SAS and SSS Triangles (12-18-2026)",
+      "assignment": "Trig 4.2 Solving SAS and SSS Triangles",
+      "group": "Week 7 Module 7",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 4.4 Area of AAS, ASA, SAS, SSS Triangles (12-18-2026)",
+      "assignment": "Trig 4.4 Area of AAS, ASA, SAS, SSS Triangles",
+      "group": "Week 7 Module 7",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 3.5A Angle Sum Formulas - random pool (choose 4) (12-18-2026)",
+      "assignment": "Trig 3.5A Angle Sum Formulas",
+      "group": "Week 7 Module 7",
+      "questions": 8,
+      "choose": 4
+     },
+     {
+      "bank": "MA1155 - Trig 3.5B Angle Sum Formulas (12-18-2026)",
+      "assignment": "Trig 3.5B Angle Sum Formulas",
+      "group": "Week 7 Module 7",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 3.6 Trig Function of Inverse Function (12-18-2026)",
+      "assignment": "Trig 3.6 Trig Function of Inverse Function",
+      "group": "Week 7 Module 7",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 3.6 Trig Function of Inverse Function - random pool (choose 1) (12-18-2026)",
+      "assignment": "Trig 3.6 Trig Function of Inverse Function",
+      "group": "Week 7 Module 7",
+      "questions": 2,
+      "choose": 1
+     },
+     {
+      "bank": "MA1155 - Trig 3.7A Double Angles and Half Angles (12-18-2026)",
+      "assignment": "Trig 3.7A Double Angles and Half Angles",
+      "group": "Week 7 Module 7",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 3.7A Double Angles and Half Angles - random pool (choose 5) (12-18-2026)",
+      "assignment": "Trig 3.7A Double Angles and Half Angles",
+      "group": "Week 7 Module 7",
+      "questions": 13,
+      "choose": 5
+     },
+     {
+      "bank": "MA1155 - Trig 3.7B Half Angles (12-18-2026)",
+      "assignment": "Trig 3.7B Half Angles",
+      "group": "Week 7 Module 7",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 10 Solving Non-Right Triangles (12-18-2026)",
+      "assignment": "Quiz 10 Solving Non-Right Triangles",
+      "group": "Week 7 Module 7",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 5.1 Convert Coordinates (12-18-2026)",
+      "assignment": "Trig 5.1 Convert Coordinates",
+      "group": "Week 8 Module 8",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 5.3 Vector Operations (12-18-2026)",
+      "assignment": "Trig 5.3 Vector Operations",
+      "group": "Week 9 Module 9",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 5.4 Add Vectors in Polar Coordinates (12-18-2026)",
+      "assignment": "Trig 5.4 Add Vectors in Polar Coordinates",
+      "group": "Week 9 Module 9",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 5.7 Completing the Square (12-18-2026)",
+      "assignment": "Alg 5.7 Completing the Square",
+      "group": "Week 9 Module 9",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 5.3 Parabolas (12-18-2026)",
+      "assignment": "Alg 5.3 Parabolas",
+      "group": "Week 9 Module 9",
+      "questions": 8,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 5.5 Root Form of a Parabola (12-18-2026)",
+      "assignment": "Alg 5.5 Root Form of a Parabola",
+      "group": "Week 9 Module 9",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 11 Add Vectors (12-18-2026)",
+      "assignment": "Quiz 11 Add Vectors",
+      "group": "Week 9 Module 9",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 6.1 Equations of Circles (12-18-2026)",
+      "assignment": "Trig 6.1 Equations of Circles",
+      "group": "Week 10 Module 10",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 6.2 Equations of Ellipses (12-18-2026)",
+      "assignment": "Trig 6.2 Equations of Ellipses",
+      "group": "Week 10 Module 10",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 6.3 Equations of Parabolas (12-18-2026)",
+      "assignment": "Trig 6.3 Equations of Parabolas",
+      "group": "Week 10 Module 10",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 12 Completing the Square (12-18-2026)",
+      "assignment": "Quiz 12 Completing the Square",
+      "group": "Week 10 Module 10",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Quiz 13 Conic Sections (12-18-2026)",
+      "assignment": "Quiz 13 Conic Sections",
+      "group": "Week 10 Module 10",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 6.1 Logarithms - random pool (choose 3) (12-18-2026)",
+      "assignment": "Alg 6.1 Logarithms",
+      "group": "Week 11 Module 11",
+      "questions": 6,
+      "choose": 3
+     },
+     {
+      "bank": "MA1155 - Alg 6.3 Logarithms (12-18-2026)",
+      "assignment": "Alg 6.3 Logarithms",
+      "group": "Week 11 Module 11",
+      "questions": 7,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - HW 6.4 Compounding Interest (12-18-2026)",
+      "assignment": "HW 6.4 Compounding Interest",
+      "group": "Week 12 Module 12",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - HW 6.5 Radioactive Decay (12-18-2026)",
+      "assignment": "HW 6.5 Radioactive Decay",
+      "group": "Week 12 Module 12",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 8.1 Sequence Formulas (12-18-2026)",
+      "assignment": "Trig 8.1 Sequence Formulas",
+      "group": "Week 13 Module 13",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 8.2 Sigma Notation (12-18-2026)",
+      "assignment": "Trig 8.2 Sigma Notation",
+      "group": "Week 13 Module 13",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 8.3 Arithmetic Sequences and Series (12-18-2026)",
+      "assignment": "Trig 8.3 Arithmetic Sequences and Series",
+      "group": "Week 13 Module 13",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 2.4 Geometric Sequences (2) (12-18-2026)",
+      "assignment": "Alg 2.4 Geometric Sequences",
+      "group": "Week 13 Module 13",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - HW 8.4 Geometric Series (12-18-2026)",
+      "assignment": "HW 8.4 Geometric Series",
+      "group": "Week 13 Module 13",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Alg 6.6 Advanced Newton's Law of Cooling (12-18-2026)",
+      "assignment": "Alg 6.6 Advanced Newton's Law of Cooling",
+      "group": "Advanced Assignments",
+      "questions": 1,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 3.8 Advanced Solving Trig Equations with Argument Theta (12-18-2026)",
+      "assignment": "Trig 3.8 Advanced Solving Trig Equations with Argument Theta",
+      "group": "Advanced Assignments",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 3.9 Advanced Solving Trig Equations with Argument nTheta (12-18-2026)",
+      "assignment": "Trig 3.9 Advanced Solving Trig Equations with Argument nTheta",
+      "group": "Advanced Assignments",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 4.3 Advanced SSA Triangles (12-18-2026)",
+      "assignment": "Trig 4.3 Advanced SSA Triangles",
+      "group": "Advanced Assignments",
+      "questions": 5,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 4.4 Advanced Area of SSA Triangles (12-18-2026)",
+      "assignment": "Trig 4.4 Advanced Area of SSA Triangles",
+      "group": "Advanced Assignments",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 6.4 Advanced Equations of Hyperbolas (12-18-2026)",
+      "assignment": "Trig 6.4 Advanced Equations of Hyperbolas",
+      "group": "Advanced Assignments",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 6.6 Advanced Parametric Equations (12-18-2026)",
+      "assignment": "Trig 6.6 Advanced Parametric Equations",
+      "group": "Advanced Assignments",
+      "questions": 2,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 7.3 Advanced Nonlinear Systems (12-18-2026)",
+      "assignment": "Trig 7.3 Advanced Nonlinear Systems",
+      "group": "Advanced Assignments",
+      "questions": 3,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig 8.5 Advanced Binomial Theorem (12-18-2026)",
+      "assignment": "Trig 8.5 Advanced Binomial Theorem",
+      "group": "Advanced Assignments",
+      "questions": 4,
+      "choose": null
+     },
+     {
+      "bank": "MA1155 - Trig X.1 Advanced Linear Speed and Angular Speed (12-18-2026)",
+      "assignment": "Trig X.1 Advanced Linear Speed and Angular Speed",
+      "group": "Advanced Assignments",
+      "questions": 4,
+      "choose": null
+     }
+    ],
+    "missing": 0
+   }
   }
  },
  "problems": [
@@ -14233,7 +15720,7 @@
   {
    "id": "mKF1aQGCNV381st9UpTpkX",
    "code": "Alg 17.2.14",
-   "title": "Simplify an expression of the form log x (x^a)",
+   "title": "Simplify an expression of the form log_x (x^a)",
    "course": "Algebra",
    "chapter": "Ch. 17 Exponential and logarithmic expressions and functions",
    "section": "Alg 17.2 - Exp & log fns _ Properties of logarithms",
@@ -14260,7 +15747,7 @@
   {
    "id": "8zNnKCYTNHteggsqonaJhH",
    "code": "Alg 17.2.15",
-   "title": "Simplify log a (nth root of a)",
+   "title": "Simplify log_a (nth root of a)",
    "course": "Algebra",
    "chapter": "Ch. 17 Exponential and logarithmic expressions and functions",
    "section": "Alg 17.2 - Exp & log fns _ Properties of logarithms",
@@ -14287,7 +15774,7 @@
   {
    "id": "74vuGkqLk51sg28KsXagvB",
    "code": "Alg 17.2.16",
-   "title": "Simplify log a(a raised to a rational exponent)",
+   "title": "Simplify log_a(a raised to a rational exponent)",
    "course": "Algebra",
    "chapter": "Ch. 17 Exponential and logarithmic expressions and functions",
    "section": "Alg 17.2 - Exp & log fns _ Properties of logarithms",
@@ -14346,7 +15833,7 @@
   {
    "id": "u12ukqrkzFhWnZaQ7je6ZB",
    "code": "Alg 17.4.1",
-   "title": "Find log a(1)",
+   "title": "Find log_a(1)",
    "course": "Algebra",
    "chapter": "Ch. 17 Exponential and logarithmic expressions and functions",
    "section": "Alg 17.4 - Exp & log fns _ Exponential and logarithmic equations",
@@ -14420,7 +15907,7 @@
   {
    "id": "uAcQWeiKUZNpfq1mD1jvVB",
    "code": "Alg 17.4.5",
-   "title": "Solve for x, given log 10 (x) = -m",
+   "title": "Solve for x, given log_10 (x) = -m",
    "course": "Algebra",
    "chapter": "Ch. 17 Exponential and logarithmic expressions and functions",
    "section": "Alg 17.4 - Exp & log fns _ Exponential and logarithmic equations",
@@ -14900,7 +16387,7 @@
   {
    "id": "cuva2wQFkyY57Xb77a8zTg",
    "code": "Alg 18.1.1",
-   "title": "Given recursive formula for a sequence find a n (version 1)",
+   "title": "Given recursive formula for a sequence find a_n (version 1)",
    "course": "Algebra",
    "chapter": "Ch. 18 Sequences and Series",
    "section": "Alg 18.1 - Sequences & series _ Notation",
@@ -14936,7 +16423,7 @@
   {
    "id": "gMiwEfBqrFadez9wcb8w4K",
    "code": "Alg 18.1.1-LA",
-   "title": "Given recursive formula for a sequence find a n (version 1)",
+   "title": "Given recursive formula for a sequence find a_n (version 1)",
    "course": "Algebra",
    "chapter": "Ch. 18 Sequences and Series",
    "section": "Alg 18.1 - Sequences & series _ Notation",
@@ -14956,7 +16443,7 @@
   {
    "id": "b6KXuvDNie6bEnVpbVT9jM",
    "code": "Alg 18.1.3",
-   "title": "Given recursive formula for a sequence find a n (version 2)",
+   "title": "Given recursive formula for a sequence find a_n (version 2)",
    "course": "Algebra",
    "chapter": "Ch. 18 Sequences and Series",
    "section": "Alg 18.1 - Sequences & series _ Notation",
@@ -14992,7 +16479,7 @@
   {
    "id": "x7TMchidsypdFdhWgANCYZ",
    "code": "Alg 18.1.3-LA",
-   "title": "Given recursive formula for a sequence find a n (version 2)",
+   "title": "Given recursive formula for a sequence find a_n (version 2)",
    "course": "Algebra",
    "chapter": "Ch. 18 Sequences and Series",
    "section": "Alg 18.1 - Sequences & series _ Notation",
@@ -15012,7 +16499,7 @@
   {
    "id": "hJJhEjLZG6mtP7jetthKw2",
    "code": "Alg 18.1.4",
-   "title": "Given explicit formula for a sequence find a n",
+   "title": "Given explicit formula for a sequence find a_n",
    "course": "Algebra",
    "chapter": "Ch. 18 Sequences and Series",
    "section": "Alg 18.1 - Sequences & series _ Notation",
@@ -15058,7 +16545,7 @@
   {
    "id": "7uo8jAF38K1WepFBe4agxg",
    "code": "Alg 18.1.4-LA",
-   "title": "Given explicit formula for a sequence find a n",
+   "title": "Given explicit formula for a sequence find a_n",
    "course": "Algebra",
    "chapter": "Ch. 18 Sequences and Series",
    "section": "Alg 18.1 - Sequences & series _ Notation",
@@ -15078,7 +16565,7 @@
   {
    "id": "aJ1cChbzRnqVzwD2ST8AZP",
    "code": "Alg 18.1.5",
-   "title": "Given explicit formula for an exponential sequence find a n",
+   "title": "Given explicit formula for an exponential sequence find a_n",
    "course": "Algebra",
    "chapter": "Ch. 18 Sequences and Series",
    "section": "Alg 18.1 - Sequences & series _ Notation",
@@ -15179,7 +16666,7 @@
   {
    "id": "xjxESfcrE9VkZpojN4SYQH",
    "code": "Alg 18.2.2",
-   "title": "Given 2 points of arithmetic sequence; find d - explicit formula - and a n - xjxESf",
+   "title": "Given 2 points of arithmetic sequence; find d - explicit formula - and a_n - xjxESf",
    "course": "Algebra",
    "chapter": "Ch. 18 Sequences and Series",
    "section": "Alg 18.2 - Sequences & series _ Arithmetic",
@@ -15197,7 +16684,7 @@
   {
    "id": "aFp7jQBAiF3qiQsW2sUXm6",
    "code": "Alg 18.2.2",
-   "title": "Given 2 points of arithmetic sequence; find d, explicit formula, and a n",
+   "title": "Given 2 points of arithmetic sequence; find d, explicit formula, and a_n",
    "course": "Algebra",
    "chapter": "Ch. 18 Sequences and Series",
    "section": "Alg 18.2 - Sequences & series _ Arithmetic",
@@ -15278,7 +16765,7 @@
   {
    "id": "7cBdTGJBmHAaf78ccEVu2X",
    "code": "Alg 18.2.6",
-   "title": "Given two terms in an arithmetic sequence compute a n",
+   "title": "Given two terms in an arithmetic sequence compute a_n",
    "course": "Algebra",
    "chapter": "Ch. 18 Sequences and Series",
    "section": "Alg 18.2 - Sequences & series _ Arithmetic",
@@ -22682,7 +24169,7 @@
   {
    "id": "qosrZgp2zugc6pftc4wQAV",
    "code": "",
-   "title": "Unfinished! Trig 2.10.14 Find A, B, D given sinusoidal graph with either sine or cosine allowed; A   0",
+   "title": "Unfinished! Trig 2.10.14 Find A, B, D given sinusoidal graph with either sine or cosine allowed; A _ 0",
    "course": "Trigonometry",
    "chapter": "Ch. 2 Trigonometric Functions",
    "section": "Trig 2.10 - Trig fns _ Graphs of sinusoidal waves",

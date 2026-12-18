@@ -31,6 +31,27 @@ Problem #,Bank #,Bank Title
   title to catch a mistyped number.
 - Empty lines are ignored.
 
+### Points (optional)
+
+Add a `Points` column to the header row to set a problem's points in the
+LEAP download; problems without a value get 1. On a `Select N` row it is the
+points for every problem in that pool.
+
+```
+Problem #,Bank #,Bank Title,Points
+1,Alg 18.1.1,Given recursive formula ...,2
+Select 3,Alg 10.5.1,,1.5
+```
+
+### The LEAP download
+
+Each CSV also becomes `docs/leap/<offering>-leap-banks.json`, the file behind
+the page's "Download for LEAP" button: one bank per assignment (its fixed
+problems, in order) and one bank per random pool, each labeled
+`<offering> - <assignment> (...) (MM-DD-YYYY)`. The date only changes when the
+course's banks change, so a rebuild with nothing new leaves the file alone.
+Problems that aren't in the library are left out.
+
 ### Random problems
 
 When LEAP picks problems at random, put `Select N` in the `Problem #`
