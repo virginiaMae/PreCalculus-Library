@@ -1,0 +1,176 @@
+<!-- Doenet-Sync
+Doenet-Sync-ID: 1SaVoqDn95HyTEQ6deGVQe
+Doenet-Sync-Version: 0.7.31
+Doenet-Sync-NumVariants: 100
+Doenet-Sync-Hash: 7836e864bf00d36c
+-->
+<problem><title />
+<setup>
+  <!-- Oscillating case only: r is always negative. The two given terms are
+       consecutive, so r = a_{n2} / a_{n1} is the only possible ratio.
+       (Positive r, with non-consecutive terms, is Alg 18.5.5.) -->
+  <select name="r" type="math">-1/2 -1/3 -1/4 -2/3 -3/4 -2 -3 -4 -5 -1/5 -2/5 -3/2 -4/3 -3/5</select>
+
+  <selectFromSequence name="n1" from="2" to="3" />
+  <selectFromSequence name="a0" from="2" to="7" />
+
+  <math name="n2" simplify="true">$n1 + 1</math>
+  <math name="a1" simplify="true">$a0 $r^$n1</math>
+  <math name="a2" simplify="true">$a0 $r^$n2</math>
+  <math name="reciprocal_a1" simplify="true">$a1^(-1)</math>
+  <math name="negR" simplify="true">-$r</math>
+  <!--numbers for incorrect answers and the graph-->
+  <number name="rNumerical">$r</number>
+  <number name="a1Num">$a1</number>
+  <number name="a2Num">$a2</number>
+
+  <number name="yBound">1.5 max(abs($a1Num), abs($a2Num))</number>
+  <number name="xmin1">$n1 - 1</number>
+  <number name="xmax1">$n1 + 4.5</number>
+  <number name="ymin1">-$yBound</number>
+  <number name="ymax1">$yBound</number>
+</setup>
+
+<p>If <m>\{a_n\}</m> is a geometric sequence with <m>a_{$n1} = $a1</m> and <m>a_{$n2} = $a2</m>, what is the common ratio <m>r</m>?</p>
+
+  <p><answer name="ans29" disableAfterCorrect forceFullCheckworkButton>
+      <mathInput name="userInput" ><label><alert>Answer: </alert> <m>r = </m></label></mathInput>
+      <award name="correct" symbolicEquality="true" simplifyOnCompare="true" credit="1">
+        <when>
+      $userInput=$r
+        </when>
+      </award>
+
+      <award name="wrongSign" symbolicEquality="true" simplifyOnCompare="true" credit="0">
+        <when>
+      $userInput=$negR
+        </when>
+      </award>
+
+      <award name="decimalR" allowedErrorInNumbers="0.1" allowedErrorIsAbsolute="true" credit="0">
+        <when>
+      $userInput=$rNumerical
+        </when>
+      </award>
+    </answer>
+  </p>
+
+
+<!--*********************************************
+            Feedbacks
+**********************************************-->
+<setup>
+  <select name="correctFeedback" type="text">
+    <option>Awesome!</option>
+    <option>Great job!</option>
+    <option>Fantastic!</option>
+    <option>Nice work!</option>
+    <option>Amazing!</option>
+    <option>Excellent!</option>
+    <option>Right on!</option>
+    <option>Perfect!</option>
+  </select>
+</setup>
+  <feedback condition="$correct">$correctFeedback</feedback>
+  <feedback condition="$wrongSign">Check the sign of <m>r</m>. The terms <m>a_{$n1}</m> and <m>a_{$n2}</m> are next to each other, so <m>a_{$n2} = a_{$n1} \cdot r</m>. One of them is positive and the other is negative. What sign must <m>r</m> have?</feedback>
+  <feedback condition="$decimalR">Express your answer as an exact fraction rather than a decimal approximation.</feedback>
+  <feedback condition="$ans29.numSubmissions > 2 and $ans29.creditAchieved != 1">
+     <div name="helpText">
+      In a <ref to="https://open.lib.umn.edu/algebra/chapter/topic-2-4/">geometric sequence</ref>, each term is the previous term multiplied by the common ratio <m>r</m>:
+    <me>a_{n+1} = a_n \cdot r</me>
+    The optional graphing tool below shows what this looks like when <m>r</m> is negative.
+    </div>
+  </feedback>
+
+
+<!--*********************************************
+            Graphing Tool
+**********************************************-->
+<aside><title>Optional Graphing Tool</title>
+  <p>The graph shows the given values in the sequence as two $p1.styleDescription squares. 
+  The gray points start at <m>a_{$n1}</m> and each step to the right multiplies by your trial value of <m>r</m>.</p>
+  <ul>
+    <li>Drag the slider to a positive value of <m>r</m>. Which side of the horizontal axis do the gray points stay on?</li>
+    <li>Now drag it to a negative value. What happens to the sign of each term?</li>
+    <li>Find a value of <m>r</m> that sends the gray point at <m>n = $n2</m> onto <m>a_{$n2}</m>. You can also type an exact value in the box.</li>
+  </ul>
+
+  <!-- The typed value is the trial r; the slider writes into it. (Bound the
+       other way round, a typed -1/3 would snap to the slider's -0.35.) -->
+  <slider name="rSlider" from="-5" to="5" step="0.05" bindValueTo="$rTrial" width="400">
+    <label>trial <m>r</m></label>
+  </slider>
+  <p><mathInput name="rTrial" prefill="1"><label>or type a trial value: <m>r = </m></label></mathInput></p>
+
+  <setup>
+    <math name="trialNext" simplify="true">$a1 * $rTrial</math>
+  </setup>
+
+<graph name="alg_18_5_5b_g1" xmin="$xmin1" xmax="$xmax1" ymin="$ymin1" ymax="$ymax1">
+  <shortDescription>The two given terms of the sequence and a trial sequence that starts at the first given term and multiplies by the trial value of r at each step</shortDescription>
+  <description>
+    <p>The given terms are <m>a_{$n1} = $a1</m> and <m>a_{$n2} = $a2</m>. With trial value <m>r = $rTrial</m>, the trial sequence starting at <m>a_{$n1}</m> has next term <m>$trialNext</m>.</p>
+  </description>
+  <!-- first segment written out so a trial r of 0 doesn't compute 0^0 -->
+  <lineSegment styleNumber="6" draggable="false" endpoints="($n1, $a1) ($n1 + 1, $a1 $rTrial)" />
+  <repeatForSequence name="alg_18_5_5b_r1" from="1" to="3" valueName="k">
+    <lineSegment styleNumber="6" draggable="false" endpoints="($n1 + $k, $a1 $rTrial^$k) ($n1 + $k + 1, $a1 $rTrial^($k + 1))" />
+  </repeatForSequence>
+  <repeatForSequence name="alg_18_5_5b_r2" from="1" to="4" valueName="k">
+    <point styleNumber="6" draggable="false">($n1 + $k, $a1 $rTrial^$k)</point>
+  </repeatForSequence>
+  <point name="p1" layer="2" styleNumber="2" draggable="false" labelPosition="upperright">($n1, $a1)
+    <label><m>a_{$n1}</m></label>
+  </point>
+  <point layer="2" styleNumber="2" draggable="false" labelPosition="lowerright">($n2, $a2)
+    <label><m>a_{$n2}</m></label>
+  </point>
+</graph>
+
+  <p>With trial value <m>r = $rTrial</m>: <m>a_{$n1} \cdot r = $trialNext</m>. The given value is <m>a_{$n2} = $a2</m>.</p>
+</aside>
+
+
+<!--*********************************************
+            Solution
+**********************************************-->
+<solution>
+<ul>
+    <li>The terms <m>a_{$n1}</m> and <m>a_{$n2}</m> are consecutive: there is <m>$n2 - $n1 = 1</m> step between them. Each step corresponds to multiplication by <m>r</m> one time. Therefore,
+      <md>
+        <mrow>a_{$n2} \amp= a_{$n1} \cdot r \amp\text{one step of the sequence}</mrow>
+        <mrow>$a2 \amp= $a1 \cdot r \amp\text{substitute given values}</mrow>
+        <mrow>$a2 \cdot $reciprocal_a1 \amp= r \amp\text{divide both sides by}\;$a1</mrow>
+        <mrow>$r \amp= r \amp\text{simplify}</mrow>
+      </md></li>
+    <li>The ratio is negative because the terms change sign from one to the next. A geometric sequence with a negative common ratio <em>oscillates</em>: its terms alternate between positive and negative.</li>
+</ul>
+</solution>
+</problem>
+
+
+<!--*********************************************
+            Hint
+**********************************************-->
+<hint name="helpSection"><title>Worked Example</title>
+
+<p>Here is a similar worked example:</p>
+<example>
+<p><em>If <m>\{a_n\}</m> is a geometric sequence with <m>a_{4} = 12</m> and <m>a_{5} = -8</m>, what is the common ratio <m>r</m>?</em></p>
+
+<p><alert><em>Solution.</em></alert></p>
+<ul>
+    <li>The terms <m>a_{4}</m> and <m>a_{5}</m> are consecutive, so one multiplication by <m>r</m> takes us from <m>a_{4}</m> to <m>a_{5}</m>:
+      <md>
+        <mrow>a_{5} \amp= a_{4} \cdot r \amp\text{one step of the sequence}</mrow>
+        <mrow>-8 \amp= 12 \cdot r \amp\text{substitute given values}</mrow>
+        <mrow>-\frac{8}{12} \amp= r \amp\text{divide both sides by}\;12</mrow>
+        <mrow>-\frac{2}{3} \amp= r \amp\text{simplify}</mrow>
+      </md></li>
+    <li>The ratio is negative, which matches the terms switching from positive (<m>12</m>) to negative (<m>-8</m>).</li>
+</ul>
+</example>
+
+<p><em>How to check</em>: Multiply <m>a_{4}</m> by your value of <m>r</m>. You should get <m>a_{5}</m>.</p>
+
+</hint>

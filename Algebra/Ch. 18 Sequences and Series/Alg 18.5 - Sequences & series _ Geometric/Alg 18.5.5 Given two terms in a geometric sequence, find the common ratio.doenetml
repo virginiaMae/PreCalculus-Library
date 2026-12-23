@@ -2,12 +2,15 @@
 Doenet-Sync-ID: ffRSzJ9JJc5L9adVcG8mmr
 Doenet-Sync-Version: 0.7.28
 Doenet-Sync-NumVariants: 100
-Doenet-Sync-Hash: cc035664c087da3f
+Doenet-Sync-Hash: a136794895e4a80c
 -->
 <!-- <setup><number copy="$xmin1" name="ref1" /><number copy="$xmax1" name="ref2" /><number copy="$ymin1" name="ref3" /><number copy="$ymax1" name="ref4" /><number copy="$xmin1" name="ref5" /><number copy="$xmax1" name="ref6" /><number copy="$ymin1" name="ref7" /><number copy="$ymax1" name="ref8" /></setup> -->
 <problem><title />
 <setup>
-  <select name="r" type="math">1/2 1/3 1/4 2/3 3/4 2 3 4 5 1/5 2/5 3/2 4/3 3/5 -1/2 -1/3 -1/4 -2/3 -3/4 -2 -3 -4 -5 -1/5 -2/5 -3/2 -4/3 -3/5</select>
+  <!-- Positive r only. With non-consecutive terms a negative r is ambiguous
+       (e.g. both 2 and -2 fit a gap of 2), so the oscillating case is its own
+       problem with consecutive terms: Alg 18.5.5b. -->
+  <select name="r" type="math">1/2 1/3 1/4 2/3 3/4 2 3 4 5 1/5 2/5 3/2 4/3 3/5</select>
 
   <selectFromSequence name="n1" from="2" to="3" />
   <selectFromSequence name="n" from="2" to="3" />
@@ -20,6 +23,7 @@ Doenet-Sync-Hash: cc035664c087da3f
   <math name="a2" simplify="true">$a0 $r^$n2</math>
   <math name="a3" simplify="true">$a0 $r^($n2 + 1)</math>
   <math name="reciprocal_a1" simplify="true">$a1^(-1)</math>
+  <math name="negR" simplify="true">-$r</math>
   <!--maths for incorrect answers-->
   <number name="rNumerical">$r</number>
 
@@ -42,7 +46,7 @@ Doenet-Sync-Hash: cc035664c087da3f
 <p>reciprocal_a1 = $reciprocal_a1</p> -->
 <!--testing-->
   
-<p>If <m>\{a_n\}</m> is a geometric sequence with <m>a_{$n1} = $a1</m> and <m>a_{$n2} = $a2</m>, what is the common ratio <m>r</m>?</p>
+<p>If <m>\{a_n\}</m> is a geometric sequence with a positive common ratio <m>r</m>, <m>a_{$n1} = $a1</m>, and <m>a_{$n2} = $a2</m>, what is <m>r</m>?</p>
 
   
   <p><answer name="ans29" disableAfterCorrect forceFullCheckworkButton>
@@ -50,6 +54,12 @@ Doenet-Sync-Hash: cc035664c087da3f
       <award name="correct" symbolicEquality="true" simplifyOnCompare="true" credit="1">    
         <when>
       $userInput=$r
+        </when>
+      </award>
+
+      <award name="negativeR" symbolicEquality="true" simplifyOnCompare="true" credit="0">
+        <when>
+      $userInput=$negR
         </when>
       </award>
 
@@ -78,6 +88,7 @@ Doenet-Sync-Hash: cc035664c087da3f
   </select>
 </setup>
   <feedback condition="$correct">$correctFeedback</feedback>
+  <feedback condition="$negativeR">This problem says the common ratio <m>r</m> is positive.</feedback>
   <feedback condition="$decimalR">Express your answer as an exact fraction rather than a decimal approximation.</feedback>
   <feedback condition="$ans29.numSubmissions > 2 and $ans29.creditAchieved != 1">
      <div name="helpText">
@@ -177,19 +188,18 @@ Doenet-Sync-Hash: cc035664c087da3f
 <solution>
 <setup>
     <math name="n2Overn1" simplify="true">$a2 $reciprocal_a1</math>
-    <math name="stepBack" simplify="true">-$n_1</math>
   </setup>
 
 <ul>
     <li>The explicit formula has the form <me>a_n = a_0 \cdot r^n</me></li>
-    <li>First, use the given information to solve for <m>r</m>. There are <m>$n2 - $n1 = $n</m> steps between the <m>a_{$n1}</m> term and the <m>a_{$n2}</m> term. Each step correponds to multiplication by <m>r</m> one time. Therefore,
+    <li>First, use the given information to solve for <m>r</m>. There are <m>$n2 - $n1 = $n</m> steps between the <m>a_{$n1}</m> term and the <m>a_{$n2}</m> term. Each step corresponds to multiplication by <m>r</m> one time. Therefore,
       <md>
         <mrow>a_{$n2} \amp= a_{$n1} \cdot r^{$n} \amp\text{general formula, starting from n = $n1}</mrow>
         <mrow>$a2 \amp= $a1 \cdot r^{$n} \amp\text{substitute given values}</mrow>
         <mrow>$a2 \cdot $reciprocal_a1 \amp= r^{$n} \amp\text{simplify; cancel common factors}</mrow>
         <conditionalContent>
           <case condition="$n = 2">
-            <mrow>\sqrt{$n2Overn1} \amp= \sqrt{r^2} \amp\text{solve for}\;r</mrow>
+            <mrow>\sqrt{$n2Overn1} \amp= \sqrt{r^2} \amp\text{solve for}\;r\text{, using}\;r > 0</mrow>
           </case>
           <case condition="$n != 2">
             <mrow>\sqrt[$n]{$n2Overn1} \amp= \sqrt[$n]{r^$n} \amp\text{solve for}\;r</mrow>
@@ -222,7 +232,6 @@ Doenet-Sync-Hash: cc035664c087da3f
   <math name="a2" simplify="true">$a0 $r^$n2</math>
   <math name="reciprocal_a1" simplify="true">$a1^(-1)</math>
   <math name="n2Overn1" simplify="true">$a2 $reciprocal_a1</math>
-  <math name="stepBack" simplify="true">-$n_1</math>
 </setup>
 
 
